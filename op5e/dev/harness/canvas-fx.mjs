@@ -6,7 +6,7 @@ const run = async () => {
   const anims = () => document.getElementById("board")?.getAnimations().length ?? 0;
   try {
     ok("the API is registered", !!game.op5eFx?.bigHit && game.op5eFx.hitScale(100).strength === 40);
-    ok("the settings exist", game.settings.get("op5e", "bigHitFx") === true && game.settings.get("op5e", "bigHitThreshold") === 25 && game.settings.get("op5e", "bigHitShake") === true);
+    ok("the settings exist with their defaults", JSON.stringify(["bigHitFx", "bigHitThreshold", "bigHitShake"].map((k) => game.settings.settings.get(`op5e.${k}`)?.default)) === "[true,25,true]");   // defaults, not the world's current values: a GM may have changed them
     game.op5eFx.shakeLocal(20, 600); await wait(100);
     ok("shaking animates the board", anims() > 0, `${anims()} animation(s)`);
     await wait(900);

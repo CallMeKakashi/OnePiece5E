@@ -23,7 +23,9 @@ const run = async () => {
     ok("creating a class feature costs under 150 ms each", per < 150, `${per.toFixed(1)} ms each over ${docs.length}`);
     // 4. actor update throughput (every op5e updateActor hook runs)
     t = performance.now(); for (let i = 0; i < 40; i++) await a.update({ "system.attributes.hp.value": 1 + (i % 5) }); const upd = (performance.now() - t) / 40;
-    ok("an actor update costs under 80 ms", upd < 80, `${upd.toFixed(1)} ms each`);
+    // the budget is op5e's own cost: add the server round trip, measured on a journal entry (nearly no hooks), so a run through the tunnel is not blamed on op5e
+    const j = await JournalEntry.create({ name: "[PERF] rtt" }); t = performance.now(); for (let i = 0; i < 20; i++) await j.update({ name: `[PERF] rtt ${i}` }); const rtt = (performance.now() - t) / 20; await j.delete();
+    ok("an actor update costs under 80 ms plus the server round trip", upd < 80 + rtt, `${upd.toFixed(1)} ms each, round trip ${rtt.toFixed(1)} ms`);
     // 5. preparing the data of a loaded actor
     t = performance.now(); for (let i = 0; i < 30; i++) a.reset(); const prep = (performance.now() - t) / 30;
     ok("preparing an actor's data costs under 60 ms", prep < 60, `${prep.toFixed(1)} ms each with ${a.items.size} items`);

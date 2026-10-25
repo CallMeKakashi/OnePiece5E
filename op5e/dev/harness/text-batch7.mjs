@@ -48,7 +48,7 @@ const run = async () => {
     await give("Huntsmen's Tactics"); ok("Huntsmen's Tactics: three buttons", acts("Huntsmen's Tactics").length === 3, `${acts("Huntsmen's Tactics").length}`);
     await give("Fearsome Fortitude"); const ff = await roll(act("Fearsome Fortitude", "Fearsome Fortitude").roll.formula); ok("Fearsome Fortitude: rolls a hit die plus Con", ff >= 1 + a.system.abilities.con.mod, `${ff}`);
     await give("Legendary Flourish"); const lf = acts("Legendary Flourish");
-    ok("Legendary Flourish: four buttons, the three flourishes spend a Bardic Inspiration use", lf.length === 4 && lf.filter((x) => x.consumption.targets.some((t) => t.target === "bardic-inspiration")).length === 3);
+    ok("Legendary Flourish: five buttons (three flourishes, a damage button, temp HP), the three flourishes spend a Bardic Inspiration use", lf.length === 5 && lf.filter((x) => x.consumption.targets.some((t) => t.target === "bardic-inspiration")).length === 3);
     await give("Deft Explorer"); ok("Deft Explorer: Tireless button with proficiency-bonus uses", a.items.getName("Deft Explorer").system.uses.max === a.system.attributes.prof && act("Deft Explorer", "Tireless")?.type === "heal");
   } catch (e) { ok("the test itself stopped", false, e.message); }
   for (const a of made) await a.delete().catch(() => {});
