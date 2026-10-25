@@ -31,19 +31,19 @@ import { eightImpactsSpecs } from "./eight-impacts.js"; Object.assign(AUTOMATION
 import { auraSpecs } from "./auras.js"; Object.assign(AUTOMATION, auraSpecs);   // token-attached auras replace the earlier buttons
 import { effectsPackSpecs } from "./effects-pack.js"; Object.assign(AUTOMATION, effectsPackSpecs);
 import { atlItemSpecs } from "./atl-items.js"; Object.assign(AUTOMATION, atlItemSpecs);   // light, night vision and disguise through ATL
-import { auditFixSpecs0 } from "./audit-fixes-0.js"; Object.assign(AUTOMATION, auditFixSpecs0);
-import { auditFixSpecs1 } from "./audit-fixes-1.js"; Object.assign(AUTOMATION, auditFixSpecs1);
-import { auditFixSpecs2 } from "./audit-fixes-2.js"; Object.assign(AUTOMATION, auditFixSpecs2);
-import { auditFixSpecs3 } from "./audit-fixes-3.js"; Object.assign(AUTOMATION, keepSimpleEffects(auditFixSpecs3));
-import { auditFixSpecs4 } from "./audit-fixes-4.js"; Object.assign(AUTOMATION, auditFixSpecs4);
+import { auditFixSpecs0 } from "./audit-fixes-0.js"; Object.assign(AUTOMATION, keepEarlier(auditFixSpecs0));
+import { auditFixSpecs1 } from "./audit-fixes-1.js"; Object.assign(AUTOMATION, keepEarlier(auditFixSpecs1));
+import { auditFixSpecs2 } from "./audit-fixes-2.js"; Object.assign(AUTOMATION, keepEarlier(auditFixSpecs2));
+import { auditFixSpecs3 } from "./audit-fixes-3.js"; Object.assign(AUTOMATION, keepEarlier(auditFixSpecs3));
+import { auditFixSpecs4 } from "./audit-fixes-4.js"; Object.assign(AUTOMATION, keepEarlier(auditFixSpecs4));
 
 import { auditFixSpecs } from "./audit-fixes.js"; Object.assign(AUTOMATION, auditFixSpecs);   // audit fixes replace earlier specs
 
-/** An audit fix replaces the whole earlier spec. For a feat whose earlier simple-bonus spec carried effects and whose fix brings none (it only adds activities), keep the effects; otherwise the bonus silently disappears. */
-function keepSimpleEffects(fixes: typeof auditFixSpecs3): typeof auditFixSpecs3 {
-  const early: Record<string, { extraEffects?: unknown[] }> = { ...simpleBonusSpecs, ...batch1Specs, ...batch2Specs, ...batch3Specs };
+/** An audit fix replaces the whole earlier spec. When the fix brings no effects or no uses of its own, keep the ones the earlier simple-bonus or text-batch spec gave the same feature; otherwise the bonus or the use count silently disappears. */
+function keepEarlier(fixes: typeof auditFixSpecs3): typeof auditFixSpecs3 {
+  const early: Record<string, Spec> = { ...simpleBonusSpecs, ...batch1Specs, ...batch2Specs, ...batch3Specs, ...batch4Specs, ...batch5Specs, ...batch6Specs, ...batch7Specs };
   return Object.fromEntries(Object.entries(fixes).map(([k, v]) => {
-    const keep = early[k]?.extraEffects;
-    return [k, keep?.length && !v.extraEffects?.length ? { ...v, extraEffects: keep as typeof v.extraEffects } : v];
+    const e = early[k];
+    return [k, e ? { ...v, ...(e.extraEffects?.length && !v.extraEffects?.length ? { extraEffects: e.extraEffects } : {}), ...(e.uses && !v.uses ? { uses: e.uses } : {}) } : v];
   }));
 }

@@ -6,3 +6,8 @@ test.each(["Charger", "Enhanced Circuitry", "Buck-Toothed", "Gliding Skin", "Ren
   expect(s.extraEffects?.length).toBeGreaterThan(0);
   expect(s.activities?.length).toBeGreaterThan(0);
 });
+
+test("Strong Arms keeps its single use and Gigantic Might its raging toggle", () => {
+  expect(AUTOMATION["feats/Strong Arms"].uses?.max).toBe("1");
+  expect(AUTOMATION["class-features/Gigantic Might"].extraEffects?.length).toBeGreaterThan(0);
+});
