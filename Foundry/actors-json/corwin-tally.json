@@ -1,0 +1,4197 @@
+{
+  "name": "Corwin Tally",
+  "type": "npc",
+  "img": "one-piece-5e/npcs/Marines/corwin-tally-new.jpg",
+  "effects": [],
+  "flags": {
+    "op5e": {
+      "workshop": true,
+      "buildTool": "generate-foundry-actor"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "dnd5e",
+    "systemVersion": "5.1.10",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 8,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 14,
+        "proficient": 1,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 10,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 14,
+        "proficient": 1,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 13,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": null,
+        "calc": "default",
+        "formula": ""
+      },
+      "hp": {
+        "value": 18,
+        "max": 18,
+        "temp": 0,
+        "tempmax": 0,
+        "formula": "3d8+0"
+      },
+      "init": {
+        "ability": "dex",
+        "bonus": 0,
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "movement": {
+        "burrow": 0,
+        "climb": 0,
+        "fly": 0,
+        "swim": 30,
+        "walk": 30,
+        "units": "ft",
+        "hover": false
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "darkvision": 0,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0,
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "",
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "bonuses": {
+          "save": ""
+        },
+        "limit": 1
+      },
+      "death": {
+        "success": 0,
+        "failure": 0,
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "inspiration": false,
+      "prof": 2
+    },
+    "details": {
+      "biography": {
+        "value": "<p>Corwin Tally is the paymaster's clerk aboard the warship: a thin, nervous man in his forties, in debt, who enters the vault level and the paymaster's office but holds no key. He sold the same tip about the money to Captain Grinjaw, and he plays both sides. After he finds the vault empty he flashes a hooded lantern from the stern gallery (twice, the second held for a count of ten) so Grinjaw will close in. He has one chance to send it; if he is dealt with first the signal never goes out. He will beg, bargain and lie to survive, and gives up everything he knows the moment he is cornered.</p>",
+        "public": ""
+      },
+      "alignment": "neutral",
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": "Human",
+      "type": {
+        "value": "humanoid",
+        "subtype": "",
+        "custom": "",
+        "swarm": "",
+        "swarmSize": ""
+      },
+      "cr": 1,
+      "level": 3,
+      "spellLevel": 0
+    },
+    "skills": {
+      "acr": {
+        "value": 0,
+        "ability": "dex"
+      },
+      "ani": {
+        "value": 0,
+        "ability": "wis"
+      },
+      "arc": {
+        "value": 0,
+        "ability": "int"
+      },
+      "ath": {
+        "value": 0,
+        "ability": "str"
+      },
+      "dec": {
+        "value": 2,
+        "ability": "cha"
+      },
+      "his": {
+        "value": 0,
+        "ability": "int"
+      },
+      "ins": {
+        "value": 1,
+        "ability": "wis"
+      },
+      "itm": {
+        "value": 0,
+        "ability": "cha"
+      },
+      "inv": {
+        "value": 2,
+        "ability": "int"
+      },
+      "med": {
+        "value": 0,
+        "ability": "wis"
+      },
+      "nat": {
+        "value": 0,
+        "ability": "int"
+      },
+      "prc": {
+        "value": 1,
+        "ability": "wis"
+      },
+      "prf": {
+        "value": 0,
+        "ability": "cha"
+      },
+      "per": {
+        "value": 0,
+        "ability": "cha"
+      },
+      "rel": {
+        "value": 0,
+        "ability": "int"
+      },
+      "slt": {
+        "value": 1,
+        "ability": "dex"
+      },
+      "ste": {
+        "value": 1,
+        "ability": "dex"
+      },
+      "sur": {
+        "value": 0,
+        "ability": "wis"
+      }
+    },
+    "tools": {},
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [
+          "common"
+        ],
+        "custom": ""
+      },
+      "weaponProf": {
+        "value": [
+          "sim"
+        ],
+        "custom": "hand crossbows, longswords, rapiers, shortswords"
+      },
+      "armorProf": {
+        "value": [
+          "lgt"
+        ],
+        "custom": ""
+      },
+      "toolProf": {
+        "value": [],
+        "custom": "calligrapher's tools, thieves' tools"
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 200000,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "1e5d86db43853c71",
+      "name": "Human",
+      "type": "race",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Humans are the most common and widespread race, varying greatly in appearance and culture. They are adaptable, ambitious, and remarkably diverse, forming the majority of the world's population.</p>\n<p><strong>Subraces:</strong> Standard Human, Kuja, Long-arm, Long-leg, Snakeneck, Three-eye.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "human",
+        "advancement": [
+          {
+            "_id": "0e2b63ebdde9d6bb",
+            "type": "Size",
+            "configuration": {
+              "sizes": [
+                "sm",
+                "med"
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "56a80f3bb491978f",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 3,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 0,
+            "title": "Ability Score Increase",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "63ec1fef84842702",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "base-traits",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5629f9dd3f398b67",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "standard-human",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "46c273fe133d3744",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "kuja",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0334159e71c53289",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "long-arm",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d70d1dae351f1425",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "snakeneck",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a4a69f047037ead3",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "long-leg",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "c1c4f95b6115cdc0",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "three-eye",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "movement": {
+          "walk": 30,
+          "swim": 0,
+          "fly": 0,
+          "climb": 0,
+          "burrow": 0,
+          "hover": false,
+          "units": "ft"
+        },
+        "type": {
+          "value": "humanoid",
+          "subtype": "",
+          "custom": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "0e28da69ae8aa49a",
+      "name": "Merchant",
+      "type": "background",
+      "img": "icons/skills/social/trading-justice-scale-gold.webp",
+      "system": {
+        "description": {
+          "value": "<p>You have spent your life among traders, merchants, and the mercantile exchange of goods. You've become attached to the profession.</p>\n<p><strong>Skill Proficiencies:</strong> 2 from Investigation, Persuasion, Insight, and Deception</p>\n<p><strong>Tool Proficiencies:</strong> 1 Artisan Tool of your choice</p>\n<p><strong>Equipment:</strong> 200,000 Berries; 1 Small Medkit; 1 Artisan Tool of your choice; 10 Rations</p>\n<h4>Feature: Hornswoggling</h4>\n<p>You are a master at negotiating for a better price. You gain your choice of the Silver Tongue Feat or the Diplomat Feat.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "advancement": [
+          {
+            "_id": "8c77ac513de201dc",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.32f30d24de662db5",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.59b794706d0960ee",
+                  "optional": false,
+                  "quantity": 10
+                }
+              ],
+              "op5eGrantQuantities": {
+                "Actor.89252dc7dc4d1689.Item.59b794706d0960ee": 10
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8e2ebf05fab66eba",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:inv",
+                    "skills:per",
+                    "skills:ins",
+                    "skills:dec"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "2 from Investigation, Persuasion, Insight, and Deception"
+            },
+            "value": {},
+            "level": 0,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "e12eb5a5e1984347",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "tool:art:*"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "1 Artisan Tool of your choice"
+            },
+            "value": {},
+            "level": 0,
+            "title": "tools",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "6daea76558600200",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "0": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.8ff5d2c2b4fcd6d9"
+                },
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 0,
+            "title": "feat",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ]
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "startingBeri": 200000,
+          "grantQuantities": {
+            "Actor.89252dc7dc4d1689.Item.59b794706d0960ee": 10
+          }
+        }
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6aa5afbf2c46bc3e",
+      "name": "Rogue",
+      "type": "class",
+      "img": "icons/weapons/daggers/dagger-serrated-black.webp",
+      "system": {
+        "description": {
+          "value": "<p>A scoundrel who uses stealth and trickery to overcome obstacles and enemies.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "rogue",
+        "levels": 3,
+        "hitDice": "d8",
+        "hitDiceUsed": 0,
+        "advancement": [
+          {
+            "_id": "6c6e382ec036d336",
+            "type": "HitPoints",
+            "configuration": {},
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5e7b2df63347080c",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.c246859febf674fe",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.9b1cf0057a9b5da5",
+                  "optional": false,
+                  "quantity": 2
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.0474242c320fc1bd",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.413a2e3912e18659",
+                  "optional": false
+                }
+              ],
+              "op5eGrantQuantities": {
+                "Actor.89252dc7dc4d1689.Item.9b1cf0057a9b5da5": 2
+              }
+            },
+            "value": {},
+            "level": 1,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "fbeb73bc78d6767e",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.719e55a4406d0762"
+                }
+              ],
+              "restriction": {
+                "type": "weapon",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "weapon"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Primary Weapon",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "75cd78494e511e6d",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.14e8bc1d928d9e84"
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.719e55a4406d0762"
+                }
+              ],
+              "restriction": {
+                "type": "weapon",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "weapon"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Secondary Weapon",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0f87656404bdc6cf",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.d8f84ffb799613ad"
+                },
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "loot",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "loot"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Adventuring Pack",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "504d21b5f1669651",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "haki-tier",
+              "type": "number",
+              "scale": {
+                "1": {
+                  "value": 0
+                },
+                "8": {
+                  "value": 1
+                },
+                "10": {
+                  "value": 2
+                },
+                "12": {
+                  "value": 3
+                },
+                "14": {
+                  "value": 4
+                },
+                "16": {
+                  "value": 5
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "4694c5da9f19fb3c",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "armor:lgt"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Light armor"
+            },
+            "value": {},
+            "level": 1,
+            "title": "armor",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "ed0c56b84013ef1b",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "weapon:sim",
+                "weapon:handcrossbow",
+                "weapon:longsword",
+                "weapon:rapier",
+                "weapon:shortsword"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Simple weapons, hand crossbows, pistols, revolvers, cutlass, katana, longswords, rapiers, shortswords"
+            },
+            "value": {},
+            "level": 1,
+            "title": "weapons",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "23374d537102b100",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "tool:thief"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Thieves' tools"
+            },
+            "value": {},
+            "level": 1,
+            "title": "tools",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a416a8d640196b0a",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "saves:dex",
+                "saves:int"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Dexterity, Intelligence"
+            },
+            "value": {},
+            "level": 1,
+            "title": "saves",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "3a45815647a71bd3",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 4,
+                  "pool": [
+                    "skills:acr",
+                    "skills:ath",
+                    "skills:dec",
+                    "skills:ins",
+                    "skills:itm",
+                    "skills:inv",
+                    "skills:prc",
+                    "skills:prf",
+                    "skills:per",
+                    "skills:slt",
+                    "skills:ste"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "Choose 4 from Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, Stealth"
+            },
+            "value": {},
+            "level": 1,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "4172fbadc2bdfc8b",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "sneak-attack",
+              "type": "dice",
+              "scale": {
+                "1": {
+                  "number": 2,
+                  "faces": 6
+                },
+                "3": {
+                  "number": 3,
+                  "faces": 6
+                },
+                "5": {
+                  "number": 4,
+                  "faces": 6
+                },
+                "7": {
+                  "number": 5,
+                  "faces": 6
+                },
+                "9": {
+                  "number": 6,
+                  "faces": 6
+                },
+                "11": {
+                  "number": 7,
+                  "faces": 6
+                },
+                "13": {
+                  "number": 8,
+                  "faces": 6
+                },
+                "15": {
+                  "number": 9,
+                  "faces": 6
+                },
+                "16": {
+                  "number": 10,
+                  "faces": 6
+                },
+                "18": {
+                  "number": 11,
+                  "faces": 6
+                },
+                "20": {
+                  "number": 12,
+                  "faces": 6
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "617deb84ded259e9",
+            "type": "Subclass",
+            "configuration": {},
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "616fe9df8c9a6381",
+            "type": "Trait",
+            "configuration": {
+              "mode": "expertise",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:*",
+                    "tool:thief"
+                  ]
+                }
+              ],
+              "allowReplacements": false,
+              "hint": "Choose two skill proficiencies, or one skill and thieves' tools"
+            },
+            "value": {},
+            "level": 1,
+            "title": "expertise-1",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "c77ce6498c823ee7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.4f5c1a49217a492b",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.72b70ad520474d8c",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.6b6c13a491f3763d",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 1,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a97e23554d356dba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.d9b4ab4c7ef9a7b9",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 2,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "ead9c0734311476f",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.6e45c21750992556",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "92a58ee2d3dac05c",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 5,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "7895a7c5f0a4afe9",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 6,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5012b0b012ca9554",
+            "type": "Trait",
+            "configuration": {
+              "mode": "expertise",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:*",
+                    "tool:thief"
+                  ]
+                }
+              ],
+              "allowReplacements": false,
+              "hint": "Choose two more skill proficiencies or thieves' tools"
+            },
+            "value": {},
+            "level": 6,
+            "title": "expertise-6",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "e892f3eadb5c66a2",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 7,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "545c95ac9e06ee58",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 11,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "03d2f71550769263",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 14,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "ae011d31da2128b4",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 15,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "043f164baeead8ff",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 18,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "aeee9fbb17e07f26",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 20,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8b444b7e8f6c4d29",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 4,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "9236aadafbcbafa8",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 8,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d4c887d4f49e04ad",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 10,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "21ef3863a69455f6",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 12,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "e23ac84128aecc8b",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 16,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0e01eda79f11716a",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 19,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "3fcae5622854d423",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "8": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 8,
+            "title": "Haki (Novice)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "82b026d8dcf4d455",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "10": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 10,
+            "title": "Haki (Apprentice)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "894d994b114ac510",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "12": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 12,
+            "title": "Haki (Journeyman)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "067a703fdf40adab",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "14": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 14,
+            "title": "Haki (Adept)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "f7b44dbba18f9700",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "16": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 16,
+            "title": "Haki (Master)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "e7954ef78f428c47",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.80054aefa119aed2"
+                },
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Role",
+            "icon": "",
+            "classRestriction": "primary",
+            "hint": "Choose your role on the ship. It grants skills, tools, equipment and a bonus feat."
+          },
+          {
+            "_id": "332f37d5177186c6",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.b40c67fdcabed9ad"
+                }
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "loot"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Devil Fruit",
+            "icon": "",
+            "classRestriction": "primary",
+            "hint": "Pick a devil fruit type (rename the item and fill in its name and powers) or 'No Devil Fruit (yet)'."
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        },
+        "wealth": "4d4 * 10"
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "grantQuantities": {
+            "Actor.89252dc7dc4d1689.Item.9b1cf0057a9b5da5": 2
+          }
+        }
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "0436e806da4ba560",
+      "name": "Inquisitive",
+      "type": "subclass",
+      "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Inquisitives are rogues that take a slower and more calculated approach to their job. You become an expert at rooting out the truth, whether through careful observation or interaction with other creatures, reading them like an open book.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "inquisitive",
+        "classIdentifier": "rogue",
+        "advancement": [
+          {
+            "_id": "398eed94e0525a18",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.4236e9c96e0dbe36",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.89252dc7dc4d1689.Item.35b08b37d1dff41a",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0e73409c8c591906",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 6,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "e69a8035f2a315e9",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 9,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "c876bc2e6f03d166",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 13,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "41628dff14c7f764",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 17,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4236e9c96e0dbe36",
+      "name": "Decipher Deceit",
+      "type": "feat",
+      "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Starting at 3rd level, you develop a keen ear for picking out lies. Whenever you make a Wisdom (Insight) or Intelligence (Investigation) check, treat a roll of 11 or lower on the d20 as a 12.</p><p>In addition, you can take the Search action as a bonus action.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue (Inquisitive) 3",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "35b08b37d1dff41a",
+      "name": "Observe Opponent",
+      "type": "feat",
+      "img": "icons/magic/perception/third-eye-blue-red.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 3rd level, you gain the ability to decipher an opponent's tactics and develop a counter to them. As a bonus action, you make a Wisdom (Insight) check against a creature you can see that isn't incapacitated, contested by the target's Charisma (Deception) check. If you succeed, you can use your Sneak Attack against that target even if you don't have advantage on the attack roll, but not if you have disadvantage on it.</p><p>This benefit lasts for 1 minute or until you successfully use this feature against a different target.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue (Inquisitive) 3",
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Observe Opponent",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "c246859febf674fe",
+      "name": "Leather Armor",
+      "type": "equipment",
+      "img": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 10,
+          "units": "lb"
+        },
+        "price": {
+          "value": 100000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": true,
+        "identified": true,
+        "armor": {
+          "value": 11
+        },
+        "strength": 0,
+        "stealth": false,
+        "proficient": null,
+        "type": {
+          "value": "light",
+          "baseItem": "leather"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9b1cf0057a9b5da5",
+      "name": "Dagger",
+      "type": "weapon",
+      "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Adaptable (P, S).</strong> The wielder can choose to deal piercing or slashing damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "price": {
+          "value": 20000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": false,
+        "identified": true,
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "range": {
+          "value": 20,
+          "long": 60,
+          "units": "ft"
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": ""
+        },
+        "damage": {
+          "parts": [
+            "1d4",
+            "piercing"
+          ],
+          "versatile": ""
+        },
+        "actionType": "mwak",
+        "ability": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "proficient": null,
+        "properties": {
+          "fin": true,
+          "lgt": true,
+          "thr": true
+        },
+        "type": {
+          "value": "simpleM",
+          "baseItem": "dagger"
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "attack",
+            "name": "Dagger",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 20,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 4,
+                  "bonus": "",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "0474242c320fc1bd",
+      "name": "Thieves' Tools",
+      "type": "tool",
+      "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "price": {
+          "value": 250000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "ability": "dex",
+        "chatFlavor": "",
+        "proficient": 0,
+        "type": {
+          "value": "art",
+          "baseItem": "thief"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "413a2e3912e18659",
+      "name": "Arrows (20)",
+      "type": "consumable",
+      "img": "icons/skills/ranged/arrows-flying-triple-gray.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "price": {
+          "value": 10000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "type": {
+          "value": "ammo"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4f5c1a49217a492b",
+      "name": "Expertise",
+      "type": "feat",
+      "img": "icons/skills/trades/academics-study-reading-book.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 1st level, choose two of your skill proficiencies, or one of your skill proficiencies and your proficiency with thieves' tools. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies.</p><p>At 6th level, you can choose two more of your proficiencies (in skills or with thieves' tools) to gain this benefit.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue 1",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "72b70ad520474d8c",
+      "name": "Sneak Attack",
+      "type": "feat",
+      "img": "icons/weapons/daggers/dagger-curved-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at 1st level, you know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal extra damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon.</p><p>You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.</p><p>The amount of the extra damage increases as you gain levels in this class, as shown in the Sneak Attack column of the Rogue table.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue 1",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [
+            [
+              "@scale.rogue.sneak-attack",
+              ""
+            ]
+          ],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "damage",
+            "name": "Sneak Attack",
+            "sort": 0,
+            "activation": {
+              "type": "",
+              "value": null,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": false,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": null,
+                  "denomination": null,
+                  "bonus": "",
+                  "types": [],
+                  "custom": {
+                    "enabled": true,
+                    "formula": "@scale.rogue.sneak-attack"
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6b6c13a491f3763d",
+      "name": "Thieves' Cant",
+      "type": "feat",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+      "system": {
+        "description": {
+          "value": "<p>During your rogue training you learned thieves' cant, a secret mix of dialect, jargon, and code that allows you to hide messages in seemingly normal conversation. Only another creature that knows thieves' cant understands such messages. It takes four times longer to convey such a message than it does to speak the same idea plainly.</p><p>In addition, you understand a set of secret signs and symbols used to convey short, simple messages, such as whether an area is dangerous or the territory of a thieves' guild, whether loot is nearby, or whether the people in an area are easy marks or will provide a safe house for thieves on the run.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue 1",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "d9b4ab4c7ef9a7b9",
+      "name": "Cunning Action",
+      "type": "feat",
+      "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You can take a bonus action on each of your turns in combat. This action can be used only to take the Dash, Disengage, or Hide action.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue 2",
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Cunning Action",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6e45c21750992556",
+      "name": "Steady Aim",
+      "type": "feat",
+      "img": "icons/weapons/daggers/dagger-curved-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>As a bonus action, you give yourself advantage on your next attack roll on the current turn. You can use this bonus action only if you haven't moved during this turn, and after you use the bonus action, your speed is 0 until the end of the current turn.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Rogue 3",
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": "Haven't moved this turn"
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Steady Aim",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "Haven't moved this turn",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "32f30d24de662db5",
+      "name": "Small Medkit",
+      "type": "consumable",
+      "img": "icons/consumables/potions/potion-bottle-corked-fancy-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>A very useful tool for combat and treating wounds. When you use a medkit, the target regains 2d4 + 2 hit points.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "rarity": "common",
+        "type": {
+          "value": "potion"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "uses": {
+          "value": 1,
+          "max": "1",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "heal",
+        "damage": {
+          "parts": [
+            "2d4 + 2",
+            "healing"
+          ]
+        },
+        "price": {
+          "value": 500000,
+          "denomination": "gp"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "59b794706d0960ee",
+      "name": "Rations (1 day)",
+      "type": "consumable",
+      "img": "icons/consumables/potions/bottle-round-corked-red.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "type": {
+          "value": "food"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8ff5d2c2b4fcd6d9",
+      "name": "Silver Tongue",
+      "type": "feat",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You develop your conversational skill to better deceive others. You gain the following benefits.</p><ul><li>Increase your Charisma score by 1, to a maximum of 20.</li><li>You gain proficiency in the Deception skill. If you are already proficient in the skill, you gain Expertise in it.</li><li>You learn the Vicious Mockery trick, your Charisma is the creation ability modifier for this creation. You can use this trick as a bonus action a number of times equal to your proficiency bonus, regaining all uses at the end of a long rest.</li><li>You can replace one attack with an attempt to deceive one creature you can see within 30 feet of you that can see and hear you. Make a Charisma (Deception) check contested by the target's Wisdom (Insight) check. If your check succeeds, your movement doesn't provoke opportunity attacks from the target and your attack rolls against it have advantage; both benefits last until the end of your next turn or until you use this ability on a different target. If your check fails, the target can't be deceived by you in this way for 1 hour.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "requirements": "",
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "@prof",
+          "per": "lr",
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "advancement": [
+          {
+            "_id": "ea9f0d363f3af043",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "cap": 1,
+              "max": 20,
+              "fixed": {
+                "cha": 1
+              },
+              "locked": [
+                "str",
+                "dex",
+                "con",
+                "int",
+                "wis"
+              ],
+              "points": 0
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Increase your Charisma score by 1"
+          },
+          {
+            "_id": "d1f15e1986daf615",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "skills:dec"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": ""
+            },
+            "value": {},
+            "level": 0,
+            "title": "proficiencies",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Silver Tongue",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": [
+                {
+                  "period": "longRest",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "719e55a4406d0762",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/weapons/polearms/spear-flared-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Adaptable (P, S).</strong> The wielder can choose to deal piercing or slashing damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 100000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": true,
+        "identified": true,
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": ""
+        },
+        "damage": {
+          "parts": [
+            "1d6",
+            "piercing"
+          ],
+          "versatile": ""
+        },
+        "actionType": "mwak",
+        "ability": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "proficient": null,
+        "properties": {
+          "fin": true,
+          "lgt": true
+        },
+        "type": {
+          "value": "martialM",
+          "baseItem": "shortsword"
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "attack",
+            "name": "Shortsword",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "14e8bc1d928d9e84",
+      "name": "Shortbow",
+      "type": "weapon",
+      "img": "icons/weapons/bows/shortbow-recurve-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Strong.</strong> Use your choice of Strength or Dexterity modifier for attack and damage rolls. You must use the same modifier for both rolls.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 250000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": true,
+        "identified": true,
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft"
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": ""
+        },
+        "damage": {
+          "parts": [
+            "1d6",
+            "piercing"
+          ],
+          "versatile": ""
+        },
+        "actionType": "rwak",
+        "ability": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "proficient": null,
+        "properties": {
+          "amm": true,
+          "two": true
+        },
+        "type": {
+          "value": "simpleR",
+          "baseItem": "shortbow"
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "attack",
+            "name": "Shortbow",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 80,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "d8f84ffb799613ad",
+      "name": "Burglar's Pack",
+      "type": "loot",
+      "img": "icons/sundries/books/book-tooled-gold-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Includes a backpack, a bag of 1,000 ball bearings, 10 feet of string, a bell, 5 candles, a crowbar, a hammer, 10 pitons, a hooded lantern, 2 flasks of oil, 5 days of rations, a tinderbox, and a waterskin.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 15,
+          "units": "lb"
+        },
+        "price": {
+          "value": 120000,
+          "denomination": "gp"
+        },
+        "rarity": "common"
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "80054aefa119aed2",
+      "name": "Role: Scholar",
+      "type": "feat",
+      "img": "icons/sundries/books/book-tooled-gold-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Scholars are purveyors of knowledge and intrepid explorers of the forgotten past. Scholars that board pirate ships typically pursue knowledge the world government doesn't want found: the secrets of the Void Century and ancient poneglyphs.</p>\n<p><strong>Skill Proficiencies:</strong> History, choose one from Insight, Investigation, Nature, Religion, or Stealth</p>\n<p><strong>Tool Proficiencies:</strong> Disguise kit, Forgery kit</p>\n<p><strong>Equipment:</strong> Common clothes, a leatherbound journal, inkwell, quill, and a pouch containing 100,000 beri</p>\n<h4>Feature: Pursuer of Secrets</h4>\n<p>You can read and write in poneglyphs. When you attempt to recall common information about an area you know the true name of, you automatically succeed. If you don't know a specific piece of information, you instead know where you could learn it.</p>\n<h4>Feature: Bonus Feat</h4>\n<p>You gain a bonus feat of your choice. Some potential options: Historian, Investigator, Keen Mind, Observant, Skilled, Skill Expert.</p>\n<h4>Dream</h4>\n<table><tr><th>d6</th><th>Dream</th></tr>\n<tr><td>1</td><td>It's my duty to unravel the true history behind the Void Century.</td></tr>\n<tr><td>2</td><td>I was gifted an ancient text that will lead to a great discovery.</td></tr>\n<tr><td>3</td><td>The secrets of the past will unravel the world government, and that's what I wish for.</td></tr>\n<tr><td>4</td><td>I wish to find and control the ancient weapons: Pluton, Poseidon, and Uranus.</td></tr>\n<tr><td>5</td><td>I am working on a chronicle of the world's history, and I need to learn everything.</td></tr>\n<tr><td>6</td><td>The knowledge of the poneglyphs must be preserved.</td></tr></table>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "requirements": "",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "advancement": [
+          {
+            "_id": "9c23a31cd439c19b",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                },
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 1,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "dbb060832f73c5c5",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "skills:his"
+              ],
+              "choices": [
+                {
+                  "count": 1,
+                  "pool": [
+                    "skills:ins",
+                    "skills:inv",
+                    "skills:nat",
+                    "skills:rel",
+                    "skills:ste"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "History, choose one from Insight, Investigation, Nature, Religion, or Stealth"
+            },
+            "value": {},
+            "level": 1,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d14df141790ce651",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "tool:disg",
+                "tool:forg"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Disguise kit, Forgery kit"
+            },
+            "value": {},
+            "level": 1,
+            "title": "tools",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8dd1bf43765f6253",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": true,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "bonus-feat",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ]
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "shipRole": true,
+          "startingBeri": 100000,
+          "grantQuantities": {}
+        }
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "70db3d6f2c0d198b",
+      "name": "Lantern Signal",
+      "type": "feat",
+      "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Action. From the stern gallery, Corwin uncovers a hooded lantern and flashes it twice, holding the second flash for a count of ten. A ship waiting within a mile, with a lookout watching for it, sees it clearly in the mist. This is Captain Grinjaw's cue to close in. Corwin sends it once he has seen that the vault is empty. If he is stopped before then, the signal never goes out.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "Blood & Brine homebrew",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "",
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": 5280,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Lantern Signal",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 5280,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "_id": "89252dc7dc4d1689",
+  "prototypeToken": {
+    "texture": {
+      "src": "one-piece-5e/npcs/Marines/corwin-tally-new-token.png"
+    }
+  }
+}

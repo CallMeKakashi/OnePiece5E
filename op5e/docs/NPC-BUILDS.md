@@ -319,3 +319,14 @@ The Lunarian species now grants its own versions of its three creations (`op5e/d
 - **Homebrew:** Bone-Crushing Grin (+3d8 on melee weapon hits), Booming Challenge (Wis save, 3/long rest), Legendary Resistance (3/day), Hookfang Greataxe (+1).
 - **CR 12** is my calculation: about 87 damage a round at +11 before Reckless Attack. Not played in a real fight. He is the same man as the Campaign 1 Hookfang Crew captain; only the art is new.
 - Art: Pinterest pin of a hand-drawn bearded brute in a fur-collared coat; see `docs/art-credits.md`.
+
+## Corwin Tally (2026-12-20)
+
+`build-corwin-tally-custom.ts`, spec `corwin-tally-spec.json`. Human Rogue 3 (Inquisitive), Merchant, Role: Scholar, no Devil Fruit, no additional power (user's choice for a minor NPC), level 3. Scores STR 8, DEX 14, CON 10, INT 14, WIS 12, CHA 13.
+
+| NPC | CR | HP | AC |
+|---|---|---|---|
+| Corwin Tally | 1 | 18 (real class output) | 13 (Leather Armor) |
+
+- **Homebrew:** Lantern Signal only (the hooded-lantern cue to Grinjaw). Everything else is real class output.
+- Art: Pinterest pin of the anime character Bach (Classicaloid); an existing character, not original art, used as a stand-in. See `docs/art-credits.md`.
