@@ -147,6 +147,7 @@ Another pirate who caught the scent of the same opportunity. He learned of the j
 
 ## Open
 
+- **Channel map (built 2026-12-20):** scene "Channel - Grinjaw's Ambush" in Session Maps (battle scale, not the whole mile): headland to the north, a reef south of the warship hiding the unmarked ship, Grinjaw's ship coming from the south-east. Music: 04 Approach; combat starts 13 Three-Way Fight. Grinjaw's token is hidden on his ship; Ligeia is on the warship's bow.
 - **Warship stats (Sourcebook, galleon):** speed 4½ mph, crew 60, 300 tons of cargo (the 500M in chests is about 3.75 tons, so the hold has room). At dawn she is moving at that pace through the channel.
 - The fifth person the party picks.
 - Built 2026-12-20: Ligeia Marsh, Captain Grinjaw and Corwin Tally as Foundry actors with art. Tokens placed on the five decks: 15 Petty Officers on watch on the main deck, 2 on each of decks 2, 4 and 5, 2 patrolling plus 32 asleep in hammocks on deck 3, Ligeia in her cabin and Corwin in the paymaster's office on deck 2. Combat starts the alarm playlist automatically (scene flag).
