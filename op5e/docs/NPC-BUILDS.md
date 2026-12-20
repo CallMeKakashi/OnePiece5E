@@ -307,3 +307,15 @@ The Lunarian species now grants its own versions of its three creations (`op5e/d
 - **Fruit powers (homebrew):** Lure Song (Wis save, 3/long rest), Wail (30 ft cone, 8d8 thunder, Con save, 3/long rest), Dirge (up to 3 creatures, Wis save, drowsy then asleep, 2/long rest), Every Note Carries (every use is audible 300 ft and wakes sleepers). Plus Devil Fruit Uses (7), the fruit DC item and Ocean's Scorn.
 - **CR 11** is my calculation: bespoke Resonant Edge (+2d8 thunder on melee weapon hits) and a two-attack Multiattack at +8 with a +1 rapier. Not played in a real fight.
 - Art: Pinterest pin of a One Piece Marine (Tsubame); see `docs/art-credits.md`.
+
+## Captain Grinjaw (2026-12-20)
+
+`build-grinjaw-custom.ts`, spec `grinjaw-spec.json`. Human Barbarian 14 (Path of the Berserker), Pirate, Role: Captain, no Devil Fruit, additional power Full Body Armament (prerequisite level 14 and Armament Adept; the user chose to raise him to level 14 to meet it), Armament Haki Novice, Apprentice, Journeyman and Adept, level 14. Scores STR 20, DEX 10, CON 18, INT 10, WIS 12, CHA 14; boss DC 18.
+
+| NPC | CR | HP | AC |
+|---|---|---|---|
+| Captain Grinjaw | 12 | 245 (override; Barbarian 14 formula gives 159; DMG CR 12 band 236-250 at AC 17) | 14 (Unarmored Defense; below the CR 12 AC of 17, offset by the top of the HP band) |
+
+- **Homebrew:** Bone-Crushing Grin (+3d8 on melee weapon hits), Booming Challenge (Wis save, 3/long rest), Legendary Resistance (3/day), Hookfang Greataxe (+1).
+- **CR 12** is my calculation: about 87 damage a round at +11 before Reckless Attack. Not played in a real fight. He is the same man as the Campaign 1 Hookfang Crew captain; only the art is new.
+- Art: Pinterest pin of a hand-drawn bearded brute in a fur-collared coat; see `docs/art-credits.md`.

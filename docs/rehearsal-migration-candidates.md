@@ -54,7 +54,7 @@ Read-only survey of the `bb-rehearsal` copy world on 2026-10-10 (186 actors). Ti
 - [x] Serica Corven and Veyl Corven (Sixfolds) [migrate]
 - [ ] Chuckles, Giggles, Snickers, Wheeze (Circle of Clowns, empty stubs) [low priority]
 - [x] Marine Warship (built), [x] SeaBeast - Hermit Crab (built)
-- [x] Commander Leon (built), [x] Drez Crown (built), [x] Petty Officer Marine (built), [x] Ligeia Marsh (built, Marines)
+- [x] Commander Leon (built), [x] Drez Crown (built), [x] Petty Officer Marine (built), [x] Ligeia Marsh (built, Marines), [x] Captain Grinjaw (built, Grinjaw Pirates)
 - [x] Alice (built), [ ] Jazmine (CR 5), [x] Cassian Valehart (built), Merlin, Pegasus [unclear, tell me which matter]
 
 **Freefield (10 pirates and locals)**
