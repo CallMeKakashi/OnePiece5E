@@ -179,6 +179,33 @@ Another pirate who caught the scent of the same opportunity. He learned of the j
 > [!quote] Grinjaw arrives
 > A lantern blinks twice in the mist to starboard, where nothing should be. Then the fog itself seems to unfold: a hull, grinning with teeth painted along the bow, sliding in between your ship and the open sea. A voice rolls across the waves, delighted. "Evening, everyone! Mind if I take it from here?"
 
+> [!quote] Corwin Tally, the clerk
+> A thin man in a white powdered wig stands at a high desk, blue-tinted spectacles low on his nose, counting something under his breath. His cloak is too fine for the ledger he is bent over, and his hands are never still. He looks up at every creak of the ship, as if each one might be the sound he has been dreading.
+
+> [!quote] Corwin cornered
+> The spectacles slip off his nose and he does not fix them. "I have no key, I swear it, I hold no key." The words come faster than he can breathe. "Ask me anything. Anything at all. I only keep the ledger. I only count." His eyes flick, once, toward the stern.
+
+> [!quote] The signal
+> From the stern gallery, a hooded lantern uncovers and winks twice. The second flash is held, steady and bright in the mist, long enough to count to ten. Then the cover drops and the light is gone, as if it had never been.
+
+> [!quote] Ligeia Marsh, first sight
+> A woman in a navy coat and a white Marine cap stands very still at the rail, her fair hair stirring in the fog. A thin scar runs down her cheek. She is humming, quiet and tuneless, the way a person hums while checking a list. She does not look hurried. She looks like someone who has already counted everyone aboard.
+
+> [!quote] Ligeia: Lure Song
+> The hum becomes a melody, slow and beautiful, and for a moment the whole ship seems to lean toward it. Boots and ropes and the fight itself are forgotten; the only thing that matters is where the song is coming from. Call for Wisdom saves.
+
+> [!quote] Ligeia: Wail
+> The melody breaks. She draws one breath and the sound that comes out of her is nothing like singing, a flat white scream that rattles the lanterns and the gun ports and every tooth in your head. Call for Constitution saves.
+
+> [!quote] Ligeia: Dirge
+> Now it is a lullaby, low and tired, the sort sung over a cradle at the end of a long night. Your arms are heavy. The mist is warm. Someone nearby yawns, and cannot remember why that is wrong. Call for Wisdom saves.
+
+> [!quote] Grinjaw, face to face
+> He is enormous, and he is smiling. A fur-collared coat hangs open over a scarred chest, a bottle swings from one hand, and the grin shows far too many teeth. "No, no, don't stop on my account," he says, genuinely warm. "I do love a proper fight, and I have not had one all week. Whoever is strongest keeps the money. Fair is fair!"
+
+> [!quote] Grinjaw: Booming Challenge
+> His laughter rolls across the deck like a drum. His eyes find one of you, and the whole ship seems to narrow to the space between you and him. "You! Yes, you! Come and tell me how strong you are." Call for a Wisdom save.
+
 ## Music (set up in Foundry, 2026-12-20)
 
 Playlist folder **Session 20-12-26 - Warship Heist** (live world). All instrumental, picked from the existing mood playlists by mood and title (not auditioned). Tracks reuse the files already in `Data/music`. The five deck scenes are linked to their playlist, so switching decks changes the music.
