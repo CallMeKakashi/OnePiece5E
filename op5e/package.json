@@ -1,6 +1,6 @@
 {
   "name": "op5e",
-  "version": "0.2.27",
+  "version": "0.2.28",
   "private": true,
   "type": "module",
   "description": "Unified One Piece 5e Foundry module (compendium, character creator, runtime hooks)",
