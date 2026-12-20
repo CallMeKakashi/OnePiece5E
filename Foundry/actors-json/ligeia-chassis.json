@@ -1,0 +1,4821 @@
+{
+  "name": "Ligeia Marsh",
+  "type": "npc",
+  "img": "",
+  "effects": [],
+  "flags": {
+    "op5e": {
+      "workshop": true,
+      "buildTool": "generate-foundry-actor"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "dnd5e",
+    "systemVersion": "5.1.10",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 10,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 16,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 14,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 10,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 20,
+        "proficient": 0,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": null,
+        "calc": "default",
+        "formula": ""
+      },
+      "hp": {
+        "value": 80,
+        "max": 80,
+        "temp": 0,
+        "tempmax": 0,
+        "formula": "11d8+22"
+      },
+      "init": {
+        "ability": "dex",
+        "bonus": 0,
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "movement": {
+        "burrow": 0,
+        "climb": 0,
+        "fly": 0,
+        "swim": 30,
+        "walk": 30,
+        "units": "ft",
+        "hover": false
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "darkvision": 0,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0,
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "",
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "bonuses": {
+          "save": ""
+        },
+        "limit": 1
+      },
+      "death": {
+        "success": 0,
+        "failure": 0,
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "inspiration": false,
+      "prof": 4
+    },
+    "details": {
+      "biography": {
+        "value": "<p>Ligeia Marsh — Bard — College of Swords (Human).</p>",
+        "public": ""
+      },
+      "alignment": "neutral",
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": "Human",
+      "type": {
+        "value": "humanoid",
+        "subtype": "",
+        "custom": "",
+        "swarm": "",
+        "swarmSize": ""
+      },
+      "cr": 11,
+      "level": 11,
+      "spellLevel": 0
+    },
+    "skills": {},
+    "tools": {},
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [
+          "common"
+        ],
+        "custom": ""
+      },
+      "weaponProf": {
+        "value": [],
+        "custom": ""
+      },
+      "armorProf": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 100000,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "79c7aa13015397b4",
+      "name": "Human",
+      "type": "race",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Humans are the most common and widespread race, varying greatly in appearance and culture. They are adaptable, ambitious, and remarkably diverse, forming the majority of the world's population.</p>\n<p><strong>Subraces:</strong> Standard Human, Kuja, Long-arm, Long-leg, Snakeneck, Three-eye.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "human",
+        "advancement": [
+          {
+            "_id": "0e2b63ebdde9d6bb",
+            "type": "Size",
+            "configuration": {
+              "sizes": [
+                "sm",
+                "med"
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "56a80f3bb491978f",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 3,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 0,
+            "title": "Ability Score Increase",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "63ec1fef84842702",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "base-traits",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5629f9dd3f398b67",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "standard-human",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "46c273fe133d3744",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "kuja",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0334159e71c53289",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "long-arm",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d70d1dae351f1425",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "snakeneck",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a4a69f047037ead3",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "long-leg",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "c1c4f95b6115cdc0",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                },
+                {
+                  "optional": true
+                }
+              ]
+            },
+            "value": {},
+            "level": 0,
+            "title": "three-eye",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "movement": {
+          "walk": 30,
+          "swim": 0,
+          "fly": 0,
+          "climb": 0,
+          "burrow": 0,
+          "hover": false,
+          "units": "ft"
+        },
+        "type": {
+          "value": "humanoid",
+          "subtype": "",
+          "custom": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9d5fd9abb7fb5252",
+      "name": "Marine/Soldier",
+      "type": "background",
+      "img": "icons/equipment/shield/heater-steel-grey.webp",
+      "system": {
+        "description": {
+          "value": "<p>War has been your life for as long as you care to remember. You might have been part of a standing national army, a mercenary company, or perhaps a member of the Navy under the World Government, sailing the seas to combat pirates.</p>\n<p><strong>Skill Proficiencies:</strong> 2 from Athletics, Persuasion, Perception, Engineering, Acrobatics</p>\n<p><strong>Tool Proficiencies:</strong> Water Vehicles</p>\n<p><strong>Equipment:</strong> 100,000 Berries; 2 Medkits; Rations &times;5; Leather Armor/Navy Uniform</p>\n<h4>Feature: Military Training</h4>\n<p>You gain your choice of the Light Armor Master or Medium Armor Master feat.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "advancement": [
+          {
+            "_id": "f1fb9b3da8922475",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.ac193f400ca37063",
+                  "optional": false,
+                  "quantity": 2
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.28d10e483236c4fe",
+                  "optional": false,
+                  "quantity": 5
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.5ee3c5cc9639738b",
+                  "optional": false
+                }
+              ],
+              "op5eGrantQuantities": {
+                "Actor.9bf857874b513089.Item.ac193f400ca37063": 2,
+                "Actor.9bf857874b513089.Item.28d10e483236c4fe": 5
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "2c3ab682784a8f5a",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:ath",
+                    "skills:per",
+                    "skills:prc",
+                    "skills:arc",
+                    "skills:acr"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "2 from Athletics, Persuasion, Perception, Engineering, Acrobatics"
+            },
+            "value": {},
+            "level": 0,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "00a542a7281cf7e3",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "tool:water"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Water Vehicles"
+            },
+            "value": {},
+            "level": 0,
+            "title": "tools",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "f011d5f4f165c011",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "0": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.c77fdc936a609cb6"
+                },
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 0,
+            "title": "feat",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ]
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "startingBeri": 100000,
+          "grantQuantities": {
+            "Actor.9bf857874b513089.Item.ac193f400ca37063": 2,
+            "Actor.9bf857874b513089.Item.28d10e483236c4fe": 5
+          }
+        }
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "7a79002d54c7acea",
+      "name": "Bard",
+      "type": "class",
+      "img": "icons/skills/trades/music-notes-sound-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>An inspiring performer whose music and words channel creative power to aid allies, hinder foes, and reshape reality. Whether singing folk ballads in taverns or elaborate compositions on the high seas, bards use their gifts to hold audiences spellbound and turn the tide of battle.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "bard",
+        "levels": 11,
+        "hitDice": "d8",
+        "hitDiceUsed": 0,
+        "advancement": [
+          {
+            "_id": "064fc947f1814a71",
+            "type": "HitPoints",
+            "configuration": {},
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5a33e70edea64668",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.9e740255070d8796",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.40f110a1f8842cf0",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 1,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "6fc38321ac414016",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.cf7bf3e8b779161e"
+                },
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.40f110a1f8842cf0"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "weapon",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "weapon"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Starting Weapon",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "cbd4d3b83cecce77",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.43a38f7a7ef9edbb"
+                },
+                {}
+              ],
+              "restriction": {
+                "type": "loot",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "loot"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Adventuring Pack",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "e9dd9f2702545efe",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.38e580b3e9a19983"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "tool",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "tool"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Musical Instrument",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "52c7ba4d7146f020",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "haki-tier",
+              "type": "number",
+              "scale": {
+                "1": {
+                  "value": 0
+                },
+                "8": {
+                  "value": 1
+                },
+                "10": {
+                  "value": 2
+                },
+                "12": {
+                  "value": 3
+                },
+                "14": {
+                  "value": 4
+                },
+                "16": {
+                  "value": 5
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "fdec5e30ea3629a6",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "armor:lgt"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Light armor"
+            },
+            "value": {},
+            "level": 1,
+            "title": "armor",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "2d9a102ad7f6a414",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "weapon:sim",
+                "weapon:handcrossbow",
+                "weapon:longsword",
+                "weapon:rapier",
+                "weapon:shortsword"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Simple weapons, hand crossbows, pistols, cutlass, longswords, rapiers, shortswords"
+            },
+            "value": {},
+            "level": 1,
+            "title": "weapons",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "4ca705c8e547b258",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 3,
+                  "pool": [
+                    "tool:music:*"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "Three musical instruments of your choice"
+            },
+            "value": {},
+            "level": 1,
+            "title": "tools",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "1ad413a26360dd65",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [
+                "saves:dex",
+                "saves:cha"
+              ],
+              "choices": [],
+              "allowReplacements": true,
+              "hint": "Dexterity, Charisma"
+            },
+            "value": {},
+            "level": 1,
+            "title": "saves",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "ff2ebaf0181a9977",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 3,
+                  "pool": [
+                    "skills:acr",
+                    "skills:ani",
+                    "skills:arc",
+                    "skills:ath",
+                    "skills:dec",
+                    "skills:his",
+                    "skills:ins",
+                    "skills:itm",
+                    "skills:inv",
+                    "skills:med",
+                    "skills:nat",
+                    "skills:prc",
+                    "skills:prf",
+                    "skills:per",
+                    "skills:rel",
+                    "skills:slt",
+                    "skills:ste",
+                    "skills:sur"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "Choose any 3 skills"
+            },
+            "value": {},
+            "level": 1,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "9d0c84cd137a7ee4",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.24020f76a4c401bd",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.e91405b330444e9a",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 1,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "88c609ab5d5863d4",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.0458152e8a27e50b",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.5a671034cb1eaaa0",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 2,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "42bac5d008baac79",
+            "type": "Subclass",
+            "configuration": {},
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "31a6ab2b9fbd0d55",
+            "type": "Trait",
+            "configuration": {
+              "mode": "expertise",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:*"
+                  ]
+                }
+              ],
+              "allowReplacements": false,
+              "hint": "Choose two skill proficiencies"
+            },
+            "value": {},
+            "level": 3,
+            "title": "expertise-3",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "1e6aef417ec81cd5",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.c0a80f0db1cd48e8",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "38e5d966965204eb",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.fa06c9736fa64b0d",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 5,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "b474ae2d26fbb550",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.1927c3263b48ac3d",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 6,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a9d27ecfdf9693d4",
+            "type": "Trait",
+            "configuration": {
+              "mode": "expertise",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 2,
+                  "pool": [
+                    "skills:*"
+                  ]
+                }
+              ],
+              "allowReplacements": false,
+              "hint": "Choose two more skill proficiencies"
+            },
+            "value": {},
+            "level": 10,
+            "title": "expertise-10",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d1364df98a723c8d",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.c19a60f240ec929f",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.05179e9e15ed2a81",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.b3994e31411e78b9",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 10,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "a085cf8211baca56",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 13,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "eef57b4a473fce4c",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 14,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "eb7189c6c7011c4b",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 18,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8e6a263b3a517b25",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 20,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "36235b6974ddc504",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 4,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "468e1d86abb41a05",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 8,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "10da2abfc7214c17",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 12,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8b4059b2e26408be",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 16,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "0c881eb65cffc223",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "points": 2,
+              "fixed": {},
+              "cap": 2
+            },
+            "value": {},
+            "level": 19,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "91c7b7ede4cac83a",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "8": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.8380cf9ce89bafc6"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 8,
+            "title": "Haki (Novice)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "6b7c611ef0a01f1d",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "10": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.8380cf9ce89bafc6"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 10,
+            "title": "Haki (Apprentice)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "76b6445af2616fbc",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "12": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.8380cf9ce89bafc6"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 12,
+            "title": "Haki (Journeyman)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "7d5dde6b38f97aac",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "14": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.8380cf9ce89bafc6"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 14,
+            "title": "Haki (Adept)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "67883a82ee59d242",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "16": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.8380cf9ce89bafc6"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat",
+              "op5eHakiChoice": true
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 16,
+            "title": "Haki (Master)",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Choose one Haki feat. Upgrade a branch you have started, or begin a new branch at Novice."
+          },
+          {
+            "_id": "db80c77005df03c8",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.518092d34b4a18a8"
+                },
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Role",
+            "icon": "",
+            "classRestriction": "primary",
+            "hint": "Choose your role on the ship. It grants skills, tools, equipment and a bonus feat."
+          },
+          {
+            "_id": "3bb69f63ba2a36f5",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.11795ed9debf607d"
+                },
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "loot"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Devil Fruit",
+            "icon": "",
+            "classRestriction": "primary",
+            "hint": "Pick a devil fruit type (rename the item and fill in its name and powers) or 'No Devil Fruit (yet)'."
+          },
+          {
+            "_id": "047b70056b62292f",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "bardic-inspiration",
+              "type": "dice",
+              "scale": {
+                "1": {
+                  "number": 1,
+                  "faces": 6
+                },
+                "5": {
+                  "number": 1,
+                  "faces": 8
+                },
+                "10": {
+                  "number": 1,
+                  "faces": 10
+                },
+                "15": {
+                  "number": 1,
+                  "faces": 12
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "9506fdcd08768be2",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "harmonic-vitality",
+              "type": "dice",
+              "scale": {
+                "2": {
+                  "number": 1,
+                  "faces": 6
+                },
+                "5": {
+                  "number": 1,
+                  "faces": 8
+                },
+                "10": {
+                  "number": 1,
+                  "faces": 10
+                },
+                "15": {
+                  "number": 1,
+                  "faces": 12
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "126ddd06365742a5",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "tricks-known",
+              "type": "number",
+              "scale": {
+                "1": {
+                  "value": 3
+                },
+                "4": {
+                  "value": 4
+                },
+                "10": {
+                  "value": 5
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "spellcasting": {
+          "progression": "full",
+          "ability": "cha"
+        },
+        "wealth": ""
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "a5e880fb6c8bb7a8",
+      "name": "College of Swords",
+      "type": "subclass",
+      "img": "icons/skills/social/wave-halt-stop.webp",
+      "system": {
+        "description": {
+          "value": "<p>Bards of the college of swords are often swashbucklers and masters of the blade and of song, able to not only assist their companions, but to stand their ground against the enemy. Practitioners become skilled swordsmen that can rival any fighter in a fight.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "identifier": "swords",
+        "classIdentifier": "bard",
+        "advancement": [
+          {
+            "_id": "40a4111ea87ef1ac",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.67ce106cd8232586",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.34de80f3d611f215",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.6a3394a92f185d71",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 3,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "5b6746c7621ea76f",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.71660ee26b70d579",
+                  "optional": false
+                },
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.a241502f23655a5a",
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 6,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "8d63e4cf17d6fac6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 14,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "097cf6f15f4277a0",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "ordnance-requiem",
+              "type": "dice",
+              "scale": {
+                "3": {
+                  "number": 2,
+                  "faces": 6
+                },
+                "5": {
+                  "number": 3,
+                  "faces": 6
+                },
+                "10": {
+                  "number": 5,
+                  "faces": 6
+                },
+                "15": {
+                  "number": 8,
+                  "faces": 6
+                }
+              }
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "67ce106cd8232586",
+      "name": "Bonus Proficiencies",
+      "type": "feat",
+      "img": "icons/skills/trades/academics-study-reading-book.webp",
+      "system": {
+        "description": {
+          "value": "<p>When you join the College of Swords at 3rd level, you gain proficiency with medium armor, shields, and simple and martial weapons. You can use any weapon you are proficient in as a creation focus for your bard creations.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard (Swords) 3",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "34de80f3d611f215",
+      "name": "Fighting Style",
+      "type": "feat",
+      "img": "icons/skills/melee/swords-parry-block-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 3rd level, you adopt a particular style of fighting as your specialty. Choose one of the options in the College of Swords Bard Styles section. You can't take a Fighting Style option more than once, even if you later get to choose again.</p>\n<p>Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can replace a fighting style you know with another fighting style available to College of Swords bards.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard (Swords) 3",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6a3394a92f185d71",
+      "name": "Ordnance Requiem",
+      "type": "feat",
+      "img": "icons/skills/trades/music-notes-sound-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>When you join the College of Swords at 3rd level, your timing of your attacks is not only excellent, but also extremely deadly, resulting in a profound performance of steel.</p>\n<p>When you hit a creature with a weapon attack, you can expend one use of your Bardic Inspiration to deal an additional 2d6 damage to that target, the same type as the weapon you are wielding. You can do so only once per round on your turn.</p>\n<p>This extra damage increases when you reach certain levels in this class, increasing to 3d6 at 5th level, 5d6 at 10th level, and 8d6 at 15th level.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard (Swords) 3",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "71660ee26b70d579",
+      "name": "Cut Time",
+      "type": "feat",
+      "img": "icons/magic/time/arrows-circling-green.webp",
+      "system": {
+        "description": {
+          "value": "<p>Starting at 6th level, as you continue executing the exact notes, you find the ability to fight to the beat twice as fast.</p>\n<p>Your movement speed is increased by 10 ft, and you can attack twice, instead of once, whenever you take the Attack action on your turn.</p>\n<p>If you ready your action to make an attack, you can attack the same number of times you would if you had taken the attack action on your turn.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard (Swords) 6",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "a241502f23655a5a",
+      "name": "Carving Inspiration",
+      "type": "feat",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Also at 6th level, you can use your words in combat to out maneuver your opponents. When you use your bonus action to give a creature one of your Bardic Inspiration dice, you gain advantage on all your melee weapon attacks until the end of your turn.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard (Swords) 6",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9e740255070d8796",
+      "name": "Leather Armor",
+      "type": "equipment",
+      "img": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 10,
+          "units": "lb"
+        },
+        "price": {
+          "value": 100000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": false,
+        "identified": true,
+        "armor": {
+          "value": 11
+        },
+        "strength": 0,
+        "stealth": false,
+        "proficient": null,
+        "type": {
+          "value": "light",
+          "baseItem": "leather"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "40f110a1f8842cf0",
+      "name": "Dagger",
+      "type": "weapon",
+      "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Adaptable (P, S).</strong> The wielder can choose to deal piercing or slashing damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "price": {
+          "value": 20000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": false,
+        "identified": true,
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "range": {
+          "value": 20,
+          "long": 60,
+          "units": "ft"
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": ""
+        },
+        "damage": {
+          "parts": [
+            "1d4",
+            "piercing"
+          ],
+          "versatile": ""
+        },
+        "actionType": "mwak",
+        "ability": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "proficient": null,
+        "properties": {
+          "fin": true,
+          "lgt": true,
+          "thr": true
+        },
+        "type": {
+          "value": "simpleM",
+          "baseItem": "dagger"
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "attack",
+            "name": "Dagger",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 20,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 4,
+                  "bonus": "",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "24020f76a4c401bd",
+      "name": "Creativity (Spellcasting)",
+      "type": "feat",
+      "img": "icons/magic/symbols/star-rising-purple.webp",
+      "system": {
+        "description": {
+          "value": "<p>You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music. Your creations are part of your vast repertoire, magic that you can tune to different situations.</p>\n<p><strong>Tricks (Cantrips).</strong> You know a number of tricks from the bard creation list. You learn additional bard tricks of your choice at higher levels, as shown in the Tricks Known column of the Bard table.</p>\n<p><strong>Creation Slots.</strong> The Bard table shows how many creation slots you have to use your bard creations of 1st level and higher. To use one of these creations, you must expend a slot of the creation's level or higher. You regain all expended creation slots when you finish a long rest.</p>\n<p><strong>Creations Known.</strong> You know a number of bard creations of your choice shown in the Bard table. Each of these creations must be of a level for which you have creation slots. Whenever you gain a level in this class, you can replace one bard creation you know with another from the bard creation list.</p>\n<p><strong>Creative Ability (Spellcasting Ability).</strong> Charisma is your creative ability for your bard creations. You use your Charisma whenever a creation refers to your creative ability.</p>\n<p><strong>Creation save DC</strong> = 8 + your proficiency bonus + your Charisma modifier</p>\n<p><strong>Creation Attack modifier</strong> = your proficiency bonus + your Charisma modifier</p>\n<p><strong>Routine Usage (Ritual Casting).</strong> You can use any bard creation you know as a routine if that creation has the routine tag.</p>\n<p><strong>Apparatus (Spellcasting Focus).</strong> You can use a musical instrument as an apparatus for your bard creations.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 1",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "e91405b330444e9a",
+      "name": "Bardic Inspiration",
+      "type": "feat",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You can inspire others through stirring words or music. To do so, you use a bonus action on your turn to choose a creature within 60 feet of you who can hear you (can include yourself). That creature gains one Bardic Inspiration die, a d6.</p>\n<p>Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use the Bardic Inspiration die, but must decide before the DM says whether the roll succeeds or fails. Once the Bardic Inspiration die is rolled, it is lost. A creature can have only one Bardic Inspiration die at a time.</p>\n<p>You can use this feature a number of times equal to 1 + your Charisma modifier. You regain any expended uses when you finish a long rest.</p>\n<p>Your Bardic Inspiration die changes when you reach certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 1",
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "1 + @abilities.cha.mod",
+          "per": "lr",
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [
+            "@scale.bard.bardic-inspiration",
+            ""
+          ],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "damage",
+            "name": "Bardic Inspiration",
+            "sort": 0,
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 60,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": [
+                {
+                  "period": "longRest",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "damage": {
+              "critical": {
+                "allow": false,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": null,
+                  "denomination": null,
+                  "bonus": "",
+                  "types": [],
+                  "custom": {
+                    "enabled": true,
+                    "formula": "@scale.bard.bardic-inspiration"
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "0458152e8a27e50b",
+      "name": "Jack of All Trades",
+      "type": "feat",
+      "img": "icons/magic/symbols/star-rising-purple.webp",
+      "system": {
+        "description": {
+          "value": "<p>Starting at 2nd level, you can add half your proficiency bonus, rounded down, to any ability check you make that doesn't already include your proficiency bonus.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 2",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [
+        {
+          "_id": "ea668efa2cdf8079",
+          "name": "Jack of All Trades",
+          "img": "icons/svg/aura.svg",
+          "changes": [
+            {
+              "key": "flags.dnd5e.jackOfAllTrades",
+              "mode": 5,
+              "value": "1",
+              "priority": 20
+            }
+          ],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "combat": null
+          },
+          "origin": null,
+          "transfer": true,
+          "flags": {
+            "dae": {
+              "transfer": true,
+              "stackable": "noneName"
+            }
+          },
+          "statuses": [],
+          "tint": null
+        }
+      ],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "5a671034cb1eaaa0",
+      "name": "Harmonic Vitality",
+      "type": "feat",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at 2nd level, you can use soothing music or oration to help revitalize your wounded allies. When you use an ability or creation that restores hit points, you can increase the total number of hit points restored by 1d6.</p>\n<p>The bonus to healing increases when you reach certain levels in this class: to 1d8 at 5th level, to 1d10 at 10th level, and to 1d12 at 15th level.</p>\n<p>You can use this feature a number of times equal to 1 + your Charisma modifier, regaining all uses at the end of a long rest.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 2",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "1 + @abilities.cha.mod",
+          "per": "lr",
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [
+            "@scale.bard.harmonic-vitality",
+            "healing"
+          ],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "damage",
+            "name": "Harmonic Vitality",
+            "sort": 0,
+            "activation": {
+              "type": "",
+              "value": null,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": [
+                {
+                  "period": "longRest",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "damage": {
+              "critical": {
+                "allow": false,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": null,
+                  "denomination": null,
+                  "bonus": "",
+                  "types": [
+                    "healing"
+                  ],
+                  "custom": {
+                    "enabled": true,
+                    "formula": "@scale.bard.harmonic-vitality"
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "c0a80f0db1cd48e8",
+      "name": "Expertise",
+      "type": "feat",
+      "img": "icons/skills/trades/academics-study-reading-book.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 3rd level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies.</p>\n<p>At 10th level, you can choose two more of your proficiencies to gain this benefit.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 3",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "fa06c9736fa64b0d",
+      "name": "Font of Inspiration",
+      "type": "feat",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>Beginning when you reach 5th level, you regain all of your expended uses of Bardic Inspiration when you finish a short or long rest.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 5",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "1927c3263b48ac3d",
+      "name": "Countercharm",
+      "type": "feat",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 6th level, you gain the ability to use musical notes or words of power to disrupt mind-influencing effects. As a reaction to a creature failing an effect that would leave them charmed or frightened, you can make them succeed instead. A creature must be within 60 ft range of yourself and able to hear you to gain this benefit.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 6",
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": "Creature within 60 ft fails charm/frighten save"
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Countercharm",
+            "sort": 0,
+            "activation": {
+              "type": "reaction",
+              "value": 1,
+              "condition": "Creature within 60 ft fails charm/frighten save",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 60,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "c19a60f240ec929f",
+      "name": "Expertise",
+      "type": "feat",
+      "img": "icons/skills/trades/academics-study-reading-book.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 10th level, choose two more of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 10",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "05179e9e15ed2a81",
+      "name": "Musical Secrets",
+      "type": "feat",
+      "img": "icons/skills/trades/music-notes-sound-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 10th level, you've gathered inspiration from creations of a wide spectrum of disciplines. Choose two creations from any class creation list found in this document, including this one. The creation must be of a level you can use, as shown on the Bard table, or a trick.</p>\n<p>The chosen creations count as bard creations for you and are included in the Creations Known column on the Bard table.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 10",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "b3994e31411e78b9",
+      "name": "Font of Vitality",
+      "type": "feat",
+      "img": "icons/skills/trades/music-notes-sound-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>At 10th level, you regain all of your expended uses of Harmonic Vitality when you finish a short or long rest.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "Bard 10",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ac193f400ca37063",
+      "name": "Small Medkit",
+      "type": "consumable",
+      "img": "icons/consumables/potions/potion-bottle-corked-fancy-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>A very useful tool for combat and treating wounds. When you use a medkit, the target regains 2d4 + 2 hit points.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "rarity": "common",
+        "type": {
+          "value": "potion"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "uses": {
+          "value": 1,
+          "max": "1",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "heal",
+        "damage": {
+          "parts": [
+            "2d4 + 2",
+            "healing"
+          ]
+        },
+        "price": {
+          "value": 500000,
+          "denomination": "gp"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "28d10e483236c4fe",
+      "name": "Rations (1 day)",
+      "type": "consumable",
+      "img": "icons/consumables/potions/bottle-round-corked-red.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 500,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "type": {
+          "value": "food"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "5ee3c5cc9639738b",
+      "name": "Navy Uniform",
+      "type": "equipment",
+      "img": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
+      "system": {
+        "description": {
+          "value": "<p>The navy standard uniform is made from durable cloth capable of surviving the harsh seas, though not directly designed for close-quarters combat.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 4,
+          "units": "lb"
+        },
+        "price": {
+          "value": 100000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": false,
+        "identified": true,
+        "armor": {
+          "value": 11
+        },
+        "strength": 0,
+        "stealth": false,
+        "proficient": null,
+        "type": {
+          "value": "light",
+          "baseItem": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "cf7bf3e8b779161e",
+      "name": "Rapier",
+      "type": "weapon",
+      "img": "icons/weapons/swords/scimitar-guard-gold.webp",
+      "system": {
+        "description": {
+          "value": "<p><strong>Adaptable (P, S).</strong> The wielder can choose to deal piercing or slashing damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 250000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "equipped": false,
+        "identified": true,
+        "activation": {
+          "type": "action",
+          "cost": 1
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": ""
+        },
+        "damage": {
+          "parts": [
+            "1d8",
+            "piercing"
+          ],
+          "versatile": ""
+        },
+        "actionType": "mwak",
+        "ability": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "proficient": null,
+        "properties": {
+          "fin": true
+        },
+        "type": {
+          "value": "martialM",
+          "baseItem": "rapier"
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "attack",
+            "name": "Rapier",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": []
+            },
+            "damage": {
+              "critical": {
+                "allow": true,
+                "bonus": ""
+              },
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 8,
+                  "bonus": "",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "43a38f7a7ef9edbb",
+      "name": "Diplomat's Pack",
+      "type": "loot",
+      "img": "icons/sundries/books/book-tooled-gold-brown.webp",
+      "system": {
+        "description": {
+          "value": "<p>Includes a chest, 2 map or scroll cases, a set of fine clothes, a bottle of ink, an ink pen, a lamp, 2 flasks of oil, 5 sheets of paper, a vial of perfume, sealing wax, and soap.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 15,
+          "units": "lb"
+        },
+        "price": {
+          "value": 120000,
+          "denomination": "gp"
+        },
+        "rarity": "common"
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "38e580b3e9a19983",
+      "name": "Lyre",
+      "type": "tool",
+      "img": "icons/skills/trades/music-notes-sound-blue.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": {
+          "value": 2,
+          "units": "lb"
+        },
+        "price": {
+          "value": 300000,
+          "denomination": "gp"
+        },
+        "rarity": "common",
+        "ability": "cha",
+        "chatFlavor": "",
+        "proficient": 0,
+        "type": {
+          "value": "music",
+          "baseItem": "lyre"
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "518092d34b4a18a8",
+      "name": "Role: Master at Arms",
+      "type": "feat",
+      "img": "icons/skills/trades/academics-study-reading-book.webp",
+      "system": {
+        "description": {
+          "value": "<p>In situations dealing with combat it is the most tactical and experienced warrior on board, the master at arms, who takes action. The primary duties involve leading the crew in combat, hunting down foes, or boarding enemy ships.</p>\n<p><strong>Skill Proficiencies:</strong> Choose three from Athletics, History, Insight, Intimidation, Persuasion, or Survival</p>\n<p><strong>Tool Proficiencies:</strong> None</p>\n<p><strong>Equipment:</strong> Common clothes, a simple or martial weapon of your choice, and a pouch containing 100,000 beri</p>\n<h4>Feature: Perfected Practice</h4>\n<p>You process information unlike others. Where others feel stress and falter, you thrive. When learning a new combat-related skill, the time it would take is reduced. You display overwhelming confidence that gives others pause; you can usually get away with minor offenses in settlements.</p>\n<h4>Feature: Bonus Feat</h4>\n<p>You gain a bonus feat of your choice. Some potential options: Dual Wielder, Lucky, Menacing, Observant, Sentinel, Tough.</p>\n<h4>Dream</h4>\n<table><tr><th>d6</th><th>Dream</th></tr>\n<tr><td>1</td><td>My captain's dream is my dream, it will come true!</td></tr>\n<tr><td>2</td><td>I will be the strongest fighter in the world!</td></tr>\n<tr><td>3</td><td>I have a rival that I wasn't strong enough to defeat. I must grow stronger.</td></tr>\n<tr><td>4</td><td>I seek to master the art of fighting for someone who cannot do so anymore.</td></tr>\n<tr><td>5</td><td>I have learned of a secret technique no one has ever mastered. I will be the first.</td></tr>\n<tr><td>6</td><td>Seeing my crew make it to the end of Grand Line is all I care about.</td></tr></table>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "requirements": "",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "advancement": [
+          {
+            "_id": "dd53c154b1f7ac8d",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "optional": false
+                }
+              ]
+            },
+            "value": {},
+            "level": 1,
+            "title": "starting-equipment",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "bdbeb7672f52cde8",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": false,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.40f110a1f8842cf0"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "uuid": "Actor.9bf857874b513089.Item.cf7bf3e8b779161e"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "weapon",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "weapon"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "Starting Weapon",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "d0c6a9815d2fb190",
+            "type": "Trait",
+            "configuration": {
+              "mode": "default",
+              "grants": [],
+              "choices": [
+                {
+                  "count": 3,
+                  "pool": [
+                    "skills:ath",
+                    "skills:his",
+                    "skills:ins",
+                    "skills:itm",
+                    "skills:per",
+                    "skills:sur"
+                  ]
+                }
+              ],
+              "allowReplacements": true,
+              "hint": "Choose three from Athletics, History, Insight, Intimidation, Persuasion, or Survival"
+            },
+            "value": {},
+            "level": 1,
+            "title": "skills",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          },
+          {
+            "_id": "43fb10fe3c621bdc",
+            "type": "ItemChoice",
+            "configuration": {
+              "allowDrops": true,
+              "choices": {
+                "1": {
+                  "count": 1,
+                  "replacement": false
+                }
+              },
+              "pool": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+              "restriction": {
+                "type": "feat",
+                "subtype": "",
+                "level": "",
+                "list": []
+              },
+              "spell": null,
+              "type": "feat"
+            },
+            "value": {
+              "ability": "",
+              "added": {},
+              "replaced": {}
+            },
+            "level": 1,
+            "title": "bonus-feat",
+            "icon": "",
+            "classRestriction": "",
+            "hint": ""
+          }
+        ]
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "shipRole": true,
+          "startingBeri": 100000,
+          "grantQuantities": {}
+        }
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "c77fdc936a609cb6",
+      "name": "Light Armor Master",
+      "type": "feat",
+      "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+      "system": {
+        "description": {
+          "value": "<p>You know how best to use the thin armor that protects</p><p>you.</p><ul><li>Increase your Dexterity score by 1, to a maximum of 20.</li><li>Your speed increases by 5 feet while wearing light or no armor.</li><li>While wearing light armor, you gain a +1 bonus to your armor class whenever you are at least 20 feet from where you started your turn. This bonus lasts until the start of your next turn.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "feat",
+          "subtype": ""
+        },
+        "requirements": "Proficiency with light armor, Dexterity of 13",
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "advancement": [
+          {
+            "_id": "2954003b8e64fa12",
+            "type": "AbilityScoreImprovement",
+            "configuration": {
+              "cap": 1,
+              "max": 20,
+              "fixed": {
+                "dex": 1
+              },
+              "locked": [
+                "str",
+                "con",
+                "int",
+                "wis",
+                "cha"
+              ],
+              "points": 0
+            },
+            "value": {},
+            "level": 0,
+            "title": "",
+            "icon": "",
+            "classRestriction": "",
+            "hint": "Increase your Dexterity score by 1"
+          }
+        ]
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "11795ed9debf607d",
+      "name": "Paramecia Devil Fruit (Template)",
+      "type": "loot",
+      "img": "modules/op5e/assets/icons/devil-fruit-paramecia.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Player:</strong> rename this item to your fruit (e.g. 'Gum-Gum Fruit') and write its powers below, with your DM. Powers at each level are agreed with the DM (see Creating A Devil Fruit, Ability Crafting).</p><p>Paramecia fruits cover every superhuman ability or trait not classed as zoan or logia: transforming into a substance, creating a substance or a force. They grant no automatic damage immunity. Initial consumption grants only the 1st-3rd level upgrades until trained.</p><table><thead><tr><th>Level</th><th>Uses</th><th>Features</th></tr></thead><tbody><tr><td>1st</td><td>2</td><td>Fruit Uses, Fruit-Fruit DC, Devil Fruit Attack, Devil Fruit Ability Check</td></tr><tr><td>3rd</td><td>3</td><td>—</td></tr><tr><td>5th</td><td>4</td><td>Improved Usage</td></tr><tr><td>7th</td><td>5</td><td>—</td></tr><tr><td>9th</td><td>6</td><td>—</td></tr><tr><td>10th</td><td>6</td><td>Improved Usage</td></tr><tr><td>11th</td><td>7</td><td>—</td></tr><tr><td>13th</td><td>8</td><td>—</td></tr><tr><td>15th</td><td>9</td><td>Improved Usage</td></tr><tr><td>17th</td><td>10</td><td>—</td></tr><tr><td>19th</td><td>11</td><td>—</td></tr><tr><td>20th</td><td>11</td><td>Improved Usage</td></tr></tbody></table><ul><li>Fruit uses are spent on major abilities; you regain all uses on a long rest.</li><li>Fruit-Fruit DC: 8 + highest ability modifier + proficiency bonus.</li><li>Devil Fruit Attack and Ability Check: 1d20 + highest ability modifier + proficiency bonus.</li><li>Ocean's Scorn: you cannot swim and sink in water; seastone and haki can counter your fruit.</li></ul><p>Improved Usage (5th, 10th, 15th, 20th) typically adds abilities related to the fruit; the empty table spaces are for the player and DM to fill.</p>",
+          "chat": ""
+        },
+        "type": {
+          "value": "treasure"
+        },
+        "rarity": "",
+        "activities": {}
+      },
+      "effects": [],
+      "flags": {
+        "op5e": {
+          "devilFruitTemplate": "paramecia",
+          "automation": "NEEDS_REVIEW"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4cd0f1dcf422295b",
+      "name": "Color of Observation Novice",
+      "type": "feat",
+      "img": "icons/magic/water/ice-crystal-white.webp",
+      "system": {
+        "description": {
+          "value": "<p>Through grueling challenges and training, you've unlocked the hidden potential sleeping deep within you. You have access to the basic form of Observation Haki, granting you the ability to sense the auras of living creatures.</p>\n<p><strong>Sense Presence.</strong> At 8th level, you become far more observant, gaining a +5 bonus to your passive Perception score. In place of the Search Action, you can instead focus and become aware of any living creature within 60 feet of you that isn't hidden, and a hidden creature must immediately make a Dexterity (Stealth) check against your passive perception or be spotted. You instantly learn the size of the creature but do not learn of its exact location unless you can see it.</p>\n<p><strong>Focusing.</strong> You have a pool of Observation Points equal to your level that replenishes when you take a short or long rest. When you make an attack roll or force a target to make a saving throw, you can expend an Observation Point to add half your proficiency bonus (rounded down) to the attack roll or DC. You can only expend one Observation point per attack roll or DC.</p>\n<p>If you have Affinity towards Observation Haki, you may add your full proficiency bonus rather than half.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "8th level",
+        "identifier": "observation-novice",
+        "prerequisites": {
+          "level": 8,
+          "items": [],
+          "repeatable": false
+        },
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "@details.level",
+          "per": "sr",
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Color of Observation Novice",
+            "sort": 0,
+            "activation": {
+              "type": "",
+              "value": null,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": [
+                {
+                  "period": "shortRest",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8380cf9ce89bafc6",
+      "name": "Color of Observation Novice",
+      "type": "feat",
+      "img": "icons/magic/water/ice-crystal-white.webp",
+      "system": {
+        "description": {
+          "value": "<p>Through grueling challenges and training, you've unlocked the hidden potential sleeping deep within you. You have access to the basic form of Observation Haki, granting you the ability to sense the auras of living creatures.</p>\n<p><strong>Sense Presence.</strong> At 8th level, you become far more observant, gaining a +5 bonus to your passive Perception score. In place of the Search Action, you can instead focus and become aware of any living creature within 60 feet of you that isn't hidden, and a hidden creature must immediately make a Dexterity (Stealth) check against your passive perception or be spotted. You instantly learn the size of the creature but do not learn of its exact location unless you can see it.</p>\n<p><strong>Focusing.</strong> You have a pool of Observation Points equal to your level that replenishes when you take a short or long rest. When you make an attack roll or force a target to make a saving throw, you can expend an Observation Point to add half your proficiency bonus (rounded down) to the attack roll or DC. You can only expend one Observation point per attack roll or DC.</p>\n<p>If you have Affinity towards Observation Haki, you may add your full proficiency bonus rather than half.</p>",
+          "chat": ""
+        },
+        "source": {
+          "book": "OP5e",
+          "page": "",
+          "custom": "",
+          "license": ""
+        },
+        "type": {
+          "value": "class",
+          "subtype": ""
+        },
+        "requirements": "8th level",
+        "identifier": "observation-novice",
+        "prerequisites": {
+          "level": 8,
+          "items": [],
+          "repeatable": false
+        },
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": null,
+          "units": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "@details.level",
+          "per": "sr",
+          "recovery": "",
+          "prompt": true
+        },
+        "actionType": "",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "chatFlavor": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        },
+        "activities": {
+          "dnd5eactivity000": {
+            "_id": "dnd5eactivity000",
+            "type": "utility",
+            "name": "Color of Observation Novice",
+            "sort": 0,
+            "activation": {
+              "type": "",
+              "value": null,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": true
+            },
+            "description": {
+              "chatFlavor": ""
+            },
+            "duration": {
+              "concentration": false,
+              "value": null,
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": ""
+              },
+              "affects": {
+                "count": "",
+                "type": "",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "max": "",
+              "recovery": [
+                {
+                  "period": "shortRest",
+                  "type": "recoverAll"
+                }
+              ]
+            },
+            "roll": {
+              "formula": "",
+              "name": "",
+              "prompt": false,
+              "visible": false
+            }
+          }
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "_id": "9bf857874b513089"
+}

@@ -1,0 +1,139 @@
+{
+ "buildPath": "class-based",
+ "actorKind": "npc",
+ "name": "Ligeia Marsh",
+ "classIdentifier": "bard",
+ "subclassIdentifier": "swords",
+ "raceIdentifier": "human",
+ "backgroundSlug": "Marine/Soldier",
+ "roleSlug": "",
+ "level": 11,
+ "powerFork": "neither",
+ "startingHakiNotes": "",
+ "cr": 11,
+ "abilities": {
+  "str": 10,
+  "dex": 16,
+  "con": 14,
+  "int": 10,
+  "wis": 12,
+  "cha": 20
+ },
+ "abilityMethod": "manual",
+ "portraitImg": "",
+ "tokenImg": "",
+ "devilFruit": null,
+ "choices": [
+  {
+   "stepId": "6fc38321ac414016",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.items.42c76b2a6b6bc431"
+   ]
+  },
+  {
+   "stepId": "cbd4d3b83cecce77",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.items.a75542fadc62fade"
+   ]
+  },
+  {
+   "stepId": "e9dd9f2702545efe",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.items.6e784e983ea3a633"
+   ]
+  },
+  {
+   "stepId": "db80c77005df03c8",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.backgrounds.a63313e2bf3870d2"
+   ]
+  },
+  {
+   "stepId": "2c3ab682784a8f5a",
+   "level": 0,
+   "source": "background",
+   "uuids": [
+    "skills:ath",
+    "skills:prc"
+   ]
+  },
+  {
+   "stepId": "f011d5f4f165c011",
+   "level": 0,
+   "source": "background",
+   "uuids": [
+    "Compendium.op5e.feats.e4d593c97ce19c61"
+   ]
+  },
+  {
+   "stepId": "ff2ebaf0181a9977",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "skills:prf",
+    "skills:ins",
+    "skills:itm"
+   ]
+  },
+  {
+   "stepId": "3bb69f63ba2a36f5",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.devil-fruits.13898c4fc05267be"
+   ]
+  },
+  {
+   "stepId": "31a6ab2b9fbd0d55",
+   "level": 3,
+   "source": "class",
+   "uuids": [
+    "skills:prf",
+    "skills:prc"
+   ]
+  },
+  {
+   "stepId": "91c7b7ede4cac83a",
+   "level": 8,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.class-features.96dcda2a40ae256f"
+   ]
+  },
+  {
+   "stepId": "a9d27ecfdf9693d4",
+   "level": 10,
+   "source": "class",
+   "uuids": [
+    "skills:itm",
+    "skills:ins"
+   ]
+  },
+  {
+   "stepId": "6b7c611ef0a01f1d",
+   "level": 10,
+   "source": "class",
+   "uuids": [
+    "Compendium.op5e.class-features.96dcda2a40ae256f"
+   ]
+  },
+  {
+   "stepId": "4ca705c8e547b258",
+   "level": 1,
+   "source": "class",
+   "uuids": [
+    "tool:music:lyre",
+    "tool:music:flute",
+    "tool:music:horn"
+   ]
+  }
+ ]
+}

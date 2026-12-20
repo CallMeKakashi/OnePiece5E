@@ -295,3 +295,15 @@ Source: `op5e/reports/browser-test-meridian-op5e.md` (findings and the "Retest a
 ## Lunarian Flame Investure fix (2026-10-12)
 
 The Lunarian species now grants its own versions of its three creations (`op5e/data/src/creations/lunarian.ts`): `Fire Bolt (Flame Investure)`, `Elemental Armor (Flame Investure)` and `Fireball (Flame Investure)`. They are always prepared and spend no creation slot, and Elemental Armor and Fireball carry their own once-per-long-rest item use ("you cannot use the same creation again until you finish a long rest"); Fire Bolt is unlimited. `OP5E_CREATION_IDS` in `scripts/feature-ids.mjs` points at the new ids (793b7cd144e0c297, 819850e8b0908d26, db77c79a235f86b5), and Alice and Calder embed these versions. In the live world the three old items were swapped on Alice and Calder, and the two changed scripts were deployed to `Data/modules/op5e/scripts` (backup in `D:/foundry-pi/Foundry/backups/op5e-scripts-before-lunarian-*`). The compendium packs still need a Foundry restart plus `npm run deploy:foundry` before a newly created Lunarian gets the new items from the race. Verified in the live world on scratch clones: Fireball and Elemental Armor each cast once and are then refused, Fire Bolt is unlimited, no slot is spent, a long rest refills both.
+
+## Ligeia Marsh (2026-12-20)
+
+`build-ligeia-custom.ts`, spec `ligeia-spec.json`. Human Bard 11 (College of Swords), Marine/Soldier, Role: Master at Arms, Siren-Siren Fruit (paramecia), Observation Haki Novice and Apprentice, level 11, no additional power (she has a fruit). Scores STR 10, DEX 16, CON 14, INT 10, WIS 12, CHA 20; DC 17.
+
+| NPC | CR | HP | AC |
+|---|---|---|---|
+| Ligeia Marsh | 11 | 228 (override; Bard 11 formula gives 80; DMG CR 11 band 221-235) | 18 (Marine Officer's Coat base 14 + Dex 3 + 1 from Light Armor Master) |
+
+- **Fruit powers (homebrew):** Lure Song (Wis save, 3/long rest), Wail (30 ft cone, 8d8 thunder, Con save, 3/long rest), Dirge (up to 3 creatures, Wis save, drowsy then asleep, 2/long rest), Every Note Carries (every use is audible 300 ft and wakes sleepers). Plus Devil Fruit Uses (7), the fruit DC item and Ocean's Scorn.
+- **CR 11** is my calculation: bespoke Resonant Edge (+2d8 thunder on melee weapon hits) and a two-attack Multiattack at +8 with a +1 rapier. Not played in a real fight.
+- Art: Pinterest pin of a One Piece Marine (Tsubame); see `docs/art-credits.md`.
