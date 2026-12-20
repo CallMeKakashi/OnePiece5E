@@ -91,5 +91,9 @@ Hooks.once("ready", () => {
     Hooks.on("updatePlaylist", burst);
     Hooks.on("renderPlaylistDirectory", (_app, html) => addSeekRows(html instanceof HTMLElement ? html : html[0]));
     setInterval(follow, 1000);
+    // Combat music: a scene with flags.op5e.combatPlaylist (a playlist id) switches to that playlist when combat starts and back to the scene's own playlist when the last combat there ends.
+    const combatList = (c) => c.scene?.id === game.scenes.active?.id ? game.playlists.get(c.scene.getFlag(MODULE, "combatPlaylist")) : null;
+    Hooks.on("combatStart", (c) => { const pl = combatList(c); if (pl) { c.scene.playlist?.stopAll(); pl.playAll(); } });
+    Hooks.on("deleteCombat", (c) => { const pl = combatList(c); if (pl && !game.combats.some((o) => o.id !== c.id && o.started && o.scene?.id === c.scene.id)) { pl.stopAll(); c.scene.playlist?.playAll(); } });
   }
 });
