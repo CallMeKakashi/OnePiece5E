@@ -67,7 +67,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **Dravos**: works with the crew for now, to reach Droven in the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed.
 - **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on Noosehold and Voss says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
-- **Sephra**: escaped; the trail ended at sea, so she is still loose.
+- **Sephra**: escaped; the trail ended at sea, so she is still loose. Update (DM, 2026-12-24): she is the only noble still alive and probably has some Anthem troops.
 - **Riff**: stays on Decibella; Roma's attempt to take him is closed unless the twin is found.
 - **Facade's creator**: Facade cannot recall the name of whoever mended him after the blowup.
 - **Cline**: Baptiste warned Fenris that anything to do with the Sixfold is going to be difficult.

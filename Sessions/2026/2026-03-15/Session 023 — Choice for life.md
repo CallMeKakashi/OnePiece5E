@@ -63,7 +63,7 @@ Cross-session ledger: [[Open Threads]].
 - **Zim's hearing and book**: her hearing was due that afternoon; her magic book is still missing. Update ([[Session 024 — The Friendly Baron|S24]]): Cassian refuses the case; the book is still missing.
 - **Voss**: held aboard, branded and mutilated; Briggs wants him back. **Resolved** ([[Session 025 — Fire Storm|S25]]): taken off the ship by the mist.
 - **Roma's human form**: in [[Session 024 — The Friendly Baron|S24]] the full moon forces Sulong anyway; whether the Yeti form returns is still unresolved. The white serum is spent; Baptiste holds the green 11 vial. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again.
-- **Linus**: out of sea king lure; making more needs sea king organs.
+- **Linus**: out of sea king lure; making more needs sea king organs. Update (DM, 2026-12-24): closed; no longer a problem.
 - **Dravos**: "about a week" is unclear (his brother's timeline or his own recovery). **Resolved** ([[Session 025 — Fire Storm|S25]]): Dravos is using his pipes again and Droven is freed.
 - **Ship**: about 300/600 HP, irreparable; needs real money (the 10-million Reinforced Keel would raise max HP but not repair the damage).
 - **Mira**: not told about the captive by the crew, but she learns of it from the other family; in [[Session 024 — The Friendly Baron|S24]] she orders Baptiste to kill or release Voss. The next newspaper is due in four or five days. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss, ending the matter of the captive.

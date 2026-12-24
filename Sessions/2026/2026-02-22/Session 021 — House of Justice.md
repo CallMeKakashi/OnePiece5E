@@ -66,7 +66,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **Zim's hearing**: Judge Valehart was due to preside; [[Session 022 — The Missing Piece|S22]] frees her from Voss's warship before it happens.
 - **Droven's execution**: set for next week (Voss) or within weeks (the judge) on the Noosehold gallows with no trial; Voss says Zim gets the same punishment. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed before it.
-- **Voss's higher authority** (S22: Voss is captured and the white armor wrecked): Voss says he has only low-level Marines but is bringing in someone else; the white armor and the flying armors are already on the island. Update ([[Session 025 — Fire Storm|S25]]): Voss is taken off the ship by Nikolai's mist.
+- **Voss's higher authority** (S22: Voss is captured and the white armor wrecked): Voss says he has only low-level Marines but is bringing in someone else; the white armor and the flying armors are already on the island. Update ([[Session 025 — Fire Storm|S25]]): Voss is taken off the ship by Nikolai's mist. Update (DM, 2026-12-24): the "someone else" was the white armor; closed.
 - **Noosehold riot**: the Marines shot prisoners and civilians; the escaped criminals are loose.
 - **Linus Marrow**: reunited with Roma; [[Session 022 — The Missing Piece|S22]] explains: Nikolai's lab, Saplea, and the Marines' device.
 - **Baptiste's dream** of his body being cut up: unexplained.

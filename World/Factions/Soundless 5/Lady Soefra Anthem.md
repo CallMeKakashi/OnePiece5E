@@ -13,6 +13,8 @@ Tall, slender woman wearing a dress made of stained glass and carrying a baton. 
 
 ## Role
 
+**Dead.** Of the Decibellan nobles only [[Sephra Anthem]] is still alive (DM, 2026-12-24).
+
 One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
 ## Personal Quests

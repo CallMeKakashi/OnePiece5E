@@ -91,7 +91,7 @@ The session ends with a long argument about the promised mid-combat level-up, th
 
 ## Open threads
 
-- **Coda's mimicry**: copies only techniques he has personally seen (Horus's void, Blackhand's black blade, the Emperor's gift). Fruit unconfirmed (prep guessed Mimo Mimo no Mi). Did he witness the Unity War? Imitations can fail (the black blade missed). See [[Coda]]. Update ([[Session 016 — Broken Promises|S16]]): Baptiste kills Coda; the questions stay open.
+- **Coda's mimicry**: copies only techniques he has personally seen (Horus's void, Blackhand's black blade, the Emperor's gift). Fruit unconfirmed (prep guessed Mimo Mimo no Mi). Did he witness the Unity War? Imitations can fail (the black blade missed). See [[Coda]]. Update ([[Session 016 — Broken Promises|S16]]): Baptiste kills Coda; the questions stay open. Update (DM, 2026-12-24): closed; Coda is dead.
 - **The "6/6" serum**: Synth's infinity-symbol vial, similar to the earlier chimera serum. Update ([[Session 016 — Broken Promises|S16]]): the Soundless Five are tied to Mugen Industries, which owned Callisto. See [[Synth]]. Update ([[Session 022 — The Missing Piece|S22]]): Linus says Voss's serums are like ones the crew has met before.
 - **Dravos and "the captain"**: Dravos says "the captain said you're supposed to help". Resolved ([[Session 016 — Broken Promises|S16]]): Blackhand hired him, and he now works with Fenris, a Blackhand fleet captain with his own unit. See [[Dravos]].
 - **The bells**: the Emperor's side erased the rebels' memories after destroying their bells. Coda displays the rusted bells.
