@@ -41,6 +41,7 @@ Sorted by `session_order`, then `date_played`.
 - **27** (2026-04-26) — [[Session 027 — Testing Tempers]]
 - **28** (2026-04-26) — [[Session 028 — A Conqueror's Will]]
 - **29** (2026-05-03) — [[Session 029 — Realizing your Power]]
+- **30** (2026-05-10) — [[Session 030 — Something Are A Miss]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]

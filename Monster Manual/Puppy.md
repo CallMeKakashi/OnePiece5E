@@ -17,13 +17,13 @@ foundry_live_slug: "puppy"
 
 ## Role
 
-**Lunafang-mutated family pet** (CR 3) from the **West Town** farm — the household dog exposed to the same faulty **[[LunaFang Serum|Lunafang]]**-laced fertilizer in the feed as **[[FarmBull]]**, **[[FarmPig]]**, and **[[Hydra Goose]]**. Livestock turned first; the dog followed. Foundry text still calls it a "wolf" in trait lines (**Pack Tactics**, **Many Eyes**, **Rend Flesh**); treat it as the family's corrupted pet, not a wild pack animal.
+**Lunafang-mutated family pet** (CR 3) from the **West Town** farm — the household dog exposed to the same faulty **[[LunaFang Serum|Lunafang]]**-laced fertilizer in the well as **[[FarmBull]]**, **[[FarmPig]]**, and **[[Hydra Goose]]**. Livestock turned first; the dog followed. Foundry text still calls it a "wolf" in trait lines (**Pack Tactics**, **Many Eyes**, **Rend Flesh**); treat it as the family's corrupted pet, not a wild pack animal.
 
 Part of the Juniper **West Town** horror beat: survivors barricaded in the barn while mutates roamed the yard; **[[Simon The One Armed Tyrant|Simon]]** and **[[Zara Tideborn]]** killed the parents to bury the drug trail.
 
 ## Appearances
 
-- **West Town farm** — Same **[[LunaFang Serum|Lunafang]]** fertilizer incident as the other farm mutates; slain with **[[Hydra Goose]]** / **[[FarmBull]]** / **[[FarmPig]]** by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]] (transcript pending).
+- **West Town farm** — Same **[[LunaFang Serum|Lunafang]]** fertilizer incident as the other farm mutates; of two mutated dogs, [[Matthew -The Jack- Burgess|Jack]] kills one and the [[FarmBull]] tramples the other ([[Session 030 — Something Are A Miss|Episode 30]]).
 - **[[Sessions/Session 27]]** — West Town farm arc prep (livestock and animals changed before people).
 
 ## Related

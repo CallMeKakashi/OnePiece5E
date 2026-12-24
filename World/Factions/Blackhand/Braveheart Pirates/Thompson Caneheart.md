@@ -42,6 +42,10 @@ Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family
 
 - Admits breaking the cave pin to test Jack, trains him and offers a truce, then watches his call with suspicion ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 30
+
+- Sends Jack, Midori and Tray to the farm after blood samples show the same drug ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

@@ -44,17 +44,17 @@ aliases:
 5. **The monster at the docks.** Mira sends Baptiste with "Sato", who reveals who they are on the way. Midori stands guard over an injured sea beast. It is the size of Bessie and seems to know Baptiste, but he does not recognise it. Midori found it two weeks ago in a collapse at the spot where an ex-admiral was killed, and keeps that quiet.
 6. **The clinic.** Zim leads them to Linus, who pulls a rusty shrapnel from Midori by turning a hand transparent and pumps Midori's heart to restore him. Baptiste offers Zim the crew's vehicle as a disguise prop; Zim puts it off.
 7. **Jack's training.** Thompson admits he broke the pin holding the cave to see whether Jack would leave him. They trade blindfold rounds, and Jack's shot grazes Thompson's chin. Thompson says he owes Jack and offers a truce.
-8. **Mira against Roma and Bob.** Mira fights them with wind and Haki. Tray swings once and is kicked aside. Roma lands heavy blows and freezing rain; Bob uses Armament Haki and makes her bleed. She knocks both out and says their progress in two days is striking.
+8. **Mira against Roma and Bob.** Mira fights them with wind and Haki. Tray swings at Mira, whiffs, soaks her blows and is kicked aside. Roma lands heavy blows and freezing rain; Bob uses Armament Haki and makes her bleed. She knocks both out and says their progress in two days is striking.
 9. **The ambush.** Men in black suits attack Baptiste for beating their boss. Baptiste and Midori knock several out. Gin arrives, stops them, apologises, invites Baptiste to their ship for a proper apology and welcomes Midori too.
 10. **Ace's call.** Ace says Lorenzo is still unconscious, the Capones plan to take Westtown, and the Giuseppes will retaliate. Fearing Mira, Ace leans to calling in Joker and allied crews, with Queen and King about two weeks away, and tells Jack to kill the sea beast (Crunch), perhaps by poisoning its food. Thompson watches the call with suspicion.
-11. **Mira and Linus.** Mira shows herself on Bessie's back. When Linus arrives, she punches him through the crew's ship, undoing the repairs, and says he stole from them. Satisfied after two punches, she leaves. Linus's palms are badly burned under his gloves, and Jack suspects Linus did not drink the money away.
-12. **Jack's search.** Jack picks into Linus's room and finds maps and coded notes piecing events together. He plans to copy them to show Ace.
+11. **Mira and Linus.** Jack first tracks Linus to the clinic, where Linus mentions having samples of the strange creatures the crew met on Callisto. Mira shows herself on Bessie's back. When Linus arrives, she punches him through the crew's ship, undoing the repairs, and says he stole from them. Satisfied after two punches, she leaves. Linus's palms are badly burned under his gloves, and Jack suspects Linus did not drink the money away. Linus says the beast should recover in a few weeks of rest and regular feeding.
+12. **Jack's search.** Jack breaks into two locked rooms: maps in Zim's, then coded notes piecing events together in Linus's. He plans to copy them to show Ace.
 
 ## Open threads
 
 - **The Gambino children**: still alive, per Tequila.
 - **The egg**: meant for Cade, now headed to the ship.
-- **Royal Flush war plans**: Joker may be called in; Ace expects a call back.
+- **Royal Flush war plans**: Joker may be called in; Ace will call back; Jack owes an answer within a few days.
 - **Crunch**: Jack is told to kill it.
 - **Linus's notes and hands**: coded notes, burned palms and unexplained money.
 - **Midori's beast**: not yet recognised as Bessie.

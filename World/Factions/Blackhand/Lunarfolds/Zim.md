@@ -108,6 +108,10 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - As "Sato", refuses to brief Jack, takes Baptiste to the docks and on to Linus ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 30
+
+- Refuses Jack's demand for Lunarfold's numbers, and says Rum is not supplying these drugs ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Related
 
 - [[Linus Marrow]]

@@ -100,7 +100,11 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episode 29
 
-- Works as a town doctor, treats Midori, and is punched by Mira; burned palms show under his gloves ([[Session 029 — Realizing your Power|Episode 29]]).
+- Works as a town doctor, treats Midori, and is punched by Mira; burned palms show under his gloves. He has samples of the strange creatures and says the beast should recover in a few weeks ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Checks Bessie, asks for saliva samples and sends Midori to "Sato" for work ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Related
 

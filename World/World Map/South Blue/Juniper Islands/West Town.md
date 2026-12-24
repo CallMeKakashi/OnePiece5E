@@ -1,0 +1,15 @@
+---
+publish: true
+type: location
+status: draft
+sources:
+  - "[[Episode 30 - Something Are A Miss]]"
+---
+
+# West Town
+
+Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by horse, with a bar that lets rooms and a sheriff's office with a video transponder snail. The Jacksons' farm lies outside it.
+
+## Episode 30
+
+- The sheriff uses and holds [[LunaFang Serum|Lunafang]]. At the Jacksons' farm the drug in the well mutates dogs, a bull, a pig and a goose; the parents are killed and their three children survive ([[Session 030 — Something Are A Miss|Episode 30]]).

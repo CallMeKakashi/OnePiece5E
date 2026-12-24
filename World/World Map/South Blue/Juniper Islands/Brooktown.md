@@ -13,3 +13,7 @@ Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, 
 ## Episode 27
 
 - Jack and Thompson row out from [[Yorktown]]'s docks to [[Brooktown Cave]] ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 30
+
+- Named as the source of the drugged fertiliser, from a shop in the centre of town ([[Session 030 — Something Are A Miss|Episode 30]]).

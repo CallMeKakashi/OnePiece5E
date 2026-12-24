@@ -8,7 +8,7 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 029 — Realizing your Power|Session 29]] grill (2026-12-24). Sessions 30 onward have not been grilled yet.
+Last updated: after the [[Session 030 — Something Are A Miss|Session 30]] grill (2026-12-24). Sessions 31 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
@@ -16,7 +16,7 @@ Last updated: after the [[Session 029 — Realizing your Power|Session 29]] gril
 |----|-------|-------|
 | [[Baptiste]] | 7 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines |
 | [[Roma]] | 12 + 10 to 20 | The storm Sea King, Treble; in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
-| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 11 | Malphas: an Echo spy (S14), Bass (S16); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate) |
+| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 13 | Malphas: an Echo spy (S14), Bass (S16); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
 | [[B.O.B]] | 5 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
@@ -44,6 +44,8 @@ Last updated: after the [[Session 029 — Realizing your Power|Session 29]] gril
 | [[Session 027 — Testing Tempers\|S27]] | About 9 blind cave crawlers in the Brooktown cave (Thompson killed the rest) | Jack (approximate; 3 with one ricocheting crit) | S27 |
 | [[Session 027 — Testing Tempers\|S27]] | 3 regenerating creatures at Westtown (2 stalkers, the burrower) | Bob (Armament Haki halberd) | S27 |
 | [[Session 027 — Testing Tempers\|S27]] | 5 regenerating creatures at Westtown (3 stalkers, the pig-bat brute, the final amalgamation) | Roma (Armament Haki claws) | S27 |
+| [[Session 030 — Something Are A Miss\|S30]] | A mutated dog at the Jacksons' farm | Jack | S30 |
+| [[Session 030 — Something Are A Miss\|S30]] | The three-headed goose | Jack | S30 |
 
 ## Needs DM confirmation
 

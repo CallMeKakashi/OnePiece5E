@@ -19,13 +19,13 @@ foundry_live_slug: "farmbull"
 
 ## Role
 
-**Lunafang-mutated farm bull** from the **West Town** incident (**Juniper Islands**). A farmer brought **faulty fertilizer** laced with **[[LunaFang Serum|Lunafang]]** ([[Dr Nikolai Tesla]]'s Blues-wide spread); a child dumped it into the animal feed. The bull became a charging bruiser (outline name: **Bull of Zagresh**) alongside the **[[Hydra Goose]]** and **[[FarmPig]]**.
+**Lunafang-mutated farm bull** from the **West Town** incident (**Juniper Islands**). A farmer brought **faulty fertilizer** laced with **[[LunaFang Serum|Lunafang]]** ([[Dr Nikolai Tesla]]'s Blues-wide spread); the drug was spilled into the farm's well. The bull became a charging bruiser (outline name: **Bull of Zagresh**) alongside the **[[Hydra Goose]]** and **[[FarmPig]]**.
 
 The farm family hid in the **barn basement**; **[[Simon The One Armed Tyrant|Simon]]** and **[[Zara Tideborn]]** murdered the parents to hide the drug. **Children survived.**
 
 ## Appearances
 
-- **West Town farm** — Same fight as **[[Hydra Goose]]**; **slain** by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]] (transcript pending). [[Sessions/Session 27]] — farm lead / optional swamp stat reference.
+- **West Town farm** — Same fight as **[[Hydra Goose]]**; **slain** by [[Midori]] ([[Session 030 — Something Are A Miss|Episode 30]]). [[Sessions/Session 27]] — farm lead / optional swamp stat reference.
 
 ## Related
 

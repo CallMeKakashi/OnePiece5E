@@ -72,6 +72,10 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
     
 - **Intimidating Glare.** One creature within 30 ft. must make a DC 18 Wisdom saving throw or be frightened until the end of its next turn.
     
+## Episode 30
+
+- A Jackson child describes him standing by as the parents are killed; the party does not yet recognise him ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

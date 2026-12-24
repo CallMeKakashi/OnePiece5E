@@ -27,6 +27,10 @@ Oldest daughter.
 
 - Yells at Baptiste for dragging blood and guts into the inn and at the quarrel to take it outside ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 30
+
+- Hurls a pitcher at Rum ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

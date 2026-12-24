@@ -22,6 +22,10 @@ During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old gr
 
 - Not present. [[Zim]] has taken a job as his secretary under the name "Sato" and fooled him ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 30
+
+- Shares a drink with Jack at the Risky Choice ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

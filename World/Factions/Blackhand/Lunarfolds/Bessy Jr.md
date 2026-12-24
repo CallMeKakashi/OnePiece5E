@@ -38,7 +38,11 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 ## Episode 29
 
-- A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori ([[Session 029 — Realizing your Power|Episode 29]]).
+- A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori, and Linus expects her to recover in a few weeks ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Linus says she should recover with rest and food ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Related
 

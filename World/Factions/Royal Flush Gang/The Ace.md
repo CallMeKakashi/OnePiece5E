@@ -39,6 +39,10 @@ Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, C
 
 - Calls Jack about the Capone plan for Westtown, Joker, and killing Crunch ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 30
+
+- Receives the copies of Linus's notes from Jack ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

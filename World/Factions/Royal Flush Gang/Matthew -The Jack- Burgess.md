@@ -32,7 +32,7 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 **Latest session:** Fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** in the Brook Town ravine with [[B.O.B]] and [[Daniel]] (transcript pending).
 
-**Prior:** Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Thompson Caneheart]]; slew **[[Hydra Goose]]** on West Town farm with [[Tray]] and [[Midori]] (transcript pending).
+**Prior:** Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Thompson Caneheart]]; killed the **[[Hydra Goose]]** on the West Town farm alongside [[Tray]] and [[Midori]].
 
 ## Personal Quests
 
@@ -64,11 +64,15 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 - Confronts Zim, trains Observation Haki with Thompson and earns a truce, takes Ace's order to kill Crunch, and copies from Linus's coded notes ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 30
+
+- Shoots a drunk's leg off, takes the sheriff's Lunafang, gets Linus's notes to Ace, and kills a mutated dog and the three-headed goose at the Jacksons' farm ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Related
 
 - [[Royal Flush Gang]]
 - [[King]] · [[Queen]] · [[The Ace]] (handler) · [[The Joker]]
-- [[Midori]] — uneasy partnership during [[Sessions/Session 27|Session 27]]–[[Sessions/Session 28|28]]
+- [[Midori]] — rode with Jack to the West Town farm in [[Session 030 — Something Are A Miss|Session 30]]
 - [[Linus Marrow]]
 ## Live sheet (Foundry)
 

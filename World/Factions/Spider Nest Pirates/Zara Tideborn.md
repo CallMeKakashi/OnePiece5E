@@ -30,6 +30,10 @@ First Mate of the Spider's Nest ([[Spider Nest Pirates]]); shares the surname Ti
 
 In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spider fairy tale]], Zara is the **third** spider — "a brave little sister whose courage was greater than her size."
 
+## Episode 30
+
+- Was with Simon when the Jackson parents were killed (DM) ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Related
 
 - [[Spider Nest Pirates]]
