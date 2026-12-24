@@ -1,6 +1,5 @@
 ---
 type: actor
-faction: "[[Guiseppi Family]]"
 status: draft
 publish: true
 sources:
@@ -20,7 +19,7 @@ Fishman from CragHammer. Capable but unknown — new blood still finding his pla
 
 ## Role
 
-Associate of the [[Guiseppi Family]] as of the Juniper / York Town arc. Outsider integrating into local dynamics; paired with [[Matthew -The Jack- Burgess|Jack]] for clinic, tavern, and investigation beats when the main [[Lunarfolds]] roster is split.
+Temporary ally of the crew, not a member. An old travelling fishman, played by Shako's player (DM).
 
 **Table play:** Slew the **[[Hydra Goose]]** on a **West Town** farm (Lunafang fertilizer incident) with [[Tray]] and [[Jack]]; children rescued (transcript pending).
 
@@ -31,6 +30,10 @@ Associate of the [[Guiseppi Family]] as of the Juniper / York Town arc. Outsider
 ## Backstory
 
 (To be developed — clinic morning with [[Linus Marrow]]; Baptiste's injured friend; York Town threads in [[Sessions/Session 28]].)
+
+## Episode 29
+
+- Arrives with an injured sea beast, is treated by Linus and helps Baptiste fight Gin's men. A temporary ally, not crew ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Related
 

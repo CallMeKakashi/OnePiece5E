@@ -22,3 +22,7 @@ Island in the [[Juniper Islands]] and the crew's base. The [[Risky Choice]] tave
 ## Episode 28
 
 - Baptiste and Gin fight in the streets while a crowd gathers ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 29
+
+- Gin's men ambush Baptiste in the streets; Midori and an injured sea beast arrive at the docks ([[Session 029 — Realizing your Power|Episode 29]]).

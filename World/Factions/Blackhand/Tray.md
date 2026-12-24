@@ -61,6 +61,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Heals a blood-soaked Baptiste to full with a shoulder massage and brags about his own kills ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 29
+
+- Heals Jack and the crew; swings at Mira once and is kicked aside ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

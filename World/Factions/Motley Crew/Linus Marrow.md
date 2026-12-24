@@ -98,6 +98,10 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 - With Zim, tells Baptiste they should separate, takes the spare boat to scout the island and avoid Mira ("I am kind of scared of her"). Baptiste later tells Mira he is on the island, and she vows to pound him. Jack reports to Queen that he drank the money away and is on the island ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 29
+
+- Works as a town doctor, treats Midori, and is punched by Mira; burned palms show under his gloves ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Dr Nikolai Tesla]]

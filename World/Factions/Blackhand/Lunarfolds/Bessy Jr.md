@@ -36,6 +36,10 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 **Table play:** In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[Baptiste]] levitates [[Roma]] over the water, and [[B.O.B]] wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
 
+## Episode 29
+
+- A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Lunarfolds]] · [[B.O.B]] · [[Veyl Corven]]

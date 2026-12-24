@@ -60,6 +60,10 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 - Rows to a cave off Brooktown with Thompson, who gives him the cold shoulder, and fights blind cave crawlers in the dark. Kills about 9 (three with one ricocheting crit). Finds Thompson hung in slime, drops a stalagmite on the creature holding him and shoots the rest. Ignores Thompson's offered hand ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 29
+
+- Confronts Zim, trains Observation Haki with Thompson and earns a truce, takes Ace's order to kill Crunch, and copies from Linus's coded notes ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

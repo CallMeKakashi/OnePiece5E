@@ -375,6 +375,10 @@ traits:
 
 - Steers the crew's ship through the waterfall cave, then takes Mira's ship as helm at Baptiste's introduction. Fights Mira with Jack in the training ring (vampire claws scratch her) and goes down to her palm ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 29
+
+- Reports the ship is one hit from trouble and takes the egg to the ship ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

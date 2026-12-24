@@ -24,6 +24,10 @@ Youngest brother. Devil Fruit: [[Kobu Kobu no Mi]].
 
 - Calls Baptiste a rival, swings at him over Vodka, and is beaten in the street until Rhum steps in; leaves for the docks ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 29
+
+- Calls off his men after they ambush Baptiste, apologises and invites him to their ship ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -104,6 +104,10 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 - What is [[Serica Corven]] accusing her of?
 - Who was the one friend she says she has lost ([[Session 022 — The Missing Piece|Episode 22]])?
 
+## Episode 29
+
+- As "Sato", refuses to brief Jack, takes Baptiste to the docks and on to Linus ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Linus Marrow]]

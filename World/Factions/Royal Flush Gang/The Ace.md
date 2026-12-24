@@ -35,6 +35,10 @@ Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, C
 - Dealt at the Royal Flush Casino poker-table meeting of the West Blue family heads, chosen because all sides saw her as neutral ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 - Arrived on the Juniper Islands a couple of weeks after the Capone landing ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
+## Episode 29
+
+- Calls Jack about the Capone plan for Westtown, Joker, and killing Crunch ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

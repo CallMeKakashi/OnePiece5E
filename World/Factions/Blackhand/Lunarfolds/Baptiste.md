@@ -241,6 +241,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Trains against a sea beast under Mira, manifests a horned void visor, escapes its gut and drives it off with Conqueror's Haki. Then beats Gin in the street and faces down Rhum ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 29
+
+- Learns the Gambinos are dead but left children, sends for the turtle egg for Cade, meets Midori and the injured beast, and survives Gin's men, who Gin then calls off ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -451,6 +451,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Gathers the poker chips and is credited with 600,000 berries. Goes to Westtown with Bob and Tray, slaps Bob for trusting Tray's directions, and fights the regenerating creatures: his skillet and hailstorm spell do nothing lasting until he copies Bob and imbues his claws with Armament Haki. Kills 5 and rips the amalgamation apart to free Bob. Tells Tray he must fight, and takes a job cooking in Whisky's kitchen ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 29
+
+- Cooks for the bar, then lands the heaviest blows on Mira before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -87,6 +87,10 @@ foundry_live_slug: "b-o-b-old"
 
 - Rebuilt in a blood cocoon over three days into a mostly human body with the core fused into his chest. [[Malak Samum]] says he has no heartbeat. Necrotic Savant, chaotic neutral. Memory fragments: a mechanical spider at the core, an ash cloud, a huge hand taking an arm and leg. Receives a luck stone from Riff and machine parts; the puzzle box is closer to solved ([[Session 017 — Agony of Choas|Episode 17]]).
 
+## Episode 29
+
+- Makes Mira bleed with Armament Haki before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Related
 
 - [[Lunarfolds]]

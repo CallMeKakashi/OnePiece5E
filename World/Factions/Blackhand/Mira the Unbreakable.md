@@ -102,6 +102,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 - Sets Baptiste against a sea beast, wagers a magic item on the result, and flies him back. The item is not yet given ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 29
+
+- Fights Roma and Bob to a knockout, and punches Linus through the ship for stealing from them ([[Session 029 — Realizing your Power|Episode 29]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
