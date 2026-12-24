@@ -68,6 +68,10 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 - Shoots a drunk's leg off, takes the sheriff's Lunafang, gets Linus's notes to Ace, and kills a mutated dog and the three-headed goose at the Jacksons' farm ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Is asked by Mira to have King and Queen restrain the Capones, and works the Brooktown sheriff and sellers for leads ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

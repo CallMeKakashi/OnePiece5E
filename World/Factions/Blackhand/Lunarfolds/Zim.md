@@ -112,6 +112,10 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - Refuses Jack's demand for Lunarfold's numbers, and says Rum is not supplying these drugs ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Admits to Baptiste that Jack knows who "Sato" is ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Related
 
 - [[Linus Marrow]]

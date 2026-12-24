@@ -65,7 +65,7 @@ Off the nobles' channel, then aboard the noble ship and the crew's ship at night
 
 Cross-session ledger: [[Open Threads]].
 
-- **The five figures in Baptiste's dream**: Aegir's memory of his defeat. Who they were is unrevealed. In [[Session 025 — Fire Storm|S25]] Aegir speaks again through the rings.
+- **The five figures in Baptiste's dream**: Aegir's memory of his defeat. Who they were is unrevealed. *Partly settled: the armoured man is [[Kaen Solaris]] ([[Session 031 — A walk through the town|Episode 31]]).* In [[Session 025 — Fire Storm|S25]] Aegir speaks again through the rings.
 - **Cassian and Goru hide the crew**: a week at the Valehart mansion, with the Marines not told. Cassian refused to take Zim's case. **Resolved** ([[Session 025 — Fire Storm|S25]]): they see the crew through to Droven's rescue.
 - **Rescue plan**: three warships, four checkpoints, nothing settled. Resolved in [[Session 025 — Fire Storm|S25]]: the Marines sped up the transport and Linus and Dravos freed Droven during the fleet fight. Update (DM, 2026-12-24): Dravos left with Droven before the crew moved to the South Blue.
 - **Mira's order**: kill or release Voss, keep clear of the Sixfold. Baptiste told her Voss was not with him at the moment. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss off the ship.

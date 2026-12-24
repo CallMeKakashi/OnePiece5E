@@ -52,7 +52,7 @@ aliases:
 
 - **The man in white**: Simon, not yet recognised by the party.
 - **Brooktown**: the fertiliser shop supplying Lunafang.
-- **The Jackson children**: three orphans, watched by Midori.
+- **The Jackson children**: three orphans, watched by Midori. *Settled: killed by Simon ([[Session 031 — A walk through the town|Episode 31]]).*
 - **Ace and the notes**: received; decoding not yet reported.
 - **Zim and Jack**: Jack's two-day demand, refused.
 - **Rum's inquiries**: Rum is gathering information on Jack's side.

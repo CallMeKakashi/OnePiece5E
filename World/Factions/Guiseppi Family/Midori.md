@@ -39,6 +39,10 @@ Found [[Bessy Jr|the beast]] two weeks before arriving in [[Yorktown]], in a col
 
 - Joins the farm job, kills the mutated bull, clears the tainted well and stays to look after the Jackson children ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Leaves the farm on Zara's cart after clearing the water ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Related
 
 - [[Guiseppi Family]]

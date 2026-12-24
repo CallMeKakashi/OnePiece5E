@@ -379,6 +379,10 @@ traits:
 
 - Reports the ship is one hit from trouble and takes the egg to the ship ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 31
+
+- Buys an iguana and a snake and drives the cart to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

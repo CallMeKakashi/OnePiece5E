@@ -35,7 +35,7 @@ Cook of the [[Lunarfolds]]. Trained in the Warrior Recipes of Zou's Moonlight Pa
 ## Personal Quests
 
 - Master the winter storm inside him so he can return to Zou
-- Reunite with Chiru and Master Tsubaki
+- Reunite with Chiru (missing for three years) and Master Tsubaki
 - Learn the fate of Pasha, the lion mink who fled the temple
 
 ## Backstory
@@ -454,6 +454,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 29
 
 - Cooks for the bar, then lands the heaviest blows on Mira before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Meets Kara, remembers the Sulong rampage and starts training to control it ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Live sheet (Foundry)
 

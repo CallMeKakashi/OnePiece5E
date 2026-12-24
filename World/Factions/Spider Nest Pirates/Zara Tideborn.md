@@ -34,6 +34,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Was with Simon when the Jackson parents were killed (DM) ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Arrives at the farm with Simon and drives Midori back towards Yorktown ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Related
 
 - [[Spider Nest Pirates]]

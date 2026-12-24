@@ -245,6 +245,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Learns the Gambinos are dead but left children, sends for the turtle egg for Cade, meets Midori and the injured beast, and survives Gin's men, who Gin then calls off ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 31
+
+- Is warned by Kaen Solaris, forces the truth about Roma's rampage into the open, takes the sellers' ledger and finds Daniel in a sealed crate ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

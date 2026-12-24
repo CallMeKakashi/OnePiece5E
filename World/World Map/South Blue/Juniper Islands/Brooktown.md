@@ -17,3 +17,7 @@ Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, 
 ## Episode 30
 
 - Named as the source of the drugged fertiliser, from a shop in the centre of town ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- A rundown dung-and-fertiliser town under Sheriff Kenny; Daniel is found in a sealed crate in a warehouse on its beach ([[Session 031 — A walk through the town|Episode 31]]).

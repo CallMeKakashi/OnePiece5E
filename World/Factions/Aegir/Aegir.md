@@ -23,4 +23,4 @@ Antagonist force — **Control** and **Dominian** forms.
 
 ## Episode 24
 
-- Baptiste dreams of Aegir's defeat: five figures stand in the smoke over crumbled cities. A man in golden-sapphire armour holds a sword set with a stone of swirling golden dust, with a woman with a closed third eye beside him, a white-haired, red-eyed man with black wings, a lion-maned mink and a fishwoman. The man says "this is the end for you, Aegir" ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Baptiste dreams of Aegir's defeat: five figures stand in the smoke over crumbled cities. A man in golden-sapphire armour holds a sword set with a stone of swirling golden dust, with a woman with a closed third eye beside him, a white-haired, red-eyed man with black wings, a lion-maned mink and a fishwoman. The man says "this is the end for you, Aegir" ([[Session 024 — The Friendly Baron|Episode 24]]). The armoured man is [[Kaen Solaris]] ([[Session 031 — A walk through the town|Episode 31]]).

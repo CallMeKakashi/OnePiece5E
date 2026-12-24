@@ -31,6 +31,10 @@ Oldest daughter.
 
 - Hurls a pitcher at Rum ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Sends Roma out for supplies ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

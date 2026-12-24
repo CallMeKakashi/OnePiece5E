@@ -13,3 +13,7 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 ## Episode 30
 
 - The sheriff uses and holds [[LunaFang Serum|Lunafang]]. At the Jacksons' farm the drug in the well mutates dogs, a bull, a pig and a goose; the parents are killed and their three children survive ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- Its sheriff, Lenny, reports that the Jackson children are dead ([[Session 031 — A walk through the town|Episode 31]]).

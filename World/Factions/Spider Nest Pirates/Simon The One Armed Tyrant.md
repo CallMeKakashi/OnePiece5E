@@ -38,6 +38,10 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 
 **Planned (DM prep, [[Session 19-09-26]] — not yet confirmed at the table):** Appears on the party's deck, gives them a four-month warning before Virellis Kingdom "will be wiped off the map" (final stage of Red Ring), pins a bounty poster of Red to the mast, and leaves on a massive black-sailed ship in the clouds (art matches the *Aracna Zero* — see [[Spider Nest Pirates#Ships]]).
 
+## Episode 31
+
+- Arrives at the Jacksons' farm and kills the children (DM) ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## D&D 5e stat block (legacy)
 
 > The legacy block is written for **Silas** ("One-Arm Tyrant Silas"), the previous Tyrant. Whether it should apply to Simon is TBD.

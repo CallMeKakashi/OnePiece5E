@@ -106,6 +106,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 - Fights Roma and Bob to a knockout, and punches Linus through the ship for stealing from them ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 31
+
+- Confronts Baptiste over the newspaper and sends the crew to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

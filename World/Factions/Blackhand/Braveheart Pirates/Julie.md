@@ -17,3 +17,7 @@ Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obe
 ## Episode 26
 
 - Jumps out of Crunch's tongue in the waterfall cave and asks [[Baptiste]] for a present, then food for Crunch. Gives Roma a toy kaiju after patting his head. Stays behind with Thompson when the crew goes to train ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 31
+
+- Goes to town on Mira's shoulders ([[Session 031 — A walk through the town|Episode 31]]).

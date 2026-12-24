@@ -91,6 +91,10 @@ foundry_live_slug: "b-o-b-old"
 
 - Makes Mira bleed with Armament Haki before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 31
+
+- Persuades Mira to excuse Roma and distracts the fertiliser sellers in Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Related
 
 - [[Lunarfolds]]

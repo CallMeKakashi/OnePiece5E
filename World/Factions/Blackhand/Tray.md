@@ -69,6 +69,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Goes on the farm job, heals the party, is knocked out by the goose, and reports back to Thompson ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 31
+
+- Goes to Brooktown with the crew and helps distract the sellers ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
