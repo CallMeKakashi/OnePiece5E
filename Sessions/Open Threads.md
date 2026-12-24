@@ -105,6 +105,7 @@ Last updated: after the [[Session 030 — Something Are A Miss|Session 30]] gril
 | **Midori's sea beast**: injured in a collapse where an ex-admiral was killed; it is Bessie, unrecognised by the crew | [[Session 029 — Realizing your Power\|S29]] | [[Session 030 — Something Are A Miss\|S30]] | S30: expected to survive; saliva samples due. Ongoing — see [[Midori]], [[Bessy Jr]] |
 | **The man in white**: Simon, with Zara, at the Jacksons' killing; unrecognised by the party | [[Session 030 — Something Are A Miss\|S30]] | [[Session 030 — Something Are A Miss\|S30]] | Unrevealed — see [[Simon The One Armed Tyrant]] |
 | **Brooktown's Lunafang supplier**: the Jacksons' fertiliser came from a shop in the centre of Brooktown; the sheriff also points to the boss's men in suits | [[Session 030 — Something Are A Miss\|S30]] | [[Session 030 — Something Are A Miss\|S30]] | Ongoing — see [[Brooktown]] |
+| **Rum's inquiries**: Zim warns that Rum is gathering information on everyone from Jack's side | [[Session 030 — Something Are A Miss\|S30]] | [[Session 030 — Something Are A Miss\|S30]] | Ongoing — see [[Rum Guiseppi]] |
 | **The Jackson children**: three orphans at the farm, watched by Midori | [[Session 030 — Something Are A Miss\|S30]] | [[Session 030 — Something Are A Miss\|S30]] | Loose — see [[West Town]] |
 
 ## Needs checking

@@ -46,7 +46,7 @@ aliases:
 9. **The boy's account.** A bag was spilled into the well and the animals changed; the boy blames himself. A man in a white garb, with glasses and big rosary beads, stood there as his parents were killed. The fertiliser came from a shop in the centre of Brooktown, but the seller is not the killer; the boy says the man in white was there with someone else.
 10. **The water.** Midori lifts the tainted water out of the well with Fishman Karate to barrel it for the sea, and stays behind to look after the children.
 11. **Return.** Tray reports to Thompson, mentioning that Jack has a sample. Back in West Town, Jack tells the sheriff to check on the children and takes the sheriff's remaining packet.
-12. **At the Risky Choice.** Zim tells Jack that Rum is not supplying these drugs. Zim finds the man's description familiar but cannot place it, and offers to have people look into Brooktown.
+12. **At the Risky Choice.** Zim tells Jack that Rum is not supplying these drugs. Zim finds the man's description familiar but cannot place it, and offers to have people look into Brooktown. Zim also warns that Rum is gathering information on everyone from Jack's side.
 
 ## Open threads
 
@@ -55,6 +55,7 @@ aliases:
 - **The Jackson children**: three orphans, watched by Midori.
 - **Ace and the notes**: received; decoding not yet reported.
 - **Zim and Jack**: Jack's two-day demand, refused.
+- **Rum's inquiries**: Rum is gathering information on Jack's side.
 - **Bessie's samples**: due to Linus in a couple of days.
 
 ## Loot & changes

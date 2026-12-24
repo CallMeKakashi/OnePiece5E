@@ -24,7 +24,7 @@ During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old gr
 
 ## Episode 30
 
-- Shares a drink with Jack at the Risky Choice ([[Session 030 — Something Are A Miss|Episode 30]]).
+- Shares a drink with Jack at the Risky Choice; Zim warns that he is gathering information on Jack's side ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Live sheet (Foundry)
 
