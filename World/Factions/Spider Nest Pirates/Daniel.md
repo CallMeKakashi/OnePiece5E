@@ -27,7 +27,7 @@ foundry_live_slug: "daniel"
 
 ## Role
 
-Navigator of the [[Spider Nest Pirates]]. Survived after [[Simon The One Armed Tyrant]] fell; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. **Currently with the party** on the Juniper arc — fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** alongside [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] (latest session; transcript pending).
+Navigator of the [[Spider Nest Pirates]]. Survived after [[Simon The One Armed Tyrant]] fell; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. Found in a sealed crate outside [[Brooktown]], legs taken by Simon; in the caves beneath it with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] ([[Session 032 — Spider's Head|Episode 32]]).
 
 Devil Fruit: [[Koru Koru no Mi]] (Coal-Coal).
 
@@ -67,6 +67,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 ## Episode 31
 
 - Is found by Baptiste sealed in a steel crate in a warehouse outside Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Is found legless in the crate (Simon's doing; DM), survives the explosion and fights alongside the crew ([[Session 032 — Spider's Head|Episode 32]]).
 
 ## Related
 

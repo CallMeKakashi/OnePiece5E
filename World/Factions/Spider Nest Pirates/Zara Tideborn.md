@@ -38,6 +38,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Arrives at the farm with Simon and drives Midori back towards Yorktown ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Follows Simon into the warehouse ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Related
 
 - [[Spider Nest Pirates]]

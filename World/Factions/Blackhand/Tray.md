@@ -73,6 +73,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Goes to Brooktown with the crew and helps distract the sellers ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Falls into the caves with Baptiste and Cade ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

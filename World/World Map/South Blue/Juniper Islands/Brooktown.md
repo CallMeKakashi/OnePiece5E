@@ -21,3 +21,7 @@ Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, 
 ## Episode 31
 
 - A rundown dung-and-fertiliser town under Sheriff Kenny; Daniel is found in a sealed crate in a warehouse on its beach ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Simon sets off an explosion in the beach warehouse, and Baptiste's spell to contain it brings the floor down into caves beneath ([[Session 032 — Spider's Head|Episode 32]]).

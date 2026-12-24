@@ -43,6 +43,7 @@ Sorted by `session_order`, then `date_played`.
 - **29** (2026-05-03) — [[Session 029 — Realizing your Power]]
 - **30** (2026-05-10) — [[Session 030 — Something Are A Miss]]
 - **31** (2026-05-17) — [[Session 031 — A walk through the town]]
+- **32** (2026-05-24) — [[Session 032 — Spider's Head]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]

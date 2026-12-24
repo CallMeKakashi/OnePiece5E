@@ -249,6 +249,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Is warned by Kaen Solaris, forces the truth about Roma's rampage into the open, takes the sellers' ledger and finds Daniel in a sealed crate ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Swallows most of Simon's explosion, tries to fly the group down, drives off fish with Conqueror's Haki and kills two giant vultures ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

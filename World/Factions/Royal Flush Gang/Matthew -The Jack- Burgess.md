@@ -72,6 +72,10 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 - Is asked by Mira to have King and Queen restrain the Capones, and works the Brooktown sheriff and sellers for leads ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Falls into the caves and fights beside B.O.B and Daniel ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

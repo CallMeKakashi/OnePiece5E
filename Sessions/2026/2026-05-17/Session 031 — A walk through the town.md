@@ -51,7 +51,7 @@ The crew's ship and [[Yorktown]], the Jacksons' farm outside [[West Town]], and 
 
 ## Open threads
 
-- **Daniel in the crate**: who sealed Daniel in, and why.
+- **Daniel in the crate**: who sealed Daniel in, and why. *S32: Simon did, and took Daniel's legs (DM); why is unrevealed.*
 - **The sisters**: Kaen says it is beginning.
 - **The sheriffs**: Lenny suspects Jack.
 - **The vessel and the rings**: Kaen's warning.

@@ -19,3 +19,7 @@ Searching for Chiru, now paused to teach Roma to control Sulong.
 ## Episode 31
 
 - Finds Roma in Yorktown, makes Roma face the rampage and begins the training ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Reveals a lost eye from torture by humans, and survives Roma's rage ([[Session 032 — Spider's Head|Episode 32]]).

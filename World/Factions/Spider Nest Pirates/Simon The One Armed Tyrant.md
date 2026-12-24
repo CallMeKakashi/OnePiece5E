@@ -42,6 +42,10 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 
 - Arrives at the Jacksons' farm and kills the children (DM) ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Comes down into the warehouse with Zara and blows it up; had sealed Daniel in the crate and taken Daniel's legs (DM) ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## D&D 5e stat block (legacy)
 
 > The legacy block is written for **Silas** ("One-Arm Tyrant Silas"), the previous Tyrant. Whether it should apply to Simon is TBD.

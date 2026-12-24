@@ -459,6 +459,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Meets Kara, remembers the Sulong rampage and starts training to control it ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Spars and meditates with Kara, loses control and nearly kills Kara, then stops and heals Kara ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -383,6 +383,10 @@ traits:
 
 - Buys an iguana and a snake and drives the cart to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Is knocked out in the fall, recovers and fights in the caves ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

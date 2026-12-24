@@ -8,7 +8,7 @@ publish: false
 
 A cross-session ledger of unresolved plot threads. Each session note keeps its own `## Open threads` section; this note rolls them up. Update it after every session grill.
 
-Last updated: after the [[Session 031 — A walk through the town|Session 31]] grill (2026-12-24).
+Last updated: after the [[Session 032 — Spider's Head|Session 32]] grill (2026-12-24).
 
 ## Live
 
@@ -37,7 +37,7 @@ Last updated: after the [[Session 031 — A walk through the town|Session 31]] g
 | **Bessie Jr and Bubbles D. Clown ("Bessie Senior")**: Sea King crab and handler with the crew; Graff and Melina asked for them, the crew refused and was knocked out; the pair wait at the beach | [[Session 012 — Clown Tricks\|S12]] | [[Session 013 — The Reaper\|S13]] | Ongoing — see [[Bessy Jr]] |
 | **Spider's Nest left W.G.A.R.**: Daniel, Ben and Chloe gone before the crew returned; they fought off Kyle and Esper first and left before Graff arrived | [[Session 012 — Clown Tricks\|S12]] | [[Session 013 — The Reaper\|S13]] | Ongoing, ties to Simon's reaction |
 | **Roma and Pasha**: nightmare Pasha reminds Roma of someone from his forgotten backstory | [[Session 011 — Welcome to the Jungle\|S11]] | [[Session 022 — The Missing Piece\|S22]] (Linus says Pasha, a former Sixfold friend, now lives at Zou) | Unrevealed — see [[Pasha]] |
-| **Roma's Sulong form**: uncontrolled, full-moon only; in S16 Treble's serum triggered it and he could not control it | [[Session 011 — Welcome to the Jungle\|S11]] | [[Session 031 — A walk through the town\|S31]] | S31: Kara begins training Roma to control it. Uncontrolled and full-moon only (again in S24, even in human form). Changed later (DM, 2026-10-02): full control after training with his old friend [[Kara (Mink)\|Kara]]; not yet played |
+| **Roma's Sulong form**: uncontrolled, full-moon only; in S16 Treble's serum triggered it and he could not control it | [[Session 011 — Welcome to the Jungle\|S11]] | [[Session 032 — Spider's Head\|S32]] | S32: Roma loses control again sparring with Kara; full moon in about three weeks. S31: Kara begins training Roma to control it. Uncontrolled and full-moon only (again in S24, even in human form). Changed later (DM, 2026-10-02): full control after training with his old friend [[Kara (Mink)\|Kara]]; not yet played |
 | **Liz and Elise fusion**: done with Vireth's power; Liz keeps only the barrier fruit; Veyl's lead is to find Vireth | [[Session 011 — Welcome to the Jungle\|S11]] | S11 | Ongoing — see [[Vireth]] |
 | **Simon's reaction**: Daniel's crew must explain helping destroy the Doctor's island | [[Session 011 — Welcome to the Jungle\|S11]] | S11 | Ongoing — see [[Simon The One Armed Tyrant]] |
 | **Bob's real name and identity**; his mother's "Basilisk" | [[Session 010 — Sea of Nightmares\|S10]] | [[Session 024.5 — Interstitial RP\|S24.5]] | Ongoing — Ace's file: from Basilisk Point in the East Blue, an orphan raised by a woman called Elara |
@@ -108,7 +108,9 @@ Last updated: after the [[Session 031 — A walk through the town|Session 31]] g
 | **Rum's inquiries**: Zim warns that Rum is gathering information on everyone from Jack's side | [[Session 030 — Something Are A Miss\|S30]] | [[Session 030 — Something Are A Miss\|S30]] | Ongoing — see [[Rum Guiseppi]] |
 | **The sisters**: Kaen says Baptiste has already met them and that "it is beginning" | [[Session 031 — A walk through the town\|S31]] | [[Session 031 — A walk through the town\|S31]] | Unexplained — see [[Kaen Solaris]] |
 | **Sheriffs and Jack**: Lenny asks whether Jack killed the Jackson children and will report to "the big man" | [[Session 031 — A walk through the town\|S31]] | [[Session 031 — A walk through the town\|S31]] | Ongoing |
-| **Daniel in the crate**: sealed in a steel crate in a warehouse on Brooktown's beach | [[Session 031 — A walk through the town\|S31]] | [[Session 031 — A walk through the town\|S31]] | Unrevealed — see [[Daniel]] |
+| **Daniel in the crate**: sealed in a steel crate in a warehouse on Brooktown's beach | [[Session 031 — A walk through the town\|S31]] | [[Session 032 — Spider's Head\|S32]] | S32: Simon sealed Daniel in and took Daniel's legs (DM). Why is unrevealed — see [[Daniel]] |
+| **The cave dungeon**: the crew is split in the caves under the Brooktown warehouse, fighting scorpions | [[Session 032 — Spider's Head\|S32]] | [[Session 032 — Spider's Head\|S32]] | Ongoing |
+| **Simon and Zara after the blast**: not seen since Simon's explosion in the warehouse | [[Session 032 — Spider's Head\|S32]] | [[Session 032 — Spider's Head\|S32]] | Ongoing — see [[Simon The One Armed Tyrant]] |
 | **Chiru**: left Zou to look for Roma and has been missing for three years | [[Session 031 — A walk through the town\|S31]] | [[Session 031 — A walk through the town\|S31]] | Ongoing — see [[Kara (Mink)]], [[Roma]] |
 | **The light on the horizon**: a huge ball of light seen from Yorktown at night | [[Session 031 — A walk through the town\|S31]] | [[Session 031 — A walk through the town\|S31]] | Unexplained |
 

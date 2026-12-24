@@ -95,6 +95,10 @@ foundry_live_slug: "b-o-b-old"
 
 - Persuades Mira to excuse Roma and distracts the fertiliser sellers in Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 32
+
+- Protects and wakes Daniel in the caves and kills a burrowing beast ([[Session 032 — Spider's Head|Episode 32]]).
+
 ## Related
 
 - [[Lunarfolds]]
