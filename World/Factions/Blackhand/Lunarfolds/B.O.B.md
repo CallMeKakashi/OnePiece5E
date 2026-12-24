@@ -53,12 +53,12 @@ foundry_live_slug: "b-o-b-old"
 
 ## Episode 9
 
-- Reveals he was **Blackhand's interrogator**: the one behind the suspect reading their thoughts. Loses to [[Roma]] (last place) after a deal that Roma will allow some devil-fruit tests. Revives and later reads [[Zim]] with Detect Thoughts, drawing out the [[Vireth]] fusion secret. Quietly keeps one sea-prism cuff. Puzzle box at about 9%. His [[Ronan]] is half of Vireth, which Bob hasn't connected ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Reveals he was **Blackhand's interrogator**: the one behind the suspect reading their thoughts. Loses to [[Roma]] (last place) after a deal that Roma will allow some devil-fruit tests. Revives and later reads [[Zim]] with Detect Thoughts, drawing out her search for a device to save [[Astor]], which leads Veyl to explain the [[Vireth]] fusion. Quietly keeps one sea-prism cuff. Puzzle box at about 9%. His [[Ronan]] is half of Vireth, which Bob hasn't connected ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
 - In the crew's shared nightmare he sees his mother (Elara) hanged from a Marine mast; [[Calder Voss|Voss]] says her last word was "Basilisk". Bob reveals he **changed his name and identity** so nothing he did would reach his family. He drags Voss into the sea, and as he goes under notices his mother has no wrinkles — the tell that breaks the dream ([[Session 010 — Sea of Nightmares|Episode 10]]).
-- Awake, traces the purple energy threads to the [[Rings of Aegir]] with Detect Magic, and casts Identify ("connect the strings"); works out how the nightmares trap and release dreamers. Killed by the patron's Circle of Death in the throne-room nightmare and remembers none of the patron's talk. **Exhaustion 4** — one more death and he dies.
+- Awake, traces the purple energy threads to the [[Rings of Aegir]] with Detect Magic, and casts Identify ("connect the strings"); works out how the nightmares trap and release dreamers. Killed by the patron's Finger of Death in the throne-room nightmare and remembers none of the patron's talk. **Exhaustion 4** — one more death and he dies.
 
 ## Episode 11
 
@@ -75,7 +75,7 @@ foundry_live_slug: "b-o-b-old"
 
 ## Episode 14
 
-- Guides the crew to the Decibella rebels via Merlin's eyes; casts comprehend languages to read the elder [[Sloan]]'s hand-signs. Shoots Toll the Dead at the Liberty Bell with Baptiste's nod, toppling it; the [[Soundless 5]] cut it in four ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Guides the crew to the Decibella rebels via Merlin's eyes; casts comprehend languages to read the elder [[Sloan]]'s hand-signs. Kills a [[Mezzo Troop|Mezzo trooper]] with a shot to the head during the hideout raid. Shoots Toll the Dead at the Liberty Bell with Baptiste's nod, toppling it; the [[Soundless 5]] cut it in four ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 16
 
@@ -105,7 +105,7 @@ foundry_live_slug: "b-o-b-old"
 
 ## Episode 23
 
-- Fires a swivel gun and necrotic bolt at the Marines, and moves ability scores into Dex with his new item to wear splint armor. Pulled from the sea by Roma and Linus, then knocked out by a cannonball after shielding the ship. His mount, Pegasus, is a find-mount made over by Bob; Linus sets up a lab in his room ([[Session 023 — Choice for life|Episode 23]]).
+- Fires a swivel gun and necrotic bolt at the Marines, and moves ability scores into Dex with his new item to wear splint armor. Pulled from the sea by Roma and Linus. His mount, Pegasus, is a find-mount made over by Bob; Linus sets up a lab in his room ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 
@@ -113,7 +113,7 @@ foundry_live_slug: "b-o-b-old"
 
 ## Episode 25
 
-- Resuscitates Roma at the mansion. In the fleet fight he coats his halberd in dark blood (dim light becomes darkness), cuts down a Marine, goes down to Leon's flame slashes, and is revived with the green vial. His saber-tooth dies; he keeps the whistles ([[Session 025 — Fire Storm|Episode 25]]).
+- Resuscitates Roma at the mansion. In the fleet fight he coats his halberd in dark blood (dim light becomes darkness), cuts down a Marine, goes down and is revived with the green vial, and is later dropped again by Leon's flame slashes. His saber-tooth dies; he keeps the whistles ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 

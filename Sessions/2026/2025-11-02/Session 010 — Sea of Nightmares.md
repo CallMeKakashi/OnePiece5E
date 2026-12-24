@@ -75,7 +75,7 @@ aliases:
 ### Nightmare 3 — Veyl and Serica's throne room
 
 - The crew enter by touching the ring: a bloodied hallway full of dead soldiers, leading to the **Virellis throne room**. Serica lies with one arm torn off. A floating figure covered in purple crystals, hollow-headed with golden strands leaking from its skull and wearing **all five rings**, holds Veyl by the neck. Serica, despairing: "He killed **[[Vireth]]**."
-- Bob talks Serica back into fighting; Malphas shocks Veyl out of his despair ("I won't let yours be taken the same as mine"). The figure fights as a Hexblade warlock; Circle of Death kills Bob, Veyl and Serica, and drops Baptiste and Malphas.
+- Bob talks Serica back into fighting; Malphas shocks Veyl out of his despair ("I won't let yours be taken the same as mine"). The figure fights as a Hexblade warlock: Finger of Death kills Bob; later Circle of Death kills Veyl and Serica, leaves Baptiste unconscious and knocks Malphas out of bird form. Roma stays standing and talks to it.
 - The figure realises it is caught in one of its own conjured nightmares. It pulls Baptiste close: "**I am your patron.** Child, I became your patron as soon as you put those rings on." It wants Baptiste to **find its vessel and revive it** so it can conquer the world, and to find the rest of the rings. Baptiste's deception fails and he refuses; the patron vows to haunt him "every waking moment" until he gives in. "We will have our meeting next time."
 - *DM note*: the patron is **Aegir**; the party learns the name later. In the past it possessed **Cecil Cindross**, the usurping youngest son of [[Virellis Kingdom|Virellis]], through a single ring; the nightmare version wore all five.
 
@@ -98,14 +98,14 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - ~~**Spider's Nest still trapped** in their own shared nightmare.~~ Resolved in [[Session 011 — Welcome to the Jungle|Session 11]] (the crew won the nightmare).
-- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): Aegir took Baptiste's body and lost to him in an inner dominion; contained in the rings for now.
-- **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row shift him to evil.
-- **Bob's real name and identity**, and his mother's "Basilisk".
+- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): Aegir took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste.
+- **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update (DM, 2026-10-02): the nightmares did not return; Aegir takes things from Baptiste by mood instead.
+- **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): Ace's file places Bob at Basilisk Point, raised by a woman called Elara.
 - **Vireth "killed"** in the throne-room memory: resolved (DM, 2026-10-02). It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.
 
 ## Loot & changes
 
-- **Baptiste — Rings of Aegir (×2)**, treated as a magic item rather than a respec: Wisdom-based warlock casting with **8 ring slots** (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image; each use spends a slot), Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save, or nightmare visions and a level of exhaustion; failing three nights in a row shifts his alignment to evil.
+- **Baptiste — Rings of Aegir (×2)**, treated as a magic item rather than a respec: Wisdom-based warlock casting with **8 ring slots** (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image; each use spends a slot), **two Warlock spell slots** with any two Warlock spells, Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save, or nightmare visions and a level of exhaustion; failing three nights in a row temporarily shifts his alignment to evil.
 - **Inspiration**: 1 each; spends as a spontaneous haki trigger.
 - **Exhaustion**: 2 each; Bob 4.
 

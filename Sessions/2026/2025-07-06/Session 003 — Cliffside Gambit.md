@@ -21,7 +21,7 @@ sources: [
 - The crew arrives at [[Spirit Cliff]] (Marine presence visible: **G-45**) and meets [[Bramble]] at [[Bramble & Brothers]], who offers a **Grand Line–capable ship** for a job: steal a **small chest** from the [[World Government Bank]] director’s cabin.
 - The party builds a heist plan around the **casino** (director is a regular): win through early tables to reach poker, get the director drunk, and lift his keys; Bramble provides **blueprints** and his workers supply **disguises**.
 - [[Linus Marrow]] begins examining the [[Rings of Aegir|black ring]] recovered from [[Kirro King]]’s hideout and invites [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] to [[Armada|the Armada]] to discuss it.
-- A market run turns violent when marines recognize Saplea’s bounty; the crew wins a quick scuffle, stashes bodies, and loots **marine gear** plus a **Den Den Mushi** “info phone” and radio.
+- A market run turns violent when marines recognize Saplea’s bounty; the crew wins a quick scuffle, stashes bodies, and loots **marine gear** plus a **Den Den Mushi** “info phone” and radio; Veyl later crushes the info phone.
 - The crew has a tense first encounter with [[Veyl Corven]] and [[Serica Corven]] ([[Sixfold]] siblings with **redacted bounties**); they refuse to help with the casino scheme, but Veyl removes nearby marines to keep heat down.
 
 ## Cast
@@ -31,10 +31,10 @@ sources: [
 - [[🦾 Saplea D. Isla — “Dreadnaught”]] (captain / Dreadnaught suit)
 - [[Roma]]
 - [[🎶 Red — “The Songbird of the Black Comet”|Red]]
+- [[Baptiste]] (undercover wings)
 
 ### Major NPCs
 
-- [[Baptiste]] (crew ally; undercover wings)
 - [[Linus Marrow]] (doctor / passenger; examining the ring)
 - [[Bramble]] (shipwright; job-giver)
 - [[Veyl Corven]] ([[Sixfold]] operative; “Whale/Wyll” in transcript)
@@ -70,15 +70,15 @@ sources: [
 
 - **World Government Bank chest heist**: **Resolved (later)** — the crew executes the bank job in following episodes; see [[Timeline/Undated/[Event] Shackles Broken]] and `[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]` for fallout.
 - **What’s in Bramble’s chest**: **Ongoing** — the chest is the job’s true objective; contents were not revealed in this session. **Update**: Bramble’s chest contained the **deed for his shop in Spirit Cliff**; he wanted it gone, and [[Delroth Halward|Halward]] later **increases the interest** pressure tied to it.
-- **Rings of Aegir (black ring)**: **Ongoing** — [[Linus Marrow]] is actively researching; Saplea has an open invitation to the [[Armada|Armada]] for details. Update ([[Session 017 — Agony of Choas|S17]]): Aegir took Baptiste's body via the rings, was beaten and is contained for now; the other two rings are still unaccounted for.
-- **Sixfold relationship**: **Ongoing** — the crew is on **good terms** with [[Veyl Corven]] and [[Serica Corven]]. **Ring familiarity** traces back to the **[[Virellis Kingdom|Virellis kingdom]] (New World)** thread.
+- **Rings of Aegir (black ring)**: **Ongoing** — [[Linus Marrow]] is actively researching; Saplea has an open invitation to the [[Armada|Armada]] for details. Update ([[Session 017 — Agony of Choas|S17]]): Aegir took Baptiste's body via the rings, was beaten and is contained for now; the other two rings are still unaccounted for. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening and Aegir is trying to take control.
+- **Sixfold relationship**: **Ongoing** — the crew is on **good terms** with [[Veyl Corven]] and [[Serica Corven]]. **Ring familiarity** traces back to the **[[Virellis Kingdom|Virellis kingdom]] (New World)** thread. Update ([[Session 013 — The Reaper|S13]]): Veyl and Serica left for the South Blue.
 
 ## Loot & changes
 
 - **Recovered from marines (market fight)**:
   - 2 sets of special marine armor + boots
   - Weapons tied to the armor (two blades + a gun powered by the suit, per table discussion)
-  - Den Den Mushi **info phone** (face-ID “top bounties / local reports / connect to commander”) + Den Den Mushi **radio**
+  - Den Den Mushi **info phone** (face-ID “top bounties / local reports / connect to commander”) + Den Den Mushi **radio**; the info phone was destroyed by [[Veyl Corven]] the same session
 - **Operational changes**:
   - Saplea considers swapping arcane armor infusion onto captured marine armor for the heist.
   - The crew now has disguises suitable for moving around [[Spirit Cliff]] with less attention.

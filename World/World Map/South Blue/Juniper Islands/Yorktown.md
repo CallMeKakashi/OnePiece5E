@@ -18,3 +18,7 @@ Island in the [[Juniper Islands]] and the crew's base. The [[Risky Choice]] tave
 ## Episode 27
 
 - Thompson hands out jobs at the Risky Choice; Jack and Thompson row out from the docks, and the party comes back to the tavern afterwards ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 28
+
+- Baptiste and Gin fight in the streets while a crowd gathers ([[Session 028 — A Conqueror's Will|Episode 28]]).

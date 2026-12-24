@@ -29,4 +29,4 @@ The Soundless Five are the named enforcers who uphold the silence laws of [[Deci
 
 ## Episode 16
 
-- The remaining trials: [[Rhythm Echo]] vs [[B.O.B]] (Facade kills Rhythm), [[Treble]] vs [[Roma]] (Roma kills her), [[Bass Tremor]] vs [[Malphas]] (Malphas wins), [[Coda]] vs [[Baptiste]] (Baptiste kills him). All five are dead or beaten; Mugen Industries is behind the 6/6 serum ([[Session 016 — Broken Promises|Episode 16]]).
+- The remaining trials: [[Rhythm Echo]] vs [[B.O.B]] (Facade kills Rhythm), [[Treble]] vs [[Roma]] (Roma kills her), [[Bass Tremor]] vs [[Malphas]] (Malphas kills him), [[Coda]] vs [[Baptiste]] (Baptiste kills him). All five are dead or beaten; Mugen Industries is behind the 6/6 serum ([[Session 016 — Broken Promises|Episode 16]]).

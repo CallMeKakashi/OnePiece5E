@@ -49,7 +49,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 ## Episode 5
 
 - Commands response to the **[[World Government Bank]]** raid; first-class marines under his orders.
-- Opposed by colliding [[Sixfold]] and Blackhand-linked crew; clash unresolved at session end.
+- Faces the Blackhand-linked crew with [[Sixfold]] still acting for [[Delroth Halward|Halward]]; after [[Linus Marrow]] burns the deeds, threatens that it won't matter if everyone is dead. Clash unresolved at session end.
 
 ## Episode 10
 
@@ -69,7 +69,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 ## Episode 24
 
-- Still aboard. Goru learns of him ("how many Marines?") and Mira orders Baptiste to kill or release him. Baptiste lies to Mira that Voss is not with him. The crew calls him "Voro" ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Still aboard. Goru learns of him ("how many Marines?") and Mira orders Baptiste to kill or release him. Baptiste tells Mira that Voss is not with him at the moment. The crew calls him "Voro" ([[Session 024 — The Friendly Baron|Episode 24]]).
 
 ## Episodes 21–25 (Lex Imperia)
 

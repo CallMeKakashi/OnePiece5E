@@ -40,11 +40,11 @@ Robbed at the casino ([[Session 004 — Masquerade of the Stolen Keys|S4]]); aut
 
 ## Episode 4
 
-- A regular at the casino; invited [[Baptiste]] (as "Masquerade") to a private poker game. Drinks the swapped wine, is ambushed in the bathroom by [[🎶 Red — “The Songbird of the Black Comet”|Red]] and loses his keys. His one-to-one Den Den Mushi stays with him ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- A regular at the casino; sits at the private poker game to which [[Lucien]] invites [[Baptiste]] (as "Masquerade"). Drinks the drugged wine and passes out in the bathroom, where [[🎶 Red — “The Songbird of the Black Comet”|Red]] takes his keys. His one-to-one Den Den Mushi stays with him ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
-- Ordered Sixfold onto the island; target in the bank is the **chest** from [[Bramble]]'s job, not the decoy book or public ledger.
+- Ordered Sixfold to intercept the crew; target in the bank is the **chest** from [[Bramble]]'s job, not the decoy book or public ledger.
 
 ## Related
 

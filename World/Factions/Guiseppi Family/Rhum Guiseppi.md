@@ -23,6 +23,10 @@ As a Guiseppi, among those whose heads the [[Capone Family]] demanded during the
 
 - Rum's twin brother. Leaves ink marks on the floor as he walks into the meeting room, and sits across from Baptiste, answering his wink with an intense look ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 28
+
+- Stops Baptiste's last punch on Gin and warns him not to touch the family's people ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

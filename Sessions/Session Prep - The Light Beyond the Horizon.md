@@ -1,23 +1,13 @@
 ---
-type: session
-date_played: 2026-05-24
-session_order: 28
-sidestory: false
-episode: []
-sources: []
-aliases:
-  - 2026-05-24 — The Light Beyond the Horizon
+type: session-prep
+status: draft
+publish: false
 ---
-# Session 028 — The Light Beyond the Horizon
 
-## TL;DR
+# The Light Beyond the Horizon (not yet played)
 
-## Cast
+_DM prep, formerly filed as Session 028. Not canon._
 
-## Where/When
-
-## Actual play outcomes
-_Prep outline imported._
 
 ## Opening Scene — Tremors in the Night
 

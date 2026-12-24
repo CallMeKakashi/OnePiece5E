@@ -357,7 +357,7 @@ traits:
 
 ## Episode 22
 
-- Sends Bob ashore while Lou limps back, lowers the ramp for Voss's car and sails the ship out under cannon fire (560/600 HP) ([[Session 022 — The Missing Piece|Episode 22]]).
+- When Lou limps back, offers to go ashore but stays at the helm while Bob goes, lowers the ramp for Voss's car and sails the ship out under cannon fire (560/600 HP) ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 

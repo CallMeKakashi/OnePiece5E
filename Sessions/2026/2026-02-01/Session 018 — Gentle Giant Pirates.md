@@ -61,11 +61,11 @@ aliases:
 
 Cross-session ledger: [[Open Threads]].
 
-- **Davy Back Fight**: Dravos is the stake; the crew won Game 1 (Bob over Facade). Resolved in [[Session 019 — The Walking Dead|S19]]: the crew won 3-0.
-- **Dravos**: Baptiste wants him as guide to Zim; Fenris keeps him because finding Cline is hard.
+- **Davy Back Fight**: Dravos is the stake; the crew won Game 1 (Bob over Facade). Resolved in [[Session 019 — The Walking Dead|S19]]: the crew won all five bouts.
+- **Dravos**: Baptiste wants him as guide to Zim; Fenris keeps him because finding Cline is hard. **Resolved** ([[Session 019 — The Walking Dead|S19]]): the crew wins him.
 - **Bell fragments**: Baptiste and Kalla each hold a piece of a broken bell; held together they resonate with the rings. The rings stay on. Origin of the bell is unexplained.
-- **W.G.A.R. reserve**: the tiger, wolf, dog and horses from Riff are for Tigor's home reserve.
-- **Zim, Droven, the Sixfold**: unchanged; the crew still intends to head north.
+- **W.G.A.R. reserve**: the tiger, wolf, dog and horses from Riff are for Tigor's home reserve. Update ([[Session 025 — Fire Storm|S25]]): two horses (S23) and the sabre-tooth (S25) have died.
+- **Zim, Droven, the Sixfold**: unchanged; the crew still intends to head north. Update ([[Session 025 — Fire Storm|S25]]): Zim (S22) and Droven (S25) are freed; the Sixfold are still unfinished.
 - **Mira**: Baptiste asked for help; nothing offered beyond Malak.
 - **Unconfirmed**: Malphas's part in the downtime; what the crew wagered on the Davy Back Fight beyond Dravos (DM: nothing, he is the only stake).
 

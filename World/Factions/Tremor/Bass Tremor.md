@@ -23,7 +23,7 @@ Leader of House Tremor, the Emperor's enforcers, and one of the figures in the t
 
 ## Episode 16
 
-- Fights [[Malphas]] again on floor 4. Takes a 6/6 serum and becomes a rhino hybrid, with Fear and a ramming charge. Beaten by Malphas's lightning punches ([[Session 016 — Broken Promises|Episode 16]]).
+- Fights [[Malphas]] again on floor 4. Takes a 6/6 serum and becomes a rhino hybrid, with Fear and a ramming charge. Killed by Malphas's lightning punches ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Related
 

@@ -21,7 +21,7 @@ aliases:
 
 ## Cast
 
-- [[Matthew -The Jack- Burgess|Jack]], [[The Ace]], [[Thompson Caneheart]], [[Mira the Unbreakable|Mira]] (heard), [[Linus Marrow]], [[Dravos]], [[Roma]], [[Zim]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]], [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], [[Cassian Valehart]]
+- [[Matthew -The Jack- Burgess|Jack]], [[The Ace]], [[Thompson Caneheart]], [[Mira the Unbreakable|Mira]] (heard), [[Tray]] (heard), [[Linus Marrow]], [[Dravos]], [[Roma]], [[Zim]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]], [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], [[Cassian Valehart]]
 
 ## Where/When
 

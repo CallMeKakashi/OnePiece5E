@@ -17,7 +17,7 @@ aliases:
 
 ## TL;DR
 
-- The Davy Back Fight for [[Dravos]] ends 3-0 for the crew: [[B.O.B]] beats [[Shako]], [[Roma]] beats [[Malak Samum]], the Battle of Beasts goes to the crew's animal, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
+- The Davy Back Fight for [[Dravos]] ends with the crew winning all five bouts. After Game 1 in S18, [[B.O.B]] beats [[Shako]], [[Roma]] beats [[Malak Samum]], the Battle of Beasts goes to the crew's animal, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
 - [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the Marines, and Dravos agrees to work with the crew for now.
 - Roma tries to take [[Riff Sin]] along in a barrel; Baptiste makes it conditional on finding the surviving twin. Roma and Bob chase her trail to the sea and lose it. The crew leaves at sunrise.
 
@@ -36,7 +36,7 @@ aliases:
 
 > What happened comes from the transcript ([[Episode 19 - The Walking Dead]]), grilled with the DM on 2026-10-02. The prep below is not canon.
 
-1. **The Davy Back Fight finishes (crew 3-0 in a best of five; Game 1, Bob over Facade, was in [[Session 018 — Gentle Giant Pirates|S18]]).** The bouts below finish it; no devil fruit powers.
+1. **The Davy Back Fight finishes (the crew wins all five bouts; Game 1, Bob over Facade, was in [[Session 018 — Gentle Giant Pirates|S18]]).** The bouts below finish it; no devil fruit powers.
    - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the Cursed Bloodstone (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
    - **Roma vs Malak Samum** (called Malik). Roma rolls a natural 20 on initiative and rages. Malak heals 40 but Roma wins.
    - **Battle of Beasts.** The crew's animal wins the race; Fenris's monkey passes out. Roma accuses the other side of cheating with a banana.
@@ -65,8 +65,8 @@ aliases:
 
 Cross-session ledger: [[Open Threads]].
 
-- **Dravos**: works with the crew for now, to reach Droven in the North Blue.
-- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on Noosehold and Voss says it is next week.
+- **Dravos**: works with the crew for now, to reach Droven in the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed.
+- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on Noosehold and Voss says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
 - **Sephra**: escaped; the trail ended at sea, so she is still loose.
 - **Riff**: stays on Decibella; Roma's attempt to take him is closed unless the twin is found.
 - **Facade's creator**: Facade cannot recall the name of whoever mended him after the blowup.

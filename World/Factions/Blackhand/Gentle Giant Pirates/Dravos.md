@@ -27,7 +27,7 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 
 ## Episode 15
 
-- Appears in the Decibella tower through PVC pipes (his Toneru Toneru no Mi) and pulls [[Cade Tigor Cooper|Cade]] out of Synth's feral attack. Heals Cade with a vial in the neck and says "the captain said you're supposed to help". Holds the beast with PVC bindings and shows a thumbs-up when Cade and [[Riff Sin]] finish him. Offers to stay in the shadows ([[Session 015 — Animal Within|Episode 15]]).
+- Appears in the Decibella tower through PVC pipes (his Toneru Toneru no Mi) and pulls [[Cade Tigor Cooper|Cade]] out of Synth's feral attack. Heals Cade with a vial in the neck and says "the captain said you're supposed to help". Sends Cade back into the fight with a thumbs-up and tries to hold the beast with PVC pipes, but cannot. Offers to stay in the shadows ([[Session 015 — Animal Within|Episode 15]]).
 
 ## Episode 16
 
@@ -44,7 +44,7 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 
 ## Episode 19
 
-- The crew wins the Davy Back Fight 3-0. Baptiste and Malphas find him in the forest, where he does not want to fight. Baptiste tells him his brother [[Droven Calligos|Droven]] is alive and held by the Marines, and Dravos agrees to work with the crew for now ([[Session 019 — The Walking Dead|Episode 19]]).
+- The crew wins all five bouts of the Davy Back Fight. Baptiste and Malphas find him in the forest, where he does not want to fight. Baptiste tells him his brother [[Droven Calligos|Droven]] is alive and held by the Marines, and Dravos agrees to work with the crew for now ([[Session 019 — The Walking Dead|Episode 19]]).
 
 ## Related
 
@@ -65,7 +65,7 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 
 ## Episode 24
 
-- Rests in a room aboard. Goru finds him there, knows him, and promises to help save him. In the 24.5 scenes he says he and Linus will leave the crew at the next island: "a big brother's job to protect his younger brother" ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
+- Rests in a room aboard. Goru finds him there, knows him, and promises to help save his brother Droven. In the 24.5 scenes he says he and Linus will leave the crew at the next island: "a big brother's job to protect his younger brother" ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
 
 ## Episode 25
 

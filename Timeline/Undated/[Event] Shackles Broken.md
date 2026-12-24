@@ -31,11 +31,11 @@ Midnight **[[World Government Bank]]** raid and street battle at [[Spirit Cliff]
 
 ## Beats
 
-1. **Infiltration** — guards distracted; [[🎶 Red — “The Songbird of the Black Comet”|Red]] + [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] enter with [[Delroth Halward|Halward]]'s keys.
+1. **Infiltration** — guards distracted; [[🎶 Red — “The Songbird of the Black Comet”|Red]] enters with [[Delroth Halward|Halward]]'s keys; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] keeps watch outside.
 2. **Chest** — Bramble's chest taken from director's cabin; party still unsure of contents.
 3. **Alarm** — marines converge; casino/rooftop fight with [[Serica Corven]]; [[Veyl Corven]] present under [[Delroth Halward|Delroth]]'s orders.
-4. **Escalation** — decoy book vs real ledger confusion; Sir Can Veil after the chest; [[Baptiste]] reveals wings and flees.
-5. **Cliffhanger** — [[Calder Voss]]'s forces vs party/Sixfold; chest dropped; ~midnight / full moon.
+4. **Escalation** — decoy book vs real ledger confusion; [[Serica Corven|Serica]] and [[Veyl Corven|Veyl]] after the chest; [[Baptiste]] reveals wings and flees.
+5. **Cliffhanger** — [[🎶 Red — “The Songbird of the Black Comet”|Red]] drops the chest, [[Linus Marrow]] reveals he burned the deeds, and [[Calder Voss]] threatens to kill everyone; ~midnight / full moon.
 
 ## Evidence
 

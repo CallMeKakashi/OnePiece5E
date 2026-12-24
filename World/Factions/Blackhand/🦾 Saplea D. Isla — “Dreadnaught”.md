@@ -196,7 +196,7 @@ publish: true
 
 ## Episode 2
 
-- Integrates looted chain mail into the Dreadnaught suit (AC increase per table ruling). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Integrates looted chain mail into the Dreadnaught suit (AC increase per table ruling). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[Spirit Cliff]]. Makes progress on the puzzle box (6 of 100) ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
@@ -204,11 +204,11 @@ publish: true
 
 ## Episode 4
 
-- Runs comms/tech support for the casino heist; the crew de-tracks the captured Den Den Mushi and radios ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Runs comms/tech support for the casino heist; the crew de-tracks the captured Den Den Mushi and radios. Gets a check-up from [[Linus Marrow]] for the shocks, supplies the wine used to drug [[Delroth Halward|Halward]] and repairs the bathroom stall door ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
-- Gets into the [[World Government Bank]] at [[Spirit Cliff]] with [[🎶 Red — “The Songbird of the Black Comet”|Red]] using Halward's stolen keys ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Keeps watch outside the [[World Government Bank]] at [[Spirit Cliff]] as a fake guard while [[🎶 Red — “The Songbird of the Black Comet”|Red]] goes in with Halward's stolen keys ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ---
 

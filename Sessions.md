@@ -39,7 +39,7 @@ Sorted by `session_order`, then `date_played`.
 - **26** (2026-04-19) — [[Session 026 — Daliance of Hearts]]
 - **25** (2026-05-24) — [[Session 025 — Juniper Islands]]
 - **27** (2026-04-26) — [[Session 027 — Testing Tempers]]
-- **28** (2026-05-24) — [[Session 028 — The Light Beyond the Horizon]]
+- **28** (2026-04-26) — [[Session 028 — A Conqueror's Will]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]

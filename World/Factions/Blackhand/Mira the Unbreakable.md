@@ -96,7 +96,11 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 ## Episode 26
 
 - Lands from the sky in the waterfall cave, hugs Baptiste ("one of us") and takes the crew to Yorktown. A Blackhand fleet commander with a wind Logia, fishman kung fu with Haki, and the Black Hand flag on her ship. Her spy unit has gone silent and she sent Akira to North Blue without word back.
-- Introduces the crew to the Giuseppes and trains the party at the training grounds, beating Baptiste, Bob, Roma, Jack and Cade in turn. Her Conqueror's Haki drops all but Baptiste, and she says he may have potential in it. Orders them to train without Devil Fruit powers ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Introduces the crew to the Giuseppes and trains the party at the training grounds, beating Baptiste, Bob, Roma, Jack and Cade in turn. Her Conqueror's Haki drops all but Baptiste, and she says he may have potential in it. Orders them to train without Devil Fruit powers. Learns from Baptiste that Linus is on the island and vows to pound him once she gets her hands on him ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 28
+
+- Sets Baptiste against a sea beast, wagers a magic item on the result, and flies him back. The item is not yet given ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
 ## Build template (Foundry)
 

@@ -78,7 +78,7 @@ aliases:
 
 ## Session ↔ episode note
 
-There is **no Episode 7**; the numbering just skips. The recordings run weekly (Ep 6 on 2025-10-12, Ep 8 on 2025-10-18), Ep 6 ends with "see you guys next week", and Ep 8 opens straight into the downtime after Callisto.
+There is **no Episode 7**; the numbering just skips. Ep 6 was recorded on 2025-10-12 and Ep 8 on 2025-10-18, and Ep 8 opens straight into the downtime after Callisto.
 
 ## Open threads
 
@@ -86,8 +86,8 @@ Cross-session ledger: [[Open Threads]].
 
 - **Halward's ledger**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
 - **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
-- **Puzzle box**: Bob's long-term project (at least 100 days).
-- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet.
+- **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
+- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): Droven says the same mist took the old man and his captain.
 - **Finals**: **Resolved** in [[Session 009 — The Lunarfold Tournament Part 2|Part 2]]: Malphas beat Veyl, Roma beat Bob, and Baptiste beat Malphas.
 
 ## Loot & changes

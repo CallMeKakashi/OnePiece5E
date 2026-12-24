@@ -19,9 +19,9 @@ aliases:
 ## TL;DR
 
 - Riff's shotgun forces a House Anthem healer ([[Lady Soefra Anthem]]) to heal the whole crew; she and her mute twin ([[Sephra Anthem]]) escape with the guards. [[Cadence]] goes back to the hideout.
-- The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and beats [[Bass Tremor]]. [[Baptiste]] refuses [[Aegir]]'s deal and beats [[Coda]] with his own flames.
+- The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and kills [[Bass Tremor]]. [[Baptiste]] refuses [[Aegir]]'s deal and beats [[Coda]] with his own flames.
 - Roma's uncontrolled Sulong then attacks Baptiste, who knocks him out in two rounds. Bob is revived as a Necrotic Savant (Ardent Soul, Necrotic Mania).
-- [[Riff Sin]] opens the control-room gate with the five keys and tries to pull a cable. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold". A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
+- [[Riff Sin]] opens the control-room gate with the five keys and tries to pull a cable. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold"; Baptiste walks up and kills him. A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
 
 ## Cast
 
@@ -65,23 +65,23 @@ aliases:
 ### Floor 3: Roma vs Treble
 
 1. An indoor jungle hung with mutilated bodies of transformed humans (Roma thought they were minks). [[Treble]] snipes from the dark, wears resonating neck-medals and hides at will.
-2. Roma rages with his frying pan and chases her; she injects him with a serum. He falls into a dream of Chiru and his Sulong is triggered. Roma cannot control it.
+2. Roma rages with his frying pan and chases her; on one swing the skillet turns black with Armament Haki. She injects him with a serum. He falls into a dream of Chiru and his Sulong is triggered. Roma cannot control it.
 3. Beast Roma kills Treble, tearing her in half, and puts her key in his hat.
 
 ### Floor 4: Malphas vs Bass
 
-1. Malphas levels to 5 and unlocks his second Thunderbird form (feathers, wings, lightning). He beats [[Bass Tremor]], who turns into a rhino hybrid after a 6/6 serum.
+1. Malphas levels to 5 and unlocks his second Thunderbird form (feathers, wings, lightning). He kills [[Bass Tremor]], who turns into a rhino hybrid after a 6/6 serum.
 2. Malphas collapses from exhaustion afterward.
 
 ### Floor 5: Baptiste vs Coda
 
-1. [[Coda]] stabs Baptiste with a dagger. [[Aegir]]'s voice offers help in exchange for being taken to his vessel; Baptiste refuses.
+1. [[Coda]] stabs Baptiste with a dagger. [[Aegir]]'s voice offers help in exchange for being taken to his vessel; Baptiste refuses. Aegir says he had been away because taking Baptiste's wings was not that easy.
 2. Baptiste's flames fuse into his void arms on their own. He levels up (Mote of Hell replaces Fireball) and hastes himself.
 3. Coda injects 6/6 and becomes a hyena hybrid, and mimics Blackhand's black blade (it passes through Baptiste because Coda doesn't know Haki). Baptiste pummels him, then kills him with a head slam, Coda sighing in relief.
 
 ### Roma vs Baptiste
 
-On the third floor, beast Roma attacks Baptiste, who hastes and knocks him out in two rounds. Malphas arrives a few minutes later to find Baptiste carrying Roma. Roma wakes at the top with no memory.
+Beast Roma breaks out through the third-floor wall and wrecks buildings in the noble district, then comes back and attacks Baptiste, who hastes and knocks him out in two rounds. Malphas arrives a few minutes later to find Baptiste carrying Roma. Roma wakes at the top with no memory.
 
 ### Dravos and Malik
 
@@ -92,7 +92,7 @@ On the third floor, beast Roma attacks Baptiste, who hastes and knocks him out i
 
 1. Riff opens the gate with the five keys. In the control room, a half-bodied man hangs in cables with a black orb in his chest. The Blackhand pirates all knew a bounty on him.
 2. Riff tries to pull a cable and the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "Lunarfold till we die".
-3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come, and Baptiste walks over. Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
+3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come. Baptiste resists, feigns obedience, walks up and kills him with a swing that snaps his head; everyone can move again. Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
 
 ### Table notes (not canon)
 
@@ -111,14 +111,14 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 
 ## Open threads
 
-- **The Emperor is awake**: Rias woke when Riff pulled a cable, and the broadcast never ran. Unresolved cliffhanger. See [[Rias Decibel]], [[Voice Voice Fruit]].
-- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now.
+- **The Emperor is dead**: Rias woke when Riff pulled a cable and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
+- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening.
 - **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and Voss.
-- **Anthem twins**: alive and loose with the guards.
+- **Anthem twins**: alive and loose with the guards. Update ([[Session 019 — The Walking Dead|S19]]): the trail of Sephra ends at sea.
 - **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the Gentle Giant Pirates, whom Mira sent as backup.
-- **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only.
-- **Mugen Industries**: the Soundless Five's 6/6 serum links them to Mugen, which owned Callisto.
-- **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds.
+- **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again.
+- **Mugen Industries**: the Soundless Five's 6/6 serum links them to Mugen, which owned Callisto. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
+- **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the Davy Back Fight.
 - **Resolved**: the crew's ship on Decibella (safe on the shore, per Malak).
 
 ## Loot & changes

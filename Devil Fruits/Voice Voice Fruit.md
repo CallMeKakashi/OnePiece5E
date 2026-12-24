@@ -23,5 +23,5 @@ Lets the user compel obedience from anyone who can hear them (the "Decibel Decre
 
 ## Episode 16
 
-- The Emperor wakes and orders "Hold"; the whole crew freezes and must make wisdom saves, and he commands Baptiste to come to him ([[Session 016 — Broken Promises|Episode 16]]).
+- The Emperor wakes and orders "Hold"; the whole crew freezes and must make wisdom saves, and he commands Baptiste to come to him. Baptiste walks up and kills him, and everyone can move again ([[Session 016 — Broken Promises|Episode 16]]).
 

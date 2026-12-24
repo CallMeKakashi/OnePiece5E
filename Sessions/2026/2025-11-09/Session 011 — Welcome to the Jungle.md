@@ -19,7 +19,7 @@ aliases:
 
 - The crew enters the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning Virellis town square), beats a nightmare-only **Pasha**, and wakes. Roma unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs Baptiste.
 - [[Veyl Corven|Veyl]] tells [[Daniel]] that Liz and Sister Elise were **fused with Vireth's power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
-- Bob's fuel core crashes and Roma revives him. The party reaches **W.G.A.R.** and meets the **Circle of Clowns**, a traveling-circus front revealed as slave traders. A fight starts; Malphas chases the clown captain by speedboat and Veyl rams it before it reaches the Calm Belt.
+- Bob's fuel core crashes and Roma revives him. The party reaches **W.G.A.R.** and meets the **Circle of Clowns**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, one clown escapes by speedboat (Malphas chases and Veyl rams it before it reaches the Calm Belt), and the crew is left adrift at sea.
 
 ## Cast
 
@@ -52,7 +52,7 @@ aliases:
 ### Nightmare — Spider's Nest
 
 - Everyone touches the rings, and Veyl and Serica join. They land in a burning Virellis town square. Daniel, Ben and Chloe are already there; none of it happened that way, because the Spider's Nest were unconscious during the real events.
-- A red-eyed, blood-spattered **lion-mink** looking like Sixfold's Pasha attacks. Its roar forces Wisdom saves (frightened). It bites off Daniel's arm and his prosthetic legs fall apart, and Ben dies. Roma, in a **Sulong form** triggered by the moon, kills it. It reminds Roma of someone he can't place (see Open threads).
+- A red-eyed, blood-spattered **lion-mink** looking like Sixfold's Pasha attacks. Its roar forces Wisdom saves (frightened). It bites off Daniel's arm and his prosthetic legs fall apart, and Ben dies. Roma transforms into a **Sulong form** triggered by the moon and fights it; **Baptiste** lands the finishing blow with his astral arms, and the party then has to knock the still-raging Roma out of the form. The lion-mink reminds Roma of someone he can't place (see Open threads).
 - The crew wins with no deaths and no extra exhaustion; Daniel realises it is a nightmare, and Roma wakes everyone by hitting him.
 - **Nightmare-only Pasha**: the real Pasha is alive and has left Sixfold. Only one Sixfold member died at Virellis.
 - **Aegir's bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
@@ -67,13 +67,14 @@ aliases:
 
 - The dome island is empty except for a sign. The crew pays **600 berries** (six people, after Roma haggles from 6,000) to **Bore**, a ticket-taker in a bear costume. Daniel and Ben go to the shops; Chloe stays aboard.
 - The staff wear animal costumes and say they are "gifted by our God to entertain". They claim their Lord is inside everyone and that "the Lord perished all the devils". Their story: visitors from the World Government once came to make a habitat, but only sent one animal, so the staff took over the animals' roles.
-- Baptiste frees one staffer ("Do you want to know more about the world?") who runs off. Roma threatens to cut Bore to find the Lord, and Bob rips off Bore's tail costume.
+- Baptiste frees one staffer ("I relieve you from your duties… return to the world"), who sheds his costume and runs off. Roma threatens to cut Bore to find the Lord, and Bob rips off Bore's tail costume.
 
 ### Circle of Clowns
 
 - A tent sits in a hole cut in the dome. **Giggles D. Cloud**, a man in a half porcelain mask, introduces himself as captain of the Circle of Clowns, a traveling circus "stranded for about a year". Their front is a circus; they are slave traders (revealed this session). He claims there is a ship on the south side and wants help at night.
 - Veyl cuts the drapes and the **Spider's Nest ship sails away** as promised; the clowns are unrelated. Roma starts the fight after a clown throws a bowling pin at Baptiste. The clowns use laughing gas, grease and fire; one has an inflating body that halves damage.
-- **Cliffhanger**: the captain flees by speedboat toward the Calm Belt. Malphas chases, and Veyl uses his thunderclap to run on the water at high speed and collides with the boat to stop it. Whether the captain is captured is open.
+- **The captain is captured**: Bob Vortex Warps him back as he tries to get away, and he is knocked out and tied up with the other captured clowns.
+- **Cliffhanger**: the circus is a floating slave-trade platform that was being towed; the tow chain is broken and the crew is adrift at sea, away from W.G.A.R. One clown escapes by speedboat toward the Calm Belt. Malphas chases, and Veyl uses his thunderclap to run on the water at high speed and collides with the boat to stop it.
 
 ## Links
 
@@ -90,8 +91,8 @@ Cross-session ledger: [[Open Threads]].
 
 - ~~**Clown captain**~~ — resolved in [[Session 012 — Clown Tricks|Session 12]]: Giggles D. Cloud was brought back, questioned and killed by the crew; the other clowns died in combat. A slave-trade contact on the den den mushi remains.
 - ~~**W.G.A.R. and the "Lord"**~~ — resolved in [[Session 013 — The Reaper|Session 13]]: there is no Lord; the staff were playing up their characters for visitors.
-- **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed.
-- **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled.
+- **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed. Update ([[Session 022 — The Missing Piece|S22]]): Linus says Pasha, a former Sixfold friend, is at Zou.
+- **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled. Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled; it triggers even in human form.
 - **Liz and Elise**: fused with Vireth's power; Liz keeps only the barrier fruit. Veyl's lead to undo it is to find Vireth.
 - **Simon's reaction** to Daniel's crew helping destroy the Doctor's island.
 

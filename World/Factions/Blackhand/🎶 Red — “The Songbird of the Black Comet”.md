@@ -188,7 +188,7 @@ Red blacks out — memory fractured ever since.
 
 ## Episode 2
 
-- His breakfast reveals a grim detail about [[Kirro King|Kirro]]. Buys studded leather armor at a marine surplus shop. [[Mira the Unbreakable|Mira]] warns him that "Tusk's men" operate near [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- [[Roma]]'s breakfast reveals a grim detail about [[Kirro King|Kirro]]. Buys studded leather armor at a marine surplus shop. [[Mira the Unbreakable|Mira]] warns him that "Tusk's men" operate near [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
@@ -196,13 +196,13 @@ Red blacks out — memory fractured ever since.
 
 ## Episode 4
 
-- In marine boots and guise, ambushes Director [[Delroth Halward]] in the bathroom after he drinks the swapped wine; steals his keys and glimpses a small notebook tied to Halward's corruption ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Hides in the bathroom in marine boots. Director [[Delroth Halward]] drinks the drugged wine and passes out there; Red catches him, drags him into a stall, takes his keys and glimpses a small notebook tied to Halward's corruption ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ---
 
 ## Episode 5
 
-- Gets into the bank with Saplea using Halward's keys and secures Bramble's chest from the director's cabin without opening it ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Gets into the bank alone using Halward's keys and secures Bramble's chest from the director's cabin without opening it, along with a small diary. Throws the diary at [[Serica Corven]] as a peace offering, and later drops the chest to stop the fight ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## 🧠 Meta Notes (Mechanics)
 

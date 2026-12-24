@@ -44,9 +44,13 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 - Argues with Veyl in marketplace; curious about [[🎶 Red — “The Songbird of the Black Comet”|Red]]'s abilities after marine fight.
 
+## Episode 4
+
+- Takes [[Roma]] and [[🎶 Red — “The Songbird of the Black Comet”|Red]] to the backyard for target practice with her gun arms and asks after [[Blackhand Cane|Black Hand]] ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+
 ## Episode 5
 
-- Fights crew at Spirit Cliff under [[Delroth Halward]]'s orders; rooftop combat vs [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]].
+- Fights the crew at Spirit Cliff under [[Delroth Halward]]'s orders, mainly the transformed [[Roma]] at ground level, with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] also attacking her. Her cannon blast nearly wipes out the party.
 
 ## Session 005.5
 
@@ -62,7 +66,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Episode 9
 
-- Final crew rank **4th**; tells Baptiste she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, accusing her over something involving "him"; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Final crew rank **4th**; tells [[Malphas]] she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, accusing her over something involving "him"; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 

@@ -19,10 +19,10 @@ sources: [
 ## TL;DR
 
 - The crew uses Halward’s stolen keys to slip into the [[World Government Bank]] at [[Spirit Cliff]] while [[Roma]] runs a fountain distraction.
-- [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] and [[🎶 Red — “The Songbird of the Black Comet”|Red]] get inside and [[🎶 Red — “The Songbird of the Black Comet”|Red]] secures **Bramble’s chest** from the director’s cabin without opening it.
+- [[🎶 Red — “The Songbird of the Black Comet”|Red]] gets inside alone while [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] keeps watch as a fake guard, and Red secures **Bramble’s chest** from the director’s cabin without opening it.
 - The op spirals into a street/rooftop clash: marines converge (casino fallout), [[Serica Corven]] goes hostile, [[Veyl Corven]] is present but conflicted, and [[Linus Marrow]] steps into the mess.
 - A shadowy pressure campaign is revealed: debt-collection leverage tied to **deeds**; Linus burns the stash in the bank, detonating everyone’s motives.
-- Cliffhanger at ~midnight / full moon: [[Baptiste]] reveals wings and takes off; the chest hits the ground; [[Calder Voss]] and the marines close in.
+- [[Baptiste]] reveals wings and takes off, then Red drops the chest and Linus comes out. Cliffhanger at ~midnight / full moon: [[Calder Voss]] threatens to kill everyone.
 
 ## Cast
 
@@ -47,18 +47,20 @@ sources: [
 
 ## Actual play outcomes
 
-- **Bank infiltration succeeded**: Saplea + Red got in using **Halward’s keys** (from [[Session 004 — Masquerade of the Stolen Keys]]).
+- **Bank infiltration succeeded**: Red got in using **Halward’s keys** (from [[Session 004 — Masquerade of the Stolen Keys]]); Saplea stayed outside as lookout.
 - **Objective secured (unopened)**: Red recovered **Bramble’s chest** from the director’s cabin; contents were **not** opened on-table.
 - **Heat exploded**: an exterior scuffle and comms mishaps snowballed into a multi-party confrontation (marines + Sixfold + crew).
 - **Motives surfaced**: the conflict was not “just marines” — a debt/deed leverage scheme was in play, and Sixfold were being directed at the crew.
 - **New ally posture**: Linus forcibly intervenes by burning the deed cache, changing what everyone is fighting for.
-- **Cliffhanger**: Baptiste reveals wings and flies; chest dropped; marines closing; fight unresolved.
+- **Fight**: Roma transforms into a Yeti and mauls Serica; Veyl throws Baptiste off the roof and later takes free hits as a truce offer that fails; Serica’s cannon blast nearly wipes out the party.
+- **Surrender attempts**: Red throws the director’s diary at Serica as a peace offering (Veyl reads it), and later drops the chest.
+- **Cliffhanger**: Baptiste reveals wings and flies; Red drops the chest; Linus emerges; Vorro threatens to kill everyone; fight unresolved.
 
 ## Open threads
 
 - **What’s in the chest?**: **Resolved** — the chest contained the **deed to Bramble’s shipwright company** on [[Spirit Cliff]].
 - **Why Sixfold were sicced on the crew**: **Resolved** — [[Delroth Halward|Delroth]] directed them to intercept the crew, but they turned and **joined the Blackhand unit**, driving back [[Calder Voss|Vorro]]'s forces; their pardon is void and full bounties were restored ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). They travel with the crew afterwards ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
-- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the Mugen **G-45 Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
+- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the Mugen **G-45 Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by Nikolai's mist.
 - **Halward’s leverage**: **Clarified** — Halward was pressuring the town by taking inhabitants hostage, since many locals had deeds tied up with him at the bank.
 - **Deeds burned**: **Resolved** — [[Delroth Halward|Halward]] was detained for debt-based coercion ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
 - **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered Bramble's chest (DM, 2026-10-01).

@@ -57,6 +57,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Wakes from alcohol poisoning and goes with Bob and Roma to Westtown, picks "Moriarty" for the Holmes and Watson game, and leads them in circles for hours because he did not want to go where Thompson sent him. Stunned by the creatures' screech, then hides behind Roma. Asks Bob to tell Thompson he helped; Roma tells him to fight ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 28
+
+- Heals a blood-soaked Baptiste to full with a shoulder massage and brags about his own kills ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

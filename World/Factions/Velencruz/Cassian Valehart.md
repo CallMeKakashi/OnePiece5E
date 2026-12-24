@@ -20,7 +20,7 @@ Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fi
 
 ## Episode 22
 
-- Jumps onto Voss's car as Baptiste drives it back into the Valehart mansion and down the stairs, stabs a wheel with his baton and clashes with [[B.O.B]]'s shield. Bob shoves him off, and he stays on Noosehold when the car reaches the dock ([[Session 022 — The Missing Piece|Episode 22]]).
+- Jumps onto Voss's car as Baptiste drives it back into the Valehart mansion and down the stairs, goes for a wheel with his baton and clashes with [[B.O.B]]'s shield. Bob shoves him off, his thrown staff then hits a wheel and crashes the car, and he stays on Noosehold when the car reaches the dock ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 24
 
