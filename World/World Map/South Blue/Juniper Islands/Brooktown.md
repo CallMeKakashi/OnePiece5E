@@ -25,3 +25,11 @@ Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, 
 ## Episode 32
 
 - Simon sets off an explosion in the beach warehouse, and Baptiste's spell to contain it brings the floor down into caves beneath ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- The caves beneath its beach, home to scorpions, Scylla, serpents and ape-bears, collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Taken by a Capone unit; Thompson's team sets out to free its hostages. ([[Session 034 — Linus' Hunch|Episode 34]]).

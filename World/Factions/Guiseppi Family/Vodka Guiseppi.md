@@ -24,6 +24,10 @@ Youngest daughter. Devil Fruit: [[Kamo Kamo no Mi]].
 
 - Sits with Gin, brushes off Baptiste and leaves to see the boss ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 34
+
+- Hides the docks team's boat with a barrier and leaves them on shore. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

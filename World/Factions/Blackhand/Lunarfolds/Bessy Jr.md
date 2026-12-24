@@ -44,6 +44,10 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 - Linus says she should recover with rest and food ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 34
+
+- Safe with the ships after Midori's death. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Lunarfolds]] · [[B.O.B]] · [[Veyl Corven]]

@@ -51,6 +51,10 @@ Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/thompson.json]]`.
+## Episode 34
+
+- Briefs the crew on the Capone takeover and leads the Brooktown team. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

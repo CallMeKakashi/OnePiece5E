@@ -99,6 +99,14 @@ foundry_live_slug: "b-o-b-old"
 
 - Protects and wakes Daniel in the caves and kills a burrowing beast ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 33
+
+- Escapes the scorpions with Daniel, kills a Scylla and is knocked out by the adult ape-bear ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Trains with Thompson, swaps his heavy armor for a breastplate, and helps take the docks and beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Lunarfolds]]

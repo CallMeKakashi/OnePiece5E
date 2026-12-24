@@ -116,6 +116,10 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - Admits to Baptiste that Jack knows who "Sato" is ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 34
+
+- Goes undercover with the Capones and sends the layout of the docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Linus Marrow]]

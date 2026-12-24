@@ -77,11 +77,19 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Falls into the caves with Baptiste and Cade ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 33
+
+- Heals the crew, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/tray.json]]`.
+## Episode 34
+
+- Wakes in the collapsed cave and kills two snakes and the titan apes without remembering it was them; goes with Thompson's team to Brooktown. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

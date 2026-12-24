@@ -8,16 +8,16 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 032 — Spider's Head|Session 32]] grill (2026-12-24). Sessions 33 onward have not been grilled yet.
+Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-12-24). Sessions 35 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
 | PC | Kills | Notes |
 |----|-------|-------|
-| [[Baptiste]] | 9 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32) |
+| [[Baptiste]] | 10 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33) |
 | [[Roma]] | 12 + 10 to 20 | The storm Sea King, Treble; in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
 | [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 13 | Malphas: an Echo spy (S14), Bass (S16); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
-| [[B.O.B]] | 6 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32. His saber-tooth's kill is not counted |
+| [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32; a Scylla in S33. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
 
@@ -48,6 +48,8 @@ Last updated: after the [[Session 032 — Spider's Head|Session 32]] grill (2026
 | [[Session 030 — Something Are A Miss\|S30]] | The three-headed goose | Jack | S30 |
 | [[Session 032 — Spider's Head\|S32]] | 2 giant vultures | Baptiste | S32, DM |
 | [[Session 032 — Spider's Head\|S32]] | Burrowing cave beast | Bob (halberd) | S32, DM |
+| [[Session 033 — In the wild\|S33]] | Cave scorpion | Baptiste | S33, DM |
+| [[Session 033 — In the wild\|S33]] | A Scylla | Bob (halberd) | S33, DM |
 
 ## Needs DM confirmation
 
@@ -67,5 +69,5 @@ Last updated: after the [[Session 032 — Spider's Head|Session 32]] grill (2026
 ## Not counted
 
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
-- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S28 (the sea beast fled; Gin was beaten, not killed), S23 (no confirmed counts; see "Needs DM confirmation"), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
+- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S23 (no confirmed counts; see "Needs DM confirmation"), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
 - **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6).

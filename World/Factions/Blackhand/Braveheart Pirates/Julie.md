@@ -21,3 +21,7 @@ Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obe
 ## Episode 31
 
 - Goes to town on Mira's shoulders ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 34
+
+- Goes with Thompson's team, probably to watch the coast. ([[Session 034 — Linus' Hunch|Episode 34]]).

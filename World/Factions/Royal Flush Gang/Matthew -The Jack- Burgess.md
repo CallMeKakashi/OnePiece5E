@@ -76,6 +76,14 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 - Falls into the caves and fights beside B.O.B and Daniel ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 33
+
+- Leads B.O.B and Daniel out, reaches a cliff over the sea and falls into it as the caves collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Gets word of the crew to Mira, trains secretly with Queen, takes the Ace's call, poses as a guard at the docks, and helps fight Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

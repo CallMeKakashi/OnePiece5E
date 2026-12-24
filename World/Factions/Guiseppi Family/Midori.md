@@ -43,6 +43,10 @@ Found [[Bessy Jr|the beast]] two weeks before arriving in [[Yorktown]], in a col
 
 - Leaves the farm on Zara's cart after clearing the water ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 34
+
+- Found dead outside Yorktown during the month's time skip. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Guiseppi Family]]

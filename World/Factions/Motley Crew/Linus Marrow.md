@@ -106,6 +106,10 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 - Checks Bessie, asks for saliva samples and sends Midori to "Sato" for work ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 34
+
+- Treats the crew, shares what his old journal says about the mist and Black Hand, makes six candies from the drug and stays at base. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Dr Nikolai Tesla]]

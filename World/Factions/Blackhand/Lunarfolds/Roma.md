@@ -463,6 +463,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Spars and meditates with Kara, loses control and nearly kills Kara, then stops and heals Kara ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 34
+
+- Gains full control of Sulong from Kara's training, rows the docks team, and pins Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -86,6 +86,10 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 - After the Scorpion Unit ([[Kyle Bloodfin]] and [[Esper Grimrose]]) attacks the crew and Kyle is killed, stops the party from killing Esper and takes responsibility for her. Next morning, reading the news of [[Vireth]]'s attack on a South Blue Marine base, he takes it as a beacon for the Sixfold ("I'm here, come to me"); he and [[Serica Corven|Serica]] take the Scorpion Unit's ship and Esper and leave through the Calm Belt. The crew finds them gone when they wake ([[Session 013 — The Reaper|Episode 13]]).
 
+## Episode 33
+
+- Is erased from Baptiste's memory by Aegir, with Linus put in Veyl's place ([[Session 033 — In the wild|Episode 33]]).
+
 ## Related
 
 - [[Sixfold]]

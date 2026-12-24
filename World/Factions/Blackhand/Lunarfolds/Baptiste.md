@@ -253,6 +253,14 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Swallows most of Simon's explosion, tries to fly the group down, drives off fish with Conqueror's Haki and kills two giant vultures ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 33
+
+- Refuses Aegir, loses all memory of Serica and Veyl, drives off a huge ape-bear and is buried when the caves collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Wakes from a month-long coma hearing beasts and objects, leads the docks team, frees Lenny and the prisoners, and helps beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

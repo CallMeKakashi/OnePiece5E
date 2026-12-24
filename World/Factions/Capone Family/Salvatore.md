@@ -30,6 +30,10 @@ Workshop stat spec (build template, not the live sheet): Brawler (Daredevil) 11,
 
 (To be developed)
 
+## Episode 34
+
+- Seen at the West Town docks kitchen; leaves for the next room before Bosco's fight. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Capone Family]]

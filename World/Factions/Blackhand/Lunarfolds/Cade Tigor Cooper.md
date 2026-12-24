@@ -387,6 +387,14 @@ traits:
 
 - Is knocked out in the fall, recovers and fights in the caves ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 33
+
+- Turns a scorpion on the others, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Takes the jar of green candies and stays to guard the freed prisoners on the boat. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

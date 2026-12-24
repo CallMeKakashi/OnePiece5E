@@ -115,6 +115,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/mira.json]]`.
+## Episode 34
+
+- Orders every Capone stronghold struck one by one, with no innocent harmed, and a meeting outside West Town at dawn. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

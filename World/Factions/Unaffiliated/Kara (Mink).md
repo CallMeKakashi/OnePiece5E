@@ -23,3 +23,7 @@ Searching for Chiru, now paused to teach Roma to control Sulong.
 ## Episode 32
 
 - Reveals a lost eye from torture by humans, and survives Roma's rage ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 34
+
+- Finishes Roma's Sulong training, leaves him a ramen manual and leaves to look for Chiru. ([[Session 034 — Linus' Hunch|Episode 34]]).

@@ -43,6 +43,10 @@ Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, C
 
 - Receives the copies of Linus's notes from Jack ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 34
+
+- Calls Jack: no Capone may die, or it becomes full war. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

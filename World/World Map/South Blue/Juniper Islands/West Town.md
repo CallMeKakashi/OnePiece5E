@@ -17,3 +17,7 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 ## Episode 31
 
 - Its sheriff, Lenny, reports that the Jackson children are dead ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 34
+
+- Taken by the Capones, who hold the townspeople hostage. The crew infiltrates its docks. ([[Session 034 — Linus' Hunch|Episode 34]]).

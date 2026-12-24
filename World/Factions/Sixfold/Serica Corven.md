@@ -80,6 +80,10 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 - Leaves with [[Veyl Corven|Veyl]] after reading of [[Vireth]]'s Marine base attack, on the Scorpion Unit's ship, taking the captured [[Esper Grimrose]] with them through the Calm Belt to the South Blue ([[Session 013 — The Reaper|Episode 13]]).
 
+## Episode 33
+
+- Is erased from Baptiste's memory by Aegir, with Linus put in Serica's place ([[Session 033 — In the wild|Episode 33]]).
+
 ## Related
 
 - [[Sixfold]]
