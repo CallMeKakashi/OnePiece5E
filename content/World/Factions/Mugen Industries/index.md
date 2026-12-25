@@ -27,4 +27,8 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 ## Episode 22
 
-- Voss's papers list Mugen sites: Io (south), Europa (west), Ganymede (New World), and Callisto, being rebuilt. His case holds four serums: white 033, green 11, red 44, black 99 ([[Session 022 — The Missing Piece|Episode 22]]).
+- Voss's papers list Mugen sites: Io (south), Europa (west), [[Ganymede]] (marked New World, wrongly: see Episode 38), and Callisto, being rebuilt. His case holds four serums: white 033, green 11, red 44, black 99 ([[Session 022 — The Missing Piece|Episode 22]]).
+
+## Episode 38
+
+- [[Ganymede]] is a Mugen facility under the [[West Town Factory]] in the South Blue (DM). [[Simon The One Armed Tyrant|Simon]] welcomes the crew there; it holds [[Dr Nikolai Tesla|Nikolai]]'s creatures and a forge that builds [[Mechanical Copy|mechanical copies]] of people ([[Session 037 — A Spider's Tale|Episode 38]]).

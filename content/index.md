@@ -253,6 +253,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Lamprey Horror]]
 - [[Lumafang-Dosed Fighter]]
 - [[Mafia Grunt]]
+- [[Mechanical Copy]]
 - [[Monster Manual]]
 - [[Palm-Covered Creature]]
 - [[Panther]]

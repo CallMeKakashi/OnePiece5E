@@ -480,6 +480,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Feeds Salvatore and Bosco sushi and offers Bosco a job. Hits Baptiste in the mist, taking him for a boar, gets out first and finds Mira by scent. Knocks out two in the factory ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Works out that others failed to blast the gate, reminds the crew that only Haki kills Nikolai's creatures and destroys two. Smashes copies of himself and B.O.B in the forge, drops to 0 when the Baptiste copy explodes and is brought back with black liquid ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -34,6 +34,7 @@ Bestiary entries only. Named NPCs live under [[World/index|World → Factions]].
 - [[Monster Manual/Lamprey Horror|Lamprey Horror]] — `aKUaXsPoetN4Du1I`
 - [[Monster Manual/Lumafang-Dosed Fighter|Lumafang-Dosed Fighter]] — homebrew, no Foundry actor
 - [[Monster Manual/Mafia Grunt|Mafia Grunt]] — `qMhQXYWwtS6QlUq2`
+- [[Monster Manual/Mechanical Copy|Mechanical Copy]] — stats TBD
 - [[Monster Manual/Palm-Covered Creature|Palm-Covered Creature]] — stats TBD
 - [[Monster Manual/Panther|Panther]] — `iPHfCPpyeUGmR1VG`
 - [[Monster Manual/Pump-Up Pirate|Pump-Up Pirate]] — `sy744KahQl2eSAPq`

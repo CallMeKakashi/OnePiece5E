@@ -63,6 +63,11 @@ Nothing established in play.
 
 - Is not present; Baptiste names him to Salvatore as the danger to both sides, and the Ace has no proof of his part in the conflict ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Speaks to the crew over the speakers in [[Ganymede]], introduces Zara and calls it their second Mugen plant. Sets corpses and [[Dr Nikolai Tesla|Nikolai]]'s creatures on them, and says one of "our" airships got stranded on the islands by a slight miscalculation ([[Session 037 — A Spider's Tale|Episode 38]]).
+- Tells them the first two parts of [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]], up to the eldest leaving home ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -89,6 +89,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Backstory] Simon — The Spider's Nest]]
 - [[[Backstory] Spider Nest — The Nine Little Spiders]]
 - [[[Event] A Conqueror's Will]]
+- [[[Event] A Spider's Tale]]
 - [[[Event] A walk through the town]]
 - [[[Event] Agony of Choas]]
 - [[[Event] Animal Within]]

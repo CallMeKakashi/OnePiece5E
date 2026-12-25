@@ -36,6 +36,10 @@ Nothing established in play.
 - Hides among the dock hostages as a writer in a vest, brown trousers and a red shirt, spelling his name "J-O-R-K-E-T-H-E". Leaves with the crew and slips away on the crossing (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
 - Is in West Town at dawn: [[The Ace]] warns Jack "he's here" (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Follows [[Matthew -The Jack- Burgess|Jack]] unseen inside [[Ganymede]]; Jack senses someone behind him, and the crew does not know who ([[Session 037 — A Spider's Tale|Episode 38]]; DM).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[The Ace]] · [[Matthew -The Jack- Burgess]]

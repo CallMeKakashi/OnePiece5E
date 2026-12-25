@@ -44,7 +44,7 @@ Also in World Map (not in Old Notes list): [[Decibella Kingdom]]
 
 ## South Blue
 
-1. [[Juniper Islands]] — [[Brooktown]], [[Yorktown]] and [[West Town]]; home of the [[Guiseppi Family|Giuseppe family]] and [[Mira the Unbreakable|Mira]]'s crew
+1. [[Juniper Islands]] — [[Brooktown]], [[Yorktown]] and [[West Town]] (with the [[Mugen Industries]] facility [[Ganymede]] below it); home of the [[Guiseppi Family|Giuseppe family]] and [[Mira the Unbreakable|Mira]]'s crew
 
 ## Sea not yet stated
 

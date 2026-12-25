@@ -4,12 +4,17 @@ type: location
 status: draft
 sources:
   - "[[Episode 37 - Lost in the Mist]]"
+  - "[[Episode 38 - A Spider's Tale Part 1]]"
 ---
 
 # West Town Factory
 
-Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions.
+Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions. The [[Mugen Industries]] facility [[Ganymede]] lies underneath it.
 
 ## Episode 37
 
 - The Ace sends the crew here for evidence about the attack on [[Lorenzo Capone]]. [[Mira the Unbreakable|Mira]]'s tornado damages it. The crew knocks out two men at the entrance, bars the gates and breaks into a corridor held by about 20 armed people; the fight is unfinished ([[Session 036 — Lost in the Mist|Episode 37]]).
+
+## Episode 38
+
+- The crew knocks out everyone in the corridor. The door at its far end opens on its own, onto stairs down to [[Ganymede]] ([[Session 037 — A Spider's Tale|Episode 38]]).

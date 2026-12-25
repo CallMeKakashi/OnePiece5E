@@ -282,6 +282,11 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Names Simon to Salvatore as the real danger, takes Roma's pan for 42 damage in the mist and gives up on it until he can walk out. Knocks out a guard with his own den den mushi and breaks into the factory corridor ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Recognises Zara, stuns the three-headed creature and kicks another into a vat. Drinks a green vial and grows armadillo scales and a snout for a while. Tears out the forge's cogs ([[Session 037 — A Spider's Tale|Episode 38]]).
+- Revives Roma with an unknown black liquid. [[Aegir]] seizes his hand to keep him from injecting it himself (DM); he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

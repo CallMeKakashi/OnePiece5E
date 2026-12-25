@@ -161,6 +161,10 @@ Nothing established in play.
 
 - Keeps watch as the mist rolls in, is shot by Jack and swallowed by an illusory snake, and gets out last. Tackles a fleeing guard, heals Jack with his blood and fights in the factory ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Knocks out his opponents in the corridor instead of killing them. Kills two of Nikolai's creatures, cleaving three heads at once, is grabbed by a hand from a vat and destroys a Roma copy and the half-made Baptiste copy ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Related
 
 - [[Lunarfolds]]

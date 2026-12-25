@@ -13,3 +13,7 @@ Village at the edge of [[West Town]] where an airship crash-landed in the middle
 ## Episode 27
 
 - [[B.O.B]], [[Roma]] and [[Tray]] fight owl-like stalkers, a pig-bat brute, a burrower and a giant amalgamation. Bob uses Armament Haki on purpose for the first time and the others follow ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 38
+
+- [[Simon The One Armed Tyrant|Simon]] says the creatures were [[Dr Nikolai Tesla|Nikolai]]'s and the airship got stranded through "a slight miscalculation on our part" ([[Session 037 — A Spider's Tale|Episode 38]]).
