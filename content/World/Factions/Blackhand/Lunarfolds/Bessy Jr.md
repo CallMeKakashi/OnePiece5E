@@ -35,6 +35,18 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 **Table play:** In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[Baptiste]] levitates [[Roma]] over the water, and [[B.O.B]] wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
 
+## Episode 29
+
+- A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori, and Linus expects her to recover in a few weeks ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Linus says she should recover with rest and food ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 34
+
+- Safe with the ships after Midori's death. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Lunarfolds]] · [[B.O.B]] · [[Veyl Corven]]
@@ -43,6 +55,10 @@ foundry_live_slug: "seabeast-hermit-crab"
 - [[Soundless 5]] — **Circle of Clowns** ([[Chuckles]] · [[Giggles]] · [[Snickers]] · [[Wheeze]])
 - [[Episode 11 - Welcome to the Jungle]] · [[Episode 12 - Clown Tricks]] · [[Episode 13 - The Reaper (No DM Audio)]]
 -  — Bessy Sr. / Bessy portraits
+## Foundry build
+
+Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Sea Beasts`): custom Gargantuan sea beast, CR 5, HP 160, AC 17, pincer grapple, claw knockdown, Crush, Shell Retreat. Details in `op5e/docs/NPC-BUILDS.md`. The statblock below is the legacy sheet (a Giant Crocodile copy).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:39 UTC*

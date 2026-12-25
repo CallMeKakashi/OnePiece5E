@@ -34,7 +34,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 6
 
-- Crashes through roof into Cogwork Core; repeatedly wakes despite restraints; fights alongside the party in the graveyard and lands the killing blow on [[RyeNera]].
+- Repeatedly wakes despite restraints; fights alongside the party in the graveyard and lands the killing blow on [[RyeNera]].
 
 ## Episode 10
 

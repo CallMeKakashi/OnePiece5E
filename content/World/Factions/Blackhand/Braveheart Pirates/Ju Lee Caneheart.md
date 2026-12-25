@@ -4,6 +4,9 @@ faction: "[[Braveheart Pirates]]"
 status: draft
 publish: true
 sources:
+aliases:
+  - Julie
+  - JuLee
 foundry_template_json: "Foundry/actors-json/julee.json"
 foundry_actor_id: "goSlhSCMTFmdv4ZV"
 foundry_live_slug: "ju-lee"
@@ -14,15 +17,29 @@ foundry_live_slug: "ju-lee"
 
 ## Description
 
-Mascot of the [[Braveheart Pirates]].
+A girl about 4'3" who calls herself the mascot of the [[Braveheart Pirates]] (called "Julie" in earlier session notes). Rides and commands [[Crunch]], the armadillo-porcupine sea beast.
 
 ## Role
 
 Mascot. Devil Fruit: [[Peto Peto no Mi]].
 
+Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obedience; she does it to animals and tried it on [[Roma]], who failed. She kicks [[Tray]] across a room for pulling her hand away. [[Thompson Caneheart]] warns newcomers to be careful of her. The source of the power was not named at the table.
+
 ## Backstory
 
 Saved as a baby from a raid by Shu, who named her; freed with Shu and [[Tray]] by [[Mira the Unbreakable|Mira]], who took them home to Blackwater — see [[[Backstory] Mira — Journey Part 2]].
+## Episode 26
+
+- Jumps out of Crunch's tongue in the waterfall cave and asks [[Baptiste]] for a present, then food for Crunch. Gives Roma a toy kaiju after patting his head. Stays behind with Thompson when the crew goes to train ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 31
+
+- Goes to town on Mira's shoulders ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 34
+
+- Goes with Thompson's team, probably to watch the coast. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

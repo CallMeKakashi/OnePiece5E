@@ -21,8 +21,8 @@ foundry_live_slug: "ravine-scylla"
 
 ## Appearances
 
-- **[[Sessions/Session 28|Session 28]]** / **latest session** — Same Brook Town ravine as the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight (Jack, B.O.B, Daniel); Scylla not confirmed on table yet — add if it joins the fight.
-- **[[Sessions/Session 25 - Juniper Islands|Juniper Islands prep]]** — region reference.
+- **[[Session Prep - The Light Beyond the Horizon|Session 28]]** / **latest session** — Same Brook Town ravine as the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight (Jack, B.O.B, Daniel); Scylla not confirmed on table yet — add if it joins the fight.
+- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
 
 ## Related
 
@@ -30,7 +30,7 @@ foundry_live_slug: "ravine-scylla"
 - [[River Serpent]] — rival apex serpent (declining; hibernating)
 - [[Titan Ape]] — crazed bear-monster in the largest chamber (hibernating; party not met yet)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
-- [[Sessions/Session 25 - Juniper Islands]] · [[Sessions/Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

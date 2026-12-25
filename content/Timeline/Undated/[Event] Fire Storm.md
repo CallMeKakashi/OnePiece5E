@@ -32,4 +32,4 @@ Escort fleet battle: **Commander Leon** (Flame Logia); Lunarian **Alice** burns 
 - [[Episode 25 - Fire Storm]]
 - [[Session 025 — Fire Storm]]
 
-> Prep outline (session number diverges): [[2026-05-24 — Fire Storm (prep outline)]].
+> Prep outline (session number diverges): 2026-05-24 — Fire Storm (prep outline).

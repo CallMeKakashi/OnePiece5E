@@ -12,8 +12,8 @@ The judiciary island across the bridge from [[Noosehold]]: the high court, whose
 
 ## Episode 21
 
-- Roma enters in a carriage with the judge's son's lunch, poses as a guard and frees every prisoner, starting a riot ([[Session 021 — House of Justice|Episode 21]]).
+- Roma enters in a carriage with the judge's son's lunch, gets into the cells on a visitor pass and frees every prisoner, starting a riot ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 22
 
-- The warships docked here hold the high-court prisoners; Zim was kept in a seastone cell on Voss's ship ([[Session 022 — The Missing Piece|Episode 22]]).
+- The warships docked here hold special high-value prisoners, apart from those in the court basement; Zim was kept in a seastone cell on Voss's ship ([[Session 022 — The Missing Piece|Episode 22]]).

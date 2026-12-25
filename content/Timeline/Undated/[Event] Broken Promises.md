@@ -32,4 +32,4 @@ Multi-floor **Soundless Five** assault; the Emperor wakes; a **third ring** fuse
 - [[Episode 16 - Broken Promises]]
 - [[Session 016 — Broken Promises]]
 
-> DM prep for tower structure: [[2026-05-24 — Howling Thunder (DM prep)]] (not a recording).
+> DM prep for tower structure: 2026-05-24 — Howling Thunder (DM prep) (not a recording).

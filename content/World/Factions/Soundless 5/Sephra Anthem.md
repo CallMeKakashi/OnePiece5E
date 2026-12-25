@@ -15,6 +15,8 @@ Twin sister of [[Lady Soefra Anthem]]; tall and glass-dressed, like her.
 
 ## Role
 
+The only Decibellan noble still alive; probably has some Anthem troops with her (DM, 2026-12-24).
+
 House Anthem, the Emperor's elite. Guards the Opera House with her sister.
 
 ## Episode 14

@@ -39,9 +39,13 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 - Marketplace altercation after party fights marines; parley with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s crew.
 - Sent by [[Linus Marrow]] to "test the waters"; declines helping with casino drink swap.
 
+## Episode 4
+
+- Drinks [[Linus Marrow]]'s test sample of the wine and passes out for about a minute ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+
 ## Episode 5
 
-- Present during bank crisis; tries to reason with crew; conflict with [[Delroth Halward]]'s agenda vs party survival.
+- Present during bank crisis; attacks [[Baptiste]] on the roof and throws him off; tries to reason with crew and takes free hits as a truce offer; reads the diary [[🎶 Red — “The Songbird of the Black Comet”|Red]] hands over; conflict with [[Delroth Halward]]'s agenda vs party survival.
 
 ## Session 005.5
 
@@ -49,7 +53,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Episode 6
 
-- Carries [[Roma]] / [[Malphas]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[Lunarfolds]] "for the time being".
+- Carries [[Roma]] / [[B.O.B]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[Lunarfolds]] "for the time being".
 
 ## Episode 8
 
@@ -57,7 +61,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Episode 9
 
-- Finds Bob in the cupboard and tells him "the old man" ([[Blackhand Cane]]) is missing. Loses the 1st/2nd bout to [[Malphas]]; rank **3rd**. Recognises [[Zim]] and asks about [[Astor]]; stops Roma dangling her over the sea and falls out with [[Baptiste]] ("maybe I was wrong about you"). Pins Zim the next morning until Serica calms him; explains Liz's paper IDs; gives Zim his radio ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Finds Bob in the cupboard and tells him "the old man" ([[Blackhand Cane]]) is missing. Loses the 1st/2nd bout to [[Malphas]]; rank **3rd**. Recognises [[Zim]] and asks about [[Astor]]; stops Roma dangling her over the sea and falls out with [[Baptiste]] ("maybe I was wrong about you"). Pins Zim the next morning until Serica calms him; explains that [[Vireth]] is Astor and [[Ronan]] fused, and Liz's paper IDs; gives Zim his radio ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
@@ -66,7 +70,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 ## Episode 11
 
 - Joins the crew in the Spider's Nest nightmare. Talks with [[Daniel]] in the crow's nest: during the fight at Virellis they had to **fuse [[Liz]] and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has only the barrier fruit and no memory of Elise; his lead to undo it is to find Vireth. Daniel refuses to join them.
-- At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with the clown captain's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with an escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
@@ -76,12 +80,24 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 - After the Scorpion Unit ([[Kyle Bloodfin]] and [[Esper Grimrose]]) attacks the crew and Kyle is killed, stops the party from killing Esper and takes responsibility for her. Next morning, reading the news of [[Vireth]]'s attack on a South Blue Marine base, he takes it as a beacon for the Sixfold ("I'm here, come to me"); he and [[Serica Corven|Serica]] take the Scorpion Unit's ship and Esper and leave through the Calm Belt. The crew finds them gone when they wake ([[Session 013 — The Reaper|Episode 13]]).
 
+## Episode 33
+
+- Is erased from Baptiste's memory by Aegir, with Linus put in Veyl's place ([[Session 033 — In the wild|Episode 33]]).
+
 ## Related
 
 - [[Sixfold]]
 - [[Motley Crew]]
 - [[Serica Corven]]
 - [[Linus Marrow]]
+## Foundry build (bb-rehearsal)
+
+Rebuilt from scratch on 2026-10-10 through the op5e pipeline (`op5e/dev/generate-foundry-actor/build-corven-custom.ts`, specs `veyl-spec.json` and `veyl-brawler-spec.json`). Live actor in `OP5E/Sixfold`.
+
+- Human, level 12, **CR 6**: Rogue 8 (Swashbuckler) / Brawler 4 (Six Powers Master), Acrobat, Role: Helmsman. HP 146 (override; the real formula gives 87), AC 18 (Unarmored Defense), walking speed 140 ft, scores 10/20/14/10/16/12.
+- Feats: Graceful Dexterity (Acrobat), Sentinel (role), Mobile and Alert (ASI levels). Haki: Observation Novice, Armament Novice and Apprentice. His Dagger stands in for his thumb daggers.
+- **Soku Soku no Mi** (7 Fruit Uses): Speed-Speed (homebrew effect, base walk 120 ft, plus Mobile and Unarmored Movement). Jazz Styles: Skimming the Surface = Water Walk, Upper Air = Fly, Double Time = Haste, Shadow Play = Afterimage, Rim Shot = Thunderwave (each spends a use); Freight Train (Action, 4d8 bludgeoning, Str save DC 17) and Call and Response (once per long rest) are homebrew.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

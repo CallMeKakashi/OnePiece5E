@@ -15,7 +15,7 @@ foundry_live_slug: "linn"
 
 ## Description
 
-Elizabeth Marrow. Paper Paper Fruit awakening user.
+A fusion of two people: Elizabeth Marrow, [[Linus Marrow|Linus]]'s older sister, who has the Paper Paper Fruit (special Paramecia, awakened), and [[Elise|Sister Elise]], who has the barrier fruit.
 
 ## Role
 

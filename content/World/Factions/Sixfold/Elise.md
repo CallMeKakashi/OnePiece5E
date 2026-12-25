@@ -10,7 +10,7 @@ aliases:
 
 ## Description
 
-*(Details TBD)* Called **Sister Elise**.
+Called **Sister Elise**, a sister of the church in [[Ronan]]'s hometown. Has the barrier fruit. Now fused with Elizabeth Marrow as [[Liz]].
 
 ## Role
 

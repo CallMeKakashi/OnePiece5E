@@ -53,12 +53,12 @@ The sound of her footsteps leaving stayed with him longer than any song.
 
 ## Episode 15
 
-- Fights his cousin [[Synth]] with [[Cade Tigor Cooper|Cade]]: Thunderwave, heat metal on Cade's claws, bardic inspiration and a rubber shotgun. Knocks Synth out with a rubber shot to the face and spares him, taking the tower key. Downed by Synth's feral form. Leaves with the key before the end and does not see Synth die ([[Session 015 — Animal Within|Episode 15]]).
+- Fights his cousin [[Synth]] with [[Cade Tigor Cooper|Cade]]: Thunderwave, heat metal on Cade's claws, bardic inspiration and a rubber shotgun. Knocks Synth out with a rubber shot to the face and spares him, taking the tower key. Downed by Synth's feral form. Kills Synth with a second rubber shot, leaves the body and climbs on ([[Session 015 — Animal Within|Episode 15]]).
 
 ## Episode 16
 
 - Forces [[Lady Soefra Anthem]] to heal the crew with a shotgun to her head, lets the twins escape, and sends [[Cadence]] to the hideout. Takes the first floor with Cade.
-- Opens the control-room gate with the five keys and tries to pull a cable; the Emperor wakes and freezes the crew with "Hold" ([[Session 016 — Broken Promises|Episode 16]]).
+- Opens the control-room gate with the five keys and tries to pull a cable; the Emperor wakes and freezes the crew with "Hold"; [[Baptiste]] kills him ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 

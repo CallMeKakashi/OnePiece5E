@@ -46,7 +46,7 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 12 | [[Episode 14 - The Decibel Decree]] | [[Session 014 — The Decibel Decree]] | high | |
 | 13 | [[Episode 15 - Animal Within]] | [[Session 015 — Animal Within]] | high | |
 | 14 | [[Episode 16 - Broken Promises]] | [[Session 016 — Broken Promises]] | high | |
-| 15 | [[Episode 17 - Agony of Choas]] | [[Session 017 — Agony of Choas]] | high | [[2026-05-24 — Howling Thunder (DM prep)]] = prep only |
+| 15 | [[Episode 17 - Agony of Choas]] | [[Session 017 — Agony of Choas]] | high | 2026-05-24 — Howling Thunder (DM prep) = prep only |
 | 16 | [[Episode 18 - Gentle Giant Pirates]] | [[Session 018 — Gentle Giant Pirates]] | high | |
 | 17 | [[Episode 19 - The Walking Dead]] | [[Session 019 — The Walking Dead]] | high | |
 | 18 | [[Episode 20 - Price of Freedom Part 1]] | [[Session 020 — Price of Freedom Part 1]] | high | |
@@ -55,6 +55,6 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 21 | [[Episode 22 - The Missing Piece]] | [[Session 022 — The Missing Piece]] | high | |
 | 22 | [[Episode 23 - Choice for life]] | [[Session 023 — Choice for life]] | high | |
 | 23 | [[Episode 24 - The Friendly Baron]] | [[Session 024 — The Friendly Baron]] | high | + [[Session 024.5 — Interstitial RP]] interstitial |
-| 24 | [[Episode 25 - Fire Storm]] | [[Session 025 — Fire Storm]] | high | Prep: [[2026-05-24 — Fire Storm (prep outline)]] |
+| 24 | [[Episode 25 - Fire Storm]] | [[Session 025 — Fire Storm]] | high | Prep: 2026-05-24 — Fire Storm (prep outline) |
 
-**Unmapped / future:** [[Session 025 — Juniper Islands]] (prep, no episode yet); [[2026-05-24 — Session Structure]]; [[2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].
+**Unmapped / future:** [[Session 025 — Juniper Islands]] (prep, no episode yet); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].

@@ -27,6 +27,8 @@ foundry_live_slug: "calder-voss"
 
 ## Description
 
+**Appearance:** A young man with pale skin, sharp angular features, and thick, tousled white hair styled in voluminous, unruly spikes, with long bangs falling across his forehead. He has striking crimson-pink eyes beneath dark, slightly furrowed eyebrows, giving him an intense, cold stare. Small scars and faint marks are visible beneath one eye and along his face and neck. He wears a black, high-collared coat over a partially unbuttoned white shirt, with the collar loosely open to reveal his upper chest. His expression is stern and composed, with a defined jawline and a serious, intimidating presence.
+
 Marine officer who began as a founding member of the [[Motley Crew]] under the name **Vorro**.
 
 ## Role
@@ -44,7 +46,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 ## Episode 5
 
 - Commands response to the **[[World Government Bank]]** raid; first-class marines under his orders.
-- Opposed by colliding [[Sixfold]] and Blackhand-linked crew; clash unresolved at session end.
+- Faces the Blackhand-linked crew with [[Sixfold]] still acting for [[Delroth Halward|Halward]]; after [[Linus Marrow]] burns the deeds, threatens that it won't matter if everyone is dead. Clash unresolved at session end.
 
 ## Episode 10
 
@@ -64,7 +66,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 ## Episode 24
 
-- Still aboard. Goru learns of him ("how many Marines?") and Mira orders Baptiste to kill or release him. Baptiste lies to Mira that Voss is not with him. The crew calls him "Voro" ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Still aboard. Goru learns of him ("how many Marines?") and Mira orders Baptiste to kill or release him. Baptiste tells Mira that Voss is not with him at the moment. The crew calls him "Voro" ([[Session 024 — The Friendly Baron|Episode 24]]).
 
 ## Episodes 21–25 (Lex Imperia)
 
@@ -131,3 +133,7 @@ traits:
 - name: "Legendary Action: Rankyaku Slash (Costs 2)"
   desc: Calder unleashes a Rankyaku attack.
 ```
+
+## Foundry build
+
+Lunarian Brawler 12 (Six Powers Master), Marine/Soldier, Captain, CR 10 solo boss. AC 18, HP 210 (override, real 87), Dex 20. Haki: Armament Apprentice and Observation Novice; Flowing Mind additional power. No legendary actions (none in the Sourcebook). Live in `bb-rehearsal` under `OP5E/Marines`. Details: `op5e/docs/NPC-BUILDS.md`.

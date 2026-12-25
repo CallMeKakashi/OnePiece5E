@@ -24,7 +24,6 @@ Naval military of the World Government. The campaign's main Marine presence is t
 - [[Heathcliff]]
 - [[Melina Celeste]]
 - [[Obsidian]]
-- [[Sir Can Veil]]
 
 ## Generic stat blocks
 

@@ -34,6 +34,18 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 
 **Planned (DM prep, [[Session 19-09-26]] — not yet confirmed at the table):** Appears on the party's deck, gives them a four-month warning before Virellis Kingdom "will be wiped off the map" (final stage of Red Ring), pins a bounty poster of Red to the mast, and leaves on a massive black-sailed ship in the clouds (art matches the *Aracna Zero* — see [[Spider Nest Pirates#Ships]]).
 
+## Episode 31
+
+- Arrives at the Jacksons' farm and kills the children (DM) ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Comes down into the warehouse with Zara and blows it up; had sealed Daniel in the crate and taken Daniel's legs (DM) ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Came for Daniel because Daniel turned Simon's people against him (DM) ([[Session 033 — In the wild|Episode 33]]).
+
 ## D&D 5e stat block (legacy)
 
 > The legacy block is written for **Silas** ("One-Arm Tyrant Silas"), the previous Tyrant. Whether it should apply to Simon is TBD.
@@ -68,6 +80,10 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
     
 - **Intimidating Glare.** One creature within 30 ft. must make a DC 18 Wisdom saving throw or be frightened until the end of its next turn.
     
+## Episode 30
+
+- A Jackson child describes him standing by as the parents are killed; the party does not yet recognise him ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

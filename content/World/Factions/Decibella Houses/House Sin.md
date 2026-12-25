@@ -1,0 +1,15 @@
+---
+type: faction
+status: draft
+publish: true
+---
+
+# House Sin
+
+## Description
+
+One of the houses of [[Decibella Kingdom|Decibella]].
+
+## Sessions
+
+- [[Session 014 — The Decibel Decree|Session 14]]

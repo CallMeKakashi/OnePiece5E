@@ -20,7 +20,7 @@ Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fi
 
 ## Episode 22
 
-- Jumps onto Voss's car as Baptiste drives it back into the Valehart mansion and down the stairs, stabs a wheel with his baton and clashes with [[B.O.B]]'s shield. Bob shoves him off, and he stays on Noosehold when the car reaches the dock ([[Session 022 — The Missing Piece|Episode 22]]).
+- Jumps onto Voss's car as Baptiste drives it back into the Valehart mansion and down the stairs, goes for a wheel with his baton and clashes with [[B.O.B]]'s shield. Bob shoves him off, his thrown staff then hits a wheel and crashes the car, and he stays on Noosehold when the car reaches the dock ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 24
 
@@ -29,6 +29,10 @@ Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fi
 ## Episode 25
 
 - Hears the distress call with Goru, tells Jefferson to prepare a ship at once and says he wants the crew out of his mansion as soon as possible ([[Session 025 — Fire Storm|Episode 25]]).
+
+## Foundry build
+
+Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Velencruz`): Human Bard 8 (College of Eloquence), Noble, Role: Scholar, CR 6, HP 140 (override), AC 13. Requiem of Clause is a Quarterstaff; Observation Haki (Novice); sound powers are compendium creations (Shatter, Hold Person, Truth Zone). Details in `op5e/docs/NPC-BUILDS.md`. The statblocks below are the legacy sheet.
 
 ## Build template (Foundry)
 

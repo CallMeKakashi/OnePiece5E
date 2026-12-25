@@ -28,6 +28,10 @@ Workshop stat spec (build template, not the live sheet): Brawler (Sumo Wrestler)
 
 (To be developed)
 
+## Episode 34
+
+- Fights the crew in the West Town docks kitchen and is knocked down and tied up. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Capone Family]]

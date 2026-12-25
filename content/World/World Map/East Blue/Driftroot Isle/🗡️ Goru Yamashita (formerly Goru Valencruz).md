@@ -200,7 +200,7 @@ Let the past finally reckon with the present.
 
 ## Episodes 24–25 (table)
 
-- Baptiste and Malphas board his ship at night. He agrees to help the crew rather than hand them over: he knows [[Fenris]] and says Blackhand helped him back home, so he will land them on Lex Imperia and deny any link. His mist-samurai cylinder is a device his grandfather built. Hired escort Jack and his spiked dog Mikey travel with him. He learns [[Dravos]] is aboard and promises to help save him, learns Zim is the criminal whose trial he is to oversee, and calls his cousin [[Cassian Valehart]] with everything. Cassian refuses the case but will hide the crew at the Valehart mansion. Goru lends Baptiste his ship, and Cassian follows his ship out to make sure he leaves alive ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
+- Baptiste and Malphas board his ship at night. He agrees to help the crew rather than hand them over: he knows [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] and says Blackhand helped him back home, so he will land them on Lex Imperia and deny any link. His mist-samurai cylinder is a device his grandfather built. Hired escort Jack and his spiked dog Mikey travel with him. He learns [[Dravos]] is aboard and promises to help save Dravos's brother Droven, learns Zim is the criminal whose trial he is to oversee, and calls his cousin [[Cassian Valehart]] with everything. Cassian refuses the case but will hide the crew at the Valehart mansion. Goru lends Baptiste his ship, and Cassian follows his ship out to make sure he leaves alive ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
 - Mikey the dog is [[Morrow]], the family dog renamed after Laziel's experiments (DM, 2026-10-02).
 - Joins **Fire Storm** escort battle vs Marines; asked party to spare **Commander Leon** ([[Episode 25 - Fire Storm]]).
 - **Episode 25:** boards the Valehart merchant ship wearing a tengu mask so no one recognises him (Jack stays beside him; Mikey stays behind at the dock). Asks the crew not to kill Leon, without saying why, and says another Marine on the fleet caused him and his people great sorrow and should be "got rid of" (no evidence, no name). In the fight he beheads one Marine and shoots another through the head. Blood runs under his mask ("it happens from time to time") and he rests while Jack guards him ([[Session 025 — Fire Storm|Episode 25]]).
@@ -213,6 +213,10 @@ Workshop JSON (import/build): `[[Foundry/actors-json/goru.json]]`.
 ## Disguises
 
 - **DevilMask** — bounty-poster identity used by [[Morrow]] (House Velencruz). Former standalone note merged here; see [[Velencruz/Morrow]].
+## Foundry build
+
+Fighter 10 (Samurai), CR 5, AC 16, HP 138, Noble and Master at Arms, additional power Tough Customer. Odachi, two katanas, light crossbow, Heavy Longcoat. Feats Diplomat, Observant, Katana Master, Great Weapon Master, Permanent Haki-Imbuement; Haki Armament and Observation Novice. The custom class The Fang, MistFrame, air-elemental summon and the five Forms were dropped (Sourcebook only). Details in `op5e/docs/NPC-BUILDS.md`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

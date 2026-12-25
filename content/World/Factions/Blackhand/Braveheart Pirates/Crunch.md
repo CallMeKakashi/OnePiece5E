@@ -1,0 +1,18 @@
+---
+type: actor
+status: draft
+publish: true
+faction: "[[Braveheart Pirates]]"
+---
+
+# Crunch
+
+## Description
+
+An armadillo-porcupine sea beast that [[Ju Lee Caneheart]] rides and [[Mira the Unbreakable|Mira]] has spent months feeding. [[The Ace]] tells [[Matthew -The Jack- Burgess|Jack]] to kill the beast.
+
+## Sessions
+
+- [[Session 026 — Daliance of Hearts|Session 26]]
+- [[Session 029 — Realizing your Power|Session 29]]
+- [[Session 034 — Linus' Hunch|Session 34]]

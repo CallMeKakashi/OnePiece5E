@@ -9,7 +9,12 @@ foundry_live_slug: "kaen-solaris"
 ---
 # Kaen Solaris
 
-Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+The golden-sapphire armoured man at the centre of the five figures who defeated [[Aegir]]; speaks to [[Baptiste]] from the astral plane.
+
+## Episode 31
+
+- Speaks to Baptiste on the astral plane about the rings, the vessel and the coming evil ([[Session 031 — A walk through the town|Episode 31]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

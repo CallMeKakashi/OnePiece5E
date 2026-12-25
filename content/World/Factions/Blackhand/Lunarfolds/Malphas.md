@@ -427,7 +427,7 @@ And fate shifted.
 
 ## Episode 6
 
-- Carried to the workshop door by [[Veyl Corven]]'s Speed Fruit. Asks Hallow's journal about his sister and is pointed to **G-45**. Takes 8 vials of conductive dust (+1d4 lightning damage) ([[Session 006 — Hallow's End|Episode 6]]).
+- Asks about his sister and is pointed to **G-45**. Takes 8 vials of conductive dust (+1d4 lightning damage), and the Mobile feat at level 4 ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
@@ -444,7 +444,7 @@ And fate shifted.
 
 ## Episode 11
 
-- Shocks [[B.O.B|Bob]] when he crashes, to no effect. At the [[Circle of Clowns]] fight, chases the clown captain's speedboat toward the Calm Belt while [[Veyl Corven|Veyl]] rams it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Shocks [[B.O.B|Bob]] when he crashes, to no effect. At the [[Circle of Clowns]] fight, chases an escaping clown's speedboat toward the Calm Belt while [[Veyl Corven|Veyl]] rams it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
@@ -456,7 +456,7 @@ And fate shifted.
 
 ## Episode 14
 
-- Hears the faint sounds in Decibella's alleys and spots House Echo's spies on the roofs; opens the slum fight and kills one spy with his own tuning fork. Transforms (Wildsaid hybrid) and shatters Woofer's armor with a stomp. Fights with Baptiste in the Opera House (the twins' note leaves a ringing ear, temporary only), and helps kill [[Lady Soefra Anthem|Soefra]] and [[Sephra Anthem|Sephra]]. Casts armor of Agathys on himself ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Hears the faint sounds in Decibella's alleys and spots House Echo's spies on the roofs; opens the slum fight and kills one spy with his own tuning fork. Transforms (Wildsaid hybrid) and shatters Woofer's armor with a stomp. Fights with Baptiste in the Opera House (the twins' note leaves a ringing ear, temporary only), and helps down [[Lady Soefra Anthem|Soefra]] and [[Sephra Anthem|Sephra]] ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 15
 
@@ -464,16 +464,20 @@ And fate shifted.
 
 ## Episode 16
 
-- Beats [[Bass Tremor]] on floor 4 after Bass takes a 6/6 serum and becomes a rhino hybrid. Levels to Brawler 5 and unlocks his second Thunderbird form (feathers, wings, lightning calling). Collapses from exhaustion.
+- Kills [[Bass Tremor]] on floor 4 after Bass takes a 6/6 serum and becomes a rhino hybrid. Levels to Brawler 5 and unlocks his second Thunderbird form (feathers, wings, lightning calling). Collapses from exhaustion.
 - Follows [[Dravos]]'s PVC pipes with [[Malak Samum]] and sees [[Facade]] working on [[B.O.B]]. Arrives later to find [[Baptiste]] carrying Roma ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 
-- Fights Aegir in Baptiste's body above the tower; his electric flurry stops it. Carries Baptiste out before the collapse, falls exhausted onto a roof. Spars Shako through the night; asks Riff for a sketch-based flag and speaks to Mira about Alice ([[Session 017 — Agony of Choas|Episode 17]]).
+- Fights Aegir in Baptiste's body above the tower; his electric flurry stops it. Carries Baptiste out before the collapse, falls exhausted onto a roof. Spars Shako through the night; gives Kalla a sketch for the crew's flag and talks to Baptiste about what Zim told him of Alice ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 19
 
 - Finds [[Dravos]] in the forest with Baptiste. Does not join the twin hunt. Touches the ship's helm and tells its spirit they will let it go eventually, but for now it should stay ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## Foundry build
+
+Rebuilt 2026-10-11 as an NPC in the rehearsal world (`OP5E/Lunarfolds`): Lunarian Brawler 12 (Drunken Master), Wanderer, Navigator, CR 11, HP 215, AC 19. Devil fruit: [[Tori Tori no Mi — Model Raicho]] with one Hybrid Form and one Full Beast Form (the old Thunderbird Form 1 and 2 are retired). Details: `op5e/docs/NPC-BUILDS.md` (Malphas).
 
 ## Build template (Foundry)
 
@@ -482,15 +486,15 @@ And fate shifted.
 Workshop JSON (import/build): `[[Foundry/actors-json/sample-actor.json]]`.
 ## Episode 21
 
-- Scouts Noosehold with Baptiste and works out it is an execution island. Tears down the wanted posters, finds Cassian's office address from a guard, and takes a laser hit (18 damage) while chasing Voss's carriage. Falls through a roof, lands on the carriage and is punched off by Voss, who calls him the navigator ([[Session 021 — House of Justice|Episode 21]]).
+- Scouts Noosehold with Baptiste and works out it is an execution island. Tears down the wanted posters, finds Cassian's office address from a guard, and chases Voss's carriage. Falls through a roof, is then blasted out of the air by a laser (18 damage), lands on the carriage and is punched off by Voss, who calls him the navigator ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 22
 
-- Smashes the white armor into the ground, heals Bob and Baptiste with Lay on Hands, and cuts down Marine gunners as the ship leaves. Afterwards tells Baptiste he may stay in the North, unsure about hearing more of Alice ([[Session 022 — The Missing Piece|Episode 22]]).
+- Flies up and slams Voss into the ground, is healed by Bob's Lay on Hands, and cuts down Marine gunners and is shot twice as the ship leaves. Afterwards tells Baptiste he may stay in the North, unsure about hearing more of Alice ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 
-- Calls lightning on the warship's big-cannon crew, setting off the cannon. Uses gust of wind to speed the ship, fires firebolts at boarders and throws the last boarder overboard with his void-form arms. Flies Zim up above the clouds to scout the noble channel and picks the ambush site ([[Session 023 — Choice for life|Episode 23]]).
+- Calls lightning on the warship's big-cannon crew, setting off the cannon. Uses gust of wind to speed the ship. Flies Zim up above the clouds to scout the noble channel and picks the ambush site ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 

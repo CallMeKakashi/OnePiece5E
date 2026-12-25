@@ -1,6 +1,5 @@
 ---
 type: actor
-faction: "[[Guiseppi Family]]"
 status: draft
 publish: true
 sources:
@@ -15,13 +14,13 @@ foundry_live_slug: "midori"
 
 ## Description
 
-Fishman from CragHammer. Capable but unknown — new blood still finding his place in a world of syndicates and crew politics.
+Fishman from CragHammer. An old travelling fishman who came across the injured sea beast and now looks after her.
 
 ## Role
 
-Associate of the [[Guiseppi Family]] as of the Juniper / York Town arc. Outsider integrating into local dynamics; paired with [[Matthew -The Jack- Burgess|Jack]] for clinic, tavern, and investigation beats when the main [[Lunarfolds]] roster is split.
+Temporary ally of the crew, not a member. An old travelling fishman, played by Shako's player (DM).
 
-**Table play:** Slew the **[[Hydra Goose]]** on a **West Town** farm (Lunafang fertilizer incident) with [[Tray]] and [[Jack]]; children rescued (transcript pending).
+**Table play:** Killed the mutated bull at the Jacksons' farm near [[West Town]]; [[Matthew -The Jack- Burgess|Jack]] killed the [[Hydra Goose]].
 
 ## Personal Quests
 
@@ -29,7 +28,23 @@ Associate of the [[Guiseppi Family]] as of the Juniper / York Town arc. Outsider
 
 ## Backstory
 
-(To be developed — clinic morning with [[Linus Marrow]]; Baptiste's injured friend; York Town threads in [[Sessions/Session 28]].)
+Found [[Bessy Jr|the beast]] two weeks before arriving in [[Yorktown]], in a collapse during a cleanup job for the Marines.
+
+## Episode 29
+
+- Arrives with an injured sea beast, is treated by Linus and helps Baptiste fight Gin's men. A temporary ally, not crew ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Joins the farm job, kills the mutated bull, clears the tainted well and stays to look after the Jackson children ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- Leaves the farm on Zara's cart after clearing the water ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 34
+
+- Found dead outside Yorktown during the month's time skip. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Related
 
@@ -37,7 +52,7 @@ Associate of the [[Guiseppi Family]] as of the Juniper / York Town arc. Outsider
 - [[Matthew -The Jack- Burgess]]
 - [[Linus Marrow]]
 - [[Baptiste]]
-- [[Sessions/Session 27]] · [[Sessions/Session 28]]
+- [[Session 029 — Realizing your Power]] · [[Session 030 — Something Are A Miss]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

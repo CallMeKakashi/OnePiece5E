@@ -144,7 +144,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 5
 
-- Cliffhanger: reveals wings and takes off as the chest hits the ground; his Devil Fruit later wrecks the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- [[Veyl Corven]] offers to take three free hits from him as a truce. Reveals wings and takes off; his Devil Fruit later wrecks the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
 
@@ -166,12 +166,12 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 10
 
 - With [[B.O.B]], first to break out of the crew's shared nightmare. **Puts on both [[Rings of Aegir]]** to reach [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]]'s nightmare; they latch onto his ring finger and pinky. In the throne-room nightmare the rings' patron claims him ("I am your patron") and demands he find its vessel and revive it; he refuses, and it vows to haunt him until he gives in ([[Session 010 — Sea of Nightmares|Episode 10]]).
-- **Ring powers** (magic item, not a respec): Wisdom-based warlock casting with 8 ring slots (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image), Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save or nightmare visions and a level of exhaustion; three failures in a row shift him to evil.
+- **Ring powers** (magic item, not a respec): Wisdom-based warlock casting with 8 ring slots (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image), two Warlock spell slots with any two Warlock spells, Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save or nightmare visions and a level of exhaustion; three failures in a row temporarily shift him to evil.
 
 ## Episode 11
 
-- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[Spider Nest Pirates|Spider's Nest]] nightmare. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
-- At [[W.G.A.R.]] he frees a staffer ("Do you want to know more about the world?") who runs off, and is the target of the bowling pin that starts the fight with the [[Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[Spider Nest Pirates|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
+- At [[W.G.A.R.]] he frees a staffer ("I relieve you from your duties… return to the world") who runs off, and is the target of the bowling pin that starts the fight with the [[Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
@@ -184,17 +184,17 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 14
 
 - Rebuffed at Decibella's capital gate while posing as a noble, he blasts through it on horseback with his **first, unconscious Conqueror's Haki**: three guards collapse without a touch, the world "turns gray," and he gets a splitting headache. He later learns control from [[Mira the Unbreakable|Mira]] (later session).
-- Kills Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards. [[Lady Soefra Anthem|Soefra]]'s voice charms him; it recalls the mermaid from [[Timeline/Undated/[Event] Babylon|Babylon]] ("she was dead, why is she here"), but he snaps out of it on a 20 before attacking [[Riff Sin]]. Kills Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Knocks out two Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards, killing one with a punch. [[Lady Soefra Anthem|Soefra]]'s voice charms him; it recalls the mermaid from [[Timeline/Undated/[Event] Babylon|Babylon]] ("she was dead, why is she here"), and he knocks [[Riff Sin]] unconscious before snapping out of it on a 20. Helps down Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 15
 
-- Fights [[Coda]]. Hit by Hideous Laughter, a command to walk off the ledge (resists) and a Phantasmal-Killer-style hole through his liver. Hastes himself and merges his spectral arms into one fist for about 84 damage, throwing Coda into the wall. The Conqueror's aura is flavor only. Coda grabs his wrist as he reaches for the key and stabs him through the heart; a second dagger is raised at his head as the session ends. The rescue is deferred ([[Session 015 — Animal Within|Episode 15]]).
+- Fights [[Coda]]. Hit by Hideous Laughter, a command to walk off the ledge (resists) and a void-erase hole through his liver. Hastes himself and merges his spectral arms into one fist for about 84 damage, throwing Coda into the wall. The Conqueror's aura is flavor only. Coda grabs his wrist as he reaches for the key and stabs him through the heart; a second dagger is raised at his head. The rescue is deferred ([[Session 015 — Animal Within|Episode 15]]).
 
 ## Episode 16
 
 - Takes a call on a den den mushi at the tower gate and pockets it (content unknown). Receives a transponder from [[Malak Samum]].
 - Stabbed through the chest by [[Coda]], he hears [[Aegir]] offer help for a ride to his vessel and refuses. His flames fuse into his void arms on their own; he levels to 5 (Mote of Hell replaces Fireball) and kills Coda after a serum transformation.
-- Knocks out the berserk [[Roma]] in two rounds and carries him up. In the control room he resists, then walks toward the Emperor; a third ring of Aegir fuses onto his hand ([[Session 016 — Broken Promises|Episode 16]]). His wings have been gone since W.G.A.R.
+- Knocks out the berserk [[Roma]] in two rounds and carries him up. In the control room he resists, feigns obedience, walks up to the Emperor ([[Rias Decibel]]) and kills him with a swing that snaps his head; a third ring of Aegir then fuses onto his hand ([[Session 016 — Broken Promises|Episode 16]]). His wings have been gone since W.G.A.R.
 
 ## Episode 17
 
@@ -202,7 +202,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 18
 
-- Second week of downtime. Calls Mira for help with what is ahead; nothing offered beyond Malak. Holds his bell fragment and Kalla's together and tries to take off the three rings; the fragments resonate with the rings, which stay on. Asks Fenris for Dravos as guide to Zim, and accepts a Davy Back Fight for him (best of three, no devil fruits) ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Second week of downtime. Calls Mira for help with what is ahead; nothing offered beyond Malak. Holds his bell fragment and Kalla's together and tries to take off the three rings; the fragments resonate with the rings, which stay on. Asks Fenris for Dravos as guide to Zim, and accepts a Davy Back Fight for him (best of five, no devil fruits) ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 
@@ -210,7 +210,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 21
 
-- Dreams of his body being cut up to feed a sick person and of blood drawn onto himself. Fails to blend into a judge's mansion and is thrown out. On Noosehold he spots wanted posters, tries to bluff a Marine, and forms the plan to reach Zim first. Goaded by Voss on the radio, he punches a man in the cathedral, burns two Marines to death, knocks three out and white-steps away. Voss and a flying armor chase him over rooftops; a laser downs him and a new white armor lands before him ([[Session 021 — House of Justice|Episode 21]]).
+- Dreams of his body being cut up to feed a sick person and of blood drawn onto himself. Fails to blend into a judge's mansion and is thrown out. On Noosehold Malphas brings him the wanted posters; he tries to bluff a Marine, and forms the plan to reach Zim first. Goaded by Voss on the radio, he punches a man in the cathedral, burns two Marines to death, knocks three out and white-steps away. He chases Voss over rooftops with Malphas until a new white armor lands before him ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 22
 
@@ -218,11 +218,11 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 23
 
-- Refuses Briggs's demand on the den den mushi, and the crew flees Noosehold's warships. Jumps onto the pursuing warship, dodges Marine volleys, is caught in the exploding cannon (down to 3 HP) and drowns; Roma hauls him out. Brands the Blackhand mark on Voss's chest with flames, then batters him with force until he passes out, and hangs him from a steel beam. Licks the green serum (11), feels a bad omen, and keeps the vial. Backs Zim's plan to ambush a noble ship in the channel ([[Session 023 — Choice for life|Episode 23]]).
+- Refuses Briggs's demand on the den den mushi, and the crew flees Noosehold's warships. Jumps onto the pursuing warship, dodges Marine volleys, is caught in the exploding cannon (down to 3 HP), later falls into the sea and drowns until Roma hauls him out, and is knocked out by a cannonball before Linus brings him back up. Fires a firebolt at boarders and throws a Marine overboard with his astral arms. Brands the Blackhand mark on Voss's chest with flames, then batters him with force until he passes out, and hangs him from a steel beam. Licks the green serum (11), feels a bad omen, and keeps the vial. Backs Zim's plan to ambush a noble ship in the channel ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 
-- Dreams of Aegir's defeat (five figures, "this is the end for you, Aegir"). Is flown onto the noble ship by Malphas, knocks out two guards, and persuades Goru Yamashita to help rather than fight. Is told on den den mushi by Mira to kill or release Voss, keep clear of the Sixfold and talk to Thompson, and lies that Voss is not with him. Takes Goru's ship back to the crew's ship after Roma's rampage. Unknown to him, Ace's file on him (Gambino/Haruki, aliases Masquerade, Oroboros, Raven) reaches Jack ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Dreams of Aegir's defeat (five figures, "this is the end for you, Aegir"). Is flown onto the noble ship by Malphas, knocks out two guards, and persuades Goru Yamashita to help rather than fight. Is told on den den mushi by Mira to kill or release Voss, keep clear of the Sixfold and talk to Thompson, and tells her Voss is not with him at the moment. Takes Goru's ship back to the crew's ship after Roma's rampage. Unknown to him, Ace's file on him (Gambino/Haruki, aliases Masquerade, Oroboros, Raven) reaches Jack ([[Session 024 — The Friendly Baron|Episode 24]]).
 
 ## Episode 25
 
@@ -230,7 +230,31 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 26
 
-- Splits from Linus and Zim, reunites with Tray, and is hugged by Mira. Asks Mira and Rum about Bramble. Meets the Giuseppes with Jack. Loses to Mira first (unconscious by round two) and is the only one left standing after her Haki test; she says he may have potential in Conqueror's ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Splits from Linus and Zim, reunites with Tray, and is hugged by Mira. Asks Mira and Rum about Bramble. Meets the Giuseppes with Jack. Tells Mira that Linus and the others are on the island. Loses to Mira first (unconscious by round two) and is the only one left standing after her Haki test; she says he may have potential in Conqueror's ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 28
+
+- Trains against a sea beast under Mira, manifests a horned void visor, escapes its gut and drives it off with Conqueror's Haki. Then beats Gin in the street and faces down Rhum ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 29
+
+- Learns the Gambinos are dead but left children, sends for the turtle egg for Cade, meets Midori and the injured beast, and survives Gin's men, who Gin then calls off ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Is warned by Kaen Solaris, forces the truth about Roma's rampage into the open, takes the sellers' ledger and finds Daniel in a sealed crate ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Swallows most of Simon's explosion, tries to fly the group down, drives off fish with Conqueror's Haki and kills two giant vultures ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Refuses Aegir, loses all memory of Serica and Veyl, drives off a huge ape-bear and is buried when the caves collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Wakes from a month-long coma hearing beasts and objects, leads the docks team, frees Lenny and the prisoners, and helps beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

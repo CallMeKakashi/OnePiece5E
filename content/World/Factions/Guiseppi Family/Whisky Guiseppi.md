@@ -20,7 +20,19 @@ Oldest daughter.
 
 ## Episode 27
 
-- Runs the Risky Choice bar. Counts the poker chips at 600,000 berries under Roma's name and pays him out, pours Jack a whiskey, and lets Roma cook in her kitchen on credit, paid when he leaves, with a list of ingredients ([[Session 027 — Testing Tempers|Episode 27]]).
+- Runs the Risky Choice bar. Counts the poker chips at 600,000 berries under Roma's name and pays him out, pours Jack a whiskey, and hires Roma to cook in her kitchen, to be paid when he leaves, asking for a list of ingredients used ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 28
+
+- Yells at Baptiste for dragging blood and guts into the inn and at the quarrel to take it outside ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 30
+
+- Hurls a pitcher at Rum ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- Sends Roma out for supplies ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Live sheet (Foundry)
 

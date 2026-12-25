@@ -23,7 +23,7 @@ foundry_live_slug: "daniel"
 
 ## Role
 
-Navigator of the [[Spider Nest Pirates]]. Survived after [[Simon The One Armed Tyrant]] fell; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. **Currently with the party** on the Juniper arc — fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** alongside [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] (latest session; transcript pending).
+Navigator of the [[Spider Nest Pirates]]. Survived; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. Found in a sealed crate outside [[Brooktown]], legs taken by Simon; in the caves beneath it with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] ([[Session 032 — Spider's Head|Episode 32]]).
 
 Devil Fruit: [[Koru Koru no Mi]] (Coal-Coal).
 
@@ -59,6 +59,22 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - In the Spider's Nest nightmare (a burning Virellis town square) a lion-mink that looks like [[Pasha]] bites off his arm and his prosthetic legs fall apart. He realises it is a nightmare and [[Roma]] wakes everyone by hitting him.
 - [[Veyl Corven|Veyl]] tells him in the crow's nest that [[Liz]] and Sister Elise were fused with [[Vireth]]'s power. Shocked, he refuses to join them: he has to report to [[Simon The One Armed Tyrant|Simon]] and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back. At [[W.G.A.R.]] he goes to the shops with [[Ben]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+
+## Episode 31
+
+- Is found by Baptiste sealed in a steel crate in a warehouse outside Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Is found legless in the crate (Simon's doing; DM), survives the explosion and fights alongside the crew ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Walls off pursuers from B.O.B's back. Simon came for Daniel because Daniel turned Simon's people against him (DM) ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Has prosthetic fittings for his legs, says he was Simon's bait and that Simon probably has Ben and Chloe caged, and joins Thompson's team. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Related
 

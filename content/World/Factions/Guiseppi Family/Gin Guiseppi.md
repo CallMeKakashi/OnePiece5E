@@ -16,7 +16,15 @@ foundry_live_slug: "gin"
 Youngest brother. Devil Fruit: [[Kobu Kobu no Mi]].
 ## Episode 26
 
-- The youngest Giuseppe. Bumps into Baptiste outside the Risky Choice ("I'm walking here") until Mira tells him to leave it alone. Turns down Baptiste's invitation to train, and when Whiskey says he is busy with his own little crew of pirates, he snaps that it was told to her in confidence ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- The youngest Giuseppe brother. Bumps into Baptiste outside the Risky Choice ("I'm walking here") until Mira tells him to leave it alone. Turns down Baptiste's invitation to train, and when Whiskey says he is busy with his own little crew of pirates, he snaps that it was told to her in confidence ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 28
+
+- Calls Baptiste a rival, swings at him over Vodka, and is beaten in the street until Rhum steps in; leaves for the docks ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 29
+
+- Calls off his men after they ambush Baptiste, apologises and invites him to their ship ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Live sheet (Foundry)
 

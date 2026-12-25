@@ -14,11 +14,15 @@ Current boss of the [[Guiseppi Family]].
 During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old grievances aside because the family could not afford to lose another ally while [[Mira the Unbreakable|Mira]] held York Town ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 ## Episode 26
 
-- Head of the family, at the table's head in a fur coat and purple jacket. Introduces his siblings at the Risky Choice and offers the crew anything they need. Admits he has been dodging Bramble's collection calls too and sends Tequila to look for him ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Head of the family, at the table's head in a fur coat and purple jacket. Introduces his siblings at the Risky Choice and offers the crew anything they need. Says Bramble has been dodging the family's collection calls too and sends Tequila to look for him ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
 - Not present. [[Zim]] has taken a job as his secretary under the name "Sato" and fooled him ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 30
+
+- Shares a drink with Jack at the Risky Choice; Zim warns that he is gathering information on Jack's side ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Live sheet (Foundry)
 

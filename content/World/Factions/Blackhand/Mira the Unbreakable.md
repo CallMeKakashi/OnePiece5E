@@ -91,13 +91,29 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 ## Episode 26
 
 - Lands from the sky in the waterfall cave, hugs Baptiste ("one of us") and takes the crew to Yorktown. A Blackhand fleet commander with a wind Logia, fishman kung fu with Haki, and the Black Hand flag on her ship. Her spy unit has gone silent and she sent Akira to North Blue without word back.
-- Introduces the crew to the Giuseppes and trains the party at the training grounds, beating Baptiste, Bob, Roma, Jack and Cade in turn. Her Conqueror's Haki drops all but Baptiste, and she says he may have potential in it. Orders them to train without Devil Fruit powers ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Introduces the crew to the Giuseppes and trains the party at the training grounds, beating Baptiste, Bob, Roma, Jack and Cade in turn. Her Conqueror's Haki drops all but Baptiste, and she says he may have potential in it. Orders them to train without Devil Fruit powers. Learns from Baptiste that Linus is on the island and vows to pound him once she gets her hands on him ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 28
+
+- Sets Baptiste against a sea beast, wagers a magic item on the result, and flies him back. The item is not yet given ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 29
+
+- Fights Roma and Bob to a knockout, and punches Linus through the ship for stealing from them ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Confronts Baptiste over the newspaper and sends the crew to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/mira.json]]`.
+## Episode 34
+
+- Orders every Capone stronghold struck one by one, with no innocent harmed, and a meeting outside West Town at dawn. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

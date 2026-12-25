@@ -338,7 +338,7 @@ traits:
 
 ## Episode 22
 
-- Sends Bob ashore while Lou limps back, lowers the ramp for Voss's car and sails the ship out under cannon fire (560/600 HP) ([[Session 022 — The Missing Piece|Episode 22]]).
+- When Lou limps back, offers to go ashore but stays at the helm while Bob goes, lowers the ramp for Voss's car and sails the ship out under cannon fire (560/600 HP) ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 
@@ -355,6 +355,26 @@ traits:
 ## Episode 26
 
 - Steers the crew's ship through the waterfall cave, then takes Mira's ship as helm at Baptiste's introduction. Fights Mira with Jack in the training ring (vampire claws scratch her) and goes down to her palm ([[Session 026 — Daliance of Hearts|Episode 26]]).
+
+## Episode 29
+
+- Reports the ship is one hit from trouble and takes the egg to the ship ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Buys an iguana and a snake and drives the cart to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Is knocked out in the fall, recovers and fights in the caves ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Turns a scorpion on the others, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Takes the jar of green candies and stays to guard the freed prisoners on the boat. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

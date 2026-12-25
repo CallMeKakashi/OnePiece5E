@@ -38,9 +38,13 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 - Argues with Veyl in marketplace; curious about [[🎶 Red — “The Songbird of the Black Comet”|Red]]'s abilities after marine fight.
 
+## Episode 4
+
+- Takes [[Roma]] and [[🎶 Red — “The Songbird of the Black Comet”|Red]] to the backyard for target practice with her gun arms and asks after [[Blackhand Cane|Black Hand]] ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+
 ## Episode 5
 
-- Fights crew at Spirit Cliff under [[Delroth Halward]]'s orders; rooftop combat vs [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]].
+- Fights the crew at Spirit Cliff under [[Delroth Halward]]'s orders, mainly the transformed [[Roma]] at ground level, with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] also attacking her. Her cannon blast nearly wipes out the party.
 
 ## Session 005.5
 
@@ -56,7 +60,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Episode 9
 
-- Final crew rank **4th**; tells Baptiste she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, accusing her over something involving "him"; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Final crew rank **4th**; tells [[Malphas]] she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, accusing her over something involving "him"; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
@@ -70,11 +74,23 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 - Leaves with [[Veyl Corven|Veyl]] after reading of [[Vireth]]'s Marine base attack, on the Scorpion Unit's ship, taking the captured [[Esper Grimrose]] with them through the Calm Belt to the South Blue ([[Session 013 — The Reaper|Episode 13]]).
 
+## Episode 33
+
+- Is erased from Baptiste's memory by Aegir, with Linus put in Serica's place ([[Session 033 — In the wild|Episode 33]]).
+
 ## Related
 
 - [[Sixfold]]
 - [[Motley Crew]]
 - [[Veyl Corven]]
+## Foundry build (bb-rehearsal)
+
+Rebuilt from scratch on 2026-10-10 through the op5e pipeline (`op5e/dev/generate-foundry-actor/build-corven-custom.ts`, specs `serica-spec.json` and `serica-rogue-spec.json`). Live actor in `OP5E/Sixfold`.
+
+- Human, level 12, **CR 7**: Barbarian 8 (Cannoneer) / Rogue 4 (Swashbuckler), Mercenary, Role: Master at Arms. HP 161 (override; the real formula gives 117), AC 16, speed 40, scores 19/16/16/8/12/10 (Human +1/+1/+1, ASI +2 Str, Cannon Master +1 Dex).
+- Feats: Martial Adept (Mercenary), Dual Wielder (role), Cannon Master and Savage Attacker (ASI levels). Haki: Armament Novice and Apprentice, Observation Novice.
+- She carries no weapons: two Glaives and a Pistol are formed by the **Buki Buki no Mi** (7 Fruit Uses). Bang Bang = Barrage, Cannonball = Construct Cannon (each spends a use), Play with Fire = Burning Blade and Pon Pon Pon = the Pistol (at will), Snatch = homebrew (Action, 30 ft, Str save DC 16, pull and grapple, one use).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

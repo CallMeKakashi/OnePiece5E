@@ -20,6 +20,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Bessy Jr]]
 - [[Cade Tigor Cooper]]
 - [[Jazmine]]
+- [[Lou]]
 - [[Lunarfolds]]
 - [[Luu]]
 - [[Malphas]]
@@ -34,6 +35,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **Pirate organization and associated fleet units.**
 
+- [[Akira]]
 - [[Alice]]
 - [[Baptiste (Blackhand unit)]]
 - [[Blackhand]]
@@ -55,6 +57,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Gentle Giant Pirates]]
 - [[Kalla of Shandia]]
 - [[Shako]]
+- [[Vex]]
 
 
 ### Sixfold
@@ -88,7 +91,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Melina Celeste]]
 - [[Obsidian]]
 - [[Petty Officer Marine]]
-- [[Sir Can Veil]]
 - [[Stella Celeste]]
 
 
@@ -175,10 +177,10 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Braveheart Pirates
 
 - [[Braveheart Pirates]]
+- [[Crunch]]
 - [[Facade]]
 - [[Homunculus Servant]]
 - [[Ju Lee Caneheart]]
-- [[Julie]]
 - [[Malak Samum]]
 - [[Thompson Caneheart]]
 
@@ -198,14 +200,25 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ### Unaffiliated
 
+- [[Angelica]]
 - [[Bore]]
 - [[Bugor]]
+- [[Chiru]]
+- [[Elara]]
+- [[Jackson Family]]
+- [[Jamie]]
 - [[Jean]]
 - [[Judge Valehart]]
+- [[Kara (Mink)]]
 - [[Kara -Many-Eyes- Kagemi]]
+- [[Kenny]]
+- [[Lenny]]
+- [[Luca]]
 - [[Maro -Powderflash- Kel]]
+- [[Master Tsubaki]]
 - [[Omen Sisters]]
 - [[Rashid al-Saffar]]
+- [[Silas]]
 - [[Sora]]
 - [[Vera]]
 
@@ -220,10 +233,14 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Ashscale Basilisk]]
 - [[Bandit]]
 - [[Berserker]]
+- [[Burrowing Cave Beast]]
 - [[Carrion Stalker]]
 - [[Carrion Vulture]]
+- [[Cave Crawler]]
 - [[Cave Render]]
+- [[Chained Wolf-Beast]]
 - [[Crystalback Scorpion]]
+- [[Dust Scorpion]]
 - [[FarmBull]]
 - [[FarmPig]]
 - [[Giant Boar]]
@@ -245,11 +262,14 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Riding Horse]]
 - [[River Serpent]]
 - [[Saber-Toothed Tiger]]
+- [[Sea King]]
 - [[Serum Enforcer]]
+- [[Shelled Sea Beast]]
 - [[Smiling Watcher]]
 - [[Stitched Horror]]
 - [[Swarm of Quippers]]
 - [[Titan Ape]]
+- [[White G-45 Armor]]
 
 
 ---
@@ -262,7 +282,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | --- | --- | --- |
 | [[Ame Ame no Mi]] | [[Sora]] | canon |
 | [[Buki Buki no Mi]] | [[Serica Corven]] | canon |
-| [[Dabu Dabu no Mi]] | [[Irik Fen]] | canon |
+| [[Dabu Dabu no Mi]] | [[Irik -Two-Tide- Fen|Irik Fen]] | canon |
 | [[Devour Devour Fruit]] | [[Horus]] | draft |
 | [[Eki Eki no Mi]] | [[Cline The Plague]] | canon |
 | [[Foji Foji no Mi]] | [[Tray]] | canon |

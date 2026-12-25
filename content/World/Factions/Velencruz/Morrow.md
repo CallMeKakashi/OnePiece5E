@@ -94,3 +94,7 @@ traits:
 - name: Spiked Hide
   desc: Creatures that hit Morrow with melee attacks take 1d4 piercing damage.
 ```
+
+## Foundry build
+
+Two actors in `OP5E/Driftroot` of `bb-rehearsal`: **Mikey** (Medium CR 1 beast, AC 13, HP 32) and **Morrow (Mikey transformed)** (Large CR 3, AC 14, HP 60, Feral Frenzy, Rend, Spiked Hide). Mikey's Transformation: Morrow (bonus action, 1 minute) swaps sheet and token. Build notes in `op5e/docs/NPC-BUILDS.md`.

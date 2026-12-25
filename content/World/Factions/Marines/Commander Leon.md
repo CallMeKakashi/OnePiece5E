@@ -37,10 +37,6 @@ Named on [[Calder Voss]]'s routing papers (G-9 assignment).
 
 - Mentioned on Vorro's documents (G-9).
 
-## Episode 25
-
-- Phase 1 Haki duelist; Phase 2 logia; defeated after prolonged naval battle (exact fate open).
-
 ## Episode 22
 
 - Named on Voss's routing paper as Commander of G-9, one of two captains escorting Droven to Noosehold ([[Session 022 — The Missing Piece|Episode 22]]).
@@ -104,3 +100,7 @@ traits:
 - name: Fire Burst
   desc: Creatures in 20 ft radius take fire damage, half on success.
 ```
+
+## Foundry build
+
+Rebuilt 2026-10-10 in `bb-rehearsal` (`OP5E/Marines`): Human Fighter 6 (Samurai) / Brawler 6 (Six Powers Master), CR 10, AC 18, HP 210. Rapier duelist with all six Rokushiki techniques, Armament and Observation Haki, and the Mera Mera no Mi as a Logia with six Devil Fruit Uses. Flame body, slash, burst and command are reflavoured compendium creations. See `op5e/docs/NPC-BUILDS.md`.

@@ -36,11 +36,23 @@ Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family
 
 - Hands out Mira's orders: Bob and Roma to the Westtown crash with Tray, and Jack to a Brooktown cave. In the cave he kills crawlers with his fists, is dragged off by a palm-covered creature and hung in slime, and collapses a wall to get out. Later hears Bob's report and says Tray thinks nothing can happen to him as long as Mira is around, but "the old man" and Goro are gone ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 29
+
+- Admits breaking the cave pin to test Jack, trains him and offers a truce, then watches his call with suspicion ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Sends Jack, Midori and Tray to the farm after blood samples show the same drug ([[Session 030 — Something Are A Miss|Episode 30]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/thompson.json]]`.
+## Episode 34
+
+- Briefs the crew on the Capone takeover and leads the Brooktown team. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

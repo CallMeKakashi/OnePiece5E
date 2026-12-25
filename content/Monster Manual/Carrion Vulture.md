@@ -26,7 +26,7 @@ foundry_live_slug: "carrion-vulture"
 ## Appearances
 
 - **Latest session (transcript pending)** — **Slain** by [[Baptiste]], [[Cade Tigor Cooper]], and [[Tray]] in the dark-water cave wing (same run as **[[Crystalback Scorpion|Crystalback Scorpions]]**).
-- **[[Sessions/Session 28|Session 28]]** — Juniper / Brook Town split-focus arc (outline).
+- **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — Juniper / Brook Town split-focus arc (outline).
 
 ## Related
 
@@ -34,7 +34,7 @@ foundry_live_slug: "carrion-vulture"
 - [[Crystalback Scorpion]] — cave cohabitant
 - [[Ashscale Basilisk]] · [[Ravine Scylla]] — same ravine, other sections
 - [[Baptiste]] · [[Cade Tigor Cooper]] · [[Tray]]
-- [[Sessions/Session 25 - Juniper Islands]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

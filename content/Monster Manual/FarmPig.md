@@ -19,13 +19,13 @@ foundry_live_slug: "farmpig"
 
 ## Role
 
-**Lunafang-mutated farm pig** from the **West Town** fertilizer incident (same feed poisoning as **[[FarmBull]]** and **[[Hydra Goose]]**). Grew into a spined, relentless boar-like predator (**Spine Burst**, **Relentless** — drops to 1 HP once per day).
+**Lunafang-mutated farm pig** from the **West Town** fertilizer incident (same well poisoning as **[[FarmBull]]** and **[[Hydra Goose]]**). Grew into a spined, relentless boar-like predator (**Spine Burst**, **Relentless** — drops to 1 HP once per day).
 
 Part of Nikolai's **Lunafang** pipeline on **Juniper**; Simon and Zara's cover-up killings apply to the whole farm scene.
 
 ## Appearances
 
-- **West Town farm** — Same encounter as **[[Hydra Goose]]**; killed with the other mutates by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]] (transcript pending).
+- **West Town farm** — Same encounter as **[[Hydra Goose]]**; apparently trampled by the [[FarmBull]] ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Related
 
@@ -33,7 +33,7 @@ Part of Nikolai's **Lunafang** pipeline on **Juniper**; Simon and Zara's cover-u
 - [[Dr Nikolai Tesla]] · [[LunaFang Serum]]
 - [[Simon The One Armed Tyrant]] · [[Zara Tideborn]]
 - [[Matthew -The Jack- Burgess]] · [[Tray]] · [[Midori]]
-- [[Sessions/Session 27]]
+- Session 27
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

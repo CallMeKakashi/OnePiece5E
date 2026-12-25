@@ -28,7 +28,7 @@ Devil Fruit: [[Foji Foji no Mi]].
 
 **Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Cade Tigor Cooper]] (transcript pending).
 
-**Prior:** Slew **[[Hydra Goose]]** on West Town farm with [[Matthew -The Jack- Burgess|Jack]] and [[Midori]] (transcript pending).
+**Prior:** Faced the [[Hydra Goose]] on the West Town farm with [[Matthew -The Jack- Burgess|Jack]], who killed it, and [[Midori]].
 
 **Ravine awakening (downtime):** Trapped after a ravine collapse, he refused to abandon his downed crewmates to hunting Sandvipers. Knocked out, he rose changed — white eyes, hair loose, molten-red fists — killed both vipers and then an entire troop of Titan Apes, leaving the cavern "more holes than rock." See [[Timeline/Undated/[Event] Tray — The Ravine Awakening]].
 
@@ -51,11 +51,39 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Wakes from alcohol poisoning and goes with Bob and Roma to Westtown, picks "Moriarty" for the Holmes and Watson game, and leads them in circles for hours because he did not want to go where Thompson sent him. Stunned by the creatures' screech, then hides behind Roma. Asks Bob to tell Thompson he helped; Roma tells him to fight ([[Session 027 — Testing Tempers|Episode 27]]).
 
+## Episode 28
+
+- Heals a blood-soaked Baptiste to full with a shoulder massage and brags about his own kills ([[Session 028 — A Conqueror's Will|Episode 28]]).
+
+## Episode 29
+
+- Heals Jack and the crew; swings at Mira, soaks her blows and is kicked aside ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 30
+
+- Goes on the farm job, heals the party, is knocked out by the goose, and reports back to Thompson ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- Goes to Brooktown with the crew and helps distract the sellers ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Falls into the caves with Baptiste and Cade ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Heals the crew, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/tray.json]]`.
+## Episode 34
+
+- Wakes in the collapsed cave and kills two snakes and the titan apes without remembering it was them; goes with Thompson's team to Brooktown. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

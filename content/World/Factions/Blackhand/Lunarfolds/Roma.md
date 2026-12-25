@@ -30,7 +30,7 @@ Cook of the [[Lunarfolds]]. Trained in the Warrior Recipes of Zou's Moonlight Pa
 ## Personal Quests
 
 - Master the winter storm inside him so he can return to Zou
-- Reunite with Chiru and Master Tsubaki
+- Reunite with Chiru (missing for three years) and Master Tsubaki
 - Learn the fate of Pasha, the lion mink who fled the temple
 
 ## Backstory
@@ -350,11 +350,15 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 3
 
-- With the crew in the Spirit Cliff market, knocks out the special-armor marines and stashes the bodies; the crew loots marine armor, an info-phone Den Den Mushi and a radio ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- With the crew in the Spirit Cliff market, knocks out the special-armor marines and stashes the bodies; the crew loots marine armor, an info-phone Den Den Mushi (later crushed by [[Veyl Corven]]) and a radio ([[Session 003 — Cliffside Gambit|Episode 3]]).
+
+## Episode 4
+
+- Works the casino floor as the distraction and pours the drugged wine at the private game ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
-- Runs the fountain distraction outside the [[World Government Bank]] while the entry team goes in ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Runs the fountain distraction outside the [[World Government Bank]] while the entry team goes in. In the fight, transforms into a Yeti and mauls [[Serica Corven]] ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
 
@@ -380,7 +384,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 11
 
-- In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma, in a **Sulong form** triggered by the moon, kills it. It reminds him of someone he can't place. He wakes everyone by hitting Daniel.
+- In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and fights it; [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting Daniel.
 - The Sulong form carries over to the waking world: he can't control it yet and it triggers only on a full moon, unlocked by being near Pasha's nightmare form.
 - Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bore]] open to find "the Lord", and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
@@ -394,11 +398,11 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 14
 
-- Throws a guard into the lake (a tentacle takes him); fights the Echo spies and Woofer's troopers; interrogates a captured trooper (learns Cadence is in the Opera House). Buffed by [[Riff Sin]]'s riff; dropped to 2 HP by [[Lady Soefra Anthem|Soefra]]'s note, then healed by little critters that crawl through his fur. Plans to take fighter for Action Surge at the next level-up ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Throws a guard into the lake (a tentacle takes him); fights the Echo spies and Woofer's troopers; interrogates a captured trooper (learns Cadence is in the Opera House). Buffed by [[Riff Sin]]'s riff; casts armor of Agathys on himself; dropped to 2 HP by [[Lady Soefra Anthem|Soefra]]'s note, then healed by little critters that crawl through his fur. Plans to take fighter for Action Surge at the next level-up ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 16
 
-- Fights [[Treble]] in her indoor jungle of hung bodies (Roma thought they were minks). Shot through the shoulder, he rages with the skillet and eats his treats, but she keeps hiding. She injects him with a serum and he falls into a dream of chasing Chiru. His Sulong is triggered and he cannot control it.
+- Fights [[Treble]] in her indoor jungle of hung bodies (Roma thought they were minks). Shot through the shoulder, he rages with the skillet and eats his treats, but she keeps hiding. His skillet turns black with Armament Haki on one swing. She injects him with a serum and he falls into a dream of chasing Chiru. His Sulong is triggered and he cannot control it.
 - As a beast he kills Treble, tearing her in half, and puts her key in his hat. He then attacks [[Baptiste]], who knocks him out in two rounds. He wakes at the top with no memory.
 - Levels to 5 (Fighter). Meets [[Dravos]], who shifts the weight of his skillet. Answers the Emperor's question "Lunarfold till we die" ([[Session 016 — Broken Promises|Episode 16]]).
 
@@ -416,7 +420,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 21
 
-- Cooks the crew breakfast, then bluffs his way into Judge Valehart's kitchen as a chef, takes it over and wins the judge over. Learns Zim's hearing is tomorrow and Droven's execution is near. His forged note to the judge's son Cassian fails and he is fired. Frees every prisoner in the high-court basement, causing a riot the Marines answer with gunfire. Chased by an armor, he is shot at on the docks and pulled through the floor by Linus ([[Session 021 — House of Justice|Episode 21]]).
+- Cooks the crew breakfast, then bluffs his way into Judge Valehart's kitchen as a chef, takes it over and wins the judge over. Learns Zim's hearing is tomorrow and Droven's execution is near. His forged note to the judge's son Cassian fails and he is fired. Frees every prisoner in the high-court basement, causing a riot the Marines answer with gunfire. Attacks an armored Marine on the docks, leads the warship Marines back upstairs, is shot at in the high court and pulled through the floor by Linus ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 22
 
@@ -440,7 +444,23 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 27
 
-- Gathers the poker chips and is credited with 600,000 berries. Goes to Westtown with Bob and Tray, slaps Bob for trusting Tray's directions, and fights the regenerating creatures: his skillet and hailstorm spell do nothing lasting until he copies Bob and imbues his claws with Armament Haki. Kills 5 and rips the amalgamation apart to free Bob. Tells Tray he must fight, and cooks in Whisky's kitchen on credit ([[Session 027 — Testing Tempers|Episode 27]]).
+- Gathers the poker chips and is credited with 600,000 berries. Goes to Westtown with Bob and Tray, slaps Bob for trusting Tray's directions, and fights the regenerating creatures: his skillet and hailstorm spell do nothing lasting until he copies Bob and imbues his claws with Armament Haki. Kills 5 and rips the amalgamation apart to free Bob. Tells Tray he must fight, and takes a job cooking in Whisky's kitchen ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 29
+
+- Cooks for the bar, then lands the heaviest blows on Mira before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Meets Kara, remembers the Sulong rampage and starts training to control it ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Spars and meditates with Kara, loses control and nearly kills Kara, then stops and heals Kara ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 34
+
+- Gains full control of Sulong from Kara's training, rows the docks team, and pins Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

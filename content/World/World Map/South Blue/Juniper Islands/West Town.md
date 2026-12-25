@@ -1,0 +1,30 @@
+---
+publish: true
+type: location
+status: draft
+sources:
+  - "[[Episode 27 - Testing Tempers]]"
+  - "[[Episode 30 - Something Are A Miss]]"
+aliases:
+  - Westtown
+---
+
+# West Town
+
+Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by horse, with a bar that lets rooms and a sheriff's office with a video transponder snail. The [[Jackson Farm|Jacksons' farm]] lies outside it. One of the [[Juniper Islands]] towns, also written "Westtown"; an airship crashed at its edge (see [[Westtown Crash Site]]).
+
+## Episode 27
+
+- [[B.O.B]], [[Roma]] and [[Tray]] walk there for hours, led in circles by Tray ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 30
+
+- The sheriff uses and holds [[LunaFang Serum|Lunafang]]. At the [[Jackson Family|Jacksons]]' farm the drug in the well mutates dogs, a bull, a pig and a goose; the parents are killed and their three children survive ([[Session 030 — Something Are A Miss|Episode 30]]).
+
+## Episode 31
+
+- Its sheriff, [[Lenny]], reports that the Jackson children are dead ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 34
+
+- Taken by the [[Capone Family|Capones]], who hold the townspeople hostage. The crew infiltrates its docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
