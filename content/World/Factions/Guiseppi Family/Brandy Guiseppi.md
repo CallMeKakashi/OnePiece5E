@@ -32,6 +32,10 @@ Nothing established in play.
 
 - Rum's younger sister, seated at his right. Nods to Baptiste and Jack when Rum introduces the family ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 37
+
+- Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -82,6 +82,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Wakes in the collapsed cave and kills two snakes and the titan apes without remembering it was them; goes with Thompson's team to Brooktown. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

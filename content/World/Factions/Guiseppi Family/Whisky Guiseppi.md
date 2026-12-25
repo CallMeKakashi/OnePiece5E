@@ -48,6 +48,10 @@ Nothing established in play.
 
 - Sends Roma out for supplies ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 37
+
+- Arrives at West Town by caravan and stays inside it ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

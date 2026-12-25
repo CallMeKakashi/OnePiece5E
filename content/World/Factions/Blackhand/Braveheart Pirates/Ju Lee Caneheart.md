@@ -46,6 +46,10 @@ Saved as a baby from a raid by Shu, who named her; freed with Shu and [[Tray]] b
 
 - Goes with Thompson's team, probably to watch the coast. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

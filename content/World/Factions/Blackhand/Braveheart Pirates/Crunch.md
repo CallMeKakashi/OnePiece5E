@@ -28,3 +28,4 @@ Nothing established in play.
 - [[Session 026 — Daliance of Hearts|Session 26]]
 - [[Session 029 — Realizing your Power|Session 29]]
 - [[Session 034 — Linus' Hunch|Session 34]]
+- [[Session 036 — Lost in the Mist|Session 36]]

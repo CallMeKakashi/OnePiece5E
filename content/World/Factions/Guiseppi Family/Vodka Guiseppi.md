@@ -40,6 +40,10 @@ Nothing established in play.
 
 - Hides the docks team's boat with a barrier and leaves them on shore. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Rows the crew and the last dock hostages away, drops the crew at a forest with a map and takes the hostages back ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

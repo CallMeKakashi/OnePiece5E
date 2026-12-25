@@ -37,6 +37,10 @@ Nothing established in play.
 - Trains Jack at the other camp while the others do not know ([[Session 034 — Linus' Hunch|Episode 34]]).
 - Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Is not present; the Ace says she and King tried to block the attack on Lorenzo ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

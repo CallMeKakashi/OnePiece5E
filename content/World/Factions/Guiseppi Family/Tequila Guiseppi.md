@@ -36,6 +36,10 @@ Nothing established in play.
 
 - Leaves with [[Mira the Unbreakable|Mira]], who goes to lead her own strike and rejoin at dawn ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

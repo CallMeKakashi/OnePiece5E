@@ -28,6 +28,10 @@ Nothing established in play.
 
 Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|Session 34]]).
 
+## Episode 37
+
+- Is not present; the Ace says the new boss is unhappy with how the crisis has been handled ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Capone Family]]

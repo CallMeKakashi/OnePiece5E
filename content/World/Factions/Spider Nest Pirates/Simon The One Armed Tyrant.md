@@ -59,6 +59,10 @@ Nothing established in play.
 - Clashes Conqueror's Haki with Baptiste, says he will not kill Baptiste today and asks after his brother Daniel ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 - Withdraws, lifted away by hands in a blue mist ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Is not present; Baptiste names him to Salvatore as the danger to both sides, and the Ace has no proof of his part in the conflict ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

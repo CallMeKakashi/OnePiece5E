@@ -120,6 +120,10 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - Goes undercover with the Capones and sends the layout of the docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Is not present; had most of the remaining West Town hostages gathered in one house, which Mira lifts into the sky ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Linus Marrow]]

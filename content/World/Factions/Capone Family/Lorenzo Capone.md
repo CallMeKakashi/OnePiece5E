@@ -31,6 +31,10 @@ Nothing established in play.
 
 - Thompson says someone tried to kill him three or four days ago; he is in a temporary coma and the Capones blame the Giuseppes ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 37
+
+- The Ace's recording shows the attack: his bodyguard is shot in a market, then he is. A Giuseppe-marked pistol was used, which the Capones take as proof (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Capone Family]] · [[Arno Capone]] · [[Amareno Capone]]

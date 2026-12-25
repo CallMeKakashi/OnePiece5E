@@ -41,6 +41,10 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 
 - Linus identifies the drone's voice as Nikolai, his old teacher, calling himself "Anton" and now controlling mist. A drone and mist take [[Alice]], [[Malphas]] and [[Calder Voss]] off the crew's ship. Droven says the same mist took the old man and his captain; Linus knows where Nikolai's house is (north of East Blue) ([[Session 025 — Fire Storm|Episode 25]]).
 
+## Episode 37
+
+- His mist splits the crew in the forest outside West Town with illusions and false voices, and a drone's red light blinks overhead as they get out (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Episode threads
 
 - **Distraction operations** — **Airship crash:** **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** + **[[Carrion Stalker|Carrion Stalkers]]** (killed by [[B.O.B]], [[Roma]], [[Tray]]). **York Town mine:** **[[Cave Render|Cave Renders]]** (bred cannibals; killed by [[Thompson Caneheart]], [[Matthew -The Jack- Burgess|Jack]]). Meant to draw the party while island work goes unnoticed (sessions/transcripts pending).

@@ -53,6 +53,11 @@ Nothing established in play.
 
 - Is the "girl" Salvatore calls insane for pulling strings in the back; once Simon appears, he says she was not crazy after all (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Shows the crew a recording of the attack on [[Lorenzo Capone]] and asks them to find evidence in the [[West Town Factory]]. Gave Jack a 30% chance of surviving ([[Session 036 — Lost in the Mist|Episode 37]]).
+- At dawn, from above a building in West Town, signals Jack to stay away and mouths "he's here", meaning [[The Joker]] (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

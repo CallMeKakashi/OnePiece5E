@@ -19,6 +19,7 @@ related_world:
   - "[[West Town]]"
 related_events:
   - "[[Timeline/Undated/[Event] Linus' Hunch]]"
+  - "[[Timeline/Undated/[Event] Lost in the Mist]]"
 ---
 
 # Heist for Hostages

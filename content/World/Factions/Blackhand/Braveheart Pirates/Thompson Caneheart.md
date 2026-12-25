@@ -59,6 +59,10 @@ Nothing established in play.
 
 - Briefs the crew on the Capone takeover and leads the Brooktown team. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

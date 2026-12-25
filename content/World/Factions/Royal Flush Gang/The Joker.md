@@ -31,6 +31,11 @@ Nothing established in play.
 
 **South Blue arms market** ([[Timeline/Undated/[Backstory] Joker — Man in Red]]) — Arriving as Number One of the Shadow Guild to buy passage home, he learned the [[Sixfold]] had hit one of the guild's main bases: nobody killed, but most of its hunters crippled. He laughed, shot the smuggler boss ("Months of preparation... and now there's no satisfaction left to be had"), killed the generator and slaughtered the warehouse in the dark. He then freed the captive tribesmen who had been searching for a swamp god, refused to be called their savior, and offered them the ship if they sailed him to the Juniper Islands.
 
+## Episode 37
+
+- Hides among the dock hostages as a writer in a vest, brown trousers and a red shirt, spelling his name "J-O-R-K-E-T-H-E". Leaves with the crew and slips away on the crossing (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+- Is in West Town at dawn: [[The Ace]] warns Jack "he's here" (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[The Ace]] · [[Matthew -The Jack- Burgess]]

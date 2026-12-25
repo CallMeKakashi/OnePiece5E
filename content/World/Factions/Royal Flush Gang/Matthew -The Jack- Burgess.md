@@ -89,6 +89,10 @@ Nothing established in play.
 
 - Disarms a gunman without hurting him badly, argues with Salvatore about the war and hits Simon with a ricochet ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Shoots B.O.B by mistake in the mist, sees through it with blindsight and walks away from a false King. Stops a fleeing guard with a shot to the ankle and jams the factory gates ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

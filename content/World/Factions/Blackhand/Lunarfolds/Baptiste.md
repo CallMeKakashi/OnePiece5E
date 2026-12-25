@@ -278,6 +278,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Takes Bosco's keys, knocks out a roomful of gunmen with Conqueror's Haki, urges Salvatore to let them go, clashes Haki with Simon and burns away Aburasen ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Names Simon to Salvatore as the real danger, takes Roma's pan for 42 damage in the mist and gives up on it until he can walk out. Knocks out a guard with his own den den mushi and breaks into the factory corridor ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

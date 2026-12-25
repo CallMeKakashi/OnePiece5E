@@ -108,6 +108,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Event] Interlude — Queen Anne's Revenge and Frosthaven]]
 - [[[Event] Interlude — Red Departs and Reverse Mountain]]
 - [[[Event] Linus' Hunch]]
+- [[[Event] Lost in the Mist]]
 - [[[Event] Masquerade]]
 - [[[Event] Price of Freedom Part 1]]
 - [[[Event] Price of Freedom Part 2]]
