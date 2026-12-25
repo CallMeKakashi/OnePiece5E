@@ -25,4 +25,26 @@ A chained, red-eyed, black-and-white beast that says "RED… ON…". One arm rev
 
 ## Stat block
 
-TBD
+*Draft for DM review: adapted from the werewolf (hybrid form) (SRD 5e). These are not the numbers used in play.*
+
+```statblock
+name: Chained Wolf-Beast
+size: medium
+type: monstrosity
+alignment: Unaligned
+ac: 12
+hp: 58
+speed: 30 ft.
+stats: [15, 13, 14, 10, 11, 10]
+cr: 3
+traits:
+- name: Keen Hearing and Smell
+  desc: "Advantage on Perception checks that rely on hearing or smell."
+actions:
+- name: Multiattack
+  desc: "One bite and one claw attack."
+- name: Bite
+  desc: "+4 to hit. Hit: 1d8 + 2 piercing."
+- name: Claws
+  desc: "+4 to hit. Hit: 2d4 + 2 slashing."
+```
