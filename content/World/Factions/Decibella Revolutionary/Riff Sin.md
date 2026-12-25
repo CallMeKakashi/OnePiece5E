@@ -63,12 +63,13 @@ The sound of her footsteps leaving stayed with him longer than any song.
 
 ## Episode 15
 
-- Fights his cousin [[Synth]] with [[Cade Tigor Cooper|Cade]]: Thunderwave, heat metal on Cade's claws, bardic inspiration and a rubber shotgun. Knocks Synth out with a rubber shot to the face and spares him, taking the tower key. Downed by Synth's feral form. Kills Synth with a second rubber shot, leaves the body and climbs on ([[Session 015 — Animal Within|Episode 15]]).
+- Fights his cousin [[Synth]] with [[Cade Tigor Cooper|Cade]]: Thunderwave, heat metal on Cade's claws, bardic inspiration and a rubber shotgun. Knocks Synth out with a rubber shot to the face and at first spares him, taking the tower key. Downed by Synth's feral form. Kills Synth with a second rubber shot, leaves the body and climbs on ([[Session 015 — Animal Within|Episode 15]]).
+- Kills the transformed Synth: "I couldn't let him live like that" (told in [[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 16
 
-- Forces [[Lady Soefra Anthem]] to heal the crew with a shotgun to her head, lets the twins escape, and sends [[Cadence]] to the hideout. Takes the first floor with Cade.
-- Opens the control-room gate with the five keys and tries to pull a cable; the Emperor wakes and freezes the crew with "Hold"; [[Baptiste]] kills him ([[Session 016 — Broken Promises|Episode 16]]).
+- Forces [[Lady Soefra Anthem]] to heal the crew with a shotgun to her head, lets [[Lady Soefra Anthem|Soefra]] escape ([[Roma]] kills [[Sephra Anthem]]), and sends [[Cadence]] to the hideout. Takes the first floor with Cade.
+- Opens the control-room gate with the five keys and, as Riff approaches, the Emperor wakes and freezes the crew with "Hold"; [[Baptiste]] kills him ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 
@@ -76,7 +77,7 @@ The sound of her footsteps leaving stayed with him longer than any song.
 
 ## Episode 18
 
-- Runs the kingdom himself; Baptiste only gives advice. Gives the crew the sabre-toothed tiger, wolf, dog and horses, for Tigor's W.G.A.R. reserve. His shotgun is repaired ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Runs the kingdom himself; Baptiste only gives advice. Gives the crew horses, the wolf cub [[Luu]] (Baptiste's) and a sabre-toothed tiger for Tigor's W.G.A.R. reserve. His shotgun is repaired ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 

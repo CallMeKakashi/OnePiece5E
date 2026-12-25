@@ -73,10 +73,12 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 ## Episode 2
 
 - Calls the ship by Den Den Mushi: warns of the Marine base at [[Spirit Cliff]], to hide [[Baptiste]]'s wings, of [[Linus Marrow|Linus]]'s ties to [[Sixfold]], and that Red's past may catch up (Tusk's men near Spirit Cliff). Points the crew toward [[Bramble]] for a Grand Line–capable ship ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Has had no reply from [[Blackhand]], asks the crew for backup and gives the route through [[Reverse Mountain]] and the [[Calm Belt]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 17
 
 - Speaks to the bedridden Baptiste only by den den mushi. Says the old man's disappearance has stranded Blackhand-flag islands and the unit cannot unify now; tells him to form his own crew, and that fleets mean nothing. Calls Rias a personal grudge. She sent the Gentle Giants as backup and lent [[Malak Samum]] ([[Session 017 — Agony of Choas|Episode 17]]).
+- Hands the den den mushi to "Trey", and Baptiste hangs up ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 

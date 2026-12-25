@@ -38,14 +38,17 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 - Marketplace altercation after party fights marines; parley with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s crew.
 - Sent by [[Linus Marrow]] to "test the waters"; declines helping with casino drink swap.
+- Speaks of a [[Sixfold]] treaty ("we can't kill him"), terms unknown ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
 - Drinks [[Linus Marrow]]'s test sample of the wine and passes out for about a minute ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Teaches [[Baptiste]] card tricks, and disagrees with [[Linus Marrow|Linus]] over trusting the crew with the ring business ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
 - Present during bank crisis; attacks [[Baptiste]] on the roof and throws him off; tries to reason with crew and takes free hits as a truce offer; reads the diary [[🎶 Red — “The Songbird of the Black Comet”|Red]] hands over; conflict with [[Delroth Halward]]'s agenda vs party survival.
+- Restrains [[Serica Corven|Serica]], takes [[Delroth Halward|Halward]]'s diary and offers a truce, then steps back as the fight resumes ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
 
@@ -70,15 +73,17 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 ## Episode 11
 
 - Joins the crew in the Spider's Nest nightmare. Talks with [[Daniel]] in the crow's nest: during the fight at Virellis they had to **fuse [[Liz]] and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise; his lead to undo it is to find Vireth. Daniel refuses to join them.
-- At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with an escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with another escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Is pounded down twice by [[Roma]] in the nightmare ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
 - Having rammed the clowns' speedboat at the end of Session 11, uses his speed-boosting fruit to catch back up to [[Bessy Jr|Bessie Jr]] and spends the fight distracting the crab so the crew can work on the handler ([[Session 012 — Clown Tricks|Episode 12]]).
+- Stops the party from killing [[Esper Grimrose]] after the Scorpion Unit attack and takes responsibility for her ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
-- After the Scorpion Unit ([[Kyle Bloodfin]] and [[Esper Grimrose]]) attacks the crew and Kyle is killed, stops the party from killing Esper and takes responsibility for her. Next morning, reading the news of [[Vireth]]'s attack on a South Blue Marine base, he takes it as a beacon for the Sixfold ("I'm here, come to me"); he and [[Serica Corven|Serica]] take the Scorpion Unit's ship and Esper and leave through the Calm Belt. The crew finds them gone when they wake ([[Session 013 — The Reaper|Episode 13]]).
+- Next morning, reading the news of [[Vireth]]'s attack on a South Blue Marine base, he takes it as a beacon for the Sixfold ("I'm here, come to me"); he and [[Serica Corven|Serica]] take the Scorpion Unit's ship and Esper and leave through the Calm Belt. The crew finds them gone when they wake ([[Session 013 — The Reaper|Episode 13]]).
 
 ## Episode 33
 

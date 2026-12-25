@@ -24,7 +24,7 @@ The **Gentle Giant Pirates** are a unit of the [[Blackhand]] crew. A small but c
 
 ## Episode 18
 
-- Fenris refuses to give up Dravos for free and proposes a Davy Back Fight (best of five, no devil fruits) with Dravos as the stake. Facade loses Game 1 to Bob ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Fenris refuses to give up Dravos for free and proposes a Davy Back Fight (three games, no devil fruits in the first) with Dravos as the stake. Facade loses Game 1 to Bob ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Related
 

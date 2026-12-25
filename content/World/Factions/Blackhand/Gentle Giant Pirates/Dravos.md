@@ -33,6 +33,7 @@ Brother of [[Droven Calligos]].
 ## Episode 15
 
 - Appears in the Decibella tower through PVC pipes (his Toneru Toneru no Mi) and pulls [[Cade Tigor Cooper|Cade]] out of Synth's feral attack. Heals Cade with a vial in the neck and says "the captain said you're supposed to help". Sends Cade back into the fight with a thumbs-up and tries to hold the beast with PVC pipes, but cannot. Offers to stay in the shadows ([[Session 015 — Animal Within|Episode 15]]).
+- Heals the downed [[Riff Sin]] as well as [[Cade Tigor Cooper|Cade]], and holds the tower key afterwards ([[Session 015 — Animal Within|Episode 15]]).
 
 ## Episode 16
 
@@ -49,7 +50,8 @@ Brother of [[Droven Calligos]].
 
 ## Episode 19
 
-- The crew wins all five bouts of the Davy Back Fight. Baptiste and Malphas find him in the forest, where he does not want to fight. Baptiste tells him his brother [[Droven Calligos|Droven]] is alive and held by the Marines, and Dravos agrees to work with the crew for now ([[Session 019 — The Walking Dead|Episode 19]]).
+- The crew wins all three games of the Davy Back Fight. Baptiste and Malphas find him in the forest, where he does not want to fight. Baptiste tells him his brother [[Droven Calligos|Droven]] is alive and held by the Marines, and Dravos agrees to work with the crew for now ([[Session 019 — The Walking Dead|Episode 19]]).
+- Blackhand's promise of a million per transport gives way to the deal to reunite him with [[Droven Calligos|Droven]] ([[Session 019 — The Walking Dead|Episode 19]]).
 
 ## Episode 21
 

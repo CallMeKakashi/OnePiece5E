@@ -41,6 +41,14 @@ At some point, Cane was captured by Germa and turned into a living weapon — a 
 - Advanced Haki user — his presence alone can halt a battlefield
 - Teaches both Haki and Rokushiki to his commanders
 
+## Episode 2
+
+- The First Fleet cannot be reached and [[Mira the Unbreakable|Mira]] has had no reply either: the first sign the old man is missing ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+
+## Episode 4
+
+- Reported missing; [[Serica Corven|Serica]] had a run-in with him a couple of years back ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+
 ## Related
 
 - [[Blackhand (Cyber)]] — weaponized cyborg form

@@ -30,6 +30,7 @@ The crew finishes the [[Circle of Clowns]] aboard their ship, wins over the Sea 
 4. **Giggles** — questioned, then killed by the crew.
 5. **The call** — a slave-trade contact answers the den den mushi; Baptiste impersonates Bubbles asking for a reward. Told to bring the slaves to South Blue.
 6. **Rest and return** — long rest on Bessie Jr's back mid-ocean, then back to W.G.A.R., where the Spider's Nest has already left.
+7. **Scorpion Unit** — the [[Shadow Guild]] pair attack; [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]] and [[Esper Grimrose]] is captured.
 
 ## Evidence
 

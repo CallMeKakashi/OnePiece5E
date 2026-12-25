@@ -33,7 +33,7 @@ World Government facility and bank branch on [[Spirit Cliff]]. The **branch dire
 
 ## Episode 5
 
-- Night raid: [[🎶 Red — “The Songbird of the Black Comet”|Red]] retrieves chest from director's cabin; marine/Sixfold battle at bank and casino — see [[Timeline/Undated/[Event] Shackles Broken]].
+- Night raid: [[🎶 Red — “The Songbird of the Black Comet”|Red]] retrieves chest from director's cabin; marine/Sixfold battle outside the bank — see [[Timeline/Undated/[Event] Shackles Broken]].
 
 ## Related
 

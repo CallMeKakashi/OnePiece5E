@@ -348,10 +348,12 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 2
 
 - Lands the finishing blow on the storm-driven Sea King. Buys a Heat dial (50,000 berries, "for boiling water") ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Had killed [[Kirro King]] in Episode 1; he and [[🎶 Red — “The Songbird of the Black Comet”|Red]] were the only ones who ate him ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
 - With the crew in the Spirit Cliff market, knocks out the special-armor marines and stashes the bodies; the crew loots marine armor, an info-phone Den Den Mushi (later crushed by [[Veyl Corven]]) and a radio ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Knocks out one of the marines ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
@@ -368,7 +370,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 6
 
 - Skillets [[Ben]] unconscious again, and persuades [[Daniel]] to take the crew north on the Spiders' ship.
-- Grabs Hallow's remote and cuts off a healing tendril of [[RyeNera]]; keeps two tendrils and the fibre layer for [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], and Hallow's office records for a reporter.
+- Grabs Hallow's remote and swipes at a healing tendril of [[RyeNera]] but misses; keeps two tendrils and the fibre layer for [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], and Hallow's office records for a reporter.
 - Takes Berserker at level 4. Presses the red button once they are safely at sea: the core collapses and [[Callisto]] sinks ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
@@ -378,6 +380,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 9
 
 - Beats [[B.O.B]] for 5th place; agrees to let Bob run some tests. Smashes into the brig, knocks [[Zim]] out and dangles her over the sea until [[Veyl Corven]] intervenes ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Is to get in contact with Lin at some point (done by [[Session 022 — The Missing Piece|Episode 22]]) ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
@@ -387,15 +390,17 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and fights it; [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting Daniel.
 - The Sulong form carries over to the waking world: he can't control it yet and it triggers only on a full moon, unlocked by being near Pasha's nightmare form.
-- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bore]] open to find "the Lord", and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bugor|Bore]] open to find "the Lord", and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Pounds [[Veyl Corven|Veyl]] down twice in his nightmare rampage ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
 - Levitated by [[Baptiste]] above the water to strike at the crab Sea King [[Bessy Jr|Bessie Jr]]. Provides the food and treats the crew uses to win over Bessie and her handler ([[Session 012 — Clown Tricks|Episode 12]]).
+- Grabbed by [[Kyle Bloodfin]], who gets Roma's neck in his jaws; [[Baptiste]] and [[Malphas]] kill him. Butchers and spices a clown to feed [[Bessy Jr|Bessie Jr]] ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
-- Grabbed by [[Kyle Bloodfin]], who holds his jaw over Roma's neck until someone tackles Kyle and they fall into the water. Knocked out with the crew by [[Graff Bolt]]'s Conqueror's Haki ([[Session 013 — The Reaper|Episode 13]]).
+- Knocked out with the crew by [[Graff Bolt]]'s Conqueror's Haki ([[Session 013 — The Reaper|Episode 13]]).
 
 ## Episode 14
 
@@ -406,6 +411,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 - Fights [[Treble]] in her indoor jungle of hung bodies (Roma thought they were minks). Shot through the shoulder, he rages with the skillet and eats his treats, but she keeps hiding. His skillet turns black with Armament Haki on one swing. She injects him with a serum and he falls into a dream of chasing Chiru. His Sulong is triggered and he cannot control it.
 - As a beast he kills Treble, tearing her in half, and puts her key in his hat. He then attacks [[Baptiste]], who knocks him out in two rounds. He wakes at the top with no memory.
 - Levels to 5 (Fighter). Meets [[Dravos]], who shifts the weight of his skillet. Answers the Emperor's question "Lunarfold till we die" ([[Session 016 — Broken Promises|Episode 16]]).
+- Kills [[Sephra Anthem]] with their skillet in the opening, before the tower ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 
@@ -413,11 +419,12 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 18
 
-- Downtime: cooks, teaches the horses to answer his whistles, and looks after the animals Riff gave the crew (sabre-toothed tiger, wolf, dog), bound for Tigor's W.G.A.R. reserve. Coaches a crewmate on cooking the tiger's meat. Trains Bob in martial combat ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Downtime: cooks, teaches the horses to answer his whistles, and looks after the animals Riff gave the crew (a sabre-toothed tiger for Tigor's W.G.A.R. reserve, and Baptiste's wolf cub [[Luu]]). Coaches a crewmate on cooking the tiger's meat. Trains Bob in martial combat ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 
 - Wins his Davy Back Fight bout against [[Malak Samum]] (called Malik) after a natural 20 on initiative and raging. Tries to take [[Riff Sin]] along in a wine barrel; Baptiste makes it conditional on finding the surviving twin. Follows her trail with Bob to a cliff and out to sea, loses it, and spends the night getting high with the panthers ([[Session 019 — The Walking Dead|Episode 19]]).
+- Food now restores an extra 1d8 to anyone who eats it ([[Session 019 — The Walking Dead|Episode 19]]).
 
 ## Episode 21
 

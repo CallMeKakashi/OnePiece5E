@@ -16,15 +16,15 @@ Bounty hunter. Half of the two-person Scorpion Unit with [[Esper Grimrose]]. The
 
 ## Personal Quests
 
-Hunt the Lunarfolds. Killed before he finished the job.
+Hunt the Lunarfolds. Killed by [[Baptiste]] and [[Malphas]] before he finished the job.
 
 ## Backstory
 
 Nothing established in play.
 
-## Episode 13
+## Episode 12
 
-- Arrives with [[Esper Grimrose|Esper]] on the crew's ship as they sail toward [[W.G.A.R.]] and attacks. Grabs [[Roma]], holding his jaw over Roma's neck; someone tackles him and they fall in the water. Killed in the fight, by one of the crew (not recorded which). Esper watches him die ([[Session 013 — The Reaper|Episode 13]]).
+- Attacks the crew with [[Esper Grimrose|Esper]]. Gets [[Roma]]'s neck in his jaws; [[Baptiste]] and [[Malphas]] punch him in the head together and kill him ([[Session 012 — Clown Tricks|Episode 12]]).
 - Before the crew arrived, he and Esper had wrecked W.G.A.R. looking for the Lunarfolds, until the [[Spider Nest Pirates|Spider's Nest]] drove them off.
 
 ## Related

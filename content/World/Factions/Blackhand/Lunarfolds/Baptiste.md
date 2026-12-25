@@ -138,14 +138,17 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 3
 
 - Crew ally at [[Spirit Cliff]] with his wings kept undercover while the crew plans the [[World Government Bank]] heist ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Knocks out one of the marines and takes [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s incapacitating drink ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
 - Plays the "Masquerade" persona, the face of the casino operation. Runs the tables, gets invited to a private poker game with Director [[Delroth Halward]], and the winnings consolidate to about 9,100,000 berries ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Learns card tricks from [[Veyl Corven|Veyl]] (a lasting gain) and plays dice with a gambler called "Hooks" ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
-- [[Veyl Corven]] offers to take three free hits from him as a truce. Reveals wings and takes off; his Devil Fruit later wrecks the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- [[Veyl Corven]] offers to take three free hits from him as a truce. Reveals wings and takes off; the newspapers later say his Devil Fruit wrecked the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Ordered to make sure "Sapia lives". [[Calder Voss|Voss]] sees his wings ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
 
@@ -155,6 +158,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - As captain, reads [[Hallow]]'s journal in the workshop; takes the journal, the burnt photo, Hallow's office key and ฿200,000.
 - His black hole pulls Hallow prone in the graveyard. The crew is named the [[Lunarfolds]] ([[Session 006 — Hallow's End|Episode 6]]).
+- Takes +2 Dexterity at level-up ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
@@ -163,24 +167,29 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 9
 
 - Captain while [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] is away. Spots and rescues [[Zim]]; trades Hallow's journal and ledgers for intel; [[Zim]] knows of "the Baptiste who was there about eight years ago". Learns of two Lunarian sightings. Agrees to owe [[Daniel]] a job. Beats [[Malphas]] in two rounds to stay at the top of the ranking ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- His wager in the captain's bout: "if I beat you, you join the crew for real" ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
 - With [[B.O.B]], first to break out of the crew's shared nightmare. **Puts on both [[Rings of Aegir]]** to reach [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]]'s nightmare; they latch onto his ring finger and pinky. In the throne-room nightmare the rings' patron claims him ("I am your patron") and demands he find its vessel and revive it; he refuses, and it vows to haunt him until he gives in ([[Session 010 — Sea of Nightmares|Episode 10]]).
 - **Ring powers** (magic item, not a respec): Wisdom-based warlock casting with 8 ring slots (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image), two Warlock spell slots with any two Warlock spells, Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save or nightmare visions and a level of exhaustion; three failures in a row temporarily shift him to evil.
+- Reaches for the bell fragment in the throne-room nightmare and the patron turns to look ([[Session 010 — Sea of Nightmares|Episode 10]]).
 
 ## Episode 11
 
 - Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[Spider Nest Pirates|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
 - At [[W.G.A.R.]] he frees a staffer ("I relieve you from your duties… return to the world") who runs off, and is the target of the bowling pin that starts the fight with the [[Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Knocks out [[Giggles D. Cloud]] after [[B.O.B|Bob]] warps him back ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
 - Casts levitate on [[Roma]] so he can hit the crab Sea King [[Bessy Jr|Bessie Jr]] from above the water while she grapples at the crew. After the fight, **impersonates [[Bubbles D. Clown|Bubbles]]** on the clowns' den den mushi to a slave-trade contact (name unknown), asking a reward for bringing the ship back intact with the "captured crew" — the clowns were already dead ([[Session 012 — Clown Tricks|Episode 12]]).
+- Kills [[Kyle Bloodfin]] with [[Malphas]] (a shared punch to the head), interrogates [[Esper Grimrose]] and takes one of her poison daggers. Asks [[Zim]] to find a trusted reporter to expose [[Mugen Industries|Mugen]] ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
-- Target, with [[Malphas]], of [[Esper Grimrose]]'s revenge: the crew killed her brother's Reaper unit in the past, and now [[Kyle Bloodfin]] dies in the Scorpion Unit's attack. Refuses to hand over the clown and crab to [[Graff Bolt]] and [[Melina Celeste]] and is knocked out with the crew by Graff's Conqueror's Haki. Afterwards Graff tells him the Marine-side story of the Unity War (Blackhand, [[Horus]] and Stella Celeste). ([[Session 013 — The Reaper|Episode 13]]).
+- Refuses to hand over the clown and crab to [[Graff Bolt]] and [[Melina Celeste]] and is knocked out with the crew by Graff's Conqueror's Haki. Afterwards Graff tells him the Marine-side story of the Unity War (Blackhand, [[Horus]] and Stella Celeste). ([[Session 013 — The Reaper|Episode 13]]).
+- Loses their wings to the nightmare ([[Session 013 — The Reaper|Episode 13]]).
 
 ## Episode 14
 
@@ -203,7 +212,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 18
 
-- Second week of downtime. Calls Mira for help with what is ahead; nothing offered beyond Malak. Holds his bell fragment and Kalla's together and tries to take off the three rings; the fragments resonate with the rings, which stay on. Asks Fenris for Dravos as guide to Zim, and accepts a Davy Back Fight for him (best of five, no devil fruits) ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Second week of downtime. Calls Mira for help with what is ahead; nothing offered beyond Malak. Holds his bell fragment and Kalla's together and tries to take off the three rings; the fragments resonate with the rings, which stay on. Asks Fenris for Dravos as guide to Zim, and accepts a Davy Back Fight for him (three games, devil fruits banned in the first) ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 
@@ -216,10 +225,11 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 21
 
 - Dreams of his body being cut up to feed a sick person and of blood drawn onto himself. Fails to blend into a judge's mansion and is thrown out. On Noosehold Malphas brings him the wanted posters; he tries to bluff a Marine, and forms the plan to reach Zim first. Goaded by Voss on the radio, he punches a man in the cathedral, burns two Marines to death, knocks three out and white-steps away. He chases Voss over rooftops with Malphas until a new white armor lands before him ([[Session 021 — House of Justice|Episode 21]]).
+- Takes a flying armor's laser (5 damage after deflecting). Voss has tortured Baptiste before ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 22
 
-- Fights Voss and a white G-45 armor outside the Valehart mansion, ends up low on HP, and knocks Voss out instead of killing him. Drives Voss's car through the mansion to the ship, ties Voss up in his room and pours candle wax on him. Tells Malphas he will support whatever he decides, and tells Zim the crew came for her ([[Session 022 — The Missing Piece|Episode 22]]).
+- Fights Voss and a white G-45 armor outside the Valehart mansion, ends up low on HP, and strikes with black lightning (a Conqueror's Haki coating). Drives Voss's car through the mansion to the ship, ties Voss up in his room and pours candle wax on him. Tells Malphas he will support whatever he decides, and tells Zim the crew came for her ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 

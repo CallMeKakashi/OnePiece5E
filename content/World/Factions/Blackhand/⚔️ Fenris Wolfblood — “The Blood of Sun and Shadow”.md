@@ -203,7 +203,7 @@ traits:
 
 ## Episode 18
 
-- Baptiste asks him for [[Dravos]] to guide the crew to Zim. He refuses to give him up free (finding Cline is hard, and the Gentle Giants have no reason to fight the Sixfold, with Linus unavailable) and proposes a Davy Back Fight: best of five, no devil fruits, Dravos the only stake ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Baptiste asks him for [[Dravos]] to guide the crew to Zim. He refuses to give him up free (finding Cline is hard, and the Gentle Giants have no reason to fight the Sixfold, with Linus unavailable) and proposes a Davy Back Fight: three games, no devil fruits, Dravos the only stake ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 

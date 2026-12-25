@@ -22,7 +22,7 @@ Roma and Linus free Zim from a seastone cell on Voss's warship; Baptiste, Malpha
 ## Beats
 
 1. **Reunion**: Linus pulls Roma out of the cells; Zim found tortured on a warship.
-2. **Voss fight**: Baptiste spares Voss; the white armor is wrecked.
+2. **Voss fight**: Malphas knocks Voss out and spares him; the white armor is wrecked.
 3. **Loot**: four serums, Mugen site papers and Droven's escort route.
 4. **Escape**: Voss's car driven through the Valehart mansion and aboard; the ship sails out under cannon fire.
 5. **Aftermath**: Voss tied up; Zim, Malphas and Baptiste talk.

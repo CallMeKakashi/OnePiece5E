@@ -56,17 +56,19 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 ## Open Questions
 
 - Who is her Marine correspondent in Loguetown, and where is the device?
-- What is [[Serica Corven]] accusing her of?
+- Did she know what the fruit was when she sent "him" there ([[Serica Corven]]'s accusation, unconfirmed)?
 - Who was the one friend she says she has lost ([[Session 022 — The Missing Piece|Episode 22]])?
 
 ## Episode 9
 
 - Spotted on a log at sea by Baptiste's natural-20 look-out roll; revived by Bob's owl with Cure Wounds. Reacts sharply to Vireth's name; says she has followed him about two weeks on a Marine's request. Veyl recognises her and asks about [[Astor]]; she knows him.
 - Locked in the brig with Daniel's key; her bag has a sea-prism latch and her notebook is blank (confirmed by Bob's Detect Magic and Investigation).
+- [[Serica Corven]] bangs on her cell and asks whether she knew what the fruit was when she sent him there (unconfirmed).
 - Trades intel for [[Hallow]]'s journal, the island blueprints and the shipment ledgers: Vireth went towards the South Blue with [[Liz]]; two Lunarian sightings; she gets Baptiste to confirm he works for Blackhand and asks what he really is.
-- Baptiste pulls her into the cell wall with a black hole; at night Serica accuses her over something to do with "him"; Roma knocks her out and dangles her over the sea; Veyl cuts her free ("we don't torture people").
+- After the trade, Baptiste pulls her into the cell wall with a black hole; Roma knocks her out and dangles her over the sea; Veyl cuts her free ("we don't torture people").
 - Next morning, under Bob's Detect Thoughts, she reveals that a Marine-held device could save Astor (Veyl then explains that Vireth is Astor and [[Ronan]] fused); tells Malphas of a white-haired, red-eyed flyer seen when Droven attacked a North Blue Marine post.
 - Leaves for Loguetown in Daniel's lifeboat with Veyl's radio, boosted by origami jet engines folded from her notebook; Bob keeps one of her sea-prism cuffs ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Her price for helping [[Malphas]] later is "what I need" ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 17
 

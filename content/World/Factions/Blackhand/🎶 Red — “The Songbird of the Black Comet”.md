@@ -199,6 +199,7 @@ Red blacks out — memory fractured ever since.
 ## Episode 2
 
 - [[Roma]]'s breakfast reveals a grim detail about [[Kirro King|Kirro]]. Buys studded leather armor at a marine surplus shop. [[Mira the Unbreakable|Mira]] warns him that "Tusk's men" operate near [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Only Red and [[Roma]] ate [[Kirro King]], whom Roma killed in Episode 1 ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 

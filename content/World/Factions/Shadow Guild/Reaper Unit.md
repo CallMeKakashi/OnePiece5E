@@ -14,4 +14,4 @@ A unit [[Baptiste]] and [[Malphas]] killed in the past; [[Esper Grimrose|Esper]]
 
 ## Sessions
 
-- [[Session 013 — The Reaper|Session 13]]
+- [[Session 012 — Clown Tricks|Session 12]]

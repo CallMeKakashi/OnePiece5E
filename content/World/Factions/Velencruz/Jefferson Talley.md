@@ -25,6 +25,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 21
+
+- Head butler of [[Judge Valehart]]'s household on [[Noosehold]]; [[Roma]] wins him over ([[Session 021 — House of Justice|Episode 21]]).
+
 ## Episode 24
 
 - Is cleaning up the damage when [[Roma]] goes out, tells him which fork to take at the crossroads towards the market, and is annoyed by Roma's questions about brothels, asking him to step outside. Prepares supper for the crew and brings them books ([[Session 024 — The Friendly Baron|Episode 24]]).

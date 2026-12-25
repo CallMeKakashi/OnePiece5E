@@ -114,3 +114,9 @@ scale: 0.09328358208955223 ### Real units/px (resolution) of your map
 recenter: false  
 darkmode: false ### marker
 ```
+
+## Aftermath
+
+- A noble named Soprano and a couple of other noble leaders are missing; everyone else is imprisoned, with few casualties ([[Session 017 — Agony of Choas|Episode 17]]).
+- [[Sephra Anthem]] is dead; [[Lady Soefra Anthem]] is at large (DM, 2026-12-25).
+- The jaw-locks explode if the wearer goes too far away ([[Session 014 — The Decibel Decree|Episode 14]]).

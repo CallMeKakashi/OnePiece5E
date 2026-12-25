@@ -20,7 +20,7 @@ related_events:
 
 ## Beats
 
-1. **Scorpion Unit** — [[Kyle Bloodfin]] and [[Esper Grimrose]] of the [[Shadow Guild]] attack the crew's ship on the way to W.G.A.R.; Kyle is killed, Esper captured.
+1. **Scorpion Unit** — moved to [[Session 012 — Clown Tricks|Episode 12]] (re-grill, 2026-12-25); Esper starts this episode as a captive.
 2. **Sixfold leave** — [[Veyl Corven]] and [[Serica Corven]] take Esper and the Scorpion Unit's ship through the Calm Belt after the [[Vireth]] news.
 3. **Marines** — [[Graff Bolt]] and [[Melina Celeste]] want the clown and crab; the party refuses slavery and Graff knocks the crew out with Conqueror's Haki.
 4. **W.G.A.R.** — crew wakes in the settlement, repairs the island, hears the Unity War story, recruits [[Cade Tigor Cooper|Tigor]] as helmsman.

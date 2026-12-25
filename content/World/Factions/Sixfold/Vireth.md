@@ -42,6 +42,10 @@ Vireth is not one person. [[Ronan]] found a fusion fruit in the North Blue about
 - [[Ronan]]: the fusion fruit.
 - [[Astor]]: the force fruit.
 
+## Episode 6
+
+- Had sent the [[Sixfold]] after the eight original Spiders (told on [[Callisto]]) ([[Session 006 — Hallow's End|Episode 6]]).
+
 ## Related
 
 - [[Sixfold]]

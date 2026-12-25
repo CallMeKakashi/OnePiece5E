@@ -53,20 +53,32 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 - Met at the inn on [[Ambercrest]]; boards the ship.
 - Combat support (healing); cleans sea-king gore from the deck via phase ability.
 - Den Den Mushi: Mira warns him off involving the crew in Sixfold affairs.
+- Takes a Sea King blood sample to test for poison; result pending ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
 - Examines the [[Rings of Aegir|black ring]] from [[Kirro King]] hideout; invites [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] to the [[Armada]].
 - Hands paper directions to his hideout (near casino / Sixfold area).
 - Sent [[Veyl Corven]] and [[Serica Corven]] to observe the crew at Spirit Cliff.
+- Cannot phase through sea prism stone, refuses to join the heist and keeps the ring for now ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
 - Examines the [[Rings of Aegir|black ring]] from [[Kirro King]]'s hideout; shares partial lore (scriptures, a Blackhand contact) and raises questions about Kirro's missing ship and crew ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Warns that hybrids at worst "die at birth"; the armour belonged to his friend, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s father. Sent [[Blackhand]] a copy of the ring scriptures [[Vireth]] and [[Liz]] found, asks Saplea to hold the ring, and is at odds with [[Veyl Corven|Veyl]] over trusting the crew with it ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
 - Steps into the street/rooftop clash at [[Spirit Cliff]] and burns the deed cache in the [[World Government Bank]], changing what everyone is fighting for ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Is confronted by [[Delroth Halward|Halward]] over the burned deeds ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+
+## Episode 9
+
+- [[Veyl Corven|Veyl]] says Linus has worked for years on the fusion that made [[Vireth]] ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+
+## Episode 11
+
+- Left long ago to find a way to undo [[Liz]]'s fusion; [[Zim]]'s news gives hope ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 21
 

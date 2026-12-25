@@ -310,6 +310,10 @@ traits:
   desc: [[/attack extended]]. [[/damage extended]].
 ```
 
+## Episode 11
+
+- Met as the smoking "tiger" performer at [[W.G.A.R.]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+
 ## Episode 13
 
 - Worker on [[W.G.A.R.]] (the tiger-costumed one) and the younger brother of [[Bugor]], the bear who runs the island. Joins the crew as helmsman: Bugor asks them to take him because he always wanted to sail, is wasting his potential there and is a skilled helmsman, and because the reserve needs animals to restart. Tigor reluctantly agrees ([[Session 013 — The Reaper|Episode 13]]).
@@ -324,7 +328,7 @@ traits:
 
 ## Episode 16
 
-- Stays on floor 1 to help [[Riff Sin]]. Fails to grapple one of the Anthem twins as they flee ([[Session 016 — Broken Promises|Episode 16]]).
+- Stays on floor 1 to help [[Riff Sin]]. Fails to grapple [[Lady Soefra Anthem]] as she flees ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 
