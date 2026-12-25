@@ -64,6 +64,7 @@ All timeline entries in 1478 (events, newspapers, backstory).
 - [[1478-12moon [Newspaper] Grand Line Tribune — Morning]]
 - [[1478-16sun [Newspaper] Grand Line Tribune — Evening]]
 - [[1478-22moon [Newspaper] Grand Line Tribune — Evening]]
+- [[1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited]]
 
 
 ## Undated
@@ -74,8 +75,10 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 
 2 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 (P1+P2) → 21 → 22 → 23 → 24 → 25 → 26 → 27 → 28 → 29 → 30 → 31 → 32 → 33 → 34 · *(no Episode 7)*
 
+- [[[Backstory] Annihilation Awaits]]
 - [[[Backstory] B.O.B. — Laissez Faire and the Son of the Sea]]
 - [[[Backstory] B.O.B. — The Compression Cannon]]
+- [[[Backstory] Baptiste — First Mark]]
 - [[[Backstory] Blackhand Cane — Raid Kingdom]]
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]
 - [[[Backstory] Joker — Man in Red]]
@@ -128,6 +131,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 
 ## Related
 
+- [[Chronology]] — sessions, newspapers and lore drops in one list
 -  — `#world-lore`, `🧬│bounty-posters`, and other export quarries
 - 
 - [[Dates]] — campaign year and historical anchors (1476–1478)
