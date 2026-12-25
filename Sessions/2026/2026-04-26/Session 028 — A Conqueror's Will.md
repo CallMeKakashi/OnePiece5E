@@ -23,8 +23,8 @@ aliases:
 ## Cast
 
 - PC: [[Baptiste]]
-- Braveheart Pirates: [[Mira the Unbreakable|Mira]], [[Tray]]
-- Giuseppe family: [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] (innkeeper)
+- [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]]
+- [[Guiseppi Family|Giuseppe family]]: [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] (innkeeper)
 
 ## Where/When
 

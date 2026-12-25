@@ -35,7 +35,7 @@ sources: [
 ### Major NPCs
 
 - [[Linus Marrow]] (doctor / passenger)
-- [[Mira the Unbreakable|Mira]] (Den Den Mushi contact; Blackhand)
+- [[Mira the Unbreakable|Mira]] (Den Den Mushi contact; [[Blackhand]])
 - [[Kirro King]] (“Kirro”; referenced via the meal incident)
 - [[Bramble]] (mentioned; next-step shipwright/contact)
 
@@ -49,9 +49,9 @@ sources: [
 
 - **Crew composition changed**: [[Baptiste]] joins the crew under “orders” to make allies.
 - **Gear & capability changed**: Saplea upgrades the Dreadnaught suit by integrating chain mail; the party acquires/tries out multiple dials and marine surplus.
-- **Route & priorities set**: Proceed to [[Spirit Cliff]] with caution (Marine base); plan pivots toward finding [[Bramble]] for a ship capable of reaching the Grand Line (possibly via reverse mountain / Calm Belt constraints).
+- **Route & priorities set**: Proceed to [[Spirit Cliff]] with caution (Marine base); plan pivots toward finding [[Bramble]] for a ship capable of reaching the Grand Line (possibly via reverse mountain / [[Calm Belt]] constraints).
 - **Conflict resolved**: Sea King defeated in storm; ship survives but is blood-soaked (later “cleaned” via Linus phasing the remains/blood out into the sea).
-- **Info revealed**: Mira warns about Spirit Cliff’s Marines, secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[Sixfold]]; Red is warned about “Tusk’s men” operating near Spirit Cliff.
+- **Info revealed**: Mira warns about Spirit Cliff’s [[Marines]], secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[Sixfold]]; Red is warned about “[[Tusk]]’s men” operating near Spirit Cliff.
 - **Ambercrest context**: [[Ambercrest]] is an East Blue lumber island east of [[Blackwater Isle]]. Before departure, the crew had an encounter with [[Kirro King|Kirro]] near his forest stronghold, backed by hired bandits.
 
 ## Links
@@ -86,7 +86,7 @@ sources: [
 - **Money gained**:
   - Sold/traded bulk leather armor + tires for **150,000 berries** (per transcript shop deal)
 - **Notable “changes”**:
-  - Saplea makes progress on the puzzle box (6 of 100).
+  - Saplea makes progress on the [[Puzzle Box|puzzle box]] (6 of 100).
   - Linus uses his phasing ability to remove Sea King remains/blood from the deck (ship state reset).
   - Dial purchases end at **jet + heat** (no other dials bought).
 

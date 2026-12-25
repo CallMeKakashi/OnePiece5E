@@ -51,7 +51,7 @@ aliases:
 ## Actual play outcomes
 
 - **Reunion**: the two parties come together on Callisto. [[Baptiste]] and [[Roma]] arrive via Reverse Mountain with Veyl and Serica; [[Malphas]] and [[B.O.B]] stow away on a Germa merchant ship to Harpoon Cay.
-- **Hallow's lure**: Hallow, a lineman, points them to a large building and claims there is a clue about Vireth there.
+- **Hallow's lure**: Hallow, a lineman, points them to a large building and claims there is a clue about [[Vireth]] there.
 - **Spider ambush**: the Spiders attack. Veyl and Serica are cut off and fight Ben.
 - **Garbage chute**: the rest of the party falls down a garbage chute and fights Daniel and Chloe. Meanwhile Hallow, in the control room, tries to crush them with the trash compactors.
 - **Prisoners**: Chloe and Daniel are beaten and tied up.
@@ -60,7 +60,7 @@ aliases:
 
 ## Open threads
 
-- **Vireth clue**: was there ever a real lead on Vireth, or only the bait? ("find Vireth… start going after the list", [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|interlude]]) **Update**: [[Session 009 — The Lunarfold Tournament Part 2|Episode 9]] — Zim places Vireth in the North Blue heading south with Liz, and reveals he is Astor and Ronan fused.
+- **Vireth clue**: was there ever a real lead on Vireth, or only the bait? ("find Vireth… start going after the list", [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|interlude]]) **Update**: [[Session 009 — The Lunarfold Tournament Part 2|Episode 9]] — [[Zim]] places Vireth in the North Blue heading south with [[Liz]], and reveals he is Astor and Ronan fused.
 - **Spider grudge**: why do the Spiders blame Sixfold? This is answered in part in [[Session 006 — Hallow's End]] (the ring disaster).
 
 ## Loot & changes

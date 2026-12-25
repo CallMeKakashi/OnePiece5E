@@ -17,14 +17,14 @@ aliases:
 
 ## TL;DR
 
-- The Davy Back Fight for [[Dravos]] ends with the crew winning all five bouts. After Game 1 in S18, [[B.O.B]] beats [[Shako]], [[Roma]] beats [[Malak Samum]], the Battle of Beasts goes to the crew's animal, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
-- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the Marines, and Dravos agrees to work with the crew for now.
+- The [[Davy Back Fight]] for [[Dravos]] ends with the crew winning all five bouts. After Game 1 in S18, [[B.O.B]] beats [[Shako]], [[Roma]] beats [[Malak Samum]], the Battle of Beasts goes to the crew's animal, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
+- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[Marines]], and Dravos agrees to work with the crew for now.
 - Roma tries to take [[Riff Sin]] along in a barrel; Baptiste makes it conditional on finding the surviving twin. Roma and Bob chase her trail to the sea and lose it. The crew leaves at sunrise.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
-- Gentle Giant Pirates: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
+- [[Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
 - Decibella: [[Riff Sin]]
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
 
@@ -37,12 +37,12 @@ aliases:
 > What happened comes from the transcript ([[Episode 19 - The Walking Dead]]), grilled with the DM on 2026-10-02. The prep below is not canon.
 
 1. **The Davy Back Fight finishes (the crew wins all five bouts; Game 1, Bob over Facade, was in [[Session 018 — Gentle Giant Pirates|S18]]).** The bouts below finish it; no devil fruit powers.
-   - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the Cursed Bloodstone (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
+   - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the [[Cursed Bloodstone]] (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
    - **Roma vs Malak Samum** (called Malik). Roma rolls a natural 20 on initiative and rages. Malak heals 40 but Roma wins.
    - **Battle of Beasts.** The crew's animal wins the race; Fenris's monkey passes out. Roma accuses the other side of cheating with a banana.
    - **Baptiste vs Fenris.** Baptiste uses Haste, a clone, his astral arm, Stunning Strike and his elemental domain. The first punch that lands knocks Fenris out in round 1.
 2. **Aftermath.**
-   - Baptiste tells Fenris to get stronger before going after [[Cline The Plague|Cline]]; anything to do with the Sixfold is going to be difficult.
+   - Baptiste tells Fenris to get stronger before going after [[Cline The Plague|Cline]]; anything to do with the [[Sixfold]] is going to be difficult.
    - Bob talks to [[Facade]], who cannot remember the name of the person who mended him after the blowup. It means nothing to Bob; they part as "brothers from different mothers" and the handshake leaves bad-smelling blood on Bob's hand.
    - Baptiste gives the people of Decibella a farewell speech.
 3. **Dravos.** Malphas and Baptiste find him in the forest. Baptiste calls Mira, who gives him free rein, and learns Dravos's brother is [[Droven Calligos|Droven]], captured by the Marines. Dravos is told Droven is alive and the crew means to free him. He agrees to work with the crew for now. The crew plans to leave at sunrise.
@@ -66,7 +66,7 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - **Dravos**: works with the crew for now, to reach Droven in the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed.
-- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on Noosehold and Voss says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
+- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on [[Noosehold]] and [[Calder Voss|Voss]] says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): [[Linus Marrow|Linus]] and Dravos free him.
 - **Sephra**: escaped; the trail ended at sea, so she is still loose. Update (DM, 2026-12-24): she is the only noble still alive and probably has some Anthem troops.
 - **Riff**: stays on Decibella; Roma's attempt to take him is closed unless the twin is found.
 - **Facade's creator**: Facade cannot recall the name of whoever mended him after the blowup.

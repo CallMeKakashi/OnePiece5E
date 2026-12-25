@@ -22,7 +22,7 @@ Notes
 
 1. Rum took over the business when mezkal passed away  and most of his older brothers had died -- ominous vibe not sure good or bad... treats allies with respect has a leaders coldness and authority whern speaking
 2. Rhum - more docile deosnt really speak much in meetings just stays out of the way
-3. Whisky - Left the business runs a local bar tries to keep people outta trouble and shelters anyone who needs help
+3. [[Whisky Guiseppi|Whisky]] - Left the business runs a local bar tries to keep people outta trouble and shelters anyone who needs help
 4. Brandy - Cruel, doesnt take shit from anyone mostly independent doesnt trust outsiders
 5. Gin - Doesnt like the family, tries to stay awya from them as much as he can... has a grassroots pirate crew , but no one in the family knows abt it eceot fro whisky
 6. Vodka - One of the very few still loyal siblings for Rum, follows orders , odes whats asked and very monotone and to the point doesnt talk much
@@ -30,14 +30,14 @@ Notes
 
 | Character                       | Art       | Token | Backstory         | Faction                          | Powers/Role                          |
 | ------------------------------- | --------- | ----- | ----------------- | -------------------------------- | ------------------------------------ |
-| Mira(28)                        | Done      | -     | I have it         | Blackhand                        | air+captain                          |
-| JuLee(10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
+| [[Mira the Unbreakable\|Mira]](28)                        | Done      | -     | I have it         | [[Blackhand]]                        | air+captain                          |
+| [[Ju Lee Caneheart\|JuLee]](10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
 | Tray (18)                       | Done      | -     | I have it         | Blackhand                        | eyes+navigator                       |
 | Tom (20)                        | Done      | -     | I have it         | Blackhand                        | swordsman+assistant+medic            |
-| King(37)                        | done      | -     | I have it         | Royal Flush Gang / Capone Family | Leader of RFG+ mythical zoan         |
-| Queen(33)                       | done      | -     | I have it         | Royal Flush Gang / Capone Family | Financier + spy                      |
+| [[King]](37)                        | done      | -     | I have it         | [[Royal Flush Gang]] / [[Capone Family]] | Leader of RFG+ mythical zoan         |
+| [[Queen]](33)                       | done      | -     | I have it         | Royal Flush Gang / Capone Family | Financier + spy                      |
 | Arno Capone (32)                | done      | -     | I have it         | Capone Family                    | Thug/Grunt                           |
-| Mezcal Guiseppi (85)            | done/dead | -     | I have it         | Guiseppi Family                  | previous boss of the Guiseppi Family |
+| Mezcal Guiseppi (85)            | done/dead | -     | I have it         | [[Guiseppi Family]]                  | previous boss of the Guiseppi Family |
 | Scotch (65, M)                  | dead      |       | will decide later | Guiseppi Family                  |                                      |
 | Bourbon (54, M)                 | dead      |       | will decide later | Guiseppi Family                  |                                      |
 | Rum Guiseppi(45)                | done      | -     | I have it         | Guiseppi Family                  | current boss of the Guiseppi Family  |

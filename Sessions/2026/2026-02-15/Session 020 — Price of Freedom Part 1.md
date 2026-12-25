@@ -25,7 +25,7 @@ aliases:
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
 - Freefield: [[Rashid al-Saffar]], [[Bramble]] (the shipwright who quoted the price), a captive woman (unnamed)
-- Sand Rats: [[Khael Dhamar]]
+- [[Sand Rats]]: [[Khael Dhamar]]
 - Decibella: [[Riff Sin]]
 
 ## Where/When

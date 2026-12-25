@@ -19,7 +19,7 @@ aliases:
 
 - [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[Sharkfin Pirates]] arrive at [[Freefield]], kill Mayor [[Rashid al-Saffar]] and loot his house.
 - The crew fights the Sharkfins alongside [[Khael Dhamar]]: Mitch and the teleporting fighter die, the pistol user is knocked out, and [[Eric]] is let go.
-- The crew recovers the loot bag and uses it to pay for the repairs. [[Khael Dhamar|Khael]]'s Sand Rats take the captives away. No level-up.
+- The crew recovers the loot bag and uses it to pay for the repairs. [[Khael Dhamar|Khael]]'s [[Sand Rats]] take the captives away. No level-up.
 
 ## Cast
 

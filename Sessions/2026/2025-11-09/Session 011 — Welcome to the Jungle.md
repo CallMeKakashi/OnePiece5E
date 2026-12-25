@@ -18,8 +18,8 @@ aliases:
 ## TL;DR
 
 - The crew enters the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning Virellis town square), beats a nightmare-only **Pasha**, and wakes. Roma unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs Baptiste.
-- [[Veyl Corven|Veyl]] tells [[Daniel]] that Liz and Sister Elise were **fused with Vireth's power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
-- Bob's fuel core crashes and Roma revives him. The party reaches **W.G.A.R.** and meets the **Circle of Clowns**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, one clown escapes by speedboat (Malphas chases and Veyl rams it before it reaches the Calm Belt), and the crew is left adrift at sea.
+- [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were **fused with Vireth's power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
+- Bob's fuel core crashes and Roma revives him. The party reaches **W.G.A.R.** and meets the **Circle of Clowns**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, one clown escapes by speedboat (Malphas chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
 
 ## Cast
 
@@ -32,15 +32,15 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] (Sixfold)
+- [[Veyl Corven]] ([[Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Other actors
 
 - [[Daniel]] · [[Ben]] · [[Chloe]]
-- Bore the bear (W.G.A.R. ticket-taker, in costume)
-- Giggles D. Cloud, captain of the Circle of Clowns, and his "brothers"
-- In the nightmare only: a nightmare version of Pasha (a Sixfold lion-mink), and the patron
+- [[Bore]] the bear ([[W.G.A.R.]] ticket-taker, in costume)
+- [[Giggles D. Cloud]], captain of the [[Circle of Clowns]], and his "brothers"
+- In the nightmare only: a nightmare version of [[Pasha]] (a Sixfold lion-mink), and the patron
 
 ## Where/When
 
@@ -60,7 +60,7 @@ aliases:
 ### Real — aftermath
 
 - Roma's **Sulong form** carries over to the waking world. He cannot control it yet, and it only triggers on a full moon. It was unlocked by being near Pasha's nightmare form, and the moon triggered it as it does for minks.
-- Veyl and Daniel talk in the crow's nest. Veyl tells him that during the fight at Virellis they had to **fuse Liz and Sister Elise** with Vireth's power to hold an explosion. Liz now has only the barrier fruit and no memory of Elise. Veyl offers a lead to undo the fusion by finding Vireth. Daniel is shocked and refuses to join them: he has to report to **Simon** and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back.
+- Veyl and Daniel talk in the crow's nest. Veyl tells him that during the fight at Virellis they had to **fuse Liz and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has only the barrier fruit and no memory of Elise. Veyl offers a lead to undo the fusion by finding Vireth. Daniel is shocked and refuses to join them: he has to report to **Simon** and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back.
 - **Bob's crash**: Bob is found cold, with no pulse and a dim blue orb in his chest. Malphas's shock does nothing, so Roma pours four chemical jars from Bob's journal (ammonia, baking soda, acetic acid, methane, ethanol and salt) into his core, and he reboots. He has no memory of the crash. **Rule**: Bob has a fuel core that runs on **salt**; he can crash again without it.
 
 ### W.G.A.R.
@@ -91,7 +91,7 @@ Cross-session ledger: [[Open Threads]].
 
 - ~~**Clown captain**~~ — resolved in [[Session 012 — Clown Tricks|Session 12]]: Giggles D. Cloud was brought back, questioned and killed by the crew; the other clowns died in combat. A slave-trade contact on the den den mushi remains.
 - ~~**W.G.A.R. and the "Lord"**~~ — resolved in [[Session 013 — The Reaper|Session 13]]: there is no Lord; the staff were playing up their characters for visitors.
-- **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed. Update ([[Session 022 — The Missing Piece|S22]]): Linus says Pasha, a former Sixfold friend, is at Zou.
+- **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed. Update ([[Session 022 — The Missing Piece|S22]]): [[Linus Marrow|Linus]] says Pasha, a former Sixfold friend, is at [[Zou]].
 - **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled. Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled; it triggers even in human form.
 - **Liz and Elise**: fused with Vireth's power; Liz keeps only the barrier fruit. Veyl's lead to undo it is to find Vireth.
 - **Simon's reaction** to Daniel's crew helping destroy the Doctor's island.

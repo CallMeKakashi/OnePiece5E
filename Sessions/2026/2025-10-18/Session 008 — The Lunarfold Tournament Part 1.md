@@ -33,7 +33,7 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] (Sixfold)
+- [[Veyl Corven]] ([[Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Spider's Nest (aboard their own ship)
@@ -53,7 +53,7 @@ aliases:
 - **Malphas** wants to find his sister ([[Alice]]), then free the others who were captured with them. Day 1 he meditates to build his energy; day 2 he trains with Veyl; day 3 he flies above the ship, practising discharging lightning into his legs for speed.
 - **Roma** cooks nonstop: curing, smoking and dehydrating meat, "in three places at once". He brings bowls to the Spider's Nest crew, then collapses at breakfast. Bob wakes him with a bucket of ice water.
 - **Serica** spends all three days scrubbing the deck.
-- **Bob** shuts himself in a storeroom, studying the crew's fighting styles to improve his survivability. His mission is to find out what happened to the missing **Second Fleet commander**, Goro ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]). He realises almost everyone aboard has a devil fruit and questions Roma and Baptiste. Roma admits he ate his while taste-testing it, and that something happens when he gets angry. Baptiste says "not that I remember".
+- **Bob** shuts himself in a storeroom, studying the crew's fighting styles to improve his survivability. His mission is to find out what happened to the missing **Second Fleet commander**, [[Goro]] ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]). He realises almost everyone aboard has a devil fruit and questions Roma and Baptiste. Roma admits he ate his while taste-testing it, and that something happens when he gets angry. Baptiste says "not that I remember".
 
 ### Ranking tournament
 
@@ -87,12 +87,12 @@ Cross-session ledger: [[Open Threads]].
 - **Halward's ledger**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
 - **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
 - **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
-- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): Droven says the same mist took the old man and his captain.
+- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain.
 - **Finals**: **Resolved** in [[Session 009 — The Lunarfold Tournament Part 2|Part 2]]: Malphas beat Veyl, Roma beat Bob, and Baptiste beat Malphas.
 
 ## Loot & changes
 
-- Bob now holds Saplea's puzzle box.
+- Bob now holds [[Puzzle Box|Saplea's puzzle box]].
 
 ## Prep (before play)
 

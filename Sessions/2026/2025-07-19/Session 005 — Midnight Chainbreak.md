@@ -37,7 +37,7 @@ sources: [
 ### Major NPCs / factions in play
 
 - [[Serica Corven]] · [[Veyl Corven]] ([[Sixfold]])
-- [[Calder Voss]] (Marines)
+- [[Calder Voss]] ([[Marines]])
 - [[Delroth Halward]] (pulling strings behind the response)
 
 ## Where/When
@@ -60,10 +60,10 @@ sources: [
 
 - **What’s in the chest?**: **Resolved** — the chest contained the **deed to Bramble’s shipwright company** on [[Spirit Cliff]].
 - **Why Sixfold were sicced on the crew**: **Resolved** — [[Delroth Halward|Delroth]] directed them to intercept the crew, but they turned and **joined the Blackhand unit**, driving back [[Calder Voss|Vorro]]'s forces; their pardon is void and full bounties were restored ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). They travel with the crew afterwards ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
-- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the Mugen **G-45 Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by Nikolai's mist.
+- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the [[Mugen Industries|Mugen]] **G-45 Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist.
 - **Halward’s leverage**: **Clarified** — Halward was pressuring the town by taking inhabitants hostage, since many locals had deeds tied up with him at the bank.
 - **Deeds burned**: **Resolved** — [[Delroth Halward|Halward]] was detained for debt-based coercion ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
-- **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered Bramble's chest (DM, 2026-10-01).
+- **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered [[Bramble]]'s chest (DM, 2026-10-01).
 - **Baptiste's flight (cliffhanger)**: **Resolved** — the crew regrouped the next morning at an abandoned warehouse ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
 
 ## Loot & changes

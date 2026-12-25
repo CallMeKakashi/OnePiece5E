@@ -9,7 +9,7 @@ sources:
 
 # Juniper Islands
 
-Island group made up of [[Brooktown]], [[Yorktown]] and [[Westtown]]. The Giuseppe family and Mira's Braveheart Pirates are based here, and the Giuseppe–Capone feud plays out across the islands ([[Capone Family]], [[Guiseppi Family]]). The crew arrived by sailing through a waterfall into a cave ([[Session 026 — Daliance of Hearts|Episode 26]]).
+Island group made up of [[Brooktown]], [[Yorktown]] and [[West Town]]. The Giuseppe family and Mira's Braveheart Pirates are based here, and the Giuseppe–Capone feud plays out across the islands ([[Capone Family]], [[Guiseppi Family]]). The crew arrived by sailing through a waterfall into a cave ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 26
 

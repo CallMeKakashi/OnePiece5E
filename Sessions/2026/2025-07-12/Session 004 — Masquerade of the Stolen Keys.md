@@ -50,7 +50,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 
 - **Cleaned comms / trackers**: the crew removes/defeats marine trackers in captured Den Den Mushi/radios and sets up private comms.
 - **Disguises locked in**: aliases established for the operation (Masquerade / Raven / Oroboros) with masks and token “transforms” for the heist.
-- **Ring thread advanced**: [[Linus Marrow]] examines the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout; shares partial lore (scriptures, Blackhand contact) and raises questions about Kirro’s missing ship/crew.
+- **Ring thread advanced**: [[Linus Marrow]] examines the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout; shares partial lore (scriptures, [[Blackhand]] contact) and raises questions about Kirro’s missing ship/crew.
 - **Casino run succeeds**: [[Baptiste]] runs the tables and gets invited to a private poker game with director Halward; winnings consolidate to **~9,100,000 berries**.
 - **Keys lifted**: [[🎶 Red — “The Songbird of the Black Comet”|Red]] (in marine boots/guise) hides in the bathroom; Halward drinks the drugged wine (Saplea’s own) and passes out there, and Red drags him into a stall, takes his **keys** and glimpses a small notebook tied to Halward’s corruption.
 - **Also**: [[Linus Marrow]] checks Saplea’s catatonic shocks; Veyl drinks a test sample of the wine and passes out briefly; [[Serica Corven|Serica]] takes Roma and Red to target practice; [[Lucien]] offers Baptiste work for the World Government Bank.
@@ -70,7 +70,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 
 - **World Government Bank raid**: **Immediate next step** — the keys are the lever for the director’s cabin and vault access. (Resolved in play in Episode 5; see [[Timeline/Undated/[Event] Shackles Broken]] and `[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]` for in-world reaction.)
 - **What’s in Bramble’s chest**: **Resolved** — the chest contained the **deed for Bramble’s shop** on Spirit Cliff; Halward was increasing the interest on it, so Bramble wanted it gone.
-- **Rings of Aegir / scriptures**: **Ongoing** — who made the rings, what the “entities” are, and what happened to Kirro’s ship/crew. Update ([[Session 025 — Fire Storm|S25]]): Aegir is in the rings and three are on Baptiste (S17); Kirro's ship and crew are still unknown.
+- **Rings of Aegir / scriptures**: **Ongoing** — who made the rings, what the “entities” are, and what happened to Kirro’s ship/crew. Update ([[Session 025 — Fire Storm|S25]]): [[Aegir]] is in the rings and three are on Baptiste (S17); Kirro's ship and crew are still unknown.
 - **Sixfold entanglement**: **Updated** — the crew is on **good terms** with [[Sixfold]] at this point. Sixfold are familiar with the ring from a prior encounter in the **[[Virellis Kingdom|Virellis kingdom]]** (New World).
 - **Ship purchase math**: **Resolved** — at this point the take is ~9.1M toward a ~20M ship quote (per table talk), but in the end the **chest job paid for the ship**: [[Bramble]] gave the crew a new ship for completing it (DM, 2026-10-02).
 

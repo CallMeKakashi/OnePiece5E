@@ -32,7 +32,7 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] (Sixfold)
+- [[Veyl Corven]] ([[Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Spider's Nest (aboard, asleep)
@@ -41,7 +41,7 @@ aliases:
 
 ### In the nightmares only
 
-- [[Calder Voss]] and G-45 Marines · "Project Wonderland" (wearing [[Alice]]'s face) · visions of [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Bob's mother · the patron
+- [[Calder Voss]] and [[G-45]] [[Marines]] · "Project Wonderland" (wearing [[Alice]]'s face) · visions of [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Bob's mother · the patron
 
 ## Where/When
 
@@ -59,7 +59,7 @@ aliases:
 ### Nightmare 2 — the crew's shared ambush
 
 - An explosion rocks the ship. Over a den den mushi a Marine ship demands surrender; [[Daniel]] says he called them in and traps Baptiste, Malphas and Bob in bars.
-- [[Calder Voss|Voss]] arrives with the G-45 armours "in the name of [[Commodore Briggs]]", wanting the two Lunarians alive for Mugen research, and unleashes **Project Wonderland**: a winged armour that, when Roma tears its helmet off, wears Malphas's sister's face with the eyes and mouth stitched shut. Veyl and Serica are missing.
+- [[Calder Voss|Voss]] arrives with the G-45 armours "in the name of [[Commodore Briggs]]", wanting the two Lunarians alive for [[Mugen Industries|Mugen]] research, and unleashes **Project Wonderland**: a winged armour that, when Roma tears its helmet off, wears Malphas's sister's face with the eyes and mouth stitched shut. Veyl and Serica are missing.
 - Two bodies hang from the Marine ship's mast: [[🎶 Red — “The Songbird of the Black Comet”|Red]] and **Bob's mother**. Voss taunts Bob that her last word was "Basilisk". Bob reveals he changed his name and identity so that nothing he did would reach his family.
 - The fight: Roma kills Daniel by dropping on him from Baptiste's grip; Ben drowns; Baptiste and Roma kill or throw off the Marines; Bob warps Voss into the sea, then drags him under.
 - **The tells**: no smoke from the cannons, no birds or animals, no wind; Bob's mother has no wrinkles, though she should have aged. Bob and Baptiste snap out of it first and pull the others out.
@@ -98,9 +98,9 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - ~~**Spider's Nest still trapped** in their own shared nightmare.~~ Resolved in [[Session 011 — Welcome to the Jungle|Session 11]] (the crew won the nightmare).
-- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): Aegir took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste.
+- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste.
 - **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update (DM, 2026-10-02): the nightmares did not return; Aegir takes things from Baptiste by mood instead.
-- **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): Ace's file places Bob at Basilisk Point, raised by a woman called Elara.
+- **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): [[The Ace|Ace]]'s file places Bob at [[Basilisk Point]], raised by a woman called [[Elara]].
 - **Vireth "killed"** in the throne-room memory: resolved (DM, 2026-10-02). It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.
 
 ## Loot & changes

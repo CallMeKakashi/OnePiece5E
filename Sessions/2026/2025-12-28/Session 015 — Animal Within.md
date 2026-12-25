@@ -18,9 +18,9 @@ aliases:
 
 ## TL;DR
 
-- In the tower trials, [[Cade Tigor Cooper|Cade]] and [[Riff Sin]] beat his cousin [[Synth]], who injects a "6/6" serum and turns into a feral llama-beast; [[Dravos]] arrives through PVC pipes and heals Cade, and Synth is finally shot dead.
+- In the tower trials, [[Cade Tigor Cooper|Cade]] and [[Riff Sin]] beat his cousin [[Synth]], who injects a [[6-6 Serum|"6/6" serum]] and turns into a feral llama-beast; [[Dravos]] arrives through PVC pipes and heals Cade, and Synth is finally shot dead.
 - [[Malphas]] fights [[Bass Tremor]] (armored hammer-and-shield leader of [[Tremor]]) and is hammered down.
-- [[Baptiste]] fights [[Coda]], the new leader of the [[Soundless 5]], who imitates techniques he has personally seen (Horus's void, Blackhand's black blade), takes about 84 damage, and stabs Baptiste through the heart.
+- [[Baptiste]] fights [[Coda]], the new leader of the [[Soundless 5]], who imitates techniques he has personally seen (Horus's void, [[Blackhand]]'s black blade), takes about 84 damage, and stabs Baptiste through the heart.
 - Both fights end unresolved; the rescues are deferred to the next session. [[Roma]] and [[B.O.B]]'s fights are teased.
 
 ## Cast
@@ -39,7 +39,7 @@ aliases:
 - [[Bass Tremor]] ([[Tremor]]): fights Malphas
 - [[Coda]] ([[Soundless 5]] leader): fights Baptiste
 - [[Dravos]]: heals and aids Cade
-- Not seen: Rhythm and Treble (the prep's pairings were wrong)
+- Not seen: Rhythm and [[Treble]] (the prep's pairings were wrong)
 
 ## Where/When
 
@@ -67,7 +67,7 @@ aliases:
 
 ### Baptiste vs Coda
 
-1. [[Coda]], the leader of the [[Soundless 5]], says the role was passed on to him. He shows Unity War footage (chunks of the battlefield erased) and says the Emperor's power given to him is mimicry. He fires a void-erase attack from a ring of his fingers that deletes a circle of the back wall. This is [[Horus]]'s technique (Devour Devour Fruit); Coda copies only what he has personally seen.
+1. [[Coda]], the leader of the [[Soundless 5]], says the role was passed on to him. He shows Unity War footage (chunks of the battlefield erased) and says the Emperor's power given to him is mimicry. He fires a void-erase attack from a ring of his fingers that deletes a circle of the back wall. This is [[Horus]]'s technique ([[Devour Devour Fruit]]); Coda copies only what he has personally seen.
 2. Baptiste opens with God's Speed and a punch. Coda opens the shutters on the old bells ("every rebellion started with destroying the bell… we erased their memories") and casts Hideous Laughter. He pulls a rapier from a pocket-space, then a black-covered blade, the Blackhand technique, which misses and cuts half the tower so it starts to collapse.
 3. Coda goes invisible, voices him off the ledge (Baptiste resists), and punches a hole through Baptiste's liver with the same void-erase attack. Baptiste hastes himself and, with an inspiration die, converges all his spectral arms into one fist; about 84 damage total throws Coda into the back wall. The "Conqueror's Haki" is flavor only here; Armament adds +3.
 4. The fight pauses while the table runs the others. When it resumes, Coda is still up; as Baptiste, with a hole in his body, reaches for the key, Coda grabs his wrist and stabs him through the heart with a dagger. He raises a second dagger at his head.
@@ -92,12 +92,12 @@ The session ends with a long argument about the promised mid-combat level-up, th
 ## Open threads
 
 - **Coda's mimicry**: copies only techniques he has personally seen (Horus's void, Blackhand's black blade, the Emperor's gift). Fruit unconfirmed (prep guessed Mimo Mimo no Mi). Did he witness the Unity War? Imitations can fail (the black blade missed). See [[Coda]]. Update ([[Session 016 — Broken Promises|S16]]): Baptiste kills Coda; the questions stay open. Update (DM, 2026-12-24): closed; Coda is dead.
-- **The "6/6" serum**: Synth's infinity-symbol vial, similar to the earlier chimera serum. Update ([[Session 016 — Broken Promises|S16]]): the Soundless Five are tied to Mugen Industries, which owned Callisto. See [[Synth]]. Update ([[Session 022 — The Missing Piece|S22]]): Linus says Voss's serums are like ones the crew has met before.
-- **Dravos and "the captain"**: Dravos says "the captain said you're supposed to help". Resolved ([[Session 016 — Broken Promises|S16]]): Blackhand hired him, and he now works with Fenris, a Blackhand fleet captain with his own unit. See [[Dravos]].
+- **The "6/6" serum**: Synth's infinity-symbol vial, similar to the earlier chimera serum. Update ([[Session 016 — Broken Promises|S16]]): the Soundless Five are tied to [[Mugen Industries]], which owned [[Callisto]]. See [[Synth]]. Update ([[Session 022 — The Missing Piece|S22]]): [[Linus Marrow|Linus]] says [[Calder Voss|Voss]]'s serums are like ones the crew has met before.
+- **Dravos and "the captain"**: Dravos says "the captain said you're supposed to help". Resolved ([[Session 016 — Broken Promises|S16]]): Blackhand hired him, and he now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], a Blackhand fleet captain with his own unit. See [[Dravos]].
 - **The bells**: the Emperor's side erased the rebels' memories after destroying their bells. Coda displays the rusted bells.
 - **Unity War footage**: Horus's void power and Blackhand's black blade seen in the Emperor's records. Ties to the open Marine-version thread.
 - **Bass's grudge**: his brother [[Baron Woofer]] was killed by Baptiste; Bass fights Malphas out of duty. Resolved ([[Session 016 — Broken Promises|S16]]): Malphas kills Bass.
-- **Malphas and Baptiste downed**: rescues deferred to the next session. Resolved ([[Session 016 — Broken Promises|S16]]): Malphas wins his fight; Baptiste beats Coda with his own flames after refusing Aegir's deal.
+- **Malphas and Baptiste downed**: rescues deferred to the next session. Resolved ([[Session 016 — Broken Promises|S16]]): Malphas wins his fight; Baptiste beats Coda with his own flames after refusing [[Aegir]]'s deal.
 - **Roma and B.O.B fights**: teased, not played. Resolved ([[Session 016 — Broken Promises|S16]]): Bob dies to Rhythm and returns as a Necrotic Savant; Roma kills Treble in uncontrolled Sulong.
 
 ## Loot & changes

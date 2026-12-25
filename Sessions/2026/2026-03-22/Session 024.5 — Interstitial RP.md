@@ -17,7 +17,7 @@ aliases:
 
 ## TL;DR
 
-- Canon interstitial scenes after [[Session 024 — The Friendly Baron|Session 24]], played outside the recorded episode (DM, 2026-10-02): Ace (a woman) briefs Jack and tells him to ally with the Lunarfolds, Thompson calls Baptiste for help, and Linus announces he and Dravos will leave at the next island.
+- Canon interstitial scenes after [[Session 024 — The Friendly Baron|Session 24]], played outside the recorded episode (DM, 2026-10-02): Ace (a woman) briefs Jack and tells him to ally with the [[Lunarfolds]], Thompson calls Baptiste for help, and Linus announces he and Dravos will leave at the next island.
 
 ## Cast
 

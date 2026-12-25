@@ -3,12 +3,19 @@ publish: true
 type: location
 status: draft
 sources:
+  - "[[Episode 27 - Testing Tempers]]"
   - "[[Episode 30 - Something Are A Miss]]"
+aliases:
+  - Westtown
 ---
 
 # West Town
 
-Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by horse, with a bar that lets rooms and a sheriff's office with a video transponder snail. The Jacksons' farm lies outside it.
+Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by horse, with a bar that lets rooms and a sheriff's office with a video transponder snail. The Jacksons' farm lies outside it. One of the [[Juniper Islands]] towns, also written "Westtown"; an airship crashed at its edge (see [[Westtown Crash Site]]).
+
+## Episode 27
+
+- [[B.O.B]], [[Roma]] and [[Tray]] walk there for hours, led in circles by Tray ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 30
 

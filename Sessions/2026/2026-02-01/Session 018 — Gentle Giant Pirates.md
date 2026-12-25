@@ -17,14 +17,14 @@ aliases:
 
 ## TL;DR
 
-- A second week of downtime on Decibella: Bob trains in his rebuilt Necrotic Savant body, Roma looks after the animals Riff gave the crew (bound for [[Cade Tigor Cooper|Tigor]]'s W.G.A.R. reserve), and [[Baptiste]] tests his bell fragment with [[Kalla of Shandia|Kalla]]'s.
-- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to Zim. Fenris will not give him up for free (finding Cline is hard and the Gentle Giants have no reason to fight the Sixfold) and proposes a Davy Back Fight with Dravos as the stake.
+- A second week of downtime on Decibella: Bob trains in his rebuilt Necrotic Savant body, Roma looks after the animals Riff gave the crew (bound for [[Cade Tigor Cooper|Tigor]]'s [[W.G.A.R.]] reserve), and [[Baptiste]] tests his bell fragment with [[Kalla of Shandia|Kalla]]'s.
+- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to [[Zim]]. Fenris will not give him up for free (finding Cline is hard and the [[Gentle Giant Pirates|Gentle Giants]] have no reason to fight the [[Sixfold]]) and proposes a [[Davy Back Fight]] with Dravos as the stake.
 - Best of five, no devil fruit powers. Game 1: [[B.O.B]] beats [[Facade]]. Game 2, the Battle of Beasts, is next. The contest continues in [[Session 019 — The Walking Dead|S19]].
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]] (asked for contest ideas). [[Malphas]]: the recording does not show him.
-- Gentle Giant Pirates: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Kalla of Shandia|Kalla]], [[Facade]], [[Dravos]] (the stake), Vex (Fenris's monkey)
+- Gentle Giant Pirates: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Kalla of Shandia|Kalla]], [[Facade]], [[Dravos]] (the stake), [[Vex]] (Fenris's monkey)
 - Decibella: [[Riff Sin]] (runs the kingdom, gave the animals)
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
 
@@ -73,7 +73,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **B.O.B**: whole kit rebuilt as Necrotic Savant (already noted in S17).
 - **Roma**: has a seasoning jar (conjure elemental, flavored to cooking) and a tiger, wolf and dog in his care (S17 gift; set up here). Whistles for the horses.
-- **Baptiste**: holds two bell fragments (his own plus Kalla's, on loan for the test).
+- **Baptiste**: holds two [[Bell Fragments|bell fragments]] (his own plus Kalla's, on loan for the test).
 - **Riff**: his shotgun is repaired.
 - **Ship**: resupplied.
 
