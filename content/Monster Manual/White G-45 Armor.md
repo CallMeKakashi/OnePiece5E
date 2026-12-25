@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/white-g-45-armor.webp|registry-image]]
 
 ## Role
 

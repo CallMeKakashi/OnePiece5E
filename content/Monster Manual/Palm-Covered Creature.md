@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/palm-covered-creature.jpg|registry-image]]
 
 ## Role
 
