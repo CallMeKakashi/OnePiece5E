@@ -42,3 +42,7 @@ Antagonist force — **Control** and **Dominian** forms.
 
 - Pulls [[Baptiste]] into his domain while the black liquid makes Baptiste attack [[B.O.B]], and tells him to beg or watch B.O.B die by his own hands. Says he does not want to be free but to see Baptiste grovel ([[Session 038 — Ganymede Trials|Episode 39]]).
 - Baptiste refuses and breaks the domain with his will. The three rings slide off Baptiste ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- Is named at the head of a very old, religious-looking text that [[Baptiste]] saves in [[Ganymede]] ([[Session 039 — Paint it Black|Episode 40]]).

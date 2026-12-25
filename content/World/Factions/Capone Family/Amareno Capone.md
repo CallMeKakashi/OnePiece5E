@@ -32,6 +32,16 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 
 - Is not present; the Ace says the new boss is unhappy with how the crisis has been handled ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- A man in a chef's uniform on a projection of the battle in West Town, waiting with a ladle (DM) ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- [[Lorenzo Capone]]'s son. Cooks behind the bar in [[West Town]] with scars all over his arms and means to execute the [[Guiseppi Family|Giuseppes]] after their meal. Never wanted the family business or bloodshed, says [[Salvatore]] ([[Session 039 — Paint it Black|Episode 40]]).
+- Sees the recording and insists that [[Rhum Guiseppi|Rhum]] must die, controlled or not, but has the crew healed and hears more about [[Simon The One Armed Tyrant|Simon]] ([[Session 039 — Paint it Black|Episode 40]]).
+- When [[Io]] arrives he cuts [[Zim]] loose, lets the Giuseppes go and apologises to the crew and to [[Matthew -The Jack- Burgess|Jack]]. Says this is the Capones' fight, and wants someone's head ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Capone Family]]

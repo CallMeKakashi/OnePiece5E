@@ -46,3 +46,8 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 
 - The battle spreads through the town: [[Mira the Unbreakable|Mira]]'s side and the [[Guiseppi Family|Giuseppes]] fight the [[Royal Flush Gang]], mafia men and several unknown fighters. The blood soaks into the ground, as [[Simon The One Armed Tyrant|Simon]] wants ([[Session 038 — Ganymede Trials|Episode 39]]).
 - [[Thompson Caneheart|Thompson]] falls with a gut wound ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- [[Mira the Unbreakable|Mira]]'s tornado has become a sandstorm. In a bar with one wall torn open [[Amareno Capone|Amareno]] holds the crew, the [[Guiseppi Family|Giuseppes]] and [[Zim]], then lets them go ([[Session 039 — Paint it Black|Episode 40]]).
+- [[Io]] covers the sky and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]. Mira closes the storm around herself and them and flings everyone else away ([[Session 039 — Paint it Black|Episode 40]]).

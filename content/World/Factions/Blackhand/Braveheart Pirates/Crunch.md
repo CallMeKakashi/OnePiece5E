@@ -30,3 +30,4 @@ Nothing established in play.
 - [[Session 034 — Linus' Hunch|Session 34]]
 - [[Session 036 — Lost in the Mist|Session 36]]
 - [[Session 038 — Ganymede Trials|Session 38]]
+- [[Session 039 — Paint it Black|Session 39]] — tied down with cables in the [[West Town]] bar, curled up around [[Ju Lee Caneheart|Julie]] and rumbling "must protect". Once free, digs away underground with her.

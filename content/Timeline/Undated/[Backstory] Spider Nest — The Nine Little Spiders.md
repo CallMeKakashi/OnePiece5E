@@ -15,7 +15,7 @@ related_world:
 
 # Spider Nest — The Nine Little Spiders
 
-In-fiction fairy tale told by [[Simon The One Armed Tyrant|Simon]] in the lifts of [[Ganymede]] ([[Session 037 — A Spider's Tale|Episode 38]]; he goes on in [[Session 038 — Ganymede Trials|Episode 39]]) and posted to world-lore (2026-07-26 17:41 UTC). A longer telling is in [[[Backstory] Simon — The Spider's Nest]].
+In-fiction fairy tale told by [[Simon The One Armed Tyrant|Simon]] in the lifts of [[Ganymede]] ([[Session 037 — A Spider's Tale|Episode 38]]; he goes on in [[Session 038 — Ganymede Trials|Episode 39]] and finishes in [[Session 039 — Paint it Black|Episode 40]]) and posted to world-lore (2026-07-26 17:41 UTC). A longer telling is in [[[Backstory] Simon — The Spider's Nest]].
 
 ## Sibling order
 

@@ -16,7 +16,7 @@ Boss of the Capone Family at the time of the Juniper Islands negotiations.
 
 ## Role
 
-Boss of the [[Capone Family]] at the time of the Juniper Islands negotiations. [[Queen]] described him as wanting a peaceful resolution; his son had recently returned from his travels (son unnamed). Current boss is listed as [[Amareno Capone]].
+Boss of the [[Capone Family]] at the time of the Juniper Islands negotiations. [[Queen]] described him as wanting a peaceful resolution; his son had recently returned from his travels. His son [[Amareno Capone]] is the current boss ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Personal Quests
 
@@ -34,6 +34,10 @@ Nothing established in play.
 ## Episode 37
 
 - The Ace's recording shows the attack: his bodyguard is shot in a market, then he is. A Giuseppe-marked pistol was used, which the Capones take as proof (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+
+## Episode 40
+
+- A second recording shows who shot him: [[Rhum Guiseppi|Rhum]], with black veins spreading up his neck ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Related
 

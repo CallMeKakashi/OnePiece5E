@@ -26,6 +26,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 40
+
+- Is in the [[West Town]] bar with the Capones and the other families while the crew is held there ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Marlon Family]]

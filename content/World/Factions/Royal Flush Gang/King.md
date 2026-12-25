@@ -44,6 +44,11 @@ Nothing established in play.
 
 - Seen on a projection in West Town, crashing into a building with [[Mira the Unbreakable|Mira]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Keeps [[Mira the Unbreakable|Mira]] busy outside the bar, crashes in and kisses [[Queen]]. When Mira wants to level the place, two cards close on her and both of them vanish ([[Session 039 — Paint it Black|Episode 40]]).
+- Meets [[Obsidian]]'s Conqueror's Haki with his own beside Mira. She tells him something that the crew cannot hear ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

@@ -6,13 +6,14 @@ sources:
   - "[[Episode 22 - The Missing Piece]]"
   - "[[Episode 38 - A Spider's Tale Part 1]]"
   - "[[Episode 39 - Ganymede Trials]]"
+  - "[[Episode 40 - Paint it Black]]"
 ---
 
 # Ganymede
 
 ## Description
 
-A [[Mugen Industries]] facility under the [[West Town Factory]] in [[West Town]], South Blue. [[Calder Voss]]'s papers marked it as a New World site, which is wrong (DM).
+A [[Mugen Industries]] facility under the [[West Town Factory]] in [[West Town]], South Blue. [[Calder Voss]]'s papers marked it as a New World site, which is wrong (DM). Destroyed by [[Simon The One Armed Tyrant|Simon]] in [[Session 039 — Paint it Black|Episode 40]].
 
 Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visitors over den den mushi speakers. Known so far:
 
@@ -21,7 +22,8 @@ Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visito
 - **Forge** — a furnace, mechanical arms and conveyor belts feeding vats that turn out [[Mechanical Copy|mechanical copies]]. Pipes carry a thick fluid further down, and stairs lead the same way.
 - **Machine room** — a glass tube of encrypted script, in which the names Malphas and Alice can be read, and two weight plates that open the doors to the twin chambers.
 - **Twin chambers** — two sealed rooms about 30 feet high, each with an inner door for whatever its visitors have to fight.
-- **Last hall** — at the end of a long dark corridor, with large gates that block the way on.
+- **Last hall** — at the end of a long dark corridor, with large gates that block the way on and shutters on both sides that hold back a horde of creatures.
+- **Last room** — tubes of glowing green liquid, fed and drained by machinery below the floor.
 
 ## Episode 22
 
@@ -36,3 +38,8 @@ Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visito
 
 - The crew sees the battle above projected on the walls, is split over the twin chambers and fights mechanical copies, then each other ([[Session 038 — Ganymede Trials|Episode 39]]).
 - [[Zara Tideborn|Zara]] holds the last hall; the fight there is unfinished ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- The crew beats [[Zara Tideborn|Zara]], and [[The Joker]] cuts down the creatures behind the shutters. In the last room they save papers and a recording of the attack on [[Lorenzo Capone]] ([[Session 039 — Paint it Black|Episode 40]]).
+- [[Simon The One Armed Tyrant|Simon]] blows the facility up. The crew escapes through the collapsing floors ([[Session 039 — Paint it Black|Episode 40]]).

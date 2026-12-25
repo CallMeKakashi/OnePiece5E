@@ -124,6 +124,11 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - Is not present; had most of the remaining West Town hostages gathered in one house, which Mira lifts into the sky ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 40
+
+- Is tied up in the [[West Town]] bar with the [[Guiseppi Family|Giuseppes]], after the Capones noticed that they had a mole. Tells [[Baptiste]] that [[Mira the Unbreakable|Mira]] saved the hostages and that the ports have been taken back ([[Session 039 — Paint it Black|Episode 40]]).
+- [[Amareno Capone|Amareno]] cuts her loose and has her take the Giuseppes to safety ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Linus Marrow]]

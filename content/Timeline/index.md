@@ -112,6 +112,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Event] Linus' Hunch]]
 - [[[Event] Lost in the Mist]]
 - [[[Event] Masquerade]]
+- [[[Event] Paint it Black]]
 - [[[Event] Price of Freedom Part 1]]
 - [[[Event] Price of Freedom Part 2]]
 - [[[Event] Realizing your Power]]

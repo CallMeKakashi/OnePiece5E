@@ -293,6 +293,13 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 - The black liquid orders him to kill, and he beats [[B.O.B]] unconscious while [[Aegir]] demands that he beg. He refuses, breaks Aegir's domain and stops his last blow in time ([[Session 038 — Ganymede Trials|Episode 39]]).
 - All three [[Rings of Aegir]] slide off him, and he hides them on himself. Stuns [[Zara Tideborn|Zara]] at the last gates ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Stuns [[Zara Tideborn|Zara]], goes down in her second barrage and is woken with a potion. His Conqueror's Haki forces [[The Joker|Joker]] to his knees ([[Session 039 — Paint it Black|Episode 40]]).
+- Saves the Lunafang and Aegir papers from the fire. The Aegir text tells him that his three [[Rings of Aegir|rings]] stand for the terror of the unknown, the poison of malice and the bitterness of wanting ([[Session 039 — Paint it Black|Episode 40]]).
+- Carries [[Roma]] and then [[B.O.B]] through the collapsing [[Ganymede]] and holds off the falling chimney with his astral arms ([[Session 039 — Paint it Black|Episode 40]]).
+- Wakes in sea prism cuffs in a [[West Town]] bar, argues with [[Amareno Capone|Amareno]] for the [[Guiseppi Family|Giuseppes]] and is untied. Frees [[Tray]] from the box ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

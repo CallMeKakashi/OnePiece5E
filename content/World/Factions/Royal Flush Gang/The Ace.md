@@ -63,6 +63,11 @@ Nothing established in play.
 - Faces [[Tray]] in West Town without taking the fight seriously. Hears about [[Matthew -The Jack- Burgess|Jack]]'s situation from [[The Joker]] and talks him through his fight with [[Roma]] over an earpiece snail ([[Session 038 — Ganymede Trials|Episode 39]]).
 - Tells Jack to look around him during the fight with Zara, then to patch himself up and wait for an opening ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Screams at [[The Joker|Joker]] over the earpiece until he leaves the crew alone. Has beaten [[Tray]] and sits on the box he is locked in, calling it the most entertaining and boring fight of her life ([[Session 039 — Paint it Black|Episode 40]]).
+- Reads the papers from [[Ganymede]]: the blueprint looks like a genetic make-up, and the mist needs stable surroundings to work ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

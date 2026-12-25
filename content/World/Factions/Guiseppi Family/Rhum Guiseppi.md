@@ -42,6 +42,10 @@ Nothing established in play.
 
 - Seen on a projection in West Town, struggling beside [[Rum Guiseppi|Rum]] in a fight that involves a woman wrapped in three snakes, [[Salvatore]] and [[Bosco]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- A recording shows that he shot [[Lorenzo Capone]], with black veins spreading up his neck. [[Amareno Capone|Amareno]] wants him dead for it, controlled or not. Is held in the [[West Town]] bar and then released with the family ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

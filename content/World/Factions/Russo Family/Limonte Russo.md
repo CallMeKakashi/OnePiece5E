@@ -32,6 +32,14 @@ Nothing established in play.
 
 - Arrives at the West Town docks on a big ship, sits down and beats [[Salvatore]] over the head with his cane while shouting at him. Gunshots are heard after the crew leaves ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- The man in black with a cane on a roof, seen on a projection of the battle in West Town (DM) ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- Has shot [[Bosco]] in the leg with Haki. Points a gun at [[Salvatore]] and calls him "servant", until the man in the blue coat, likely [[Nerolo Donatelli|Nerolo]] (DM), calms him down. Forbids [[Baptiste]] to leave the bar ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Russo Family]]

@@ -74,6 +74,11 @@ Nothing established in play.
 - Sets mechanical copies of [[Alice]] and [[Malphas]] on the crew as "gifts" and shows what the serum does ([[Session 038 — Ganymede Trials|Episode 39]]).
 - Carries [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]] on to the eldest brother's return, and calls [[Zara Tideborn|Zara]] his sister ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Finishes [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]] over the speakers: the eldest comes back too late, the others are maimed, and he promises that no one will tear the family apart again ([[Session 039 — Paint it Black|Episode 40]]).
+- Leaves the crew a recording of [[Rhum Guiseppi|Rhum]] shooting [[Lorenzo Capone]] as a "present", then blows up [[Ganymede]]. [[Amareno Capone|Amareno]] vows to make him pay ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

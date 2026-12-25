@@ -54,6 +54,10 @@ Saved as a baby from a raid by Shu, who named her; freed with Shu and [[Tray]] b
 
 - Seen on a projection in West Town, pushing through an army of mafia men with [[Crunch]] towards a house with two men on its roof ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Is hidden in [[Crunch]]'s shell in the [[West Town]] bar. Crunch carries her off underground, wrapped in a cloth ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

@@ -489,6 +489,12 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 - Is dropped by a mechanical copy of [[Alice]], wakes under the black liquid's command to kill and attacks [[Matthew -The Jack- Burgess|Jack]], who shoots him unconscious. Wakes with no idea what happened ([[Session 038 — Ganymede Trials|Episode 39]]).
 - Takes the copy's swords, loses the race for the [[Rings of Aegir]] to [[Baptiste]] but sees where he hides them, and eats a lunch meant for four ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Knocks off [[Zara Tideborn|Zara]]'s second mechanical arm and keeps her from reaching her button until she beats him unconscious. Later throws her at [[Baptiste]] ([[Session 039 — Paint it Black|Episode 40]]).
+- Is carried through the collapsing [[Ganymede]] as a wrecking ball, gets out first and catches Baptiste ([[Session 039 — Paint it Black|Episode 40]]).
+- Bites [[Salvatore]] and is knocked out. Cooks his own version of [[Amareno Capone|Amareno]]'s dish for [[Bosco]], swats one of [[Zenzara]]'s snakes and is petrified by her ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

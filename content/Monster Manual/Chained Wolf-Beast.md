@@ -4,6 +4,7 @@ status: draft
 publish: true
 aliases:
   - 'wolf-beast'
+  - 'Greyhound'
 ---
 # Chained Wolf-Beast
 
@@ -18,6 +19,7 @@ A chained, red-eyed, black-and-white beast that says "RED… ON…". One arm rev
 ## Appearances
 
 - [[Session 025 — Fire Storm|Session 25]]
+- [[Session 039 — Paint it Black|Session 39]] — now called **Greyhound** (DM). Drops from [[Io]] beside [[Obsidian]], chained to its capsule, and goes for [[Mira the Unbreakable|Mira]].
 
 ## Related
 

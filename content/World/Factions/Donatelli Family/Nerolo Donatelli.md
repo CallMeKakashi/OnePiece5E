@@ -28,6 +28,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 40
+
+- Is in the [[West Town]] bar with the other families. Likely the man in the blue coat (DM) who calms [[Limonte Russo|Limonte]] down and persuades [[Amareno Capone|Amareno]] to let the crew move around ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Donatelli Family]]
