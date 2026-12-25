@@ -48,6 +48,7 @@ Sorted by `session_order`, then `date_played`.
 - **34** (2026-06-21) — [[Session 034 — Linus' Hunch]]
 - **35** (2026-06-28) — [[Session 035 — Heist for Hostages]]
 - **36** (2026-07-12) — [[Session 036 — Lost in the Mist]]
+- **37** (2026-07-26) — [[Session 037 — A Spider's Tale]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]

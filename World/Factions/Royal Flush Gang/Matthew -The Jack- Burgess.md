@@ -95,6 +95,10 @@ Nothing established in play.
 
 - Shoots B.O.B by mistake in the mist, sees through it with blindsight and walks away from a false King. Stops a fleeing guard with a shot to the ankle and jams the factory gates ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Shoots a rifle out of a man's hands, kills two of Nikolai's creatures and shoots his own copy through the head. Twice senses something nearby in [[Ganymede]] that nobody else notices; the second time it is [[The Joker]] (DM), unknown to the crew. Finds the blueprints that show the mist scanned the crew ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

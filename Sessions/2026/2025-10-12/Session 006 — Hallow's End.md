@@ -89,7 +89,7 @@ aliases:
 - **Zephia**: "what's happening with Zephia"; unidentified.
 - **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded; DM, 2026-10-02).
 - **Ring flare**: what set off the rings, and how is that tied to the earlier island's destruction? **Update**: the box holds two [[Rings of Aegir]] (Kirro's and the North Blue ring); in [[Session 010 — Sea of Nightmares|Episode 10]] they feed shared nightmares, and Baptiste now wears them.
-- **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto.
+- **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]].
 - **Bank journal**: **Confirmed** — it is [[The Black Ledger of Director Delroth Halward|Halward's ledger]], lost aboard the first ship ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]; DM, 2026-10-01).
 
 ## Loot & changes

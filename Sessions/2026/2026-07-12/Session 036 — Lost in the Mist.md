@@ -59,11 +59,11 @@ The same night as [[Session 035 — Heist for Hostages|Session 35]]: the [[Capon
 
 ## Open threads
 
-- **The factory**: the crew is mid-fight in its corridor and has an hour to find evidence about the attack on Lorenzo.
-- **[[The Joker]]**: posed as a rescued writer, slipped away, and is now in West Town.
+- **The factory**: the crew is mid-fight in its corridor and has an hour to find evidence about the attack on Lorenzo. *[[Session 037 — A Spider's Tale|S37]]: the crew wins the fight and finds [[Ganymede]] below; no evidence yet.*
+- **[[The Joker]]**: posed as a rescued writer, slipped away, and is now in West Town. *[[Session 037 — A Spider's Tale|S37]]: Joker follows Jack into Ganymede (DM).*
 - **[[Limonte Russo]] and the gunshots**: what happened to [[Salvatore]] and [[Bosco]] after the crew left is unknown.
 - **[[Cade Tigor Cooper|Cade]]**: unaccounted for since rowing the hostages away.
-- **[[Dr Nikolai Tesla|Nikolai]]'s mist**: it and the drone found the crew again; why is unknown.
+- **[[Dr Nikolai Tesla|Nikolai]]'s mist**: it and the drone found the crew again; why is unknown. *[[Session 037 — A Spider's Tale|S37]]: it scanned them to build mechanical copies.*
 - **The house in the sky**: most of the remaining hostages are inside.
 - **The ships**: several left the shore for the island; whose they are is unknown.
 - **Bosco's papers**: still unread.

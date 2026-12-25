@@ -8,16 +8,16 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 036 — Lost in the Mist|Session 36]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 38 onward have not been grilled yet.
+Last updated: after the [[Session 037 — A Spider's Tale|Session 37]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 39 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
 | PC | Kills | Notes |
 |----|-------|-------|
 | [[Baptiste]] | 13 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
-| [[Roma]] | 17 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
-| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 21 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: a Marine shot through the head (S25), about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
-| [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing Ravine Scylla in S32; a Scylla in S33. His saber-tooth's kill is not counted |
+| [[Roma]] | 19 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27; 2 of Nikolai's creatures in S37 |
+| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 23 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: a Marine shot through the head (S25), about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30; 2 of Nikolai's creatures in S37 |
+| [[B.O.B]] | 9 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing Ravine Scylla in S32; a Scylla in S33; 2 of Nikolai's creatures in S37. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
 
@@ -55,6 +55,9 @@ Last updated: after the [[Session 036 — Lost in the Mist|Session 36]] grill (2
 | [[Session 032 — Spider's Head\|S32]] | Burrowing cave Ravine Scylla | Bob (halberd) | S32, DM |
 | [[Session 033 — In the wild\|S33]] | Cave scorpion | Baptiste | S33, DM |
 | [[Session 033 — In the wild\|S33]] | A Scylla | Bob (halberd) | S33, DM |
+| [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede (one beheaded, one three-headed) | Bob (Armament Haki halberd) | S37, DM |
+| [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede | Roma (Armament Haki skillet) | S37, DM |
+| [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede, soaked in suspension fluid | Jack (guns) | S37, DM |
 | [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Karesh | Baptiste | Side quest, DM |
 | [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Mura | Baptiste | Side quest, DM |
 
@@ -75,7 +78,9 @@ Last updated: after the [[Session 036 — Lost in the Mist|Session 36]] grill (2
 
 ## Not counted
 
-- **Raised zombies** (S6) do not count as kills.
+- **Raised zombies** (S6) and the risen corpses in Ganymede (S37) do not count as kills.
+- **Mechanical copies** of the crew (S37) are machines and do not count (DM).
+- **Shared:** one of Nikolai's creatures, worn down by both Jack and Roma (S37), is not counted (DM).
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
-- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
+- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S37 for Baptiste (the corridor men were knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
 - **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6).

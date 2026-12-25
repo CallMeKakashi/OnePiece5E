@@ -21,6 +21,7 @@ related_world:
   - "[[West Town Factory]]"
 related_events:
   - "[[Timeline/Undated/[Event] Heist for Hostages]]"
+  - "[[Timeline/Undated/[Event] A Spider's Tale]]"
 ---
 
 # Lost in the Mist

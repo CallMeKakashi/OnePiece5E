@@ -47,6 +47,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Follows Simon into the warehouse ([[Session 032 — Spider's Head|Episode 32]]).
 
+## Episode 38
+
+- Meets the crew in [[Ganymede]] holding four bodies, is introduced as Simon's first mate, who cannot talk, and leads the way down without fighting ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Related
 
 - [[Spider Nest Pirates]]

@@ -46,6 +46,10 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 
 - His mist splits the crew in the forest outside West Town with illusions and false voices, and a drone's red light blinks overhead as they get out (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 38
+
+- Is not present; Simon presents the regenerating creatures in [[Ganymede]] and on the stranded airship as his work. His mist scanned the crew, and the forge there builds [[Mechanical Copy|mechanical copies]] from the result ([[Session 037 — A Spider's Tale|Episode 38]]).
+
 ## Episode threads
 
 - **Distraction operations** — **Airship crash:** **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** + **[[Carrion Stalker|Carrion Stalkers]]** (killed by [[B.O.B]], [[Roma]], [[Tray]]). **York Town mine:** **[[Cave Render|Cave Renders]]** (bred cannibals; killed by [[Thompson Caneheart]], [[Matthew -The Jack- Burgess|Jack]]). Meant to draw the party while island work goes unnoticed (sessions/transcripts pending).

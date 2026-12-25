@@ -37,3 +37,7 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 
 - [[Limonte Russo]] arrives at the docks. In a forest outside the town the crew is caught in [[Dr Nikolai Tesla|Nikolai]]'s mist ([[Session 036 — Lost in the Mist|Episode 37]]).
 - At sunrise [[Mira the Unbreakable|Mira]] rings the town with a tornado and leads the attack on the Capones. The crew crosses the farmland under fire to the [[West Town Factory]] ([[Session 036 — Lost in the Mist|Episode 37]]).
+
+## Episode 38
+
+- Under the [[West Town Factory]] the crew finds [[Ganymede]], a [[Mugen Industries]] facility ([[Session 037 — A Spider's Tale|Episode 38]]).

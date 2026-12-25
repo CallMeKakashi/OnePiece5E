@@ -51,7 +51,7 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 ## Open threads
 
 - **Zim as Sato**: she is undercover as Rum's secretary and wants the crew to ignore her.
-- **The Westtown airship**: crashed on purpose, with its creatures freed beforehand; the maker is unknown, and the creatures resemble Callisto's mutations.
+- **The Westtown airship**: crashed on purpose, with its creatures freed beforehand; the maker is unknown, and the creatures resemble Callisto's mutations. Update ([[Session 037 — A Spider's Tale|S37]]): Simon says the creatures are [[Dr Nikolai Tesla|Nikolai]]'s and the airship was stranded by "a slight miscalculation on our part".
 - **The Brooktown cave**: a palm-grafted creature took Thompson there; Thompson broke out through the rock, and they plan to return with more people to search it.
 - **Mira and Baptiste**: Mira took him away and the scene is in [[Session 028 — A Conqueror's Will|Session 28]].
 - **Thompson's grief**: "the old man" ([[Blackhand Cane]]) and [[Goro]] are gone.

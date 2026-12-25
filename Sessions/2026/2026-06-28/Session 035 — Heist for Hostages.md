@@ -61,7 +61,7 @@ The [[Capone Family|Capones]]' ship at the [[West Town]] docks, the same night a
 ## Open threads
 
 - **Salvatore and Bosco**: under truce with the crew; where the [[Capone Family|Capones]] stand is still to be discussed. *[[Session 036 — Lost in the Mist|S36]]: Salvatore releases the last hostages and believes the Ace for now; [[Limonte Russo]] arrives, and gunshots follow.*
-- **Simon**: came for the two enforcers and withdrew; asks after Daniel. *[[Session 036 — Lost in the Mist|S36]]: the Ace has no proof against him.*
+- **Simon**: came for the two enforcers and withdrew; asks after Daniel. *[[Session 036 — Lost in the Mist|S36]]: the Ace has no proof against him.* *[[Session 037 — A Spider's Tale|S37]]: Simon and Zara are at [[Ganymede]], under the [[West Town Factory]].*
 - **Mira**: the crew is due to meet Mira in about two hours. *Settled: they meet at sunrise ([[Session 036 — Lost in the Mist|S36]]).*
 - **Bosco's papers**: found on him but not read. *Still unread in [[Session 036 — Lost in the Mist|S36]].*
 

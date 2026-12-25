@@ -67,5 +67,6 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 33 | [[Episode 34 - Linus' Hunch]] | [[Session 034 — Linus' Hunch]] | high | |
 | 34 | [[Episode 36 - Heist for Hostages Part 2]], then [[Episode 35 - Heist for hostages Part 1]] | [[Session 035 — Heist for Hostages]] | high | Video titles reversed: Part 2 was played first |
 | 35 | [[Episode 37 - Lost in the Mist]] | [[Session 036 — Lost in the Mist]] | high | |
+| 36 | [[Episode 38 - A Spider's Tale Part 1]] | [[Session 037 — A Spider's Tale]] | high | |
 
 **Unmapped / future:** [[Session 025 — Juniper Islands]] (family notes, no episode); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].

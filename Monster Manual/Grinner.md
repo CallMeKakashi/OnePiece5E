@@ -26,7 +26,7 @@ Export-backed sheet uses mind-stunning screeching and rapid regeneration unless 
 
 ## Appearances
 
-- Not confirmed in a session note.
+- [[Session 037 — A Spider's Tale|Session 37]] — among the creatures released in the [[Ganymede]] laboratory.
 
 ## Related
 
