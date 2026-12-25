@@ -25,3 +25,7 @@ Tiers seen so far: Transient, Mythical, Ancient, Primordial.
 A **Yokai-enhanced** form of [[Zara Tideborn]] was posted the same day (status ⏳) — see her note.
 
 Simon's live sheet also lists yokai techniques not yet tied to the named yokai above: Oni Crusher, Gashadokuro, Tengu Gale, Shadow Lantern, and the Yokai Dominion ultimate.
+
+## Episode 35
+
+- Simon conjures [[Aburasen]], [[Kagemegan]], [[Kurohime]], a bound figure in a hat and an ogre with an arm made of arms at the [[West Town]] docks; the last two are not named. When Aburasen burns, the yokai it lit vanish and the ogre stays (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).

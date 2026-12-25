@@ -278,6 +278,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 - Wakes from a month-long coma hearing beasts and objects, leads the docks team, frees Lenny and the prisoners, and helps beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Takes Bosco's keys, knocks out a roomful of gunmen with Conqueror's Haki, urges Salvatore to let them go, clashes Haki with Simon and burns away Aburasen ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

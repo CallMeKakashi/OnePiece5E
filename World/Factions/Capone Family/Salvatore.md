@@ -34,6 +34,12 @@ Nothing established in play.
 
 - Seen at the West Town docks kitchen; leaves for the next room before Bosco's fight. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Leads the Capone foot soldiers, who all report to him. Smashes through the door Roma holds and burns off tattoos to heal ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Says he wants to go home but will not reject his responsibilities to Amareno ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Calls a truce when Simon comes for him and Bosco, has his men take the hostages to safety and fights Simon. Alive ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Capone Family]]

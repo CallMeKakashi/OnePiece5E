@@ -35,6 +35,11 @@ Nothing established in play.
 - Fights the crew in the West Town docks kitchen and is knocked down and tied up. ([[Session 034 — Linus' Hunch|Episode 34]]).
 - Jack knows that a man who once put his hands near Bosco's face had a whole hand eaten (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Is searched by the crew, then found by other Capone men; drops in from the roof and ends up fighting Simon under Salvatore's truce. Alive ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Loses his brass knuckles to Roma and his keys to Baptiste ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Capone Family]]

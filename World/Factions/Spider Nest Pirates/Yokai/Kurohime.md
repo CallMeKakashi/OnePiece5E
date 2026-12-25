@@ -33,3 +33,7 @@ Nothing established in play.
 ## Backstory
 
 Nothing established in play.
+
+## Episode 35
+
+- A woman in a hat with many eyes around her face, who rises at the West Town docks and vanishes with Aburasen ([[Session 035 — Heist for Hostages|Episodes 35–36]]).

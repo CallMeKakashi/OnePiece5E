@@ -83,6 +83,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Has prosthetic fittings for his legs, says he was Simon's bait and that Simon probably has Ben and Chloe caged, and joins Thompson's team. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Is not present; Simon asks Baptiste how he is doing and calls him his brother ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Ben]]

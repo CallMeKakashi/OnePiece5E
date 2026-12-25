@@ -56,15 +56,15 @@ aliases:
 
 ## Open threads
 
-- **The commotion** outside the kitchen.
-- **Salvatore**: in the next room.
-- **Hostages**: more are near the front, under many guards.
-- **Lenny's brother**: may be a hostage.
+- **The commotion** outside the kitchen. *Settled: two guards, knocked out ([[Session 035 — Heist for Hostages|S35]]).*
+- **Salvatore**: in the next room. *[[Session 035 — Heist for Hostages|S35]]: fights the crew, then calls a truce when Simon arrives.*
+- **Hostages**: more are near the front, under many guards. *Settled: all safe ([[Session 035 — Heist for Hostages|S35]]).*
+- **Lenny's brother**: may be a hostage. *Settled: [[Kenny]] is among the hostages and is safe ([[Session 035 — Heist for Hostages|S35]]).*
 - **Baptiste's hearing**: beasts and objects.
 - **Ben and Chloe**: probably caged by Simon.
 - **Linus' hunch**: the Spider Nest and Black Hand's disappearance.
 - **Joker**: not yet arrived.
-- **Bosco**: captured; his remaining tattoos could still heal him.
+- **Bosco**: captured; his remaining tattoos could still heal him. *[[Session 035 — Heist for Hostages|S35]]: back on his feet, then under truce with the crew.*
 - **The Ace**: will try to free hostages at the Ace's end.
 
 ## Loot & changes

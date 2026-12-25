@@ -52,6 +52,10 @@ Nothing established in play.
 
 - Calls Jack: no Capone may die, or it becomes full war. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Is the "girl" Salvatore calls insane for pulling strings in the back; once Simon appears, he says she was not crazy after all (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

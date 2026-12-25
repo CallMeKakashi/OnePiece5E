@@ -18,6 +18,7 @@ related_world:
   - "[[West Town]]"
 related_events:
   - "[[Timeline/Undated/[Event] In the wild]]"
+  - "[[Timeline/Undated/[Event] Heist for Hostages]]"
 ---
 
 # Linus' Hunch

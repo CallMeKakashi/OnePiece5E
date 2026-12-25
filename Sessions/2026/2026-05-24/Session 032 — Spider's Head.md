@@ -45,7 +45,7 @@ The warehouse on the beach outside [[Brooktown]] and the caves beneath it; Roma 
 ## Open threads
 
 - **The caves**: the two groups are still apart, fighting scorpions. *S33: they reunite; the caves collapse.*
-- **Simon and Zara**: not seen after the explosion.
+- **Simon and Zara**: not seen after the explosion. *[[Session 035 — Heist for Hostages|S35]]: Simon appears at the West Town docks; Zara is still unseen.*
 - **Daniel**: without legs.
 - **Roma's control**: the full moon is about three weeks away. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 

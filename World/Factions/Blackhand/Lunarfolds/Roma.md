@@ -477,6 +477,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Gains full control of Sulong from Kara's training, rows the docks team, and pins Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Keeps Bosco's brass knuckles and holds the door against Salvatore in the noodle suit, then in hybrid form ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

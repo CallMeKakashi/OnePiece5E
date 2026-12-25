@@ -87,6 +87,10 @@ Nothing established in play.
 - Gets word of the crew to Mira, trains secretly with Queen, takes the Ace's call, poses as a guard at the docks, and helps fight Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 - Takes about 3,000–4,000 berries off Sal (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Disarms a gunman without hurting him badly, argues with Salvatore about the war and hits Simon with a ricochet ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

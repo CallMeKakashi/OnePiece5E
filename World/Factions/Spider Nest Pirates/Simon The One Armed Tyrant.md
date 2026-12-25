@@ -57,6 +57,12 @@ Nothing established in play.
 
 - Came for Daniel because Daniel turned Simon's people against him (DM) ([[Session 033 — In the wild|Episode 33]]).
 
+## Episode 35
+
+- Comes to the West Town docks for Salvatore and Bosco (DM), conjures yokai and fights them and the crew ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Clashes Conqueror's Haki with Baptiste, says he will not kill Baptiste today and asks after his brother Daniel ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Withdraws, lifted away by hands in a blue mist ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

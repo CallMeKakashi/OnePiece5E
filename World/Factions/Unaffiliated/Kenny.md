@@ -23,6 +23,11 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 35
+
+- Is held among the guarded hostages at the West Town docks and gets away safely (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Sessions
 
 - [[Session 031 — A walk through the town|Session 31]]
+- [[Session 035 — Heist for Hostages|Session 35]]

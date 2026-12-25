@@ -28,3 +28,7 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 ## Episode 34
 
 - Taken by the [[Capone Family|Capones]], who hold the townspeople hostage. The crew infiltrates its docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
+## Episode 35
+
+- The remaining hostages at the docks get away. [[Simon The One Armed Tyrant|Simon]] attacks [[Salvatore]] and [[Bosco]] there, and the fight tears up the Capones' ship ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
