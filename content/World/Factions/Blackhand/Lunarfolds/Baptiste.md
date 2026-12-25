@@ -10,6 +10,7 @@ sources:
 foundry_actor_id: "56FfJxfYUvqppIsy"
 foundry_live_slug: "baptiste"
 ---
+
 ## Visuals
 
 ![[Attachments/baptiste-portrait.png|Portrait]]
@@ -207,6 +208,10 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 19
 
 - Knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1 of the Davy Back Fight (Haste, a clone, the astral arm, Stunning Strike, his elemental domain) and tells him to get stronger before going after Cline. With Malphas he finds [[Dravos]] in the forest, calls Mira (free rein), learns Dravos's brother is [[Droven Calligos|Droven]], and gets Dravos to work with the crew for now. Tells [[Riff Sin]] to let the people decide, and stops Roma taking Riff in a barrel unless the surviving twin is found ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## Episode 20
+
+- Follows the teleporting Sharkfin fighter through the void with void arms and finishes him with a punch through the sword ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 

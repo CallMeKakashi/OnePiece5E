@@ -19,17 +19,18 @@ foundry_live_slug: "river-serpent"
 
 **Natural** apex serpent of the **Brook Town ravine cave system** (**Juniper Islands**) — burrows through wet stone and river channels alongside the **[[Ravine Scylla|Ravine Scyllas]]**, but **losing the territory war**. Scyllas have expanded; **only a few River Serpents remain**. **CR 9**, **darkvision-minded** (glowing eyes), and **more intelligent** than most cave fauna (basilisks, lampreys, crystalbacks) — patient ambusher, not a mindless swarm beast.
 
-**Currently hibernating** and laying low in deeper wall-burrows until the cycle turns or prey blunders into its lair. When active: **aggressive**, uses **Whirlpool Rush** in flooded tunnels and its bulk to pin or swallow prey.
+Usually hibernating and laying low in deeper wall-burrows until the cycle turns or prey blunders into its lair. When active: **aggressive**, uses **Whirlpool Rush** in flooded tunnels and its bulk to pin or swallow prey.
 
 ## Appearances
 
+- [[Session 033 — In the wild|Session 33]] — giant many-eyed serpents hunt the tunnels; [[Session 034 — Linus' Hunch|Session 34]] — [[Tray]] kills two snakes.
 - **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session Prep - The Light Beyond the Horizon|Session 28]]**). Add `[[Sessions/…]]` if a serpent wakes during a return delve.
 - **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
 
 ## Related
 
 - [[Ravine Scylla]] — territorial rival; scyllas now dominate more of the caves
-- [[Titan Ape]] — humongous bear-monster in the largest chamber (hibernating; unencountered)
+- [[Titan Ape]] — humongous bear-monster in the largest chamber (met in Session 33)
 - [[Ashscale Basilisk]] · [[Crystalback Scorpion]] · [[Lamprey Horror]] · [[Carrion Vulture]] — same ravine ecology (less intelligent prey/competition)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]

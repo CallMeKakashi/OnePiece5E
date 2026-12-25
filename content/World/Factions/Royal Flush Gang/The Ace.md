@@ -8,6 +8,7 @@ aliases:
 sources:
   - "Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP"
 ---
+
 ## Visuals
 
 ![[Attachments/ace-portrait.jpg|Portrait]]
@@ -31,6 +32,10 @@ Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, C
 
 - Dealt at the Royal Flush Casino poker-table meeting of the West Blue family heads, chosen because all sides saw her as neutral ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 - Arrived on the Juniper Islands a couple of weeks after the Capone landing ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+
+## Episode 24
+
+- In the Session 24.5 scenes, calls Jack, tells him to ally with the [[Lunarfolds]] and shares a file on [[Baptiste]] ([[Session 024.5 — Interstitial RP|24.5]]).
 
 ## Episode 29
 

@@ -7,6 +7,7 @@ sources:
 foundry_actor_id: "OrimoklGnDXWNHud"
 foundry_live_slug: "simon-tideborn"
 ---
+
 ## Visuals
 
 ![[Attachments/simon-portrait.jpg|Portrait]]
@@ -24,6 +25,8 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
 
 **Silas**, the old Tyrant of the Spider's Nest, is dead, killed by "our boss" Simon ([[Daniel]] to [[Veyl Corven]], [[Episode 06 - Hallow's End]] ~00:14). Simon inherited the Tyrant moniker and took command of the [[Spider Nest Pirates]].
@@ -33,6 +36,10 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 **Nine little spiders:** In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spider fairy tale]], Simon is the **second** spider — the frightened one who wrapped himself around the younger ones. [[Zara Tideborn]] is third. Fuller telling: [[[Backstory] Simon — The Spider's Nest]].
 
 **Planned (DM prep, [[Session 19-09-26]] — not yet confirmed at the table):** Appears on the party's deck, gives them a four-month warning before Virellis Kingdom "will be wiped off the map" (final stage of Red Ring), pins a bounty poster of Red to the mast, and leaves on a massive black-sailed ship in the clouds (art matches the *Aracna Zero* — see [[Spider Nest Pirates#Ships]]).
+
+## Episode 30
+
+- A Jackson child describes him standing by as the parents are killed; the party does not yet recognise him ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Episode 31
 
@@ -80,9 +87,6 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
     
 - **Intimidating Glare.** One creature within 30 ft. must make a DC 18 Wisdom saving throw or be frightened until the end of its next turn.
     
-## Episode 30
-
-- A Jackson child describes him standing by as the parents are killed; the party does not yet recognise him ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Live sheet (Foundry)
 

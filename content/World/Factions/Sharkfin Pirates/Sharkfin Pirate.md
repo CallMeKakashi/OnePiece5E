@@ -7,9 +7,25 @@ foundry_template_json: "Foundry/actors-json/sharkfin-pirate.json"
 foundry_actor_id: "o23KtiyrAcSqlATv"
 foundry_live_slug: "sharkfin-pirate"
 ---
+
 # Sharkfin Pirate
 
+## Description
+
 Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
@@ -32,6 +48,7 @@ traits:
 - name: Pack Aggression
   desc: The Sharkfin Pirate has advantage on attack rolls against a creature if at least one allied pirate is within 5 feet of the target.
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

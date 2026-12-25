@@ -15,6 +15,7 @@ sources:
 foundry_actor_id: "HJKNBZ85j9EY3Qys"
 foundry_live_slug: "zim"
 ---
+
 ## Visuals
 
 ![[Attachments/zim-portrait.png|Portrait]]
@@ -52,6 +53,12 @@ Trial island target during Episode 21; party splits ops to free Zim alongside **
 
 After several others failed, she infiltrated [[Capone Family]]-occupied territory disguised as Sato, a woman supposedly fleeing Guiseppi enslavement, and gathered intel. Dropped the act on hearing of the crew's near death, waited at [[Linus Marrow|Linus]]'s clinic, and resolved to infiltrate the Capone stronghold in West Town. [[Rum Guiseppi|Rum]] distrusts her but tolerates her: she has [[Mira the Unbreakable|Mira]]'s protection ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
+## Open Questions
+
+- Who is her Marine correspondent in Loguetown, and where is the device?
+- What is [[Serica Corven]] accusing her of?
+- Who was the one friend she says she has lost ([[Session 022 — The Missing Piece|Episode 22]])?
+
 ## Episode 9
 
 - Spotted on a log at sea by Baptiste's natural-20 look-out roll; revived by Bob's owl with Cure Wounds. Reacts sharply to Vireth's name; says she has followed him about two weeks on a Marine's request. Veyl recognises her and asks about [[Astor]]; she knows him.
@@ -83,7 +90,7 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 ## Episode 25
 
-- Stays below deck and helps Tigor steer. Reluctantly takes the wolf Lou from Roma to mind during the fight. Knocked out by Alice's Haki with the rest ([[Session 025 — Fire Storm|Episode 25]]).
+- Stays below deck and helps Tigor steer. Reluctantly takes the wolf cub [[Luu]] from Roma to mind during the fight. Knocked out by Alice's Haki with the rest ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
@@ -92,12 +99,6 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 ## Episode 27
 
 - Appears at the Risky Choice disguised as "Sato", the secretary of [[Rum Guiseppi]], and holds a blade to Bob's neck when he clocks her. Tells him to call her Sato and to tell the crew to ignore her ([[Session 027 — Testing Tempers|Episode 27]]).
-
-## Open Questions
-
-- Who is her Marine correspondent in Loguetown, and where is the device?
-- What is [[Serica Corven]] accusing her of?
-- Who was the one friend she says she has lost ([[Session 022 — The Missing Piece|Episode 22]])?
 
 ## Episode 29
 
@@ -124,6 +125,7 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 - [[Chloe]]
 - [[1478-03sun [Newspaper] Grand Line Tribune — Midday]] (prisoner transport)
 - [[1478-12moon [Newspaper] Grand Line Tribune — Morning]] (Vireth / Liz)
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

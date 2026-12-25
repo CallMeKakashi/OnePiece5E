@@ -5,6 +5,7 @@ status: draft
 publish: true
 sources:
 ---
+
 ## Visuals
 
 ![[Attachments/maria-portrait.jpg|Portrait]]
@@ -20,7 +21,11 @@ Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - Alive" (ide
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)
 
 ## Related
 

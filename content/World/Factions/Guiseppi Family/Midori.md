@@ -7,7 +7,9 @@ sources:
   - "Sessions/Session 28"
 foundry_actor_id: "Yc3DVf7tPevq09Vj"
 foundry_live_slug: "midori"
+faction: "[[Guiseppi Family]]"
 ---
+
 ## Visuals
 
 *Portrait quarry —  (`Midori_Taro.jpg`)*
@@ -53,6 +55,7 @@ Found [[Bessy Jr|the beast]] two weeks before arriving in [[Yorktown]], in a col
 - [[Linus Marrow]]
 - [[Baptiste]]
 - [[Session 029 — Realizing your Power]] · [[Session 030 — Something Are A Miss]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

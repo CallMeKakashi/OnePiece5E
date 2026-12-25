@@ -14,6 +14,7 @@ foundry_template_json: "Foundry/actors-json/vorro.json"
 foundry_actor_id: "Ir84x3cJH8bAEbNe"
 foundry_live_slug: "calder-voss"
 ---
+
 ## Visuals
 
 ![[Attachments/calder_voss-portrait.png|Portrait]]
@@ -52,9 +53,19 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 - **Nightmare only**: in the crew's shared ring nightmare he arrives with G-45 armours "in the name of [[Commodore Briggs]]", wanting the two Lunarians alive for Mugen research, and unleashes **Project Wonderland** (see [[Alice]]). He taunts [[B.O.B|Bob]] that his mother's last word was "Basilisk"; Bob warps him into the sea and drags him under ([[Session 010 — Sea of Nightmares|Episode 10]]).
 
+## Episode 17
+
+- Radios that [[Zim]] was caught infiltrating G-45 and faces a hearing and execution, and says he will be waiting for [[Baptiste]] to watch ([[Session 017 — Agony of Choas|Episode 17]]).
+
 ## Episode 21
 
 - Answers the crew's radio calls with threats: Zim lives only because she did not snitch, Droven and she will die next week, and he is bringing in someone else. Drives to the judges' quarter in a carriage while armors fly overhead. Punches Malphas off his carriage and promises to beat the navigator before throwing him at his captain ([[Session 021 — House of Justice|Episode 21]]).
+
+## Episodes 21–25 (Lex Imperia)
+
+- **Commodore** rank on judiciary islands; G-45 armored Marine under his command ([[Episode 21 - House of Justice]]). (unverified: not from a grilled session): the S21/S22 grills give no rank.
+- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified: not from a grilled session)) ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
+- **Escapes** during [[Episode 25 - Fire Storm]] mist attack. (unverified: not from a grilled session).
 
 ## Episode 22
 
@@ -68,12 +79,6 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 - Still aboard. Goru learns of him ("how many Marines?") and Mira orders Baptiste to kill or release him. Baptiste tells Mira that Voss is not with him at the moment. The crew calls him "Voro" ([[Session 024 — The Friendly Baron|Episode 24]]).
 
-## Episodes 21–25 (Lex Imperia)
-
-- **Commodore** rank on judiciary islands; G-45 armored Marine under his command ([[Episode 21 - House of Justice]]). (unverified: not from a grilled session): the S21/S22 grills give no rank.
-- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified: not from a grilled session)) ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- **Escapes** during [[Episode 25 - Fire Storm]] mist attack. (unverified: not from a grilled session).
-
 ## Episode 25
 
 - Baptiste threatens the Commodore over the den den mushi about Voss. During the mist raid the hull section by his cell is torn away and Voss is taken ([[Session 025 — Fire Storm|Episode 25]]).
@@ -84,11 +89,13 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 - [[Spirit Cliff]]
 - [[World Government Bank]]
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/vorro.json]]`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

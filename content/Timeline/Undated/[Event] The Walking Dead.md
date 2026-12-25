@@ -18,12 +18,13 @@ related_events:
 
 # The Walking Dead
 
-Arena continuation from Ep 18; night hunt for escaped **singer twin** (Cadence's sister) (Episode 19). Title not spoken on-table.
+Davy Back Fight continuation from Episode 18; night hunt for the escaped twin [[Sephra Anthem]] (Episode 19). Title not spoken on-table.
 
 ## Beats
 
-1. **Arena** — crew wins Gentle Giant contest rounds; toxic blood / skillet highlights.
-2. **Night hunt** — escaped singer twin; Roma wants [[Riff Sin]] on crew.
+1. **Davy Back Fight** — the crew wins all five bouts; [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
+2. **Dravos** — Baptiste learns [[Droven Calligos|Droven]] is Dravos's brother; [[Dravos]] agrees to work with the crew for now.
+3. **Twin hunt** — [[Roma]] and [[B.O.B]] follow [[Sephra Anthem]]'s blood trail out to sea and turn back.
 
 ## Evidence
 

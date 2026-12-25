@@ -19,13 +19,15 @@ related_events:
 
 # Agony of Choas
 
-Roof **void entity** fight; **broadcast tower collapses**; shore recovery and Clind/Mira briefing (Episode 17). **≠** 2026-05-24 — Howling Thunder (DM prep) (DM prep only).
+Fight against [[Aegir]] in the tower; the **broadcast tower collapses**; recovery with the Gentle Giant Pirates (Episode 17). **≠** 2026-05-24 — Howling Thunder (DM prep) (DM prep only).
 
 ## Beats
 
-1. **Roof** — void entity fight; [[Baptiste]] collapses (crystals/rings).
-2. **Collapse** — tower falls; shore recovery with [[Shako]] boat; Malphas blood cocoon; Roma serum rampage aftermath (noble quarter).
-3. **Briefing** — Mira / **Clind** mission; Cadence escaped capture.
+1. **Inner dominion** — [[Aegir]] takes [[Baptiste]]'s body while Baptiste fights him inside; the crew floors the body and Aegir is contained "for now".
+2. **Collapse** — the broadcast tower falls onto the Opera House; [[Cade Tigor Cooper|Tigor]] carries the crew to the ship.
+3. **Gentle Giants** — [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s crew tends them; [[B.O.B]] is rebuilt as a Necrotic Savant.
+4. **Calls** — [[Mira the Unbreakable|Mira]] tells Baptiste to form a crew; [[Calder Voss]] reports [[Zim]] captured and facing execution.
+5. **Decision** — the crew heads for the North Blue; the Gentle Giants keep hunting Cline D. Davis.
 
 ## Evidence
 

@@ -6,6 +6,7 @@ status: draft
 publish: true
 sources:
 ---
+
 # Shirō Hone-Oni
 
 ## Visuals
@@ -25,4 +26,8 @@ Abilities: Cursed Blade, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

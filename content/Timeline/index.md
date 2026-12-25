@@ -72,7 +72,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 
 ### Campaign 2 play order (table)
 
-2 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 (P1+P2) → 21 → 22 → 23 → 24 → 25 · *(no Episode 7)*
+2 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 (P1+P2) → 21 → 22 → 23 → 24 → 25 → 26 → 27 → 28 → 29 → 30 → 31 → 32 → 33 → 34 · *(no Episode 7)*
 
 - [[[Backstory] B.O.B. — Laissez Faire and the Son of the Sea]]
 - [[[Backstory] B.O.B. — The Compression Cannon]]
@@ -85,6 +85,8 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Backstory] Roma — The Lion He Forgot]]
 - [[[Backstory] Simon — The Spider's Nest]]
 - [[[Backstory] Spider Nest — The Nine Little Spiders]]
+- [[[Event] A Conqueror's Will]]
+- [[[Event] A walk through the town]]
 - [[[Event] Agony of Choas]]
 - [[[Event] Animal Within]]
 - [[[Event] Broken Promises]]
@@ -92,18 +94,25 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Event] Capone Invasion — Time Skip]]
 - [[[Event] Choice for life]]
 - [[[Event] Clown Tricks]]
+- [[[Event] Daliance of Hearts]]
 - [[[Event] Fated Encounter]]
 - [[[Event] Fire Storm]]
 - [[[Event] Gentle Giant Pirates]]
 - [[[Event] Hallow's End]]
 - [[[Event] House of Justice]]
+- [[[Event] In the wild]]
 - [[[Event] Interlude — Queen Anne's Revenge and Frosthaven]]
 - [[[Event] Interlude — Red Departs and Reverse Mountain]]
+- [[[Event] Linus' Hunch]]
 - [[[Event] Masquerade]]
 - [[[Event] Price of Freedom Part 1]]
 - [[[Event] Price of Freedom Part 2]]
+- [[[Event] Realizing your Power]]
 - [[[Event] Sea of Nightmares]]
 - [[[Event] Shackles Broken]]
+- [[[Event] Something Are A Miss]]
+- [[[Event] Spider's Head]]
+- [[[Event] Testing Tempers]]
 - [[[Event] The Decibel Decree]]
 - [[[Event] The Friendly Baron]]
 - [[[Event] The Lunarfold Tournament Part 1]]

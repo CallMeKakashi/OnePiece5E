@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "qLu7B1XcgGIV5bXE"
 foundry_live_slug: "aegir-control"
 ---
+
 # Aegir (Control)
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "aegir-control"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Aegir]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

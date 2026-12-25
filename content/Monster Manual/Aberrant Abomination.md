@@ -25,7 +25,7 @@ Use as a **solo boss-tier** aberration (CR 10) when Nikolai deploys his heaviest
 
 ## Appearances
 
-- **Table play** — **Airship crash** set piece: deployed with **[[Carrion Stalker|Carrion Stalkers]]** (former humans, mutated in transit), **[[Red Maw Beast|Red Maw Beasts]]** (bat–human fusions), and **[[Stitched Horror|Stitched Horrors]]** (human–pig rush bruisers). Stalkers fed on survivors who stayed at the wreck. **Slain** with the other crash mutates by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / Lunarfolds). Nikolai intended the crash as a **distraction** while island work continued ([[Cave Render]] mine plot). Session note and transcript **not yet filed**.
+- **Table play** — **Airship crash** set piece: deployed with **[[Carrion Stalker|Carrion Stalkers]]** (former humans, mutated in transit), **[[Red Maw Beast|Red Maw Beasts]]** (bat–human fusions), and **[[Stitched Horror|Stitched Horrors]]** (human–pig rush bruisers). Stalkers fed on survivors who stayed at the wreck. **Slain** with the other crash mutates by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / Lunarfolds). Nikolai intended the crash as a **distraction** while island work continued ([[Cave Render]] mine plot). Played in [[Session 027 — Testing Tempers|Session 27]].
 
 ## Related
 

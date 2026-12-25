@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "HN4M15O2bz9nUZU7"
 foundry_live_slug: "jazmine"
 ---
+
 # Jazmine
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "jazmine"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Lunarfolds]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

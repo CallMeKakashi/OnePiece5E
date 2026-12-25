@@ -15,6 +15,7 @@ foundry_live_slug: "roma-hybrid"
 ![[Attachments/roma-bounty.png|Bounty poster]]
 ![[Attachments/roma-bounty-2.png|Bounty poster]]
 ![[Attachments/roma-bounty-3.png|Bounty poster]]
+![[Attachments/iron_beast_roma-bounty.png|Bounty poster]]
 
 
 ## Description

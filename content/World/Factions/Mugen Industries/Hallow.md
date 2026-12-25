@@ -6,6 +6,7 @@ publish: true
 sources:
   - "[[Episode 06 - Hallow's End]]"
 ---
+
 ## Visuals
 
 ![[Attachments/hallow_gruff-portrait.png|Portrait]]
@@ -22,6 +23,8 @@ Human lineman/station master with a hammer and no devil fruit. Daniel first call
 - Field operator for Nikolai's chimera and fusion work; distinct from the named amalgams **[[RyeNera]]** and **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]**.
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

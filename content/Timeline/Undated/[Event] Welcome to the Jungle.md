@@ -17,14 +17,15 @@ related_events:
 
 # Welcome to the Jungle
 
-Resolves Ep 10 spider nightmares; crew reaches dome **zoo island**; **Circle of Clouds** clown slave traders exposed (Episode 11).
+Resolves the Episode 10 nightmares; the crew reaches [[W.G.A.R.]] and exposes the **Circle of Clowns** slave traders (Episode 11).
 
 ## Beats
 
-1. **Nightmare fallout** — Pasha-form resolution; Daniel shares Liz/fusion lore.
-2. **Zoo island** — log-pose drift; captive animals / dome facility.
-3. **Clowns** — Circle of Clouds stranded slave traders; Roma starts fight on chained platform.
-4. **Cliffhanger** — [[Malphas]] pursues escaped clown captain by speedboat.
+1. **Nightmare** — in a burning [[Virellis Kingdom|Virellis]] square the crew beats a nightmare-only [[Pasha]]; [[Roma]] unlocks the Sulong form.
+2. **Fusion lore** — [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were fused with [[Vireth]]'s power; Daniel leaves to report to [[Simon The One Armed Tyrant|Simon]].
+3. **W.G.A.R.** — [[B.O.B]]'s fuel core crashes and Roma revives him; the crew visits the dome island and its costumed staff.
+4. **Clowns** — the [[Circle of Clowns]], slave traders, are fought and their captain captured.
+5. **Cliffhanger** — the clowns' platform is adrift; [[Malphas]] and Veyl stop an escaping speedboat.
 
 ## Evidence
 

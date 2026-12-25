@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "Ngqk76KZRUQzmX3p"
 foundry_live_slug: "tariq-solen"
 ---
+
 # Tariq Solen
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "tariq-solen"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Sand Rats]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

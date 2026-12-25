@@ -7,6 +7,7 @@ aliases:
   - Remnant
 sources:
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download —  (`Droven_Calligos.png`),  (`droven-poster.jpg`)*
@@ -18,6 +19,14 @@ sources:
 ## Role
 
 Blackhand 2nd Fleet executive. Devil Fruit: [[Suraimu Suraimu no Mi]]. Status: captured; execution at Noosehold per newspapers.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 17
 

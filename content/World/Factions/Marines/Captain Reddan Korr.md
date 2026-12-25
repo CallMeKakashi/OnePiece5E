@@ -4,9 +4,24 @@ faction: "[[Marines]]"
 status: draft
 publish: true
 ---
+
 # Captain Reddan Korr
 
+## Description
+
 Corrupt Marine officer tied to the Lunafang/Lumafang fighting pit blacksite and Red Fangs trafficking.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Stat block
 

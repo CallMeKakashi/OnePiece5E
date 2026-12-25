@@ -7,6 +7,7 @@ sources:
 foundry_actor_id: "aNHJmn62dfKMPlhq"
 foundry_live_slug: "malak-samum"
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`Malak.png`)*
@@ -18,6 +19,15 @@ Doctor of the [[Braveheart Pirates]].
 ## Role
 
 Doctor. Devil Fruit: [[Hai Hai no Mi]]. Status: headed to South Blue (Discord character-art).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 16
 
 - Called "Malik" in play. Sent by [[Mira the Unbreakable|Mira]] to warn the crew about Rias, a pirate the Brave Hearts hunted and thought dead, now ruler of Decibella. Gives Baptiste a transponder and offers to send [[Facade]] if needed.

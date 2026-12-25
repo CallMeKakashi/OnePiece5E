@@ -10,6 +10,7 @@ foundry_template_json: "Foundry/actors-json/thompson.json"
 foundry_actor_id: "xWxzTQqRG0wFs0hb"
 foundry_live_slug: "thompson"
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download —  (`Thompson_Caneheart.png`),  (`SPOILER_Tempest_Thompson.png`)*
@@ -23,6 +24,14 @@ foundry_live_slug: "thompson"
 Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family name.
 
 **Table play:** Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Matthew -The Jack- Burgess|Jack]] (Nikolai distraction; transcript pending).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 24 (24.5)
 
@@ -44,14 +53,15 @@ Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family
 
 - Sends Jack, Midori and Tray to the farm after blood samples show the same drug ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 34
+
+- Briefs the crew on the Capone takeover and leads the Brooktown team. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/thompson.json]]`.
-## Episode 34
-
-- Briefs the crew on the Capone takeover and leads the Brooktown team. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

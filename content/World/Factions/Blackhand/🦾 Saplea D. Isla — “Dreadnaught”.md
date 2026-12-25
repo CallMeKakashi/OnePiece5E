@@ -2,11 +2,13 @@
 type:
   - NPC
 publish: true
+faction: "[[Blackhand]]"
+status: draft
 ---
 
-### Voice
+## Voice
 
-# Description
+## Description
 
 **Pronunciation:** _sap-LEE-uh_  
 **Race:** Cat Mink (from mother’s side)  
@@ -23,7 +25,7 @@ publish: true
 
 ---
 
-## ⚙️ Character Overview
+### ⚙️ Character Overview
 
 - **Class:** Artificer
     
@@ -47,6 +49,72 @@ publish: true
             
         - Full form: **White or Black** electricity
             
+
+---
+
+### 🍲 Personality & Habits
+
+- **Eats:** Yes — but through a **slot system** in armor.
+    
+    - Has a _comically small appetite_ (eats very little, slowly).
+        
+- **Social Quirk:** Pretends to be a robot to those unaware she’s piloting the armor.
+    
+    - Will reveal her face easily if asked — not actually secretive, just likes the _“Dreadnaught” persona._
+        
+- **Speech:** Uses a _mechanical, modulated voice_ while armored.
+    
+
+---
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+### 🗺️ Current Goals
+
+#### Short-Term
+
+- Explore islands for **artifacts and poneglyphs**.
+    
+- Continuously **upgrade and enhance** her armor.
+    
+- **Solve her final puzzle box** (contains hints toward her Devil Fruit).
+    
+
+#### Long-Term
+
+- Reach the **end of the Grand Line**.
+    
+- Discover the **lost history of the world**.
+    
+- **Confront the Marine** responsible for killing her father.
+    
+
+---
+
+## Backstory
+
+### ⚓ Background
+
+- **Origin:** Left home after her father’s death (father = Nikola, presumed dead Marine scientist or inventor).
+    
+- **Joined Blackhand Cane’s Crew:**
+    
+    - Found **washed ashore** shortly after leaving home.
+        
+    - Joined due to her **engineering skills** and **low resource needs.**
+        
+    - Her armor was difficult to move or scrap, so she was kept on to operate it herself.
+        
+- **Marine Awareness:**
+    
+    - Marines know **Nikola had a daughter**, but not her appearance — only the armor’s look.
+        
+    - Her armor is known as Nikola’s old prototype.
+        
 
 ---
 
@@ -94,64 +162,6 @@ publish: true
         
     - **Combat Role:** Frontline brawler / tank with lightning-themed enhancements
         
-
----
-
-## 🍲 Personality & Habits
-
-- **Eats:** Yes — but through a **slot system** in armor.
-    
-    - Has a _comically small appetite_ (eats very little, slowly).
-        
-- **Social Quirk:** Pretends to be a robot to those unaware she’s piloting the armor.
-    
-    - Will reveal her face easily if asked — not actually secretive, just likes the _“Dreadnaught” persona._
-        
-- **Speech:** Uses a _mechanical, modulated voice_ while armored.
-    
-
----
-
-## ⚓ Background
-
-- **Origin:** Left home after her father’s death (father = Nikola, presumed dead Marine scientist or inventor).
-    
-- **Joined Blackhand Cane’s Crew:**
-    
-    - Found **washed ashore** shortly after leaving home.
-        
-    - Joined due to her **engineering skills** and **low resource needs.**
-        
-    - Her armor was difficult to move or scrap, so she was kept on to operate it herself.
-        
-- **Marine Awareness:**
-    
-    - Marines know **Nikola had a daughter**, but not her appearance — only the armor’s look.
-        
-    - Her armor is known as Nikola’s old prototype.
-        
-
----
-
-## 🗺️ Current Goals
-
-### Short-Term
-
-- Explore islands for **artifacts and poneglyphs**.
-    
-- Continuously **upgrade and enhance** her armor.
-    
-- **Solve her final puzzle box** (contains hints toward her Devil Fruit).
-    
-
-### Long-Term
-
-- Reach the **end of the Grand Line**.
-    
-- Discover the **lost history of the world**.
-    
-- **Confront the Marine** responsible for killing her father.
-    
 
 ---
 

@@ -7,6 +7,7 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Description
 
 **Four-Armed Crusher Jahera** — first mate of the [[Spider Nest Pirates]].
@@ -14,6 +15,14 @@ sources:
 ## Role
 
 First Mate.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 

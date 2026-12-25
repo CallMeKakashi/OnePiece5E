@@ -8,6 +8,7 @@ sources:
   - "[[Episode 09 - The Lunarfold Tournament Part 2]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Visuals
 
 ![[Attachments/chloe-portrait.png|Portrait]]
@@ -22,6 +23,8 @@ sources:
 Member of the [[Spider Nest Pirates]]. [[Daniel]] risks everything to extract her from [[Hallow]]'s facility.
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

@@ -6,6 +6,7 @@ status: draft
 publish: true
 sources:
 ---
+
 # Aburasen
 
 ## Visuals
@@ -25,4 +26,8 @@ Abilities: ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

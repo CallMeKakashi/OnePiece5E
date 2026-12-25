@@ -23,7 +23,7 @@ foundry_live_slug: "red-maw-beast"
 
 ## Appearances
 
-- **Airship crash** — Same fight as the **[[Aberrant Abomination]]**, **[[Carrion Stalker|Carrion Stalkers]]**, and **[[Stitched Horror|Stitched Horrors]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / Lunarfolds). Session note and transcript **not yet filed**.
+- **Airship crash** — Same fight as the **[[Aberrant Abomination]]**, **[[Carrion Stalker|Carrion Stalkers]]**, and **[[Stitched Horror|Stitched Horrors]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / Lunarfolds). Played in [[Session 027 — Testing Tempers|Session 27]].
 
 ## Related
 

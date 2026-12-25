@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "sHCdkGbm1ORvVKwi"
 foundry_live_slug: "woofer"
 ---
+
 ## Description
 
 8.5-foot tall, wearing massive **Speaker-Pauldron Armor**. He carries a two-handed hammer shaped like a Tuning Fork. Loud, low voice.
@@ -16,9 +17,7 @@ One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
 ## Personal Quests
 
-## Episode 14
-
-- Leads House Tremor's raid on the Discord hideout with [[Mezzo Troop|Mezzo troopers]]; killed by Baptiste, who bursts his speaker armor ([[Session 014 — The Decibel Decree|Episode 14]]).
+(Details TBD)
 
 ## Backstory
 
@@ -61,6 +60,11 @@ actions:
 ```
 
 ![[Woofer.png]]
+
+## Episode 14
+
+- Leads House Tremor's raid on the Discord hideout with [[Mezzo Troop|Mezzo troopers]]; killed by Baptiste, who bursts his speaker armor ([[Session 014 — The Decibel Decree|Episode 14]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

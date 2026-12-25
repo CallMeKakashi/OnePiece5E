@@ -7,13 +7,27 @@ sources:
 foundry_actor_id: "CRvrYFrryRSYjopE"
 foundry_live_slug: "brandy"
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`Brandy_Guiseppi.jpg`)*
 
+## Description
+
+(Details TBD)
+
 ## Role
 
 Second older sister.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - Rum's younger sister, seated at his right. Nods to Baptiste and Jack when Rum introduces the family ([[Session 026 — Daliance of Hearts|Episode 26]]).

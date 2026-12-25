@@ -6,9 +6,24 @@ publish: true
 sources:
   - "[[Episode 21 - House of Justice]]"
 ---
+
 # Judge Valehart
 
+## Description
+
 Judge of [[Lex Imperia]] who lives on [[Noosehold]]. Wears a judge's headpiece, a white moustache and a blue and silver garb. First name unknown. Father of [[Cassian Valehart]]. He is scheduled to hear [[Zim]]'s case alone, tomorrow.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 21
 

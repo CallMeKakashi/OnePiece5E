@@ -6,6 +6,7 @@ status: draft
 publish: true
 sources:
 ---
+
 # Byakkōmaru
 
 ## Visuals
@@ -25,4 +26,8 @@ Abilities: Merge, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "j1QMCoE8Gmxc8nB3"
 foundry_live_slug: "chuckles"
 ---
+
 # Chuckles
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "chuckles"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Soundless 5]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

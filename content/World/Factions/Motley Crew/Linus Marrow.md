@@ -15,6 +15,7 @@ sources:
 foundry_actor_id: "JXVjZQ1cfcNJybYW"
 foundry_live_slug: "linus-marrow"
 ---
+
 ## Visuals
 
 ![[Attachments/linus_marrow-portrait.png|Portrait]]
@@ -43,6 +44,10 @@ His own telling of the founding crew: [[[Backstory] Linus — The Motley Crew]].
 
 After the ravine collapse, the rescued crew recover for nearly three weeks at his clinic on the Juniper Islands ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
 
+## Family
+
+- Older sister: Elizabeth Marrow, now part of [[Liz]].
+
 ## Episode 2
 
 - Met at the inn on [[Ambercrest]]; boards the ship.
@@ -67,6 +72,12 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 - Phases Roma down through the floor of the high court into an open cell as a Marine's laser passes through them ([[Session 021 — House of Justice|Episode 21]]).
 
+## Episodes 21–25
+
+- Reunites with [[Roma]] in prison; phases into cells ([[Episode 21 - House of Justice]]).
+- Leads **Zim** rescue (confirmed S22: with Roma); sea-king bait (unverified); serum intel ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
+- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified: Ep 25 is not yet grilled) ([[Episode 25 - Fire Storm]]).
+
 ## Episode 22
 
 - Tells Roma he found Nikolai's lab and that Saplea, one of Nikolai's subjects, is being kept alive; she is with Pasha at Zou. Finds Zim, finds the key at the last moment, steals a boat, then takes up an interrogation of Voss aboard the ship ([[Session 022 — The Missing Piece|Episode 22]]).
@@ -78,12 +89,6 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Episode 24
 
 - Researches Voss's serum compound through the night and sleeps on deck while the crew waits. When Jack recognises him and shoots, the bullet passes through him. Jack's gang lost money to him in a World Government bank raid. In the 24.5 scenes he checks Roma, Bob and the others, tells Jack he never explained the time he took from his crew and asks what it cost, apologises to Baptiste for hitting him, and says he and Dravos will leave at the next island to find his captain ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
-
-## Episodes 21–25
-
-- Reunites with [[Roma]] in prison; phases into cells ([[Episode 21 - House of Justice]]).
-- Leads **Zim** rescue (confirmed S22: with Roma); sea-king bait (unverified); serum intel ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified: Ep 25 is not yet grilled) ([[Episode 25 - Fire Storm]]).
 
 ## Episode 25
 
@@ -111,6 +116,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 - [[Sixfold]]
 - [[🦾 Saplea D. Isla — “Dreadnaught”]]
 - [[Spirit Cliff]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*
@@ -151,7 +157,3 @@ traits:
 - name: "Ambient Style: Requiem in D Minor"
   desc: 1/day. Linus drives a surgical blade into the target and releases a devastating phase resonance. The target must make a DC 15 Constitution save or take 6d8 force damage. Linus may distribute half the damage dealt as healing among creatures he touches within the next round.
 ```
-
-## Family
-
-- Older sister: Elizabeth Marrow, now part of [[Liz]].

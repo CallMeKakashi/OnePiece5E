@@ -23,6 +23,7 @@ Demon-faced, **bloodthirsty** predators with almost no **survival instinct** bey
 
 ## Appearances
 
+- [[Session 032 — Spider's Head|Session 32]]
 - **Brook Town ravine caves** — aquatic wing of the cave ecology (transcript pending).
 - **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — Juniper arc.
 

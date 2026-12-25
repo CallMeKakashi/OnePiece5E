@@ -7,6 +7,7 @@ aliases:
   - Skyblade
 sources:
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download —  (`Vireth.png`),  (`SPOILER_Vireth`)*
@@ -19,6 +20,14 @@ sources:
 
 Sixfold leader tier (Page 1). Assault on Marine Base G-55 with [[Liz]] (Guillotine Liz) per  — bounties restored and raised.
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## The fusion
 
 Vireth is not one person. [[Ronan]] found a fusion fruit in the North Blue about four years ago and used it to fuse with [[Astor]]. After an explosion they could no longer separate, and after [[Aralia]] died their memories broke: Vireth has mixed memories and doesn't know he is two people. The [[Sixfold]] play along; [[Linus Marrow|Linus]] has worked on it for years. [[Zim]] seeks a Marine device that permanently removes a devil fruit's power, which could undo it ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
@@ -28,12 +37,12 @@ Vireth is not one person. [[Ronan]] found a fusion fruit in the North Blue about
 - Last seen by a Marine outpost in the North Blue, flying towards the South Blue, with [[Liz]]. Only two Sixfold were on his ship, so he likely hasn't found [[Cline The Plague|Cline]]; Zim guesses he is heading south after him ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 - He told [[Veyl Corven]] and [[Serica Corven]] to stay at [[Spirit Cliff]]; they left to find him.
 
-## Related
-
-- [[Sixfold]]
-- [[Liz]]
-
 ## Fruits
 
 - [[Ronan]]: the fusion fruit.
 - [[Astor]]: the force fruit.
+
+## Related
+
+- [[Sixfold]]
+- [[Liz]]

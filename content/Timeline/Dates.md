@@ -56,5 +56,14 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 22 | [[Episode 23 - Choice for life]] | [[Session 023 — Choice for life]] | high | |
 | 23 | [[Episode 24 - The Friendly Baron]] | [[Session 024 — The Friendly Baron]] | high | + [[Session 024.5 — Interstitial RP]] interstitial |
 | 24 | [[Episode 25 - Fire Storm]] | [[Session 025 — Fire Storm]] | high | Prep: 2026-05-24 — Fire Storm (prep outline) |
+| 25 | [[Episode 26 - Daliance of Hearts]] | [[Session 026 — Daliance of Hearts]] | high | |
+| 26 | [[Episode 27 - Testing Tempers]] | [[Session 027 — Testing Tempers]] | high | |
+| 27 | [[Episode 28 - A Conqueror's Will]] | [[Session 028 — A Conqueror's Will]] | high | |
+| 28 | [[Episode 29 - Realizing your Power]] | [[Session 029 — Realizing your Power]] | high | |
+| 29 | [[Episode 30 - Something Are A Miss]] | [[Session 030 — Something Are A Miss]] | high | |
+| 30 | [[Episode 31 - A walk through the town]] | [[Session 031 — A walk through the town]] | high | |
+| 31 | [[Episode 32 - Spider's Head]] | [[Session 032 — Spider's Head]] | high | |
+| 32 | [[Episode 33 - In the wild]] | [[Session 033 — In the wild]] | high | |
+| 33 | [[Episode 34 - Linus' Hunch]] | [[Session 034 — Linus' Hunch]] | high | |
 
-**Unmapped / future:** [[Session 025 — Juniper Islands]] (prep, no episode yet); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].
+**Unmapped / future:** [[Session 025 — Juniper Islands]] (family notes, no episode); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].

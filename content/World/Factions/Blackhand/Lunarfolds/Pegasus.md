@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "cMG8F0QeSem1vAgl"
 foundry_live_slug: "pegasus"
 ---
+
 # Pegasus
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "pegasus"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Lunarfolds]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

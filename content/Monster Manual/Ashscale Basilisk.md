@@ -29,6 +29,7 @@ Use as regional wilderness threats in Juniper ravine / beach encounters (CR 8).
 
 ## Appearances
 
+- Possibly the [[Dust Scorpion|dust scorpions]] of [[Session 032 — Spider's Head|Session 32]] and [[Session 033 — In the wild|Session 33]] (DM to confirm).
 - **Latest session (transcript pending)** — **Pack fight in progress / just played:** [[Matthew -The Jack- Burgess|Jack]], [[B.O.B]], and [[Daniel]] (with the party) vs multiple Ashscale Basilisks beneath Brook Town / the Juniper ravine. Outcome TBD when notes land.
 - **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — Jack on Juniper split-focus arc (outline; link transcript when filed).
 - **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.

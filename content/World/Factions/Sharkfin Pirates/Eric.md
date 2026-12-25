@@ -4,6 +4,7 @@ faction: "[[Sharkfin Pirates]]"
 status: draft
 publish: true
 ---
+
 # Eric
 
 ## Description
@@ -13,6 +14,14 @@ publish: true
 ## Role
 
 Crewman of the [[Sharkfin Pirates]]. Left without a captain when [[Joe -Mitchblade- Mitch|Joe Mitch]] died.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 20
 

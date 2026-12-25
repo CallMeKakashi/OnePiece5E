@@ -7,13 +7,27 @@ sources:
 foundry_actor_id: "m6TC7uLEsLYOeR8n"
 foundry_live_slug: "vodka"
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`vodka_Guiseppi.jpg`)*
 
+## Description
+
+(Details TBD)
+
 ## Role
 
 Youngest daughter. Devil Fruit: [[Kamo Kamo no Mi]].
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - The silent woman who appears beside Baptiste at the table. Rum sends her to join the training in case Mira needs anything; she watches from a pillar and passes out in the Haki test ([[Session 026 — Daliance of Hearts|Episode 26]]).

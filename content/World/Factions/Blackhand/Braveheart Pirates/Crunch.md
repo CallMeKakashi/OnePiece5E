@@ -11,6 +11,18 @@ faction: "[[Braveheart Pirates]]"
 
 An armadillo-porcupine sea beast that [[Ju Lee Caneheart]] rides and [[Mira the Unbreakable|Mira]] has spent months feeding. [[The Ace]] tells [[Matthew -The Jack- Burgess|Jack]] to kill the beast.
 
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Sessions
 
 - [[Session 026 — Daliance of Hearts|Session 26]]

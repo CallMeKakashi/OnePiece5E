@@ -8,6 +8,7 @@ foundry_template_json: "Foundry/actors-json/tray.json"
 foundry_actor_id: "YtCEWUHoWQrPUddY"
 foundry_live_slug: "tray"
 ---
+
 ## Visuals
 
 ![[Attachments/tray_caneheart-portrait.png|Portrait]]
@@ -43,6 +44,7 @@ Tray is one of [[Mira the Unbreakable]]'s closest allies. He was part of the gro
 Tray was also present during the raid on the Germa facility where [[Baptiste]] was rescued, fighting alongside [[Blackhand Cane]], [[Renzo]], [[Morley]], and others.
 
 As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu and the baby Ju Lee, becoming part of her first crew — see [[[Backstory] Mira — Journey Part 2]].
+
 ## Episode 26
 
 - Inside Crunch's mouth, covered in slime, when the crew sails into the waterfall cave; Baptiste's old friend. Hides behind Jack when Mira arrives. His fruit (the heal-anything fist) heals the party between Mira's beatings. Pulls Julie's hand off Roma and is kicked across the room for it ([[Session 026 — Daliance of Hearts|Episode 26]]).
@@ -75,14 +77,15 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Heals the crew, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
 
+## Episode 34
+
+- Wakes in the collapsed cave and kills two snakes and the titan apes without remembering it was them; goes with Thompson's team to Brooktown. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/tray.json]]`.
-## Episode 34
-
-- Wakes in the collapsed cave and kills two snakes and the titan apes without remembering it was them; goes with Thompson's team to Brooktown. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

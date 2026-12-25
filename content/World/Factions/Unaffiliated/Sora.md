@@ -5,6 +5,7 @@ status: draft
 publish: true
 sources:
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`Sora.png`)*
@@ -16,3 +17,11 @@ Former PC; unaffiliated.
 ## Role
 
 Devil Fruit: [[Ame Ame no Mi]] (Rain-Rain).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)

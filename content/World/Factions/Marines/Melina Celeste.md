@@ -8,6 +8,7 @@ aliases:
   - Celeste
 sources:
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`Melina.png`)*
@@ -19,6 +20,10 @@ sources:
 ## Role
 
 Marine lieutenant. Status unknown after Graff Bolt's death (newspaper threads).
+
+## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

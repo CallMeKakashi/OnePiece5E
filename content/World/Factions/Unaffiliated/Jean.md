@@ -6,9 +6,24 @@ publish: true
 sources:
   - "[[Episode 21 - House of Justice]]"
 ---
+
 # Jean
 
+## Description
+
 Kitchen hand in [[Judge Valehart]]'s household, formerly the dishwasher. [[Roma]] puts him on dessert and he guides Roma to [[Cassian Valehart]]'s office.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 21
 

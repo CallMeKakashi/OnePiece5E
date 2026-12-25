@@ -7,9 +7,25 @@ foundry_template_json: "Foundry/actors-json/petty-marine.json"
 foundry_actor_id: "YGKNs1hybASHJMLX"
 foundry_live_slug: "petty-officer-marine"
 ---
+
 # Petty Officer Marine
 
+## Description
+
 Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Foundry build
 
 Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Marines`): Human Marksman 8 (Sniper), Marine/Soldier, Role: Master at Arms, CR 4, HP 68, AC 16 (levelled from 4 to 8 on 2026-10-11 so his Armament Novice Haki is legal). Fights with a Rifle and Cutlass; Armament Haki (Novice). Details in `op5e/docs/NPC-BUILDS.md`. The statblocks below are the legacy sheet.
@@ -47,6 +63,7 @@ actions:
   desc: _Attack:_ +4
   _Damage:_ 1d10 + 2 piercing
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

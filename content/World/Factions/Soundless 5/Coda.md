@@ -6,11 +6,24 @@ publish: true
 foundry_actor_id: "TlGLB1hkQhVMNMWH"
 foundry_live_slug: "coda"
 ---
+
 # Coda
 
 ## Description
 
 Leader of the [[Soundless 5]]; the role "was passed on to him". Distinct from [[Luna Coda]].
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 15
 
@@ -27,6 +40,7 @@ Leader of the [[Soundless 5]]; the role "was passed on to him". Distinct from [[
 
 - [[Soundless 5]]
 - [[Luna Coda]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

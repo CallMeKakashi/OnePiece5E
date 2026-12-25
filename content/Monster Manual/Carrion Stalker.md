@@ -23,7 +23,7 @@ Same **aberrant regeneration** line as the Abomination. Use as pack threats (CR 
 
 ## Appearances
 
-- **Table play** — Same encounter as the **[[Aberrant Abomination]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]]. Session note and transcript **not yet filed**.
+- **Table play** — Same encounter as the **[[Aberrant Abomination]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]]. Played in [[Session 027 — Testing Tempers|Session 27]].
 
 ## Related
 

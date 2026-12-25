@@ -7,6 +7,7 @@ sources:
 foundry_actor_id: "W8jgMcGBHvq9tKPa"
 foundry_live_slug: "fa-ade"
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`Facade.png`)*
@@ -21,9 +22,13 @@ Crew member (**[[Malak Samum]]** secured the unit as "Operation: Facade"). Statu
 
 **OHM** runs the main body; a **[[Homunculus Servant]]** homunculus acts as OHM's **remote extension** — a **light spider** drone that can **fly** (web-spider style) and handle **autonomous tasks** while Facade is elsewhere.
 
-## Related
+## Personal Quests
 
-- [[Homunculus Servant]] · [[Braveheart Pirates]] · [[Malak Samum]]
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 16
 
@@ -41,6 +46,10 @@ Crew member (**[[Malak Samum]]** secured the unit as "Operation: Facade"). Statu
 ## Episode 19
 
 - Talks to Bob afterwards but cannot remember the name of the person who mended him after the blowup. They part as "brothers from different mothers" ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## Related
+
+- [[Homunculus Servant]] · [[Braveheart Pirates]] · [[Malak Samum]]
 
 ## Foundry build (bb-rehearsal, 2026-10-10)
 

@@ -7,6 +7,7 @@ foundry_template_json: "Foundry/actors-json/treble-anthem.json"
 foundry_actor_id: "OzxOu0Sg39T5aVuF"
 foundry_live_slug: "lady-seofra-anthem"
 ---
+
 ## Description
 
 Tall, slender woman wearing a dress made of stained glass and carrying a baton. Loud, opera sounding voice.
@@ -18,6 +19,8 @@ Tall, slender woman wearing a dress made of stained glass and carrying a baton. 
 One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 
@@ -36,6 +39,7 @@ Twin sister of [[Sephra Anthem]]. Was jealous of [[Cadence]]'s childhood singing
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/treble-anthem.json]]`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

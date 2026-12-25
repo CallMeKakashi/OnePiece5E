@@ -7,15 +7,29 @@ sources:
 foundry_actor_id: "7fWbh4pB8kJzb1AB"
 foundry_live_slug: "rhum"
 ---
+
 ## Visuals
 
 *Portrait pending re-download —  (`rhum_Guiseppi.jpg`)*
+
+## Description
+
+(Details TBD)
 
 ## Role
 
 Twin brother of [[Rum Guiseppi]]. Devil Fruit: [[Ink Ink no Mi]].
 
 As a Guiseppi, among those whose heads the [[Capone Family]] demanded during the invasion ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - Rum's twin brother. Leaves ink marks on the floor as he walks into the meeting room, and sits across from Baptiste, answering his wink with an intense look ([[Session 026 — Daliance of Hearts|Episode 26]]).

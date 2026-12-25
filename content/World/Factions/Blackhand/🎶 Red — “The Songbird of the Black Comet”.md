@@ -2,11 +2,13 @@
 type:
   - NPC
 publish: true
+faction: "[[Blackhand]]"
+status: draft
 ---
 
-### Voice
+## Voice
 
-# Description
+## Description
 
 **Pronunciation:** _Red_ (nickname)  
 **Real Name:** Quill Clawson  
@@ -20,7 +22,7 @@ publish: true
 
 ---
 
-## 🦜 Character Overview
+### 🦜 Character Overview
 
 - **Species:** Human, **Zoan-type Devil Fruit user**, having eaten the **Tori Tori no Mi, Model: Macaw** — a _Bird-Bird Fruit, Model: Macaw._
     
@@ -42,11 +44,62 @@ publish: true
 
 ---
 
-## ⚓ Background — _“The Mutiny of the Black Comet”_
+### 🍻 Personality & Quirks
+
+- **Heart:** Playful, charismatic, loyal — hides his pain behind jokes.
+    
+- **Quirk:** Sleeps in ship masts; claims “the air tastes different up there.”
+    
+- **Speech:** Casual, teasing, sings mid-sentence sometimes.
+    
+- **Phobia:** Deep unease around chains or cages (residual trauma).
+    
+- **Habit:** Hums to fill silence; can’t stand quiet — too many ghosts in it.
+    
+
+---
+
+## Role
+
+### 🎯 Current Status — “Blood and Brine”
+
+- Member of the **stranded supply crew** searching for Blackhand Cane.
+    
+- Travels with **Saplea D. Isla**, **Roma**, and **Sora.**
+    
+- Appears carefree, but flashes of memory haunt him.
+    
+- His connection to Tusk and Jack will reemerge mid-campaign.
+
+- **Departure** ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]): after an encounter with his past at [[Spirit Cliff]], [[Jack S. Parrow]] helps him get his memories back. He admits he is no Mink but a Zoan user of the **Parrot-Parrot Fruit**, and leaves with [[Baptiste]]'s blessing to settle unfinished business with his old crew.
+    
+
+- **Episode 5** ([[Session 005 — Midnight Chainbreak|Episode 5]]): gets into the [[World Government Bank]] with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] using Halward's stolen keys and secures **Bramble's chest** from the director's cabin without opening it.
+
+---
+
+### 🧩 Key NPC Connections
+
+|**Name**|**Role**|**Status**|
+|---|---|---|
+|**Tusk**|Boar-faced Mink, former captain of the Black Comet|Alive, Devil Fruit user (powers unknown)|
+|**Jack Sparrow**|Bird-faced pirate, Red’s closest friend|Presumed alive; now a dock worker|
+|**Blackhand Cane**|Captain of Red’s second crew|Missing|
+|**Saplea D. Isla**|Fellow Mink; wary ally|Travels with Red currently|
+
+---
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+### ⚓ Background — _“The Mutiny of the Black Comet”_
 
 > “Some songs are meant to be sung once — before the sea swallows them whole.”
 
-### 🏴‍☠️ Early Life
+#### 🏴‍☠️ Early Life
 
 Red (then Quill) left Zou young, chasing stories of grand adventure.  
 He joined the **Black Comet Pirates**, led by **Captain Tusk**, a boar-faced mink infamous in East Blue.  
@@ -54,7 +107,7 @@ Red’s musical gift and free spirit made him a favorite among the crew — unti
 
 ---
 
-### 💥 The Mutiny
+#### 💥 The Mutiny
 
 A Devil Fruit discovery aboard the **Black Comet** sparked rebellion.  
 Tusk hoarded it for himself, executing dissenters.  
@@ -75,14 +128,14 @@ Quill and **Jack Sparrow** (a bird-faced pirate) led a mutiny to stop him.
 
 ---
 
-## 🧠 Memory Flashbacks (Campaign Triggers)
+### 🧠 Memory Flashbacks (Campaign Triggers)
 
 These moments return as Red’s memories slowly resurface in “Blood and Brine.”  
 DM prompts are marked 1–4; Red recalls these as partial visions or dreams.
 
 ---
 
-### **Flashback 1 – “Storm Before the Silence”**
+#### **Flashback 1 – “Storm Before the Silence”**
 
 _Setting:_ Deck of the Black Comet, calm sea before mutiny.
 
@@ -95,7 +148,7 @@ A rare calm night — foreshadowing the storm to come.
 
 ---
 
-### **Flashback 2 – “The Whispered Pact”**
+#### **Flashback 2 – “The Whispered Pact”**
 
 _Setting:_ Below deck, candlelight and whispered plans.  
 Jack and a small circle plot Tusk’s downfall.
@@ -106,7 +159,7 @@ Jack and a small circle plot Tusk’s downfall.
 
 ---
 
-### **Flashback 3 – “The Mutiny Burns”**
+#### **Flashback 3 – “The Mutiny Burns”**
 
 _Setting:_ Deck chaos. Blood, thunder, cannonfire.
 
@@ -117,7 +170,7 @@ Red takes a blow to the head — the world fades.
 
 ---
 
-### **Flashback 4 – “The Chain and the Choice”**
+#### **Flashback 4 – “The Chain and the Choice”**
 
 _Setting:_ Ship’s brig. Jack chained, Red half-conscious.
 
@@ -128,7 +181,7 @@ Red blacks out — memory fractured ever since.
 
 ---
 
-## 🪶 Post-Mutiny — “The Songbird Drifts”
+### 🪶 Post-Mutiny — “The Songbird Drifts”
 
 - Red awakens on a derelict boat, adrift and half-dead.
     
@@ -140,49 +193,6 @@ Red blacks out — memory fractured ever since.
     
 - Now known simply as **“Red.”**
     
-
----
-
-## 🍻 Personality & Quirks
-
-- **Heart:** Playful, charismatic, loyal — hides his pain behind jokes.
-    
-- **Quirk:** Sleeps in ship masts; claims “the air tastes different up there.”
-    
-- **Speech:** Casual, teasing, sings mid-sentence sometimes.
-    
-- **Phobia:** Deep unease around chains or cages (residual trauma).
-    
-- **Habit:** Hums to fill silence; can’t stand quiet — too many ghosts in it.
-    
-
----
-
-## 🎯 Current Status — “Blood and Brine”
-
-- Member of the **stranded supply crew** searching for Blackhand Cane.
-    
-- Travels with **Saplea D. Isla**, **Roma**, and **Sora.**
-    
-- Appears carefree, but flashes of memory haunt him.
-    
-- His connection to Tusk and Jack will reemerge mid-campaign.
-
-- **Departure** ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]): after an encounter with his past at [[Spirit Cliff]], [[Jack S. Parrow]] helps him get his memories back. He admits he is no Mink but a Zoan user of the **Parrot-Parrot Fruit**, and leaves with [[Baptiste]]'s blessing to settle unfinished business with his old crew.
-    
-
-- **Episode 5** ([[Session 005 — Midnight Chainbreak|Episode 5]]): gets into the [[World Government Bank]] with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] using Halward's stolen keys and secures **Bramble's chest** from the director's cabin without opening it.
-
----
-
-## 🧩 Key NPC Connections
-
-|**Name**|**Role**|**Status**|
-|---|---|---|
-|**Tusk**|Boar-faced Mink, former captain of the Black Comet|Alive, Devil Fruit user (powers unknown)|
-|**Jack Sparrow**|Bird-faced pirate, Red’s closest friend|Presumed alive; now a dock worker|
-|**Blackhand Cane**|Captain of Red’s second crew|Missing|
-|**Saplea D. Isla**|Fellow Mink; wary ally|Travels with Red currently|
 
 ---
 

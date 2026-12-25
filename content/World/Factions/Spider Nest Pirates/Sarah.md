@@ -7,6 +7,7 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Description
 
 **Two-Toed Swift Sarah** — scout/hunter of the [[Spider Nest Pirates]].
@@ -14,6 +15,14 @@ sources:
 ## Role
 
 Scout / Hunter.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 

@@ -7,11 +7,25 @@ sources:
 foundry_actor_id: "vFPhYmc2H63FgLE5"
 foundry_live_slug: "rum"
 ---
+
+## Description
+
+(Details TBD)
+
 ## Role
 
 Current boss of the [[Guiseppi Family]].
 
 During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old grievances aside because the family could not afford to lose another ally while [[Mira the Unbreakable|Mira]] held York Town ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - Head of the family, at the table's head in a fur coat and purple jacket. Introduces his siblings at the Risky Choice and offers the crew anything they need. Says Bramble has been dodging the family's collection calls too and sends Tequila to look for him ([[Session 026 — Daliance of Hearts|Episode 26]]).

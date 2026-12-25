@@ -25,6 +25,7 @@ When **human prey** is scarce, they hunt **[[Lamprey Horror|Lamprey Horrors]]** 
 
 ## Appearances
 
+- [[Session 032 — Spider's Head|Session 32]], [[Session 033 — In the wild|Session 33]]
 - **Latest session (transcript pending)** — **Slain** by [[Baptiste]], [[Tray]], and [[Cade Tigor Cooper]] in the vulture cave wing (same system as the vulture fight).
 - **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — Juniper / Brook Town arc.
 

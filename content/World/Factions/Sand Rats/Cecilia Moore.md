@@ -7,9 +7,25 @@ foundry_template_json: "Foundry/actors-json/Cecilia Moore.json"
 foundry_actor_id: "hfcHFK4qfzc2NwxB"
 foundry_live_slug: "cecilia-moore"
 ---
+
 # Cecilia Moore
 
+## Description
+
 Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
@@ -34,6 +50,7 @@ traits:
 - name: Cunning Action
   desc: On each of her turns, Cecilia can use a bonus action to Dash, Disengage, or Hide.
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:14 UTC*

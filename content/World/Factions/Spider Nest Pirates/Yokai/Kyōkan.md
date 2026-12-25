@@ -6,6 +6,7 @@ status: draft
 publish: true
 sources:
 ---
+
 # Kyōkan
 
 ## Visuals
@@ -25,4 +26,8 @@ Abilities: Teleportation, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

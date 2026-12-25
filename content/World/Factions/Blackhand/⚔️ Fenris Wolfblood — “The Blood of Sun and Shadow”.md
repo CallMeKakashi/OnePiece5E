@@ -5,13 +5,18 @@ publish: true
 sources:
 foundry_actor_id: "aqpa7CiZ0ehMYdEl"
 foundry_live_slug: "fenris-wolfblood"
+faction: "[[Blackhand]]"
+status: draft
 ---
+
 ## Visuals
 
 ![[Attachments/fenris_wolfblood-portrait.png|Portrait]]
 
 
-## 🩸 Character Overview
+## Description
+
+### 🩸 Character Overview
 
 - **Build:** Broad-shouldered, muscular frame hardened by training and mutation.
     
@@ -44,6 +49,74 @@ foundry_live_slug: "fenris-wolfblood"
 
 ---
 
+### 🩶 Personality & Motivations
+
+|Trait|Description|
+|---|---|
+|**Core Drive**|To find balance between Sigrid’s compassion and Einar’s brutality.|
+|**Temperament**|Stoic until provoked; warmth buried under discipline.|
+|**Belief**|Every wound can teach if you survive it.|
+|**Fear**|Losing control to his mutation.|
+|**Bond**|Vex; the last living link to mercy.|
+|**Ideal**|“Sun and Shadow keep the world alive.”|
+|**Flaw**|Self-sacrificing to a fault; refuses to heal himself before others.|
+
+---
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+### 🩸 Backstory — _“Child of the Brig”_
+
+Fenris was born aboard the **Bat-Eyed Brig**, flagship of the mercenary outfit **Shadow Gallery**, who lived by one creed:
+
+> “Honor the deal. Protect your own.”
+
+His mother, **Sigrid the Riddlemaster**, served as the ship’s medic and cook—secretly a scholar of forbidden lore.  
+She filled Fenris’s youth with tales of **Nika**, the Sun God of freedom, and **Imu**, the hidden shadow atop the world.  
+No one knew how she learned such names, yet all respected her silence.
+
+When pirates raided the Brig, **Sigrid was killed** defending her son.  
+The crew’s captain, **Einar the Wolf-Slayer**, took the boy in and trained him in the **hemocraft**, the ancient art of blood manipulation.  
+He gave him the surname **Wolfblood** and forged him into both healer and weapon.
+
+At sixteen, Fenris sought mutation to amplify his power.  
+Einar delayed the ritual, worried it would ruin his spirit.  
+Before it could finish, Fenris was sent north on a supply run.
+
+---
+
+### ❄️ The Island & the Monkey
+
+On a frozen East Blue isle, he found a wounded snow monkey trapped by poachers.  
+He freed and nursed it back to health—naming it **Vex**.  
+When he later destroyed the poachers’ camp alone, he was left stranded, half-frozen, until a pirate ship under **Commander Goro** arrived.
+
+Goro had come hunting those same poachers and found Fenris amid their corpses.  
+Impressed, he offered him a place aboard.  
+Fenris refused until he could ask his captain’s leave—so Goro issued a **Davy Back Fight** to claim him honorably.  
+Einar lost and surrendered Fenris, gifting him one last vial of **Hemocraft Serum** with the warning:
+
+> “Don’t take it unless you’re sure. It changes more than your body.”
+
+---
+
+### ⚓ Two Years Later
+
+Now nineteen and seasoned, **Fenris serves under Goro** within **Blackhand Cane’s Fleet**.  
+He treats the wounded, keeps morale steady, and fights like a storm when cornered.  
+He has met **Blackhand Cane** only briefly—earning the captain’s respect after saving his life.  
+The vial still hangs untouched around his neck.
+
+---
+
 ## 🧬 Abilities & Combat Style
 
 - **Class Mix:** Life Cleric / Blood Hunter (Order of the Mutant)
@@ -70,79 +143,6 @@ foundry_live_slug: "fenris-wolfblood"
 - **Role:** Scout / Distraction / Emotional anchor for Fenris.
     
 - **Notable Trait:** Mimics Fenris’s gestures; sometimes imitates his blood sigils in dust or snow.
-    
-
----
-
-## 🩸 Backstory — _“Child of the Brig”_
-
-Fenris was born aboard the **Bat-Eyed Brig**, flagship of the mercenary outfit **Shadow Gallery**, who lived by one creed:
-
-> “Honor the deal. Protect your own.”
-
-His mother, **Sigrid the Riddlemaster**, served as the ship’s medic and cook—secretly a scholar of forbidden lore.  
-She filled Fenris’s youth with tales of **Nika**, the Sun God of freedom, and **Imu**, the hidden shadow atop the world.  
-No one knew how she learned such names, yet all respected her silence.
-
-When pirates raided the Brig, **Sigrid was killed** defending her son.  
-The crew’s captain, **Einar the Wolf-Slayer**, took the boy in and trained him in the **hemocraft**, the ancient art of blood manipulation.  
-He gave him the surname **Wolfblood** and forged him into both healer and weapon.
-
-At sixteen, Fenris sought mutation to amplify his power.  
-Einar delayed the ritual, worried it would ruin his spirit.  
-Before it could finish, Fenris was sent north on a supply run.
-
----
-
-## ❄️ The Island & the Monkey
-
-On a frozen East Blue isle, he found a wounded snow monkey trapped by poachers.  
-He freed and nursed it back to health—naming it **Vex**.  
-When he later destroyed the poachers’ camp alone, he was left stranded, half-frozen, until a pirate ship under **Commander Goro** arrived.
-
-Goro had come hunting those same poachers and found Fenris amid their corpses.  
-Impressed, he offered him a place aboard.  
-Fenris refused until he could ask his captain’s leave—so Goro issued a **Davy Back Fight** to claim him honorably.  
-Einar lost and surrendered Fenris, gifting him one last vial of **Hemocraft Serum** with the warning:
-
-> “Don’t take it unless you’re sure. It changes more than your body.”
-
----
-
-## ⚓ Two Years Later
-
-Now nineteen and seasoned, **Fenris serves under Goro** within **Blackhand Cane’s Fleet**.  
-He treats the wounded, keeps morale steady, and fights like a storm when cornered.  
-He has met **Blackhand Cane** only briefly—earning the captain’s respect after saving his life.  
-The vial still hangs untouched around his neck.
-
----
-
-## 🩶 Personality & Motivations
-
-|Trait|Description|
-|---|---|
-|**Core Drive**|To find balance between Sigrid’s compassion and Einar’s brutality.|
-|**Temperament**|Stoic until provoked; warmth buried under discipline.|
-|**Belief**|Every wound can teach if you survive it.|
-|**Fear**|Losing control to his mutation.|
-|**Bond**|Vex; the last living link to mercy.|
-|**Ideal**|“Sun and Shadow keep the world alive.”|
-|**Flaw**|Self-sacrificing to a fault; refuses to heal himself before others.|
-
----
-
-## 🧠 Mechanics & Notes
-
-- **Starting Level:** 3
-    
-- **Domains / Orders:** Life Domain Cleric / Order of the Mutant Blood Hunter
-    
-- **Mutation Serum:** Single-use narrative artifact; grants permanent hybrid trait when consumed.
-    
-- **Tattoo Marks:** Act as divine foci for channeling both holy magic and hemocraft.
-    
-- **Companion Statblock:** Treat as _Beast of the Land_ with custom “Frost Pelt” reaction (resists cold).
     
 
 ---
@@ -192,6 +192,38 @@ traits:
 - name: Bite
   desc: [[/attack extended]]. [[/damage average extended]].
 ```
+
+## Episode 16
+
+- [[Dravos]] works with Fenris, another captain in Blackhand's fleet who leads his own unit. Fenris is probably "the captain" in [[Session 015 — Animal Within|Episode 15]] ([[Session 016 — Broken Promises|Episode 16]]).
+
+## Episode 17
+
+- Captain of the [[Gentle Giant Pirates]]. Treats Baptiste and Tigor on the beached ship, takes Mira's side (she sent him as backup), and briefs Baptiste: he wants [[Droven Calligos|Droven]] back (Mira told him he was captured) and keeps searching for Cline D. Davis, Linus's other payment. Cooks with Roma; tells Baptiste to go easy on Tigor ([[Session 017 — Agony of Choas|Episode 17]]).
+
+## Episode 18
+
+- Baptiste asks him for [[Dravos]] to guide the crew to Zim. He refuses to give him up free (finding Cline is hard, and the Gentle Giants have no reason to fight the Sixfold, with Linus unavailable) and proposes a Davy Back Fight: best of five, no devil fruits, Dravos the only stake ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+
+## Episode 19
+
+- Loses the Davy Back Fight and is knocked out by Baptiste in round 1. Baptiste tells him to get stronger before going after Cline, since the Sixfold are dangerous ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## 🧠 Mechanics & Notes
+
+- **Starting Level:** 3
+    
+- **Domains / Orders:** Life Domain Cleric / Order of the Mutant Blood Hunter
+    
+- **Mutation Serum:** Single-use narrative artifact; grants permanent hybrid trait when consumed.
+    
+- **Tattoo Marks:** Act as divine foci for channeling both holy magic and hemocraft.
+    
+- **Companion Statblock:** Treat as _Beast of the Land_ with custom “Frost Pelt” reaction (resists cold).
+    
+
+---
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*
@@ -319,19 +351,3 @@ traits:
 - name: Transformation
   desc: (See Foundry for activity details.)
 ```
-
-## Episode 16
-
-- [[Dravos]] works with Fenris, another captain in Blackhand's fleet who leads his own unit. Fenris is probably "the captain" in [[Session 015 — Animal Within|Episode 15]] ([[Session 016 — Broken Promises|Episode 16]]).
-
-## Episode 17
-
-- Captain of the [[Gentle Giant Pirates]]. Treats Baptiste and Tigor on the beached ship, takes Mira's side (she sent him as backup), and briefs Baptiste: he wants [[Droven Calligos|Droven]] back (Mira told him he was captured) and keeps searching for Cline D. Davis, Linus's other payment. Cooks with Roma; tells Baptiste to go easy on Tigor ([[Session 017 — Agony of Choas|Episode 17]]).
-
-## Episode 18
-
-- Baptiste asks him for [[Dravos]] to guide the crew to Zim. He refuses to give him up free (finding Cline is hard, and the Gentle Giants have no reason to fight the Sixfold, with Linus unavailable) and proposes a Davy Back Fight: best of five, no devil fruits, Dravos the only stake ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
-
-## Episode 19
-
-- Loses the Davy Back Fight and is knocked out by Baptiste in round 1. Baptiste tells him to get stronger before going after Cline, since the Sixfold are dangerous ([[Session 019 — The Walking Dead|Episode 19]]).

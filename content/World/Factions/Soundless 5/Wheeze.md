@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "omWQIMa43R5gg8kJ"
 foundry_live_slug: "wheeze"
 ---
+
 # Wheeze
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "wheeze"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Soundless 5]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

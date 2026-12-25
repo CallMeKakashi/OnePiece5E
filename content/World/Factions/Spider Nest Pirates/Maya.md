@@ -7,6 +7,7 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Visuals
 
 ![[Attachments/maya-portrait.jpg|Portrait]]
@@ -19,6 +20,14 @@ sources:
 ## Role
 
 Saboteur. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - Alive" (identity masked; 2026-09-21).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 
