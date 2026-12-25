@@ -7,12 +7,12 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "Discord/exports/character-art"
 ---
+
 ## Visuals
 
 ![[Attachments/hallow_gruff-portrait.png|Portrait]]
 
 *Discord quarry: [[Discord/exports/character-art]]*
-
 
 ## Description
 
@@ -25,6 +25,8 @@ Human lineman/station master with a hammer and no devil fruit. Daniel first call
 - Field operator for Nikolai's chimera and fusion work; distinct from the named amalgams **[[RyeNera]]** and **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]**.
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

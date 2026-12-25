@@ -17,22 +17,48 @@ foundry_live_slug: "titan-ape"
 
 ## Role
 
-**Natural** apex bruiser of the **Brook Town ravine cave system** (**Juniper Islands**) — lairs in the **largest cave chamber** at the heart of the delve. **Currently hibernating**; when roused it is **incredibly violent and dangerous** — double **Slam** (+13, 3d12+8) and **Groundquake** (DC 18 DEX, prone + 4d10 bludgeoning). **Crazed** temperament: charges, shakes the chamber, does not negotiate.
+**Natural** apex bruiser of the **Brook Town ravine cave system** (**Juniper Islands**) — lairs in the **largest cave chamber** at the heart of the delve. Woken in Session 33; when roused it is **incredibly violent and dangerous** — double **Slam** (+13, 3d12+8) and **Groundquake** (DC 18 DEX, prone + 4d10 bludgeoning). **Crazed** temperament: charges, shakes the chamber, does not negotiate.
 
 Ecology tier above **[[Ravine Scylla|Ravine Scyllas]]** and **[[River Serpent|River Serpents]]** in raw mass — a waking Titan Ape would redraw who hunts whom in the ravine.
 
 ## Appearances
 
-- **Brook Town ravine / largest chamber** — Ecology note; **not encountered by the party yet** (same status as **[[River Serpent]]**). Add `[[Sessions/…]]` if it wakes during a return delve.
-- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** · **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — region reference (party fought **[[Ashscale Basilisk|Ashscale Basilisks]]** elsewhere in the caves; Titan Ape untouched).
+- [[Session 033 — In the wild|Session 33]] — a young ape-bear and an adult; [[Session 034 — Linus' Hunch|Session 34]] — [[Tray]] kills all the titan apes.
+- **Brook Town ravine / largest chamber** — Ecology note; first met in Session 33.
+- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** · **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — region reference.
 
 ## Related
 
-- [[River Serpent]] — fellow deep-cave apex; also hibernating; party has not met either yet
+- [[River Serpent]] — fellow deep-cave apex; met in the same delve
 - [[Ravine Scylla]] · [[Ashscale Basilisk]] · [[Lamprey Horror]] · [[Crystalback Scorpion]] · [[Carrion Vulture]] — Brook Town ravine ecology
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
 - [[Monster Manual|Monster Manual]]
+
+## Adult
+
+Foundry actor `VkPb8nMI4TJiEmzf`.
+
+```statblock
+name: Titan Ape (Adult)
+size: huge
+type: giant beast
+alignment: 
+ac: 20
+hp: 420
+speed: walk 50 ft., climb 40 ft.
+stats: [28, 14, 26, 8, 16, 12]
+cr: 13
+traits:
+- name: Multiattack
+  desc: Makes two slam attacks.
+- name: Groundquake
+  desc: Recharge 5-6. DC 18 DEX save or creatures fall prone and take 4d10 bludgeoning.
+actions:
+- name: Slam
+  desc: "Melee Weapon Attack: +14 to hit. Hit: 3d12+8 bludgeoning"
+```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:43 UTC*

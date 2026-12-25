@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "99YKvAqTmgBo8bd5"
 foundry_live_slug: "bass-tremor"
 ---
+
 # Bass Tremor
 
 ## Description
@@ -15,6 +16,14 @@ Heavily armored leader of House [[Tremor]]; fights with a warhammer and shield. 
 ## Role
 
 Leader of House Tremor, the Emperor's enforcers, and one of the figures in the tower trials.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 15
 
@@ -28,6 +37,7 @@ Leader of House Tremor, the Emperor's enforcers, and one of the figures in the t
 ## Related
 
 - [[Tremor]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

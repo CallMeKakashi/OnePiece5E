@@ -63,16 +63,6 @@ aliases:
 10. **Tigor**: [[Bugor]] asks the crew to take his younger brother Tigor, who always wanted to sail and is wasting his potential on the island, and who needs animals to restart the reserve. Tigor is a skilled helmsman, which the crew needed, and reluctantly agrees.
 11. **The Lord is a bit**: the townsfolk and staff were playing up their characters about a "Lord" to keep visitors entertained; there is no Lord.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 13 - The Reaper (No DM Audio)]] |
-| Timeline | [[Timeline/Undated/[Event] The Reaper (No DM Audio)]] |
-| Prior | [[Session 012 — Clown Tricks]] |
-| Next | [[Session 014 — The Decibel Decree]] |
-| Raw | `Transcripts/2025-12-14/Episode 13 - The Reaper (No DM Audio).txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -91,6 +81,16 @@ Cross-session ledger: [[Open Threads]].
 - **Crew**: [[Cade Tigor Cooper|Tigor]] joins as helmsman. Veyl and Serica leave.
 - **Dead**: [[Kyle Bloodfin]].
 - **Ship**: the old ship is recovered.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 13 - The Reaper (No DM Audio)]] |
+| Timeline | [[Timeline/Undated/[Event] The Reaper (No DM Audio)]] |
+| Prior | [[Session 012 — Clown Tricks]] |
+| Next | [[Session 014 — The Decibel Decree]] |
+| Raw | `Transcripts/2025-12-14/Episode 13 - The Reaper (No DM Audio).txt` |
 
 ## Prep (before play)
 

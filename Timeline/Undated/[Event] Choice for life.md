@@ -17,14 +17,15 @@ related_events:
 
 # Choice for life
 
-Naval chase; Commodore demands Vorro; **Baron Lazarus** on Driftroot teased (Episode 23).
+Naval chase after Commodore Briggs demands Voss back (Episode 23).
 
 ## Beats
 
-1. **Standoff** — Commodore demands Vorro back; party refuses.
-2. **Battle** — naval fight vs Lex Imperia fleet.
-3. **Intel** — newspaper: Baron Lazarus on Driftroot; serum colors explained (green/white/red…).
-4. **Next** — plan Baron ship infiltration.
+1. **Briggs's call** — [[Commodore Briggs]] demands [[Calder Voss|Voss]]; [[Baptiste]] refuses.
+2. **Naval battle** — the ship takes irreparable damage; a sea king drawn by [[Linus Marrow|Linus]]'s bait wrecks the chasing warship.
+3. **Voss** — Baptiste brands and mutilates him.
+4. **Serums** — the white serum turns [[Roma]] human.
+5. **Plan** — the crew anchors by the nobles' channel to ambush a ship, probably the new Baron Lazarus's.
 
 ## Evidence
 

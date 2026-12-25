@@ -7,6 +7,7 @@ publish: true
 sources:
   - "Discord/exports/character-art"
 ---
+
 # Aburasen
 
 ## Visuals
@@ -27,4 +28,8 @@ Abilities: ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

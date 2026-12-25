@@ -1,5 +1,8 @@
 ---
 tags: [actor, pirate]
+type: actor
+faction: "[[Unaffiliated]]"
+status: draft
 ---
 
 # Captain Grinjaw

@@ -17,11 +17,11 @@ foundry_live_slug: "panther"
 
 ## Role
 
-**Generic SRD panther** (CR 1/4) — stock **grassland** predator from the dnd5e bestiary (Forgotten Adventures token art in Foundry). Drop-in jungle or plains ambush; **not used at the table yet**. For campaign-mutated big-cat threats, use **[[Saber-Toothed Tiger]]** (Lunafang / Nikolai line on Driftroot).
+**Generic SRD panther** (CR 1/4) — stock **grassland** predator from the dnd5e bestiary (Forgotten Adventures token art in Foundry). Drop-in jungle or plains ambush. For campaign-mutated big-cat threats, use **[[Saber-Toothed Tiger]]** (Lunafang / Nikolai line on Driftroot).
 
 ## Appearances
 
-- **Unused** — add `[[Sessions/…]]` when first deployed.
+- [[Session 019 — The Walking Dead|Session 19]] — [[Roma]] and [[B.O.B]] spend the night with the island's panthers.
 
 ## Related
 

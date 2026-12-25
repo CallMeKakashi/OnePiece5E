@@ -55,16 +55,6 @@ Soefra was jealous of Cadence's childhood singing talent and had her masked earl
 
 The Emperor holds the **Voice Voice Fruit** (Special Paramecia), taken by killing the commoner who ate it before him.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 14 - The Decibel Decree]] |
-| Timeline | [[Timeline/Undated/[Event] The Decibel Decree]] |
-| Prior | [[Session 013 — The Reaper]] |
-| Next | [[Session 015 — Animal Within]] |
-| Raw | `Transcripts/2025-12-21/Episode 14 - The Decibel Decree.txt` |
-
 ## Open threads
 
 - **Vera (an [[Omen Sisters|Omen sister]])**: purpose on Decibella unknown; resembles Kira from a Baptiste/[[Kalla of Shandia|Kalla]] side mission; lied about ships to Riff; left after being freed by the crew. See [[Vera]]. Ledger.
@@ -84,6 +74,16 @@ Resolved this session: Soefra/Cadence history, the Opera House hostage, Cadence 
 - No baton, collars or dial in canon. Malphas's ear damage was temporary.
 - Baptiste: first sign of Conqueror's Haki. Everyone except Baptiste has inspiration and spends it on the bell shot.
 - Level-ups are triggered by the next session's 1v1 fights (Roma goes fighter for Action Surge).
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 14 - The Decibel Decree]] |
+| Timeline | [[Timeline/Undated/[Event] The Decibel Decree]] |
+| Prior | [[Session 013 — The Reaper]] |
+| Next | [[Session 015 — Animal Within]] |
+| Raw | `Transcripts/2025-12-21/Episode 14 - The Decibel Decree.txt` |
 
 ## Prep (before play)
 

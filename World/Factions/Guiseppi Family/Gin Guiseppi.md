@@ -9,13 +9,27 @@ sources:
 foundry_actor_id: "rplGZRUeMZ1yCBR4"
 foundry_live_slug: "gin"
 ---
+
 ## Visuals
 
 *Portrait pending re-download — [[Discord/exports/character-art]] (`Gin_Guiseppi.jpg`)*
 
+## Description
+
+(Details TBD)
+
 ## Role
 
 Youngest brother. Devil Fruit: [[Kobu Kobu no Mi]].
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - The youngest Giuseppe brother. Bumps into Baptiste outside the Risky Choice ("I'm walking here") until Mira tells him to leave it alone. Turns down Baptiste's invitation to train, and when Whiskey says he is busy with his own little crew of pirates, he snaps that it was told to her in confidence ([[Session 026 — Daliance of Hearts|Episode 26]]).

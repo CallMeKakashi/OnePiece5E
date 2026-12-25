@@ -4,7 +4,9 @@ status: draft
 publish: true
 aliases:
   - Commander Goro
+faction: "[[Marines]]"
 ---
+
 # Goro
 
 ## Description

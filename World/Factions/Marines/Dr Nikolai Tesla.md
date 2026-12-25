@@ -30,9 +30,17 @@ Gaunt Germa-trained scientist: pale, sharp features, slicked-back white hair, he
 - Creates **[[RyeNera]]** (two-human fusion) and stronger **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** (three-creature fusion) in pursuit of his Virellis ideal.
 - **Lunafang distribution** — Faulty fertilizer on **West Town** farms (e.g. **[[Hydra Goose]]** mutation); spreading the drug across the Blues for unknown ends.
 
+## Personal Quests
+
+(Details TBD)
+
 ## Backstory
 
 Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a **perfect creation** at Virellis. He continued mortuary and fusion work (Liz and Linn's escape from his facility: [[Timeline/Undated/[Backstory] Elizabeth Marrow — mortuary escape]]). Marine patronage via Briggs gave him scale and cover through Mugen.
+
+## Episode 25
+
+- Linus identifies the drone's voice as Nikolai, his old teacher, calling himself "Anton" and now controlling mist. A drone and mist take [[Alice]], [[Malphas]] and [[Calder Voss]] off the crew's ship. Droven says the same mist took the old man and his captain; Linus knows where Nikolai's house is (north of East Blue) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode threads
 
@@ -40,10 +48,6 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 - Threatening Den Den Mushi contact; bounty hunters sent for Pasha.
 - **Fire Storm** — Mist form abducts [[Alice]] and [[Malphas]]; [[Calder Voss]] escapes ([[Episode 25 - Fire Storm]]).
 - **Callisto** — Research facility destroyed; survivors blame Blackhand; Mugen / Briggs spin ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
-
-## Episode 25
-
-- Linus identifies the drone's voice as Nikolai, his old teacher, calling himself "Anton" and now controlling mist. A drone and mist take [[Alice]], [[Malphas]] and [[Calder Voss]] off the crew's ship. Droven says the same mist took the old man and his captain; Linus knows where Nikolai's house is (north of East Blue) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Related
 

@@ -8,9 +8,23 @@ sources:
 foundry_actor_id: "Fi6ZXF5hDvdMUaE5"
 foundry_live_slug: "tequila"
 ---
+
+## Description
+
+(Details TBD)
+
 ## Role
 
 Middle son of the family.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - Wears a raincoat. Rum asks him to find Bramble; he asks Baptiste for leads and has none, then returns to drinking in his corner ([[Session 026 — Daliance of Hearts|Episode 26]]).
@@ -18,6 +32,10 @@ Middle son of the family.
 ## Episode 29
 
 - Passes on a lead on Bramble and tells Baptiste what happened to the Gambinos ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 34
+
+- Leaves with [[Mira the Unbreakable|Mira]], who goes to lead her own strike and rejoin at dawn ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "NtUR9omvnJnvCnkO"
 foundry_live_slug: "drez-crown-captain-of-g-45"
 ---
+
 # Drez Crown, Captain of G-45
 
 ## Description
@@ -16,6 +17,14 @@ foundry_live_slug: "drez-crown-captain-of-g-45"
 
 **Marine Captain** in the **G-45** unit (the Marine base at [[Spirit Cliff]]) under [[Commodore Briggs]], alongside Captain [[Calder Voss]] (DM, 2026-09-26). The Tribune credits "Captain Drez Crown of G-4.5" with saving numerous Marine lives during the Lunarfold ambush ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 22
 
 - Named on Voss's routing paper as G-45's captain escorting Droven to Noosehold ([[Session 022 — The Missing Piece|Episode 22]]).
@@ -24,6 +33,7 @@ foundry_live_slug: "drez-crown-captain-of-g-45"
 
 - [[Marines]]
 - [[Commodore Briggs]]
+
 ## Foundry build
 
 Rebuilt 2026-10-10 in `bb-rehearsal` (`OP5E/Marines`): Human Marksman 10 (Sniper), Marine/Soldier, Role: Captain, CR 10, HP 165 (override), AC 17. Fights with a Musket and Dagger; Observation Haki (Novice, Apprentice); the old Copy-Copy Clone became the **Holo-Decoy** gadget (2 per short rest). Details in `op5e/docs/NPC-BUILDS.md`. The statblock below is the legacy sheet.

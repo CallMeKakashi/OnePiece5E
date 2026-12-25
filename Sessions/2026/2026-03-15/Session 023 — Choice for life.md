@@ -23,7 +23,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (Bob is away for the next few weeks; with [[Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (Bob is away for the next few weeks; with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
 - [[Marines]]: [[Commodore Briggs]] (on the den den mushi), [[Calder Voss]] (prisoner), Lex Imperia warship crews
@@ -43,15 +43,6 @@ At sea off [[Noosehold]] and [[Lex Imperia]], straight after [[Session 022 — T
 5. **The serums.** Linus works all night. Roma drinks the white serum (033) and turns fully human, losing his Yeti form (not confirmed permanent). Linus says the white serum should revert "mutated monsters" and that the serums were made for mink blood. Baptiste licks a dab of the green serum (11), gets goosebumps and a sense of a bad omen, and keeps the vial. Linus is out of sea king lure, and making more needs organs from a smaller sea king.
 6. **The plan.** Baptiste weighs two ideas: retake the [[Cassian Valehart|Valehart]] mansion as a base, or ambush the new Baron Lazarus's ship before he reaches Lex Imperia. [[Zim]] points to the channel nobles use between islands. Malphas flies her up above the clouds to look, and finds it unguarded. Dravos is awake but his powers are out for about a week and he can only teleport within 120 ft, and warships are seastone-guarded. The crew anchors near the channel at a safe distance and waits for a noble ship.
 7. **After.** The crew decides not to tell [[Mira the Unbreakable|Mira]] about the captive for now. The next newspaper is due in four or five days. A local repair costs millions the crew does not have.
-
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 23 - Choice for life]] |
-| Timeline | [[Timeline/Undated/[Event] Choice for life]] |
-| Prior | [[Session 022 — The Missing Piece]] |
-| Raw | `Transcripts/2026-03-15/Episode 23 - Choice for life.txt` |
 
 ## Open threads
 
@@ -78,6 +69,15 @@ Cross-session ledger: [[Open Threads]].
 - **Prisoner:** Voss, branded and mutilated.
 - **Serums:** white 033 spent on Roma; green 11 with Baptiste; red 44 and black 99 untouched.
 - **Rests:** a long rest, then a short rest. No level-up.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 23 - Choice for life]] |
+| Timeline | [[Timeline/Undated/[Event] Choice for life]] |
+| Prior | [[Session 022 — The Missing Piece]] |
+| Raw | `Transcripts/2026-03-15/Episode 23 - Choice for life.txt` |
 
 ## Prep (before play)
 

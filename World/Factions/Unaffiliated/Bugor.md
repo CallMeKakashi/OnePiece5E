@@ -2,7 +2,9 @@
 type: actor
 status: draft
 publish: true
+faction: "[[Unaffiliated]]"
 ---
+
 # Bugor
 
 ## Description

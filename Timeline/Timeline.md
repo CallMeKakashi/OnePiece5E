@@ -75,7 +75,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 
 ### Campaign 2 play order (table)
 
-2 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 (P1+P2) → 21 → 22 → 23 → 24 → 25 · *(no Episode 7)*
+2 → 3 → 4 → 5 → 6 → 8 → 9 → 10 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 (P1+P2) → 21 → 22 → 23 → 24 → 25 → 26 → 27 → 28 → 29 → 30 → 31 → 32 → 33 → 34 · *(no Episode 7)*
 
 ```dataview
 LIST

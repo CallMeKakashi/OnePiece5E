@@ -11,6 +11,7 @@ sources:
   - "Discord/exports/devil-fruit-dex"
   - "Discord/exports/world-lore"
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download — [[Discord/exports/character-art]] (`Droven_Calligos.png`), [[Discord/exports/bounty-posters]] (`droven-poster.jpg`)*
@@ -22,6 +23,14 @@ sources:
 ## Role
 
 Blackhand 2nd Fleet executive. Devil Fruit: [[Suraimu Suraimu no Mi]]. Status: captured; execution at Noosehold per newspapers.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 17
 

@@ -67,10 +67,6 @@ aliases:
 
 - Nothing recorded.
 
-## Prep (before play)
-
-- No prep notes found.
-
 ## Links
 
 | Kind | Note |
@@ -79,3 +75,8 @@ aliases:
 | Prior | [[Session 005 — Midnight Chainbreak]] · [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]] |
 | Next | [[Session 006 — Hallow's End]] |
 | Raw | None (unrecorded) |
+
+## Prep (before play)
+
+- No prep notes found.
+

@@ -10,7 +10,7 @@ foundry_template_json: "Foundry/actors-json/juniper-islands/grinner.json"
 
 ## Visuals
 
-![[Windows-sync/Mafia Arc/token_7 (1).png|registry-image]]
+![[Attachments/monsters/grinner.png|registry-image]]
 
 **Look:** Aberrant humanoid with an **unsettling grin** and predatory posture. Smarter eyes than the feral cave-things — it *watches*, *plans*, and smiles like it already knows you’ll panic.
 
@@ -23,6 +23,10 @@ Juniper Islands “mine-horror” line — **same origin vibe as [[Cave Render]]
 - **Weaponized smile** — can inflict fear by holding eye contact and grinning (table fiction support for its fear/terror effects)
 
 Export-backed sheet uses mind-stunning screeching and rapid regeneration unless disrupted.
+
+## Appearances
+
+- Not confirmed in a session note.
 
 ## Related
 

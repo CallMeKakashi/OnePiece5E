@@ -11,6 +11,7 @@ foundry_template_json: "Foundry/actors-json/alice.json"
 foundry_actor_id: "wmawnHY2xzb4D5TV"
 foundry_live_slug: "alice"
 ---
+
 ## Visuals
 
 ![[Attachments/Alice.png|Portrait (Wonderland construct)]]
@@ -20,6 +21,18 @@ foundry_live_slug: "alice"
 ## Description
 
 **Alice** — [[Malphas]]'s sister; rescued from a Marine enclosure by [[Droven Calligos]] (see [[Discord/exports/world-lore]] fiction).
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Lore
 
@@ -44,6 +57,7 @@ foundry_live_slug: "alice"
 - [[Malphas]]
 - [[Commodore Briggs]]
 - [[Droven Calligos]]
+
 ## Foundry build
 
 Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Blackhand`): Lunarian Fighter 6 (Banneret) / Savant 6 (Radiant Superiority), Noble, Role: Master at Arms, level 12, CR 10, HP 210 (override), AC 15. Longsword and Light Crossbow; Conqueror's Haki (Novice, Apprentice); Lunarian Flame Investure (Fire Bolt, Elemental Armor, Fireball). Details in `op5e/docs/NPC-BUILDS.md`. The statblock below is the legacy sheet.
@@ -53,6 +67,7 @@ Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Blackhand`): Lunarian Fighter 6 (Ban
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/alice.json]]`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

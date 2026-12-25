@@ -56,16 +56,6 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **Also**: [[Linus Marrow]] checks Saplea’s catatonic shocks; Veyl drinks a test sample of the wine and passes out briefly; [[Serica Corven|Serica]] takes Roma and Red to target practice; [[Lucien]] offers Baptiste work for the World Government Bank.
 - **Exit without a fight**: marines get suspicious but don’t fully connect the dots before the crew leaves; the plan pivots to “hit the bank immediately” next session.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 04 - Masquerade of the Stolen Keys]] |
-| Timeline | [[Timeline/Undated/[Event] Masquerade]] |
-| Prior | [[Session 003 — Cliffside Gambit]] |
-| Next | [[Session 005 — Midnight Chainbreak]] |
-| Raw | `Transcripts/2025-07-12/Episode 04 - Masquerade of the Stolen Keys.txt` |
-
 ## Open threads
 
 - **World Government Bank raid**: **Immediate next step** — the keys are the lever for the director’s cabin and vault access. (Resolved in play in Episode 5; see [[Timeline/Undated/[Event] Shackles Broken]] and `[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]` for in-world reaction.)
@@ -82,6 +72,16 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **Gear state**:
   - Marine armor pieces redistributed across the party (boots notably used as Red’s bathroom cover).
   - Den Den Mushi / radio setups altered to reduce tracking risk.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 04 - Masquerade of the Stolen Keys]] |
+| Timeline | [[Timeline/Undated/[Event] Masquerade]] |
+| Prior | [[Session 003 — Cliffside Gambit]] |
+| Next | [[Session 005 — Midnight Chainbreak]] |
+| Raw | `Transcripts/2025-07-12/Episode 04 - Masquerade of the Stolen Keys.txt` |
 
 ## Prep (before play)
 

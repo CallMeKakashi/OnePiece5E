@@ -7,6 +7,7 @@ publish: true
 sources:
   - "Discord/exports/character-art"
 ---
+
 # Shirō Hone-Oni
 
 ## Visuals
@@ -27,4 +28,8 @@ Abilities: Cursed Blade, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

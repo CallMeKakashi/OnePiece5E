@@ -10,6 +10,7 @@ foundry_template_json: "Foundry/actors-json/rythm.json"
 foundry_actor_id: "g5UyfkUvh0KP4wUT"
 foundry_live_slug: "rhythm-echo"
 ---
+
 ## Description
 
 **Rhythm Echo** — No. 3 of the [[Soundless 5]]. Dual-wields daggers per the prep; in play he shifts a room's axis around one target and fights with sonic hammer blades (see [[Session 015 — Animal Within]]).
@@ -17,6 +18,15 @@ foundry_live_slug: "rhythm-echo"
 ## Role
 
 Soundless Five enforcer. Devil Fruit: [[Fura Fura no Mi]] (Float-Float).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 16
 
 - Fights [[B.O.B]] on floor 2. His ability shifts the room's axis around one target (gravity flips); he uses sonic hammer blades, Shatter and a slowing hum. Injects a 6/6 serum and becomes a beast. [[Facade]] kills him ([[Session 016 — Broken Promises|Episode 16]]).
@@ -26,6 +36,7 @@ Soundless Five enforcer. Devil Fruit: [[Fura Fura no Mi]] (Float-Float).
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/rythm.json]]`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-01 07:19 UTC*

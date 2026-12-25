@@ -6,16 +6,30 @@ publish: true
 foundry_actor_id: "MT8fwqGzW17ZpITW"
 foundry_live_slug: "luna-coda"
 ---
+
 # Luna Coda
 
 ## Description
 
 *(Lore TBD.)*
 
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Unknown]]
 - [[Coda]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

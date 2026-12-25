@@ -11,13 +11,14 @@ foundry_template_json: "Foundry/actors-json/mira.json"
 foundry_actor_id: "GY6drGHh7ZF3PwOl"
 foundry_live_slug: "mira"
 ---
+
 ## Visuals
 
 ![[Attachments/mira-portrait.png|Portrait]]
+![[Attachments/mira_curr-portrait.png|Portrait]]
 ![[Attachments/mira-bounty.png|Bounty poster]]
 
 *Discord quarry: [[Discord/exports/character-art]], [[Discord/exports/bounty-posters]]*
-
 
 ## Description
 
@@ -72,6 +73,7 @@ During the [[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone invas
 Feared by enemies, revered by her allies — her legend stretches across seas.
 
 > "I will hold my family in my arms and crush my enemies under my fists. That's what it means to be unbreakable."
+
 ## Episode 2
 
 - Calls the ship by Den Den Mushi: warns of the Marine base at [[Spirit Cliff]], to hide [[Baptiste]]'s wings, of [[Linus Marrow|Linus]]'s ties to [[Sixfold]], and that Red's past may catch up (Tusk's men near Spirit Cliff). Points the crew toward [[Bramble]] for a Grand Line–capable ship ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
@@ -93,6 +95,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 - Calls Baptiste furious that someone from the other family told her the crew holds a Marine. Orders him to kill or release Voss, to keep clear of the Sixfold, and to talk to Thompson, warning that the Marines will come after every Blackhand crew. Hangs up on his question about being "Blackhand in name only" ([[Session 024 — The Friendly Baron|Episode 24]]).
 - In 24.5 she is heard sparring Tray in the background while Thompson begs Baptiste for help ([[Session 024.5 — Interstitial RP|24.5]]).
 
+## Episode 25
+
+- A call from Mira is reported: her instruction is to get rid of [[Calder Voss|Voss]] ([[Session 025 — Fire Storm|Episode 25]]).
+
 ## Episode 26
 
 - Lands from the sky in the waterfall cave, hugs Baptiste ("one of us") and takes the crew to Yorktown. A Blackhand fleet commander with a wind Logia, fishman kung fu with Haki, and the Black Hand flag on her ship. Her spy unit has gone silent and she sent Akira to North Blue without word back.
@@ -110,14 +116,15 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 - Confronts Baptiste over the newspaper and sends the crew to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
 
+## Episode 34
+
+- Orders every Capone stronghold struck one by one, with no innocent harmed, and a meeting outside West Town at dawn. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/mira.json]]`.
-## Episode 34
-
-- Orders every Capone stronghold struck one by one, with no innocent harmed, and a meeting outside West Town at dawn. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Live sheet (Foundry)
 

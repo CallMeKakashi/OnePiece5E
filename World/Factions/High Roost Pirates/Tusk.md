@@ -4,7 +4,9 @@ status: draft
 publish: true
 aliases:
   - Captain Tusk
+faction: "[[High Roost Pirates]]"
 ---
+
 # Tusk
 
 ## Description

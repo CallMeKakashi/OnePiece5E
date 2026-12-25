@@ -23,7 +23,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]]; [[Cade Tigor Cooper|Cade]] (helm) and [[Lou]] (Baptiste's dog) also on the island
+- PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]]; [[Cade Tigor Cooper|Cade]] (helm) and [[Luu|Lou]] (Baptiste's dog) also on the island
 - [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]], [[Thompson Caneheart]], [[Ju Lee Caneheart|Julie]] (mascot), Crunch (sea beast)
 - [[Royal Flush Gang]]: [[King]], [[Queen]], [[Arno Capone]]
 - Giuseppe family: [[Rum Guiseppi]] (head), [[Rhum Guiseppi]], [[Gin Guiseppi]], [[Tequila Guiseppi]], [[Vodka Guiseppi]], [[Whisky Guiseppi]], [[Brandy Guiseppi]]

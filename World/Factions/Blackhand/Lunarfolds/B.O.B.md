@@ -11,7 +11,10 @@ sources:
 foundry_actor_id: "dpNVBTffnoe48IHP"
 foundry_live_slug: "b-o-b-old"
 ---
+
 ## Visuals
+
+![[Attachments/bob-portrait.png|Portrait]]
 
 ![[Attachments/bob-bounty.png|Bounty poster]]
 ![[Attachments/bob-bounty-2.png|Bounty poster]]
@@ -33,6 +36,10 @@ foundry_live_slug: "b-o-b-old"
 **Prior:** Airship crash — slew **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** and **[[Carrion Stalker|Carrion Stalkers]]** with [[Roma]] and [[Tray]] (transcript pending).
 
 **Ravine collapse:** Buried when the ravine collapsed; unconscious for nearly three weeks at [[Linus Marrow|Linus]]'s clinic ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
+
+## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 
@@ -87,30 +94,6 @@ foundry_live_slug: "b-o-b-old"
 
 - Rebuilt in a blood cocoon over three days into a mostly human body with the core fused into his chest. [[Malak Samum]] says he has no heartbeat. Necrotic Savant, chaotic neutral. Memory fragments: a mechanical spider at the core, an ash cloud, a huge hand taking an arm and leg. Receives a luck stone from Riff and machine parts; the puzzle box is closer to solved ([[Session 017 — Agony of Choas|Episode 17]]).
 
-## Episode 29
-
-- Makes Mira bleed with Armament Haki before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
-
-## Episode 31
-
-- Persuades Mira to excuse Roma and distracts the fertiliser sellers in Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
-
-## Episode 32
-
-- Protects and wakes Daniel in the caves and kills a burrowing beast ([[Session 032 — Spider's Head|Episode 32]]).
-
-## Episode 33
-
-- Escapes the scorpions with Daniel, kills a Scylla and is knocked out by the adult ape-bear ([[Session 033 — In the wild|Episode 33]]).
-
-## Episode 34
-
-- Trains with Thompson, swaps his heavy armor for a breastplate, and helps take the docks and beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
-
-## Related
-
-- [[Lunarfolds]]
-- [[Baptiste]]
 ## Episode 18
 
 - Downtime in his rebuilt Necrotic Savant body: severely depressed, but out of his room more, training martial combat with Roma and with Baptiste and Nautilus. Wins Game 1 of the Davy Back Fight against Facade ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
@@ -118,6 +101,10 @@ foundry_live_slug: "b-o-b-old"
 ## Episode 19
 
 - Beats [[Shako]] in the Davy Back Fight using Shield, Divine Smite and the Cursed Bloodstone (a bong, advantage on initiative), vomiting toxic blood in his face, then passes out. Later talks to [[Facade]], who cannot remember who mended him; they part as "brothers from different mothers". Chases the twin's trail with Detect Magic and jumps off a cliff, then spends the night getting high with the panthers ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## Episode 20
+
+- Knocks out one of the Sharkfins with smoke and cuts off the teleporter's escape ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 22
 
@@ -142,6 +129,31 @@ foundry_live_slug: "b-o-b-old"
 ## Episode 27
 
 - Takes Thompson's orders to Westtown with Roma and Tray (his bong does nothing to Tray). Remembers Mira's lesson and uses Armament Haki on his halberd on purpose for the first time, which stops the creatures regenerating (7 Haki points left). Kills 3, feeds Roma his blood and casts protection from evil and good on him to break the fear, and is saved by Roma from the amalgamation. Meets Zim disguised as "Sato" and reports to Thompson ([[Session 027 — Testing Tempers|Episode 27]]).
+
+## Episode 29
+
+- Makes Mira bleed with Armament Haki before being knocked out in training ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 31
+
+- Persuades Mira to excuse Roma and distracts the fertiliser sellers in Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
+
+## Episode 32
+
+- Protects and wakes Daniel in the caves and kills a burrowing beast ([[Session 032 — Spider's Head|Episode 32]]).
+
+## Episode 33
+
+- Escapes the scorpions with Daniel, kills a Scylla and is knocked out by the adult ape-bear ([[Session 033 — In the wild|Episode 33]]).
+
+## Episode 34
+
+- Trains with Thompson, swaps his heavy armor for a breastplate, and helps take the docks and beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
+## Related
+
+- [[Lunarfolds]]
+- [[Baptiste]]
 
 ## Live sheet (Foundry)
 

@@ -8,6 +8,7 @@ sources:
   - "[[Session 005.5 — Callisto]]"
   - "Discord/exports/character-art"
 ---
+
 ## Visuals
 
 ![[Attachments/luka-portrait.jpg|Portrait]]
@@ -21,6 +22,14 @@ sources:
 ## Role
 
 Strategist. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - Alive" (identity masked; 2026-09-21).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 
@@ -41,4 +50,3 @@ Strategist. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status -
 **Multiattack.** Luka makes three Scything Arm attacks.  
 **Scything Arm.** _Melee Weapon Attack:_ +9 to hit, reach 15 ft., one target. _Hit:_ 14 (2d8+4) slashing damage.  
 **Reaper’s Sweep (Recharge 5–6).** Luka makes a sweeping strike with both arms. All creatures within 15 ft. must succeed on a DC 16 Dex save or take 22 (5d8) slashing damage.
-

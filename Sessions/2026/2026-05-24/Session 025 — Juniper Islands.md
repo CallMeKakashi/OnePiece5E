@@ -8,7 +8,7 @@ sources: []
 aliases:
   - 2026-05-24 — Juniper Islands
 ---
-# Session
+# Session 025 — Juniper Islands
 
 ## TL;DR
 

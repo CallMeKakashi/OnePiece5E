@@ -98,6 +98,24 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 
 Foundry caused many token and music problems, and the DM ran the fights in separate voice channels. The party is level 5 after this session.
 
+## Open threads
+
+- **The Emperor is dead**: Rias woke when Riff pulled a cable and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
+- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening.
+- **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
+- **Anthem twins**: alive and loose with the guards. Update ([[Session 019 — The Walking Dead|S19]]): the trail of Sephra ends at sea. Update (DM, 2026-12-24): Sephra is the only noble still alive and probably has some Anthem troops.
+- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.
+- **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
+- **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
+- **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the [[Davy Back Fight]].
+- **Resolved**: the crew's ship on Decibella (safe on the shore, per Malak).
+
+## Loot & changes
+
+- Party level 5. Baptiste swaps Fireball for Mote of Hell; Malphas unlocks Thunderbird form 2; Bob is replaced by a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]], [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]]).
+- Baptiste: three rings of Aegir, a Brave Heart transponder, the den den mushi. He still has no wings (lost earlier, at [[W.G.A.R.]]).
+- All five tower keys collected; Treble's key came from Roma's hat.
+
 ## Links
 
 | Kind | Note |
@@ -108,24 +126,6 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 | Prep (tower) | 2026-05-24 — Howling Thunder (DM prep) |
 | Raw | `Transcripts/2026-01-04/Episode 16 - Broken Promises.txt` |
 | Next | [[Session 017 — Agony of Choas]] |
-
-## Open threads
-
-- **The Emperor is dead**: Rias woke when Riff pulled a cable and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
-- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening.
-- **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
-- **Anthem twins**: alive and loose with the guards. Update ([[Session 019 — The Walking Dead|S19]]): the trail of Sephra ends at sea. Update (DM, 2026-12-24): Sephra is the only noble still alive and probably has some Anthem troops.
-- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.
-- **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again.
-- **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
-- **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the [[Davy Back Fight]].
-- **Resolved**: the crew's ship on Decibella (safe on the shore, per Malak).
-
-## Loot & changes
-
-- Party level 5. Baptiste swaps Fireball for Mote of Hell; Malphas unlocks Thunderbird form 2; Bob is replaced by a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]], [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]]).
-- Baptiste: three rings of Aegir, a Brave Heart transponder, the den den mushi. He still has no wings (lost earlier, at [[W.G.A.R.]]).
-- All five tower keys collected; Treble's key came from Roma's hat.
 
 ## Prep (before play)
 

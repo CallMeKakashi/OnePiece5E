@@ -19,6 +19,14 @@ The only Decibellan noble still alive; probably has some Anthem troops with her 
 
 House Anthem, the Emperor's elite. Guards the Opera House with her sister.
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 14
 
 Pulls [[Cadence]] through a window mid-fight to take her hostage; the party rescues Cadence and the twins survive (the DM corrected an earlier note that they died) ([[Session 014 — The Decibel Decree|Session 14]]).

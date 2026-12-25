@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "xFeAdsSBQrUvMAq4"
 foundry_live_slug: "echo-spy"
 ---
+
 ## Description
 
 They wear gray morph-suits and have tuning forks for weapons. They talk in whispered tones, always echoing each other.
@@ -16,9 +17,7 @@ One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
 ## Personal Quests
 
-## Episode 14
-
-- Ambush the crew in Decibella's slums ("you broke the gate… gate"); carry whistles, bells and blowguns; bite poison pills when captured ([[Session 014 — The Decibel Decree|Episode 14]]).
+(Details TBD)
 
 ## Backstory
 
@@ -80,6 +79,11 @@ actions:
 ```
 
 ![[Echo Spy.png]]
+
+## Episode 14
+
+- Ambush the crew in Decibella's slums ("you broke the gate… gate"); carry whistles, bells and blowguns; bite poison pills when captured ([[Session 014 — The Decibel Decree|Episode 14]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

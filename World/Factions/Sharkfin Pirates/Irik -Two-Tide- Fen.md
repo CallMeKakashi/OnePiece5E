@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "cc33dmGihkbydX7w"
 foundry_live_slug: "irik-two-tide-fen"
 ---
+
 # Irik "Two-Tide" Fen
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "irik-two-tide-fen"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Sharkfin Pirates]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

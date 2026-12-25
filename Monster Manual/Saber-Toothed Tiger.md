@@ -24,6 +24,7 @@ foundry_live_slug: "saber-toothed-tiger"
 
 ## Appearances
 
+- [[Session 018 — Gentle Giant Pirates|Session 18]], [[Session 023 — Choice for life|Session 23]] — the crew's pet.
 - **Driftroot Old City** (backstory) — Experimental subject; slew **[[Berserker]]** ([[Dr Nikolai Tesla]] / **[[LunaFang Serum]]** line).
 - **Decibella → Freefield → naval arcs** — Riff's gift traveled with the crew (**[[Transcripts/Episode 22 - The Missing Piece|Episode 22]]**–**[[Transcripts/Episode 23 - Choice for life|Episode 23]]** cage breaks in Lex Imperia fight but pet survived that battle).
 - **[[Transcripts/Episode 25 - Fire Storm|Episode 25]]** — **Killed** during the **House of Justice / Freefield** encounter; add precise round to session note when filed.

@@ -13,6 +13,7 @@ sources:
 foundry_actor_id: "VhK9G3kV5azn24M9"
 foundry_live_slug: "riff-sin"
 ---
+
 ## Description
 
 A young man with red messy hair, leather vest, and a red scarf. He holds a guitar that has been modified into shooting rubber rounds that make little noise when used. Talks in whispers but excited and fast talker.
@@ -51,6 +52,15 @@ The sound of her footsteps leaving stayed with him longer than any song.
 - Meets the crew in the slums after they fight Echo spies; his guitar riffs buff allies and flip into a rubber-round rifle. Leads them into the Discord hideout, explains Decibella's houses and the Decibel Decree, and curses [[Vera]] ("I shouldn't have trusted her"). His house is now called House Sin, for causing the last rebellion; his family abandoned him. Only cares about [[Cadence]] ("my only friend"). Helps kill [[Baron Woofer]], leads the crew up the Channel and passes them off as silent servants. Knocked out by the charmed Baptiste, then keeps the Override Disc Cadence pried from her arm ([[Session 014 — The Decibel Decree|Episode 14]]).
 - Turned against the king because [[Lady Soefra Anthem|Soefra]], jealous of Cadence's singing, masked her early.
 
+## Episodes 14–19 (Malphas arc)
+
+- **Decibella rebellion** — leads [[Cadence]] cell; Soundless Five tower trials ([[Episode 14 - The Decibel Decree]]–[[Episode 16 - Broken Promises]]).
+- **Synth** — cousin; floor-1 duel; Wildsaid transform ([[Episode 15 - Animal Within]]).
+- Post-tower recovery and kingdom downtime ([[Episode 17 - Agony of Choas]]–[[Episode 18 - Gentle Giant Pirates]]).
+- Roma pitches recruiting Riff for the ship ([[Episode 19 - The Walking Dead]]).
+
+![[Riff Sin - CharacterSheetComplete.pdf]]
+
 ## Episode 15
 
 - Fights his cousin [[Synth]] with [[Cade Tigor Cooper|Cade]]: Thunderwave, heat metal on Cade's claws, bardic inspiration and a rubber shotgun. Knocks Synth out with a rubber shot to the face and spares him, taking the tower key. Downed by Synth's feral form. Kills Synth with a second rubber shot, leaves the body and climbs on ([[Session 015 — Animal Within|Episode 15]]).
@@ -80,14 +90,6 @@ The sound of her footsteps leaving stayed with him longer than any song.
 
 - Not on screen. Briggs, at Decibella, learns that the crew holds Voss and is tied to Riff; Riff's fate and his choice stay open ([[Session 023 — Choice for life|Episode 23]]).
 
-## Episodes 14–19 (Malphas arc)
-
-- **Decibella rebellion** — leads [[Cadence]] cell; Soundless Five tower trials ([[Episode 14 - The Decibel Decree]]–[[Episode 16 - Broken Promises]]).
-- **Synth** — cousin; floor-1 duel; Wildsaid transform ([[Episode 15 - Animal Within]]).
-- Post-tower recovery and kingdom downtime ([[Episode 17 - Agony of Choas]]–[[Episode 18 - Gentle Giant Pirates]]).
-- Roma pitches recruiting Riff for the ship ([[Episode 19 - The Walking Dead]]).
-
-![[Riff Sin - CharacterSheetComplete.pdf]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

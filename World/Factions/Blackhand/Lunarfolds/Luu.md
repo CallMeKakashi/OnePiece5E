@@ -3,22 +3,42 @@ type: actor
 faction: "[[Lunarfolds]]"
 status: draft
 publish: true
+aliases:
+  - Lou
 foundry_actor_id: "ZMwf4oG6SnZiPPd0"
 foundry_live_slug: "luu"
 ---
+
 # Luu
 
 ## Description
 
-*(Details TBD)*
+The crew's wolf cub, [[Baptiste]]'s companion (also written Lou). Comes back to the ship scratched when Baptiste is in trouble, stays at his bedside after the cave collapse and is then kept by [[Linus Marrow|Linus]].
 
 ## Role
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
+## Sessions
+
+- [[Session 021 — House of Justice|Session 21]]
+- [[Session 022 — The Missing Piece|Session 22]]
+- [[Session 023 — Choice for life|Session 23]]
+- [[Session 026 — Daliance of Hearts|Session 26]]
+- [[Session 034 — Linus' Hunch|Session 34]]
+
 ## Related
 
 - [[Lunarfolds]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -8,6 +8,7 @@ sources:
 foundry_actor_id: "ySfk9pyVcosxQuHD"
 foundry_live_slug: "kara-many-eyes-kagemi"
 ---
+
 # Kara "Many-Eyes" Kagemi
 
 ## Visuals
@@ -22,10 +23,20 @@ foundry_live_slug: "kara-many-eyes-kagemi"
 
 ## Role
 
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Related
 
 - Unaffiliated
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

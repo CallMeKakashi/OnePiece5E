@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "WI4rJdyz4fQQBI7D"
 foundry_live_slug: "luna-bass"
 ---
+
 # Luna Bass
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "luna-bass"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Unknown]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

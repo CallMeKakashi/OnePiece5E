@@ -1,5 +1,8 @@
 ---
 tags: [actor, marines]
+type: actor
+faction: "[[Marines]]"
+status: draft
 ---
 
 # Corwin Tally

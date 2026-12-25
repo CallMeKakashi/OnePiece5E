@@ -42,16 +42,6 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 4. **The offer.** [[Bramble]] quotes the repair price. Mayor [[Rashid al-Saffar]] offers to give the crew the money in exchange for protecting his chili plantation from pirates and bandits.
 5. **The truth.** The crew first moves to stop [[Khael Dhamar]]'s raiders. They talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Part 1 ends as the fighting starts.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 20 - Price of Freedom Part 1]] |
-| Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 1]] |
-| Prior | [[Session 019 — The Walking Dead]] |
-| Next | [[Session 020 — Price of Freedom Part 2]] |
-| Raw | `Transcripts/2026-02-15/Episode 20 - Price of Freedom Part 1.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -63,5 +53,15 @@ Cross-session ledger: [[Open Threads]].
 ## Loot & changes
 
 - **Crew**: own flag raised; spare flag left with [[Riff Sin]].
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 20 - Price of Freedom Part 1]] |
+| Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 1]] |
+| Prior | [[Session 019 — The Walking Dead]] |
+| Next | [[Session 020 — Price of Freedom Part 2]] |
+| Raw | `Transcripts/2026-02-15/Episode 20 - Price of Freedom Part 1.txt` |
 
 ## Prep (before play)

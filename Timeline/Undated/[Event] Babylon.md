@@ -29,4 +29,6 @@ related_events:
 ## Ties
 
 - [[Session 014 — The Decibel Decree|Session 14]]: Soefra's voice charms Baptiste and recalls "the mermaid"; he thinks "she was dead."
-- Later mermaid mentions (unconfirmed until grilled): Episodes 17, 19 and Session 24.5 (the Gambino/Guiseppi gang "that kept bragging about a mermaid"; Baptiste = "Haruki four years ago").
+- [[Session 017 — Agony of Choas|Session 17]]: Baptiste dreams of a mermaid ("a happy memory"); still secret from the party.
+- [[Session 024.5 — Interstitial RP|Session 24.5]]: Baptiste went by Haruki four years ago while working for the [[Gambino Family]].
+- [[Session 029 — Realizing your Power|Session 29]]: the Gambinos are dead, their children alive; [[Tequila Guiseppi]] says Baptiste is why the old man washed his hands of them.

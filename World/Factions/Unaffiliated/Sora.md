@@ -7,6 +7,7 @@ sources:
   - "Discord/exports/character-art"
   - "Discord/exports/devil-fruit-dex"
 ---
+
 ## Visuals
 
 *Portrait pending re-download — [[Discord/exports/character-art]] (`Sora.png`)*
@@ -18,3 +19,11 @@ Former PC; unaffiliated.
 ## Role
 
 Devil Fruit: [[Ame Ame no Mi]] (Rain-Rain).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)

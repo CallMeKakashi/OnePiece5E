@@ -12,13 +12,13 @@ foundry_template_json: "Foundry/actors-json/sample-actor.json"
 foundry_actor_id: "yJDej6MMVAG0KKzl"
 foundry_live_slug: "malphas"
 ---
+
 ## Visuals
 
 ![[Attachments/malphas-portrait.png|Portrait]]
 ![[Attachments/malphas-bounty.png|Bounty poster]]
 
 *Discord quarry: [[Discord/exports/character-art]], [[Discord/exports/bounty-posters]]*
-
 
 ## Description
 
@@ -480,15 +480,10 @@ And fate shifted.
 
 - Finds [[Dravos]] in the forest with Baptiste. Does not join the twin hunt. Touches the ship's helm and tells its spirit they will let it go eventually, but for now it should stay ([[Session 019 — The Walking Dead|Episode 19]]).
 
-## Foundry build
+## Episode 20
 
-Rebuilt 2026-10-11 as an NPC in the rehearsal world (`OP5E/Lunarfolds`): Lunarian Brawler 12 (Drunken Master), Wanderer, Navigator, CR 11, HP 215, AC 19. Devil fruit: [[Tori Tori no Mi — Model Raicho]] with one Hybrid Form and one Full Beast Form (the old Thunderbird Form 1 and 2 are retired). Details: `op5e/docs/NPC-BUILDS.md` (Malphas).
+- Lands Divine Smite and paladin bombs against the [[Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
-## Build template (Foundry)
-
-> **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
-
-Workshop JSON (import/build): `[[Foundry/actors-json/sample-actor.json]]`.
 ## Episode 21
 
 - Scouts Noosehold with Baptiste and works out it is an execution island. Tears down the wanted posters, finds Cassian's office address from a guard, and chases Voss's carriage. Falls through a roof, is then blasted out of the air by a laser (18 damage), lands on the carriage and is punched off by Voss, who calls him the navigator ([[Session 021 — House of Justice|Episode 21]]).
@@ -508,6 +503,16 @@ Workshop JSON (import/build): `[[Foundry/actors-json/sample-actor.json]]`.
 ## Episode 25
 
 - Learns of the distress call at the mansion, flies ahead to the ship, takes command of the saber-tooth's whistles with Bob, calls lightning on Leon's fleet and catches a bullet. Reunites with his sister [[Alice]] on the sinking ship, helps pull a Marine from under a burning log, and is the only PC besides Tigor to resist her Conqueror's Haki. Alice invites him to leave at dawn, then Nikolai's mist takes them both ([[Session 025 — Fire Storm|Episode 25]]).
+
+## Foundry build
+
+Rebuilt 2026-10-11 as an NPC in the rehearsal world (`OP5E/Lunarfolds`): Lunarian Brawler 12 (Drunken Master), Wanderer, Navigator, CR 11, HP 215, AC 19. Devil fruit: [[Tori Tori no Mi — Model Raicho]] with one Hybrid Form and one Full Beast Form (the old Thunderbird Form 1 and 2 are retired). Details: `op5e/docs/NPC-BUILDS.md` (Malphas).
+
+## Build template (Foundry)
+
+> **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
+
+Workshop JSON (import/build): `[[Foundry/actors-json/sample-actor.json]]`.
 
 ## Live sheet (Foundry)
 

@@ -79,16 +79,6 @@ Cade and Riff's fight ends with Dravos's help. The Malphas and Baptiste rescues 
 ### Table notes (not canon)
 
 The session ends with a long argument about the promised mid-combat level-up, the 1v1 format and the NPC rules. The DM offered a flashback-style restoration for future boss fights. A hypothetical serum-animal roll (stag for Baptiste, chicken or hedgehog for Malphas) was discussed but not played. The Roma and B.O.B fights follow next session, and a tournament arc is foreshadowed.
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 15 - Animal Within]] |
-| Timeline | [[Timeline/Undated/[Event] Animal Within]] |
-| Prior | [[Session 014 — The Decibel Decree]] |
-| Next | [[Session 016 — Broken Promises]] |
-| Raw | `Transcripts/2025-12-28/Episode 15 - Animal Within.txt` |
-
 ## Open threads
 
 - **Coda's mimicry**: copies only techniques he has personally seen (Horus's void, Blackhand's black blade, the Emperor's gift). Fruit unconfirmed (prep guessed Mimo Mimo no Mi). Did he witness the Unity War? Imitations can fail (the black blade missed). See [[Coda]]. Update ([[Session 016 — Broken Promises|S16]]): Baptiste kills Coda; the questions stay open. Update (DM, 2026-12-24): closed; Coda is dead.
@@ -105,6 +95,16 @@ The session ends with a long argument about the promised mid-combat level-up, th
 - Cade healed by Dravos's vial (about 20 HP and 11 temp HP).
 - Riff holds the tower key taken from Synth. Synth is dead.
 - Table: no mid-combat level-up granted; the DM considers a flashback-style restoration for future boss fights.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 15 - Animal Within]] |
+| Timeline | [[Timeline/Undated/[Event] Animal Within]] |
+| Prior | [[Session 014 — The Decibel Decree]] |
+| Next | [[Session 016 — Broken Promises]] |
+| Raw | `Transcripts/2025-12-28/Episode 15 - Animal Within.txt` |
 
 ## Prep (before play)
 

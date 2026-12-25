@@ -7,6 +7,7 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Description
 
 **Four-Armed Crusher Jahera** — first mate of the [[Spider Nest Pirates]].
@@ -14,6 +15,14 @@ sources:
 ## Role
 
 First Mate.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 
@@ -34,4 +43,3 @@ First Mate.
 **Multiattack.** Jahera makes four melee attacks.  
 **Crusher’s Grip.** _Melee Weapon Attack:_ +10 to hit, reach 10 ft., one target. _Hit:_ 18 (2d10+5) bludgeoning damage, and target must succeed on a DC 17 Strength saving throw or be grappled.  
 **Ground Slam (Recharge 5–6).** Jahera slams all four arms into the ground. Each creature within 15 ft. must succeed on a DC 17 Dexterity saving throw or take 27 (6d8) bludgeoning damage and be knocked prone.
-

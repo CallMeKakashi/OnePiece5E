@@ -8,6 +8,7 @@ sources:
   - "[[Session 005.5 — Callisto]]"
   - "Discord/exports/character-art"
 ---
+
 ## Visuals
 
 ![[Attachments/maya-portrait.jpg|Portrait]]
@@ -21,6 +22,14 @@ sources:
 ## Role
 
 Saboteur. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - Alive" (identity masked; 2026-09-21).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 
@@ -41,4 +50,3 @@ Saboteur. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - A
 **Multiattack.** Maya makes two Dagger or Gadget attacks.  
 **Gadget Hand.** _Melee Weapon Attack:_ +9 to hit, reach 10 ft., one target. _Hit:_ 12 (2d6+4) piercing damage.  
 **Sabotage Bomb (Recharge 5–6).** A small explosive gadget detonates in a 10 ft. radius, dealing 21 (6d6) fire damage (Dex DC 15 half).
-

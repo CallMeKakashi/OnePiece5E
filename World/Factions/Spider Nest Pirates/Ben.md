@@ -10,12 +10,12 @@ sources:
 foundry_template_json: "Foundry/actors-json/mikey.json"
 foundry_live_slug: "mikey"
 ---
+
 ## Visuals
 
 ![[Attachments/ben-portrait.png|Portrait]]
 
 *Discord quarry: [[Discord/exports/character-art]]*
-
 
 ## Description
 
@@ -26,6 +26,8 @@ foundry_live_slug: "mikey"
 Muscle of the [[Spider Nest Pirates]]. Follows [[Daniel]] loyally.
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 
@@ -70,6 +72,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 **Multiattack.** Ben makes two Iron Fist attacks.  
 **Iron Fist.** _Melee Weapon Attack:_ +9 to hit, reach 5 ft., one target. _Hit:_ 16 (2d10+5) bludgeoning damage.  
 **Breaker Slam (Recharge 5–6).** Ben slams his fist down in a shockwave. Each creature within 10 ft. must make a DC 16 Strength save or take 22 (4d10) bludgeoning damage and be knocked prone.
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

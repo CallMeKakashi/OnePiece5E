@@ -51,9 +51,9 @@ The caves beneath the beach warehouse outside [[Brooktown]], opening onto a clif
 
 ## Open threads
 
-- **Buried in the caves**: Baptiste, B.O.B, Cade, Tray and Daniel.
-- **Jack**: in the sea below the cliff, hurt but conscious.
-- **Serpents and titan apes**: both giant serpents and both apes were alive when the session ended.
+- **Buried in the caves**: Baptiste, B.O.B, Cade, Tray and Daniel. *Settled: the survivors reach Linus' clinic ([[Session 034 — Linus' Hunch|S34]]).*
+- **Jack**: in the sea below the cliff, hurt but conscious. *Settled: Jack reaches shore ([[Session 034 — Linus' Hunch|S34]]).*
+- **Serpents and titan apes**: both giant serpents and both apes were alive when the session ended. *Settled: Tray kills two snakes and the titan apes ([[Session 034 — Linus' Hunch|S34]]).*
 - **Serica and Veyl**: Baptiste no longer remembers them.
 - **[[Simon The One Armed Tyrant|Simon]]'s grudge**: Daniel turned Simon's people against him, which is why Simon came for Daniel (DM). Jack says Daniel has some explaining to do.
 

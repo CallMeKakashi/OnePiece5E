@@ -7,9 +7,25 @@ foundry_template_json: "Foundry/actors-json/marine-ensign.json"
 foundry_actor_id: "7U39mf5uIeW36pBi"
 foundry_live_slug: "marine-ensign-armor-mk-iii"
 ---
+
 # Marine Ensign (Armor Mk III)
 
+## Description
+
 Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
@@ -63,6 +79,7 @@ actions:
   _Attack:_ +7
   _Damage:_ 2d8 + 4 bludgeoning
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 06:59 UTC*

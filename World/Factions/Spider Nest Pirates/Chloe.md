@@ -9,12 +9,12 @@ sources:
   - "[[Session 005.5 — Callisto]]"
   - "Discord/exports/character-art"
 ---
+
 ## Visuals
 
 ![[Attachments/chloe-portrait.png|Portrait]]
 
 *Discord quarry: [[Discord/exports/character-art]]*
-
 
 ## Description
 
@@ -25,6 +25,8 @@ sources:
 Member of the [[Spider Nest Pirates]]. [[Daniel]] risks everything to extract her from [[Hallow]]'s facility.
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

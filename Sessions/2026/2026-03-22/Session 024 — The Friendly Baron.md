@@ -51,6 +51,24 @@ Off the nobles' channel, then aboard the noble ship and the crew's ship at night
 11. **Malphas and the sea.** Malphas zaps Roma to get his attention, and Roma chases him to the beach in a fog Malphas raises. Roma jumps into the water and drops the form, and begins to sink. Malphas ties a rope on him, but is pulled back toward the water, so he flies to the crew for Bob. Bob (out of his armour for the night) and Malphas drag Roma out, unconscious and almost dead. Baptiste takes Goru's ship back to the crew's ship, and the session ends there.
 12. **Session 24.5 (not in the transcript).** The scenes in [[Session 024.5 — Interstitial RP]] are canon: [[The Ace|Ace]] (a woman in the Royal Flush Gang) calls Jack, tells him to ally with the [[Lunarfolds]], and shares Baptiste's [[Gambino Family|Gambino]]/Haruki file and his aliases (Masquerade, Oroboros, Raven). Thompson calls Baptiste for help, and Mira is heard sparring. Linus checks Roma, Bob and Cade talk below deck, Zim asks Roma about [[Zou]], Goru sails away with Cassian following to make sure he is safe, and Linus tells Jack what the stolen time cost him. Linus apologises to Baptiste for hitting him, says he and Dravos will leave the crew at the next island to find his captain, and Dravos says it is a big brother's job to protect his younger brother.
 
+## Open threads
+
+Cross-session ledger: [[Open Threads]].
+
+- **The five figures in Baptiste's dream**: Aegir's memory of his defeat. Who they were is unrevealed. *Partly settled: the armoured man is [[Kaen Solaris]] ([[Session 031 — A walk through the town|Episode 31]]).* In [[Session 025 — Fire Storm|S25]] Aegir speaks again through the rings.
+- **Cassian and Goru hide the crew**: a week at the Valehart mansion, with the Marines not told. Cassian refused to take Zim's case. **Resolved** ([[Session 025 — Fire Storm|S25]]): they see the crew through to Droven's rescue.
+- **Rescue plan**: three warships, four checkpoints, nothing settled. Resolved in [[Session 025 — Fire Storm|S25]]: the Marines sped up the transport and Linus and Dravos freed Droven during the fleet fight. Update (DM, 2026-12-24): Dravos left with Droven before the crew moved to the South Blue.
+- **Mira's order**: kill or release Voss, keep clear of the Sixfold. Baptiste told her Voss was not with him at the moment. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss off the ship.
+- **Roma's human form**: the white serum did not stop the full moon, and he killed civilians and 10 to 20 Marines as a beast. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
+- **Jack**: a Royal Flush Gang gunman on Ace's orders to ally with the Lunarfolds. Update ([[Session 026 — Daliance of Hearts|S26]]): [[Queen]] placed Jack with Mira; Thompson distrusts him. Update (DM, 2026-12-24): Jack belongs to the gang and is with the crew temporarily.
+- **Linus and Dravos leave** the crew at the next island: Linus will not leave the North Blue without his captain, and Dravos goes with him to protect his younger brother. Update ([[Session 026 — Daliance of Hearts|S26]]): Linus leaves in the spare boat with Zim; Dravos is not mentioned.
+
+## Loot & changes
+
+- Roma: nearly died (33-damage neck shot, then drowning). His sheet was still level 4, so the DM added 10 HP on the spot.
+- Baptiste returns to the crew's ship in Goru's ship.
+- Roma paid Luca 10,000 Beli and the Lunes brothel 200,000 Beli.
+
 ## Links
 
 | Kind | Note |
@@ -60,23 +78,5 @@ Off the nobles' channel, then aboard the noble ship and the crew's ship at night
 | Prior | [[Session 023 — Choice for life]] |
 | Raw | `Transcripts/2026-03-22/Episode 24 - The Friendly Baron.txt` |
 | Supplement | [[Session 024.5 — Interstitial RP]] |
-
-## Open threads
-
-Cross-session ledger: [[Open Threads]].
-
-- **The five figures in Baptiste's dream**: Aegir's memory of his defeat. Who they were is unrevealed. *Partly settled: the armoured man is [[Kaen Solaris]] ([[Session 031 — A walk through the town|Episode 31]]).* In [[Session 025 — Fire Storm|S25]] Aegir speaks again through the rings.
-- **Cassian and Goru hide the crew**: a week at the Valehart mansion, with the Marines not told. Cassian refused to take Zim's case. **Resolved** ([[Session 025 — Fire Storm|S25]]): they see the crew through to Droven's rescue.
-- **Rescue plan**: three warships, four checkpoints, nothing settled. Resolved in [[Session 025 — Fire Storm|S25]]: the Marines sped up the transport and Linus and Dravos freed Droven during the fleet fight. Update (DM, 2026-12-24): Dravos left with Droven before the crew moved to the South Blue.
-- **Mira's order**: kill or release Voss, keep clear of the Sixfold. Baptiste told her Voss was not with him at the moment. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss off the ship.
-- **Roma's human form**: the white serum did not stop the full moon, and he killed civilians and 10 to 20 Marines as a beast. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again.
-- **Jack**: a Royal Flush Gang gunman on Ace's orders to ally with the Lunarfolds. Update ([[Session 026 — Daliance of Hearts|S26]]): [[Queen]] placed Jack with Mira; Thompson distrusts him. Update (DM, 2026-12-24): Jack belongs to the gang and is with the crew temporarily.
-- **Linus and Dravos leave** the crew at the next island: Linus will not leave the North Blue without his captain, and Dravos goes with him to protect his younger brother. Update ([[Session 026 — Daliance of Hearts|S26]]): Linus leaves in the spare boat with Zim; Dravos is not mentioned.
-
-## Loot & changes
-
-- Roma: nearly died (33-damage neck shot, then drowning). His sheet was still level 4, so the DM added 10 HP on the spot.
-- Baptiste returns to the crew's ship in Goru's ship.
-- Roma paid Luca 10,000 Beli and the Lunes brothel 200,000 Beli.
 
 ## Prep (before play)

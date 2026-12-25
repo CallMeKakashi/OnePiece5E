@@ -9,6 +9,7 @@ sources:
 foundry_actor_id: "KT5Fk6duXyWBdmN1"
 foundry_live_slug: "king"
 ---
+
 # King
 
 ## Description
@@ -18,6 +19,10 @@ foundry_live_slug: "king"
 ## Role
 
 Leader of the [[Royal Flush Gang]]. Conqueror's Haki user; can build a house of cards strong enough to absorb a cursed blade's eruptions. Tried to warn the [[Capone Family]] against hasty decisions ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
+
+## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 
@@ -32,6 +37,7 @@ Leader of the [[Royal Flush Gang]]. Conqueror's Haki user; can build a house of 
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
 - [[Graff Bolt]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

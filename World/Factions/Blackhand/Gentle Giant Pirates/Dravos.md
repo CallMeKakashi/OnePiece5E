@@ -13,6 +13,7 @@ sources:
 foundry_actor_id: "QgmE1XptFL9wHPN7"
 foundry_live_slug: "dravos"
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download — [[Discord/exports/character-art]] (`Dravos.png`), [[Discord/exports/bounty-posters]]*
@@ -25,6 +26,14 @@ foundry_live_slug: "dravos"
 
 Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 15
 
 - Appears in the Decibella tower through PVC pipes (his Toneru Toneru no Mi) and pulls [[Cade Tigor Cooper|Cade]] out of Synth's feral attack. Heals Cade with a vial in the neck and says "the captain said you're supposed to help". Sends Cade back into the fight with a thumbs-up and tries to hold the beast with PVC pipes, but cannot. Offers to stay in the shadows ([[Session 015 — Animal Within|Episode 15]]).
@@ -34,23 +43,18 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 - Introduces himself to Roma as Dravos the Mole and shifts the weight of Roma's skillet with his devil fruit. He makes PVC pipes to move the crew between floors.
 - Hired originally by Blackhand; now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], another Blackhand fleet captain who leads his own unit. "The captain" of [[Session 015 — Animal Within|Episode 15]] is Fenris ([[Session 016 — Broken Promises|Episode 16]]).
 
-## Episode 18
-
-- The stake in the Davy Back Fight: Baptiste wants him as guide to Zim, and Fenris will not let him go because finding Cline is hard. A freelancer, not crew, so he is the only thing wagered ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
-
 ## Episode 17
 
 - Walls the possessed Baptiste in a 100 ft PVC pipe wall with Wall of Pipes, then runs to get help. Afterwards drums on barrels at the shore feast; Fenris counts him as crew though he was hired ([[Session 017 — Agony of Choas|Episode 17]]).
+
+## Episode 18
+
+- The stake in the Davy Back Fight: Baptiste wants him as guide to Zim, and Fenris will not let him go because finding Cline is hard. A freelancer, not crew, so he is the only thing wagered ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 
 - The crew wins all five bouts of the Davy Back Fight. Baptiste and Malphas find him in the forest, where he does not want to fight. Baptiste tells him his brother [[Droven Calligos|Droven]] is alive and held by the Marines, and Dravos agrees to work with the crew for now ([[Session 019 — The Walking Dead|Episode 19]]).
 
-## Related
-
-- [[Gentle Giant Pirates]]
-- [[Droven Calligos]]
-- [[Linus Marrow]]
 ## Episode 21
 
 - Uses a Thousand-Mile Tunnel to carry the crew north; a mishap leaves the ship in free fall and he passes out. Stays unconscious in the ship's cave dock while Tigor watches him. His brother Droven's execution is set for next week ([[Session 021 — House of Justice|Episode 21]]).
@@ -70,6 +74,12 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 ## Episode 25
 
 - Opens the pipe to the middle warship (the edge of his range) and, off-session, drills into the flooding lower deck and frees his brother [[Droven Calligos|Droven]], calling himself "Ser Dravos the Mole, the great knight of Driftroot". Brings Linus and Droven out through another pipe and later calms Droven when he punches Baptiste ([[Session 025 — Fire Storm|Episode 25]]).
+
+## Related
+
+- [[Gentle Giant Pirates]]
+- [[Droven Calligos]]
+- [[Linus Marrow]]
 
 ## Foundry build
 

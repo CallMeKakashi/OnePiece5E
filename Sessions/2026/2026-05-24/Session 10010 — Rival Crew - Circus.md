@@ -8,7 +8,7 @@ sources: []
 aliases:
   - 2026-05-24 — Rival Crew - Circus
 ---
-# Session
+# Session 10010 — Rival Crew - Circus
 
 ## TL;DR
 

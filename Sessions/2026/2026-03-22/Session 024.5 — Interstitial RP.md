@@ -31,16 +31,9 @@ Aboard the crew's ship and the Valehart mansion, straight after [[Session 024 �
 
 > **Not a broadcast episode.** Supplemental table/RP (Ace call, ship scenes) during [[Episode 24 - The Friendly Baron]] arc. See also [[Session 024 — The Friendly Baron]].
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 24 - The Friendly Baron]] |
-| Timeline | [[Timeline/Undated/[Event] The Friendly Baron]] |
-
 ---
 
-## Ace
+### Ace
 “Jack. Make sure the line is clear and no one can hear you.”
 
 “We don’t have a lot of time. Only respond with yes or no.”
@@ -141,7 +134,7 @@ _A few minutes later._
 
 
 ---
-## Thompson
+### Thompson
 
 The Den Den Mushi clicks.
 
@@ -177,7 +170,7 @@ Click.
 
 ---
 
-## CONTINUE THE SESSION
+### CONTINUE THE SESSION
 
 Linus moves through the ship quietly, seeking out Roma first.
 
@@ -331,5 +324,12 @@ Dravos steps in, voice firm but calm.
 ## Open threads
 
 ## Loot & changes
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 24 - The Friendly Baron]] |
+| Timeline | [[Timeline/Undated/[Event] The Friendly Baron]] |
 
 ## Prep (before play)

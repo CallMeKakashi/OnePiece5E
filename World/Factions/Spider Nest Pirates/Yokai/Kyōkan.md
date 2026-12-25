@@ -7,6 +7,7 @@ publish: true
 sources:
   - "Discord/exports/character-art"
 ---
+
 # Kyōkan
 
 ## Visuals
@@ -27,4 +28,8 @@ Abilities: Teleportation, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

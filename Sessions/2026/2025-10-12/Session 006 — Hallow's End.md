@@ -103,10 +103,6 @@ aliases:
 - **Level-up** to 4
 - **Lost**: the ship and anything aboard it, including the bank journal ([[The Black Ledger of Director Delroth Halward|Halward's ledger]])
 
-## Prep (before play)
-
-- No prep notes found.
-
 ## Links
 
 | Kind | Note |
@@ -116,3 +112,8 @@ aliases:
 | Prior | [[Session 005.5 — Callisto]] |
 | Next | [[Session 008 — The Lunarfold Tournament Part 1]] |
 | Raw | `Transcripts/2025-10-12/Episode 06 - Hallow's End.txt` |
+
+## Prep (before play)
+
+- No prep notes found.
+

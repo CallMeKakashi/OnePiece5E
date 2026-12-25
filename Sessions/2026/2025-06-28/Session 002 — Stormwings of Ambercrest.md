@@ -54,15 +54,6 @@ sources: [
 - **Info revealed**: Mira warns about Spirit Cliff’s [[Marines]], secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[Sixfold]]; Red is warned about “[[Tusk]]’s men” operating near Spirit Cliff.
 - **Ambercrest context**: [[Ambercrest]] is an East Blue lumber island east of [[Blackwater Isle]]. Before departure, the crew had an encounter with [[Kirro King|Kirro]] near his forest stronghold, backed by hired bandits.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 02 - Stormwings of Ambercrest]] |
-| Timeline | [[Timeline/Undated/[Event] The Winged Ally]] |
-| Raw | `Transcripts/2025-06-28/Episode 02 - Stormwings of Ambercrest.txt` |
-| Next | [[Session 003 — Cliffside Gambit]] |
-
 ## Open threads
 
 - **Spirit Cliff approach**: **Resolved** — the approach was stealthy, but things escalated.
@@ -89,6 +80,15 @@ sources: [
   - Saplea makes progress on the [[Puzzle Box|puzzle box]] (6 of 100).
   - Linus uses his phasing ability to remove Sea King remains/blood from the deck (ship state reset).
   - Dial purchases end at **jet + heat** (no other dials bought).
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 02 - Stormwings of Ambercrest]] |
+| Timeline | [[Timeline/Undated/[Event] The Winged Ally]] |
+| Raw | `Transcripts/2025-06-28/Episode 02 - Stormwings of Ambercrest.txt` |
+| Next | [[Session 003 — Cliffside Gambit]] |
 
 ## Prep (before play)
 

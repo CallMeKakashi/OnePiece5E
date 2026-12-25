@@ -7,6 +7,7 @@ publish: true
 sources:
   - "Discord/exports/character-art"
 ---
+
 # Byakkōmaru
 
 ## Visuals
@@ -27,4 +28,8 @@ Abilities: Merge, ???
 
 ## Personal Quests
 
+(Details TBD)
+
 ## Backstory
+
+(Details TBD)

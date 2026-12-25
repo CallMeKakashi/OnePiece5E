@@ -7,6 +7,7 @@ sources:
   - "[[Episode 06 - Hallow's End]]"
   - "[[Session 005.5 — Callisto]]"
 ---
+
 ## Description
 
 **Two-Toed Swift Sarah** — scout/hunter of the [[Spider Nest Pirates]].
@@ -14,6 +15,14 @@ sources:
 ## Role
 
 Scout / Hunter.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## D&D 5e stat block
 
@@ -34,4 +43,3 @@ Scout / Hunter.
 **Multiattack.** Sarah makes three kick attacks.  
 **Two-Toed Kick.** _Melee Weapon Attack:_ +10 to hit, reach 5 ft., one target. _Hit:_ 10 (1d10+5) bludgeoning damage.  
 **Lightning Dash (Recharge 5–6).** Sarah moves up to her speed without provoking opportunity attacks and makes one kick attack against each creature she passes within 5 ft.
-

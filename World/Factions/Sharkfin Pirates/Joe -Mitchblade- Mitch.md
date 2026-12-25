@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "5skcJYUMS9YQSEZo"
 foundry_live_slug: "joe-mitchblade-mitch"
 ---
+
 # Joe "Mitchblade" Mitch
 
 ## Description
@@ -16,6 +17,14 @@ foundry_live_slug: "joe-mitchblade-mitch"
 
 Captain of the [[Sharkfin Pirates]]. Killed by the crew on [[Freefield]].
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 20
 
 - Arrives at Freefield with his crew, kills Mayor [[Rashid al-Saffar]] and loots his house. Killed in the fight with the crew and [[Khael Dhamar]]; his crew is left scattered, and [[Eric]] is let go ([[Session 020 — Price of Freedom Part 2|Part 2]]).
@@ -23,6 +32,7 @@ Captain of the [[Sharkfin Pirates]]. Killed by the crew on [[Freefield]].
 ## Related
 
 - [[Sharkfin Pirates]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -10,9 +10,24 @@ foundry_template_json: "Foundry/actors-json/Cassian_Valehart.json"
 foundry_actor_id: "MqilDzEChn3Ipwjb"
 foundry_live_slug: "cassian-valehart"
 ---
+
 # Cassian Valehart
 
+## Description
+
 Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fighter whose flute turns into a long baton, *Requiem of Clause* (the Valehart crest). Black spiked hair, blue eyes, three-piece suit; his dingy office has a permanent line of petitioners. Called "the only lawyer useful for our kind" by locals. He is related to the [[Velencruz]] family (how is not yet revealed; the DM will reveal it in later sessions).
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 21
 
@@ -74,6 +89,7 @@ traits:
 - name: Objection!
   desc: When a creature Cassian can see within 60 feet makes an attack roll or a damage roll, Cassian shouts a logical fallacy or plays a sharp, distracting note. The creature must subtract 1d6 from that roll.
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:14 UTC*

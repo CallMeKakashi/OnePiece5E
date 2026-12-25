@@ -50,15 +50,6 @@ aliases:
 11. **Decision.** The crew heads for the North Blue, where Zim, Droven and (by sighting) [[Alice]] are all expected to be. Fenris's Gentle Giants keep hunting Cline D. Davis; this is where the two units split. Mira has never appeared in person.
 12. **Downtime.** A banquet is planned for next session, then a week of training or proficiency work. Bob's [[Puzzle Box|puzzle box]] check makes it more likely to be solved but does not solve it. Roma is training with a skillet attunement under Kalla. Kalla makes the crew's flag, which is finished by the end of the session.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 17 - Agony of Choas]] |
-| Timeline | [[Timeline/Undated/[Event] Agony of Choas]] |
-| Prior | [[Session 016 — Broken Promises]] |
-| Raw | `Transcripts/2026-01-11/Episode 17 - Agony of Choas.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -70,7 +61,7 @@ Cross-session ledger: [[Open Threads]].
 - **Cline D. Davis**: Fenris's Gentle Giants keep hunting him; this is where the two units split. Mira has only ever been a den den mushi voice.
 - **Bob's memory fragments**: a mechanical spider at his core, an ash cloud, a huge hand removing his arm and leg. Unexplained.
 - **Puzzle box**: Bob's Int checks raised the chance of solving it; it is not solved.
-- **Roma's Sulong**: still uncontrolled, full-moon only (wisdom save). Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled.
+- **Roma's Sulong**: still uncontrolled, full-moon only (wisdom save). Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **A "sister" escaped** (audio unclear): in Baptiste's room Riff reports news about someone's sister escaping; this is likely [[Vera]], but not confirmed.
 - **Riff's Decibella**: rebuilding; jaw locks off; Sloan and the council busy; Riff promises the kingdom's help. Update ([[Session 019 — The Walking Dead|S19]]): Riff runs the kingdom and stays behind.
 - **Baptiste's mermaid dream** ("a happy memory"): the Babylon thread, still secret from the party.
@@ -85,6 +76,15 @@ Cross-session ledger: [[Open Threads]].
 - **Tigor**: a medium armor Malphas picks up for him at the armory; a gift of animals from Riff, arriving the next day; his brother's reserve animals.
 - **Level-ups** and training proficiencies are tied to the next sessions' downtime.
 - **Class**: Bob now Necrotic Savant, chaotic neutral.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 17 - Agony of Choas]] |
+| Timeline | [[Timeline/Undated/[Event] Agony of Choas]] |
+| Prior | [[Session 016 — Broken Promises]] |
+| Raw | `Transcripts/2026-01-11/Episode 17 - Agony of Choas.txt` |
 
 ## Prep (before play)
 

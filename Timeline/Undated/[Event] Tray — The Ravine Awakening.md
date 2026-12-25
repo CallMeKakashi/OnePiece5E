@@ -14,6 +14,8 @@ related_events: []
 
 Downtime vignette (downtime-actions, 2026-06-19 14:39 UTC). After a ravine collapse traps his crew, [[Tray]] is hunted by Sandvipers; knocked out, he awakens — white eyes, molten-red fists — kills both vipers, then a troop of Titan Apes. Origin of his epithet **"Tray the Wiper,"** which he hates — his bounty poster now reads "Tray the Viper."
 
+> **Table (Session 34):** confirmed; [[Tray]] killed two snakes and all the titan apes and does not remember it was him. See [[Timeline/Undated/[Event] Linus' Hunch]].
+
 ## Text
 
 The rumbling of the ravine quiets down as the Sandvipers finally hunt the prey left behind by the Titan Apes...

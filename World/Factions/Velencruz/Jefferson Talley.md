@@ -6,9 +6,24 @@ publish: true
 sources:
   - "[[Episode 24 - The Friendly Baron]]"
 ---
+
 # Jefferson Talley
 
+## Description
+
 Head butler of the Valehart household on [[Lex Imperia]], and the only staff member left at the Valehart mansion when [[Cassian Valehart]] clears it to hide the crew. He has served the family for many years, does "whatever is needed" rather than only butlering, and keeps the house tidy after the wreckage of the car chase.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 24
 

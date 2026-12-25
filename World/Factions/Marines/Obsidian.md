@@ -8,6 +8,7 @@ sources:
   - "Discord/exports/bounty-posters"
   - "Discord/exports/world-lore"
 ---
+
 ## Visuals
 
 *Portrait/bounty pending re-download — [[Discord/exports/character-art]] (`SPOILER_Obsidian.png`), [[Discord/exports/bounty-posters]] (`Obsidian.png`)*
@@ -19,3 +20,11 @@ Rogue marine-designated threat **"Obsidian"** — 600,000,000฿ bounty per [[Di
 ## Role
 
 Antagonist; identity partially unknown at time of poster.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)

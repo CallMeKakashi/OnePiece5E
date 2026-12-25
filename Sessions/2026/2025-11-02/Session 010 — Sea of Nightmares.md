@@ -84,15 +84,6 @@ aliases:
 - Veyl and Serica wake, shaken. Serica: "We killed him… the king just had that ring and then he started acting differently. Well, it wasn't the king. It was the king's youngest son that took over." The Spider's Nest crew are still trapped (next session).
 - Everyone takes another level of exhaustion (2 total); Bob takes two more (**4 total** — one more death and Bob dies). Bob doesn't remember the patron's conversation.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 10 - Sea of Nightmares]] |
-| Timeline | [[Timeline/Undated/[Event] Sea of Nightmares]] |
-| Prior | [[Session 009 — The Lunarfold Tournament Part 2]] |
-| Raw | `Transcripts/2025-11-02/Episode 10 - Sea of Nightmares.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -108,6 +99,15 @@ Cross-session ledger: [[Open Threads]].
 - **Baptiste — Rings of Aegir (×2)**, treated as a magic item rather than a respec: Wisdom-based warlock casting with **8 ring slots** (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image; each use spends a slot), **two Warlock spell slots** with any two Warlock spells, Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save, or nightmare visions and a level of exhaustion; failing three nights in a row temporarily shifts his alignment to evil.
 - **Inspiration**: 1 each; spends as a spontaneous haki trigger.
 - **Exhaustion**: 2 each; Bob 4.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 10 - Sea of Nightmares]] |
+| Timeline | [[Timeline/Undated/[Event] Sea of Nightmares]] |
+| Prior | [[Session 009 — The Lunarfold Tournament Part 2]] |
+| Raw | `Transcripts/2025-11-02/Episode 10 - Sea of Nightmares.txt` |
 
 ## Prep (before play)
 

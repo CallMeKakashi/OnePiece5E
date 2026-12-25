@@ -26,7 +26,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]]
-- Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]]), [[Lou]] the wolf cub
+- Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]]), [[Luu]] the wolf cub
 - Hosts: [[Cassian Valehart]], [[Jefferson Talley]]
 - [[Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
 - New or returning: [[Alice]], [[Droven Calligos]], [[Dr Nikolai Tesla]] (heard as "Anton"), an unknown [[Chained Wolf-Beast|wolf-beast]]
@@ -88,12 +88,6 @@ Played outside the recorded episode and posted by the DM.
 - **Rest:** Roma, Bob and Baptiste take a long rest on the ship.
 - **Lost:** Alice and Malphas leave the ship, and Voss is taken.
 
-## Prep (before play)
-
-> Index only — curated recap not written yet.
-
-> **Note:** Prep outline 2026-05-24 — Fire Storm (prep outline) — session number ≠ episode number.
-
 ## Links
 
 | Kind | Note |
@@ -103,6 +97,12 @@ Played outside the recorded episode and posted by the DM.
 | Prior | [[Session 024 — The Friendly Baron]] |
 | Prep outline | 2026-05-24 — Fire Storm (prep outline) |
 | Raw | `Transcripts/2026-03-29/Episode 25 - Fire Storm.txt` |
+
+## Prep (before play)
+
+> Index only — curated recap not written yet.
+
+> **Note:** Prep outline 2026-05-24 — Fire Storm (prep outline) — session number ≠ episode number.
 
 ### Prep outline (before play)
 

@@ -24,7 +24,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- Allies: [[Cade Tigor Cooper|Cade]], [[Tray]], [[Daniel]], [[Linus Marrow|Linus]], [[Mira the Unbreakable|Mira]], [[Thompson Caneheart|Thompson]], [[Vodka Guiseppi|Vodka]], [[Kara (Mink)|Kara]], [[Ju Lee Caneheart|Julie]], [[Tequila Guiseppi|Tequila]], [[Lou]], [[Crunch]]
+- Allies: [[Cade Tigor Cooper|Cade]], [[Tray]], [[Daniel]], [[Linus Marrow|Linus]], [[Mira the Unbreakable|Mira]], [[Thompson Caneheart|Thompson]], [[Vodka Guiseppi|Vodka]], [[Kara (Mink)|Kara]], [[Ju Lee Caneheart|Julie]], [[Tequila Guiseppi|Tequila]], [[Luu|Lou]], [[Crunch]]
 - Opponents: [[Bosco]], [[Sal]] and the dock guards
 - Others: [[The Ace]] (by den den mushi), [[Salvatore]] (seen), [[Lenny]], [[Amareno Capone|Amareno]] (mentioned)
 

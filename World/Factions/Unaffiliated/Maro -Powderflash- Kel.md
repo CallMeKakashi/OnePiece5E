@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "ZuMuk1zJYtOiJoCx"
 foundry_live_slug: "maro-powderflash-kel"
 ---
+
 # Maro "Powderflash" Kel
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "maro-powderflash-kel"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - Unaffiliated
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

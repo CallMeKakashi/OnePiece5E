@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "HF6ciPFhsoIAFvx4"
 foundry_live_slug: "sloan"
 ---
+
 # Sloan
 
 ## Description
@@ -16,6 +17,14 @@ foundry_live_slug: "sloan"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 14
 
 - "Sloan Sick," the older masked commoner elder, signs with chalkboards. Angry that [[Riff Sin]] brought strangers in ("the council will decide"); leads the commoners out through the tunnel when the hideout is raided ([[Session 014 — The Decibel Decree|Episode 14]]).
@@ -23,6 +32,7 @@ foundry_live_slug: "sloan"
 ## Related
 
 - [[Decibella Revolutionary]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

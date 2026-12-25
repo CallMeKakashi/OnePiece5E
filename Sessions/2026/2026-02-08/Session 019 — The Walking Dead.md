@@ -52,15 +52,6 @@ aliases:
 5. **The twin hunt.** Roma and Bob (Malphas does not join) follow her blood trail with Detect Magic. Bob jumps off a cliff and Roma follows. The trail runs out to sea, with days of ocean that way, so they turn back. The rest of the night is spent getting high with the island's panthers.
 6. **The helm.** Malphas touches the ship's helm and tells the spirit of the ship they will let it go eventually, but for now it should stay.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 19 - The Walking Dead]] |
-| Timeline | [[Timeline/Undated/[Event] The Walking Dead]] |
-| Prior | [[Session 018 — Gentle Giant Pirates]] |
-| Raw | `Transcripts/2026-02-08/Episode 19 - The Walking Dead.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -76,6 +67,15 @@ Cross-session ledger: [[Open Threads]].
 
 - **Bob**: smoked the Cursed Bloodstone in combat.
 - **Fenris**: lost the Davy Back Fight, so Dravos goes with the crew.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 19 - The Walking Dead]] |
+| Timeline | [[Timeline/Undated/[Event] The Walking Dead]] |
+| Prior | [[Session 018 — Gentle Giant Pirates]] |
+| Raw | `Transcripts/2026-02-08/Episode 19 - The Walking Dead.txt` |
 
 ## Prep (before play)
 

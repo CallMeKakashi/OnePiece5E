@@ -76,15 +76,6 @@ aliases:
 - **The captain is captured**: Bob Vortex Warps him back as he tries to get away, and he is knocked out and tied up with the other captured clowns.
 - **Cliffhanger**: the circus is a floating slave-trade platform that was being towed; the tow chain is broken and the crew is adrift at sea, away from W.G.A.R. One clown escapes by speedboat toward the Calm Belt. Malphas chases, and Veyl uses his thunderclap to run on the water at high speed and collides with the boat to stop it.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 11 - Welcome to the Jungle]] |
-| Timeline | [[Timeline/Undated/[Event] Welcome to the Jungle]] |
-| Prior | [[Session 010 — Sea of Nightmares]] |
-| Raw | `Transcripts/2025-11-09/Episode 11 - Welcome to the Jungle.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -92,7 +83,7 @@ Cross-session ledger: [[Open Threads]].
 - ~~**Clown captain**~~ — resolved in [[Session 012 — Clown Tricks|Session 12]]: Giggles D. Cloud was brought back, questioned and killed by the crew; the other clowns died in combat. A slave-trade contact on the den den mushi remains.
 - ~~**W.G.A.R. and the "Lord"**~~ — resolved in [[Session 013 — The Reaper|Session 13]]: there is no Lord; the staff were playing up their characters for visitors.
 - **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed. Update ([[Session 022 — The Missing Piece|S22]]): [[Linus Marrow|Linus]] says Pasha, a former Sixfold friend, is at [[Zou]].
-- **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled. Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled; it triggers even in human form.
+- **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled. Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled; it triggers even in human form. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **Liz and Elise**: fused with Vireth's power; Liz keeps only the barrier fruit. Veyl's lead to undo it is to find Vireth.
 - **Simon's reaction** to Daniel's crew helping destroy the Doctor's island.
 
@@ -102,6 +93,15 @@ Cross-session ledger: [[Open Threads]].
 - **Bob**: fuel core runs on salt.
 - **Gold**: 600 berries paid at the gate.
 - **Exhaustion**: everyone 1 after one long rest; Bob still 4. Ben took an extra level (NPC).
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 11 - Welcome to the Jungle]] |
+| Timeline | [[Timeline/Undated/[Event] Welcome to the Jungle]] |
+| Prior | [[Session 010 — Sea of Nightmares]] |
+| Raw | `Transcripts/2025-11-09/Episode 11 - Welcome to the Jungle.txt` |
 
 ## Prep (before play)
 

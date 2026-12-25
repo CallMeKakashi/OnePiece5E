@@ -11,6 +11,18 @@ faction: "[[Gentle Giant Pirates]]"
 
 [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s monkey.
 
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Sessions
 
 - [[Session 017 — Agony of Choas|Session 17]]

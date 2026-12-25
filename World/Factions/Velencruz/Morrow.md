@@ -7,6 +7,7 @@ publish: true
 foundry_actor_id: "XuWCaHUPRKsodXop"
 foundry_live_slug: "mikey"
 ---
+
 # Morrow
 
 ## Description
@@ -16,6 +17,14 @@ Velencruz operative. Uses the **DevilMask** disguise (see [[🗡️ Goru Yamashi
 ## Role
 
 House Velencruz agent.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Related
 
@@ -59,6 +68,7 @@ traits:
 - name: Spiked Hide
   desc: Creatures that hit Morrow with melee attacks take 1d4 piercing damage.
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

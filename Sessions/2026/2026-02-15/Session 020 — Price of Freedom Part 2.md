@@ -45,15 +45,6 @@ aliases:
 3. **The bag.** The loot bag is dropped mid-fight; the crew picks it up. The Sharkfins' crewman [[Eric]], left without a captain, is sent away.
 4. **Aftermath.** The crew argues about taking the pirates in for the bounty, but as pirates they cannot claim Mitch's. [[Khael Dhamar|Khael]]'s Sand Rats take the captives to safety; no favour is owed. The bag pays for the repairs. The crew does not level up.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 20 - Price of Freedom Part 2]] |
-| Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 2]] |
-| Prior | [[Session 020 — Price of Freedom Part 1]] |
-| Raw | `Transcripts/2026-02-15/Episode 20 - Price of Freedom Part 2.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -65,5 +56,14 @@ Cross-session ledger: [[Open Threads]].
 
 - **Crew**: Rashid's loot bag pays for the ship repairs.
 - **No level-up** this session.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 20 - Price of Freedom Part 2]] |
+| Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 2]] |
+| Prior | [[Session 020 — Price of Freedom Part 1]] |
+| Raw | `Transcripts/2026-02-15/Episode 20 - Price of Freedom Part 2.txt` |
 
 ## Prep (before play)

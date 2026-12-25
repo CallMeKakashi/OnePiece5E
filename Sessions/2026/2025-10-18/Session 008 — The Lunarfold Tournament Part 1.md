@@ -65,6 +65,20 @@ aliases:
 - **Standings at the end of Part 1**: Serica is guaranteed 3rd. Malphas vs Veyl decides 1st and 2nd; Bob vs Roma decides last.
 - During the short rest Bob takes **[[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s puzzle box**. Solving it will take at least 100 days.
 
+## Open threads
+
+Cross-session ledger: [[Open Threads]].
+
+- **[[The Black Ledger of Director Delroth Halward|Halward's ledger]]**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
+- **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
+- **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
+- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain.
+- **Finals**: **Resolved** in [[Session 009 — The Lunarfold Tournament Part 2|Part 2]]: Malphas beat Veyl, Roma beat Bob, and Baptiste beat Malphas.
+
+## Loot & changes
+
+- Bob now holds [[Puzzle Box|Saplea's puzzle box]].
+
 ## Links
 
 | Kind | Note |
@@ -79,20 +93,6 @@ aliases:
 ## Session ↔ episode note
 
 There is **no Episode 7**; the numbering just skips. Ep 6 was recorded on 2025-10-12 and Ep 8 on 2025-10-18, and Ep 8 opens straight into the downtime after Callisto.
-
-## Open threads
-
-Cross-session ledger: [[Open Threads]].
-
-- **[[The Black Ledger of Director Delroth Halward|Halward's ledger]]**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
-- **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
-- **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
-- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain.
-- **Finals**: **Resolved** in [[Session 009 — The Lunarfold Tournament Part 2|Part 2]]: Malphas beat Veyl, Roma beat Bob, and Baptiste beat Malphas.
-
-## Loot & changes
-
-- Bob now holds [[Puzzle Box|Saplea's puzzle box]].
 
 ## Prep (before play)
 

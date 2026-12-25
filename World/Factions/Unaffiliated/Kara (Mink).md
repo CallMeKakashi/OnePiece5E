@@ -4,6 +4,7 @@ status: draft
 publish: true
 sources:
   - "[[Episode 31 - A walk through the town]]"
+faction: "[[Unaffiliated]]"
 ---
 
 # Kara (Mink)
@@ -15,6 +16,14 @@ A tall, slender mink who trained with [[Roma]] under Master Tsubaki, and looked 
 ## Role
 
 Searching for Chiru, now paused to teach Roma to control Sulong.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 31
 

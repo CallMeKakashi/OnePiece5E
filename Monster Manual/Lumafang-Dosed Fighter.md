@@ -15,14 +15,40 @@ publish: true
 
 Ring test subject pumped full of serum; burns out fast and explodes on death.
 
+## Appearances
+
+- Not used in a session yet.
+
+## Related
+
+- [[LunaFang Serum]]
+- [[Monster Manual|Monster Manual]]
+
 ## Stat block
 
-_Medium Humanoid (Any), Chaotic Evil, CR 3_
-
-**AC** 15 (unarmored defense via serum toughening) **HP** 60 (8d8 + 24) **Speed** 40 ft.  
-STR 18 (+4) DEX 14 (+2) CON 16 (+3) INT 8 WIS 10 CHA 8  
-**Saves** Str +6, Con +5 **Skills** Athletics +6  
-**Resistances** Fire, Psychic (for 1 minute after dose)  
-**Multiattack.** 2 Feral Punches.  
-**Feral Punch.** +6 to hit, 5 ft., 9 (1d10 + 4) bludgeoning + 1d6 fire.  
-**Unstable Serum.** At end of each turn, take 5 (1d10) damage; on death, explode 10 ft., DC 13 Dex save or 7 (2d6) fire.
+```statblock
+name: Lumafang-Dosed Fighter
+size: Medium
+type: humanoid
+alignment: Chaotic Evil
+ac: 15
+hp: 60
+hit_dice: 8d8+24
+speed: 40 ft.
+stats: [18, 14, 16, 8, 10, 8]
+saves:
+  - strength: 6
+  - constitution: 5
+skillsaves:
+  - athletics: 6
+damage_resistances: fire, psychic (for 1 minute after dose)
+cr: 3
+traits:
+  - name: Unstable Serum
+    desc: At end of each turn, take 5 (1d10) damage; on death, explode 10 ft., DC 13 Dex save or 7 (2d6) fire.
+actions:
+  - name: Multiattack
+    desc: 2 Feral Punches.
+  - name: Feral Punch
+    desc: "+6 to hit, 5 ft., 9 (1d10 + 4) bludgeoning + 1d6 fire."
+```

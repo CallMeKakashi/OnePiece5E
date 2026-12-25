@@ -4,6 +4,7 @@ faction: "[[Red Fangs]]"
 status: draft
 publish: true
 ---
+
 # Red Fangs Bounty Hunters
 
 ## Description
@@ -13,6 +14,14 @@ Red Fangs bounty hunters operating as a Mugen-linked capture team.
 ## Role
 
 Generic encounter unit template (4–6).
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Stat block
 

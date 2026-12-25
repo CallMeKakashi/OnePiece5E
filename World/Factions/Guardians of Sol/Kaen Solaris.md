@@ -7,9 +7,24 @@ foundry_template_json: "Foundry/actors-json/kaen-solaris.json"
 foundry_actor_id: "mPTSplmNs0NZwFbr"
 foundry_live_slug: "kaen-solaris"
 ---
+
 # Kaen Solaris
 
+## Description
+
 The golden-sapphire armoured man at the centre of the five figures who defeated [[Aegir]]; speaks to [[Baptiste]] from the astral plane.
+
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
 
 ## Episode 31
 
@@ -1100,6 +1115,7 @@ At Higher Levels. When you cast this spell using a spell slot of 2nd level or hi
   desc: You unleash a blast of brilliant fire. Make a ranged spell attack against a target within range; a target gains no benefit from Half Cover or Three-Quarters Cover for this attack roll. On a hit, the target takes 2d10 Radiant damage.
  Using a Higher-Level Spell Slot. You create an additional blast for each spell slot level above 1. You can direct the blasts at the same target or at different ones. Make a separate attack roll for each blast.
 ```
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 06:59 UTC*

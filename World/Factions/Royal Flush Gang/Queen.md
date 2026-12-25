@@ -9,6 +9,7 @@ sources:
 foundry_actor_id: "KaS7iceaRRvUYoSq"
 foundry_live_slug: "queen"
 ---
+
 # Queen
 
 ## Description
@@ -19,6 +20,10 @@ foundry_live_slug: "queen"
 
 Financier and spy of the [[Royal Flush Gang]]. Led talks with [[Arno Capone]] and [[Mira the Unbreakable|Mira]] on Juniper Island after the hit on [[Lorenzo Capone]], urging respect for Lorenzo's wish for peace (world-lore, 2026-04-12). Sent [[Matthew -The Jack- Burgess|Jack]] the warning "Keep an eye on the Spectre" via [[The Ace]] ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
 
+## Personal Quests
+
+(Details TBD)
+
 ## Backstory
 
 - **Royal Flush Casino** — At the family heads' poker-table meeting; greeted [[Graff Bolt]] warmly ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
@@ -28,9 +33,14 @@ Financier and spy of the [[Royal Flush Gang]]. Led talks with [[Arno Capone]] an
 
 - Tells Jack she asked Mira to take him in. Hears his report about Linus and says they have no time to chase him and don't want the Giuseppes' eyes on them. Leaves by sub ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 34
+
+- Trains Jack at the other camp while the others do not know ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "FCinsdm8iTSXhE9V"
 foundry_live_slug: "vesper"
 ---
+
 # Vesper
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "vesper"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Shadow Guild]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

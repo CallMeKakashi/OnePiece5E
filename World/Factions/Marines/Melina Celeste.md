@@ -10,6 +10,7 @@ sources:
   - "Discord/exports/character-art"
   - "Discord/exports/world-lore"
 ---
+
 ## Visuals
 
 *Portrait pending re-download — [[Discord/exports/character-art]] (`Melina.png`)*
@@ -21,6 +22,10 @@ sources:
 ## Role
 
 Marine lieutenant. Status unknown after Graff Bolt's death (newspaper threads).
+
+## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 

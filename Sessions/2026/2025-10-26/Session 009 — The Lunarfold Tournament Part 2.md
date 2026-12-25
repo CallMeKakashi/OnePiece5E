@@ -85,20 +85,6 @@ aliases:
 
 - **Malphas vs Baptiste → Baptiste**, in two rounds: three blows (one crit) knock Malphas out of bird form, then Arms of the Astral Self finishes him. "You guys still have much to learn."
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 09 - The Lunarfold Tournament Part 2]] |
-| Timeline | [[Timeline/Undated/[Event] The Lunarfold Tournament Part 2]] |
-| Prior | [[Session 008 — The Lunarfold Tournament Part 1]] |
-| Next | [[Session 010 — Sea of Nightmares]] |
-| Raw | `Transcripts/2025-10-26/Episode 09 - The Lunarfold Tournament Part 2.txt` |
-
-## Session ↔ episode note
-
-Completes the ranking tournament from [[Session 008 — The Lunarfold Tournament Part 1]]. At the end the DM says Zim wasn't meant to appear yet, and that [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Saplea are now NPCs with their own side stories: Saplea is unconscious and "Linn" ([[Linus Marrow]]) is trying something. News now comes from the worldwide **World Economy News**, not the East Blue Herald.
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -118,6 +104,20 @@ Cross-session ledger: [[Open Threads]].
 - Veyl's radio goes with Zim.
 - Zim trades intel for [[Hallow]]'s journal, the island blueprints and the shipment ledgers, and leaves in Daniel's lifeboat.
 - Puzzle box at about 9%.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 09 - The Lunarfold Tournament Part 2]] |
+| Timeline | [[Timeline/Undated/[Event] The Lunarfold Tournament Part 2]] |
+| Prior | [[Session 008 — The Lunarfold Tournament Part 1]] |
+| Next | [[Session 010 — Sea of Nightmares]] |
+| Raw | `Transcripts/2025-10-26/Episode 09 - The Lunarfold Tournament Part 2.txt` |
+
+## Session ↔ episode note
+
+Completes the ranking tournament from [[Session 008 — The Lunarfold Tournament Part 1]]. At the end the DM says Zim wasn't meant to appear yet, and that [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Saplea are now NPCs with their own side stories: Saplea is unconscious and "Linn" ([[Linus Marrow]]) is trying something. News now comes from the worldwide **World Economy News**, not the East Blue Herald.
 
 ## Prep (before play)
 

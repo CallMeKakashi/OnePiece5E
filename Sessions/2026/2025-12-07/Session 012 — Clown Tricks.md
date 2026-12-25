@@ -55,16 +55,6 @@ aliases:
 - **The call**: the crew searches the bodies and tries a den den mushi. A slave-trade contact picks up and says to bring the captured slaves to South Blue. Baptiste impersonates Bubbles and asks for a reward for returning the ship intact with the "captured crew". The clowns were already dead.
 - **Rest**: the crew takes a long rest on Bessie Jr's back mid-ocean, then rides her back to W.G.A.R. Arriving there they learn [[Daniel]], [[Ben]] and [[Chloe]] (the Spider's Nest) have already left.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 12 - Clown Tricks]] |
-| Timeline | [[Timeline/Undated/[Event] Clown Tricks]] |
-| Prior | [[Session 011 — Welcome to the Jungle]] |
-| Next | [[Session 013 — The Reaper]] |
-| Raw | `Transcripts/2025-12-07/Episode 12 - Clown Tricks.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -79,6 +69,16 @@ Cross-session ledger: [[Open Threads]].
 - **Crew**: long rest taken on Bessie Jr's back. No deaths among the PCs. Roma's food and treats spent on the crab and handler.
 - **New allies**: Bessie Jr and Bubbles D. Clown ("Bessie Senior").
 - **Dead**: Giggles D. Cloud and the rest of the Circle of Clowns.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 12 - Clown Tricks]] |
+| Timeline | [[Timeline/Undated/[Event] Clown Tricks]] |
+| Prior | [[Session 011 — Welcome to the Jungle]] |
+| Next | [[Session 013 — The Reaper]] |
+| Raw | `Transcripts/2025-12-07/Episode 12 - Clown Tricks.txt` |
 
 ## Prep (before play)
 

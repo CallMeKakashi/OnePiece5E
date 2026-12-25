@@ -8,7 +8,7 @@ sources: []
 aliases:
   - 2026-05-24 — Blood and Lumafang
 ---
-# Session
+# Session 10008 — Blood and Lumafang
 
 ## TL;DR
 

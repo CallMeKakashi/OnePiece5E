@@ -14,12 +14,12 @@ sources:
 foundry_actor_id: "SKw8AaX9YtbHdRRd"
 foundry_live_slug: "daniel"
 ---
+
 ## Visuals
 
 ![[Attachments/daniel-portrait.png|Portrait]]
 
 *Discord quarry: [[Discord/exports/character-art]]*
-
 
 ## Description
 
@@ -32,6 +32,8 @@ Navigator of the [[Spider Nest Pirates]]. Survived; allied briefly with party to
 Devil Fruit: [[Koru Koru no Mi]] (Coal-Coal).
 
 ## Personal Quests
+
+(Details TBD)
 
 ## Backstory
 
@@ -105,6 +107,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 **Multiattack.** Daniel makes two Phantom Kick attacks.  
 **Phantom Kick.** _Melee Weapon Attack:_ +8 to hit, reach 5 ft., one target. _Hit:_ 11 (2d6+4) bludgeoning damage.  
 **Specter Leap (Recharge 6).** Daniel leaps 20 ft. in any direction, becoming invisible until the start of his next turn.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-01 11:11 UTC*

@@ -72,15 +72,6 @@ sources: [
 - **Director-area book** (a decoy / confusion point; *not* the ledger)
 - **Marine gear**: additional radios/kit damage and scavenged bits during the skirmish (exact tally TBD)
 
-## Prep (before play)
-
-- **Goal**: use stolen keys to get in/out fast and grab the director-cabin chest without triggering a city-wide response.
-- **Roles**:
-  - Saplea + Red: entry team
-  - Roma: fountain distraction / pressure valve
-  - Baptiste: overwatch / contingency
-  - Linus: not planned as a combatant, becomes a decisive wildcard
-
 ## Links
 
 | Kind | Note |
@@ -90,3 +81,13 @@ sources: [
 | Prior | [[Session 004 — Masquerade of the Stolen Keys]] |
 | Related recording | [[Session 006 — Hallow's End]] (different cast on mic; G-45 / journal thread) |
 | Raw | `Transcripts/2025-07-19/Episode 05 - Midnight Chainbreak.txt` |
+
+## Prep (before play)
+
+- **Goal**: use stolen keys to get in/out fast and grab the director-cabin chest without triggering a city-wide response.
+- **Roles**:
+  - Saplea + Red: entry team
+  - Roma: fountain distraction / pressure valve
+  - Baptiste: overwatch / contingency
+  - Linus: not planned as a combatant, becomes a decisive wildcard
+

@@ -8,13 +8,27 @@ sources:
 foundry_actor_id: "B5U5JC5zyfj99GDk"
 foundry_live_slug: "whisky"
 ---
+
 ## Visuals
 
 *Portrait pending re-download — [[Discord/exports/character-art]] (`Whisky_Guiseppi.jpg`)*
 
+## Description
+
+(Details TBD)
+
 ## Role
 
 Oldest daughter.
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 26
 
 - The older sister. Overhears Baptiste invite Gin to train and says he is busy with his own little crew of pirates, exposing Gin's secret ([[Session 026 — Daliance of Hearts|Episode 26]]).

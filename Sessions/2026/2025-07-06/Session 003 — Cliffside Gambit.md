@@ -56,16 +56,6 @@ sources: [
 - **Mystery advanced**: [[Linus Marrow]] studies the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout and invites Saplea to the [[Armada|Armada]] to talk it through.
 - **Next-step set**: return toward Bramble’s office and proceed with the heist setup next session.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 03 - Cliffside Gambit]] |
-| Timeline | [[Timeline/Undated/[Event] Fated Encounter]] |
-| Prior | [[Session 002 — Stormwings of Ambercrest]] · [[Timeline/Undated/[Event] The Winged Ally]] |
-| Next | [[Session 004 — Masquerade of the Stolen Keys]] |
-| Raw | `Transcripts/2025-07-06/Episode 03 - Cliffside Gambit.txt` |
-
 ## Open threads
 
 - **World Government Bank chest heist**: **Resolved (later)** — the crew executes the bank job in following episodes; see [[Timeline/Undated/[Event] Shackles Broken]] and `[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]` for fallout.
@@ -84,6 +74,16 @@ sources: [
   - The crew now has disguises suitable for moving around [[Spirit Cliff]] with less attention.
 
 
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 03 - Cliffside Gambit]] |
+| Timeline | [[Timeline/Undated/[Event] Fated Encounter]] |
+| Prior | [[Session 002 — Stormwings of Ambercrest]] · [[Timeline/Undated/[Event] The Winged Ally]] |
+| Next | [[Session 004 — Masquerade of the Stolen Keys]] |
+| Raw | `Transcripts/2025-07-06/Episode 03 - Cliffside Gambit.txt` |
 
 ## Prep (before play)
 

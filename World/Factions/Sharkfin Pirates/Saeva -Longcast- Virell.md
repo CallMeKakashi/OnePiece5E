@@ -6,6 +6,7 @@ publish: true
 foundry_actor_id: "dr4Cm1HHIdgZbIrj"
 foundry_live_slug: "saeva-longcast-virell"
 ---
+
 # Saeva "Longcast" Virell
 
 ## Description
@@ -16,9 +17,18 @@ foundry_live_slug: "saeva-longcast-virell"
 
 *(Details TBD)*
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Related
 
 - [[Sharkfin Pirates]]
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

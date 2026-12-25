@@ -14,6 +14,7 @@ sources:
 foundry_actor_id: "npWWYPqwqWkk6L7W"
 foundry_live_slug: "seabeast-hermit-crab"
 ---
+
 # Bessy Jr.
 
 ## Visuals
@@ -36,6 +37,14 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 **Table play:** In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[Baptiste]] levitates [[Roma]] over the water, and [[B.O.B]] wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
 
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Episode 29
 
 - A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori, and Linus expects her to recover in a few weeks ([[Session 029 — Realizing your Power|Episode 29]]).
@@ -56,6 +65,7 @@ foundry_live_slug: "seabeast-hermit-crab"
 - [[Soundless 5]] — **Circle of Clowns** ([[Chuckles]] · [[Giggles]] · [[Snickers]] · [[Wheeze]])
 - [[Episode 11 - Welcome to the Jungle]] · [[Episode 12 - Clown Tricks]] · [[Episode 13 - The Reaper (No DM Audio)]]
 - [[Discord/exports/character-art]] — Bessy Sr. / Bessy portraits
+
 ## Foundry build
 
 Rebuilt 2026-10-11 in `bb-rehearsal` (`OP5E/Sea Beasts`): custom Gargantuan sea beast, CR 5, HP 160, AC 17, pincer grapple, claw knockdown, Crush, Shell Retreat. Details in `op5e/docs/NPC-BUILDS.md`. The statblock below is the legacy sheet (a Giant Crocodile copy).

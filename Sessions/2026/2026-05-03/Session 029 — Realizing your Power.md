@@ -61,7 +61,7 @@ aliases:
 - **Crunch**: Jack is told to kill it.
 - **Linus's notes and hands**: coded notes (Jack has a copy), burned palms and unexplained money.
 - **Linus and Mira**: she says he stole a lot of money from them; what it went on is unknown.
-- **Midori's beast**: not yet recognised as Bessie. Midori means to take it to Kraghammer.
+- **Midori's beast**: not yet recognised as Bessie. Midori means to take it to Kraghammer. *Settled: it is Bessie, safe with the ships ([[Session 034 — Linus' Hunch|S34]]).*
 - **Mira's missions**: more to come.
 - **Gin's invitation**: apology waiting on Gin's ship.
 

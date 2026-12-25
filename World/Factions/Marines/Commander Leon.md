@@ -10,12 +10,12 @@ foundry_template_json: "Foundry/actors-json/leon.json"
 foundry_actor_id: "CRzQHL4mLXxZFybo"
 foundry_live_slug: "commander-leon"
 ---
+
 ## Visuals
 
 ![[Attachments/leon-portrait.png|Portrait]]
 
 *Discord quarry: [[Discord/exports/character-art]]*
-
 
 ## Description
 
@@ -35,13 +35,13 @@ Devil Fruit: [[Mera Mera no Mi]].
 
 Named on [[Calder Voss]]'s routing papers (G-9 assignment).
 
-## Episode 23
-
-- Mentioned on Vorro's documents (G-9).
-
 ## Episode 22
 
 - Named on Voss's routing paper as Commander of G-9, one of two captains escorting Droven to Noosehold ([[Session 022 — The Missing Piece|Episode 22]]).
+
+## Episode 23
+
+- Mentioned on Vorro's documents (G-9).
 
 ## Episode 25
 
@@ -57,6 +57,7 @@ Named on [[Calder Voss]]'s routing papers (G-9 assignment).
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
 
 Workshop JSON (import/build): `[[Foundry/actors-json/leon.json]]`.
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

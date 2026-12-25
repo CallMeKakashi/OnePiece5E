@@ -61,11 +61,11 @@ The crew's ship and [[Yorktown]], the [[Jackson Farm|Jacksons' farm]] outside [[
 
 ## Open threads
 
-- **Daniel in the crate**: who sealed Daniel in, and why. *S32: Simon did, and took Daniel's legs (DM); why is unrevealed.*
+- **Daniel in the crate**: who sealed Daniel in, and why. *S32: Simon did, and took Daniel's legs (DM); why is unrevealed.* *[[Session 033 — In the wild|S33]] and [[Session 034 — Linus' Hunch|S34]]: Daniel turned Simon's people against him and was Simon's bait.*
 - **The sisters**: Kaen says it is beginning.
 - **The sheriffs**: Lenny suspects Jack.
 - **The vessel and the rings**: Kaen's warning.
-- **Roma's control**: training with Kara.
+- **Roma's control**: training with Kara. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **Chiru**: missing three years.
 - **The light on the horizon**: unexplained.
 - **Zim's cover**: Jack knows.

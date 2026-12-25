@@ -28,7 +28,8 @@ Multi-headed goose horror (session outline: "White Maw Hydra-Goose"). CR 5 contr
 
 ## Appearances
 
-- **West Town farm** — **Slain** by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]]. Session note and transcript **not yet filed**.
+- [[Session 030 — Something Are A Miss|Session 30]]
+- **West Town farm** — **Slain** by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]]. Played in [[Session 030 — Something Are A Miss|Session 30]].
 - **Session 27** — outline references **White Maw Hydra-Goose** (swamp encounter variant possible).
 
 ## Related

@@ -15,6 +15,18 @@ aliases:
 
 Jonathan Jackson, his wife and their three children, on a farm outside [[West Town]]. The drug got into their water and mutated the animals. The parents were killed while [[Simon The One Armed Tyrant|Simon]] stood by, and Simon later killed the children. See [[Jackson Farm]].
 
+## Role
+
+(Details TBD)
+
+## Personal Quests
+
+(Details TBD)
+
+## Backstory
+
+(Details TBD)
+
 ## Sessions
 
 - [[Session 030 — Something Are A Miss|Session 30]]

@@ -24,7 +24,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]] (with [[Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]] (with [[Luu|Lou]], the dog)
 - Ship: [[Dravos]] (unconscious after the tunnel), [[Cade Tigor Cooper|Tigor]], [[B.O.B]] (stayed with the ship)
 - Noosehold: [[Judge Valehart]], [[Cassian Valehart]], [[Jean]] (a kitchen hand), the Valehart head butler and household
 - Marines: [[Calder Voss]], a new white G-45 armor, ordinary Marines
@@ -51,15 +51,6 @@ Morning after leaving [[Freefield]]. [[Noosehold]], the execution island, and th
 11. **The hunt.** Marines put up Baptiste's poster and everyone else's with a reward. The Marines blockade the islands and G-45 armors patrol. Voss arrives by carriage and a flying armor is sent up. Baptiste calls Voss again, goading him. Voss says Zim is alive only because she did not snitch, that he has authority only for low-level Marines and that he is now bringing in someone else. He drives off toward the judges' quarter, and Baptiste and Malphas give chase across rooftops.
 12. **Cliffhanger.** Malphas falls through a collapsing roof during the chase and jumps back up. A flying armor then blasts Malphas out of the air with a laser (18 damage); Baptiste is not hit. A new white armor (8–9 ft, blue eyes, thicker leg plates) lands in front of Baptiste. Malphas lands on Voss's carriage and is punched off it; Voss steps out and calls him "the navigator". Roma, shot at in the high court by the Marine from the docks, is pulled down through the floor into a cell by Linus Marrow.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 21 - House of Justice]] |
-| Timeline | [[Timeline/Undated/[Event] House of Justice]] |
-| Prior | [[Session 020 — Price of Freedom Part 2]] |
-| Raw | `Transcripts/2026-02-22/Episode 21 - House of Justice.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -78,5 +69,14 @@ Cross-session ledger: [[Open Threads]].
 - **Roma**: confiscated the guard's keys and helmet. His treats grant an extra d8 HP on a short rest.
 - **Bounties**: Red (human form) 25M is new; the crew's bounties are posted across Noosehold.
 - **No level-up** this session.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 21 - House of Justice]] |
+| Timeline | [[Timeline/Undated/[Event] House of Justice]] |
+| Prior | [[Session 020 — Price of Freedom Part 2]] |
+| Raw | `Transcripts/2026-02-22/Episode 21 - House of Justice.txt` |
 
 ## Prep (before play)

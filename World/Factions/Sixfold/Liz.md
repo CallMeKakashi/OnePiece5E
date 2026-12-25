@@ -13,6 +13,7 @@ foundry_live_slug: "linn"
 
 ![[Attachments/liz-portrait.png|Portrait]]
 ![[Attachments/liz-bounty.png|Bounty poster]]
+![[Attachments/guillotine_liz-bounty.png|Bounty poster]]
 
 *Discord quarry: [[Discord/exports/character-art]], [[Discord/exports/bounty-posters]]*
 

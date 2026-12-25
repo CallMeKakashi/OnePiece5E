@@ -62,6 +62,8 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 - **Haki:** Bob and Roma can imbue weapons with Armament Haki (Color of Armament, Novice, Enhance). Bob has 7 Haki points left. Haki bypasses the regeneration of these creatures.
 - **Rules:** a crit means roll normally and add the highest die roll once; a crit fail on melee hits an ally; an attack that matches AC misses; flanking is manual.
 
+---
+
 ## Links
 
 | Kind | Note |
@@ -73,8 +75,6 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 | Braveheart Pirates | [[Thompson Caneheart]], [[Tray]] |
 | Giuseppe family | [[Whisky Guiseppi]], [[Rum Guiseppi]] |
 | Elsewhere | [[Zim]], [[Blackhand Cane]], [[Goro]] |
-
----
 
 ## Prep (before play)
 

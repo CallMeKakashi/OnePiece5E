@@ -56,7 +56,7 @@ aliases:
 - **Ace and the notes**: received; decoding not yet reported.
 - **Zim and Jack**: Zim refused Lunarfold's numbers; the next day Zim reports that Rum is not supplying these drugs.
 - **Rum's inquiries**: Rum is gathering information on Jack's side; Zim warns it could turn him on Jack and break Mira's treaty.
-- **Bessie's samples**: due to Linus in a couple of days.
+- **Bessie's samples**: due to Linus in a couple of days. *[[Session 034 — Linus' Hunch|S34]]: Bessie is safe with the ships.*
 
 ## Loot & changes
 

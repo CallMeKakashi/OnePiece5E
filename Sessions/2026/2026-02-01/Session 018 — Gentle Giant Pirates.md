@@ -47,16 +47,6 @@ aliases:
 6. **Game 1.** [[B.O.B]] fights [[Facade]] and wins.
 7. **End of session.** Game 2 (the Battle of Beasts) is next; the rest is in [[Session 019 — The Walking Dead|S19]].
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 18 - Gentle Giant Pirates]] |
-| Timeline | [[Timeline/Undated/[Event] Gentle Giant Pirates]] |
-| Prior | [[Session 017 — Agony of Choas]] |
-| Next | [[Session 019 — The Walking Dead]] |
-| Raw | `Transcripts/2026-02-01/Episode 18 - Gentle Giant Pirates.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -76,6 +66,16 @@ Cross-session ledger: [[Open Threads]].
 - **Baptiste**: holds two [[Bell Fragments|bell fragments]] (his own plus Kalla's, on loan for the test).
 - **Riff**: his shotgun is repaired.
 - **Ship**: resupplied.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 18 - Gentle Giant Pirates]] |
+| Timeline | [[Timeline/Undated/[Event] Gentle Giant Pirates]] |
+| Prior | [[Session 017 — Agony of Choas]] |
+| Next | [[Session 019 — The Walking Dead]] |
+| Raw | `Transcripts/2026-02-01/Episode 18 - Gentle Giant Pirates.txt` |
 
 ## Prep (before play)
 

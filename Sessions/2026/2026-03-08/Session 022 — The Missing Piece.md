@@ -23,7 +23,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (with [[Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
 - [[Marines]]: [[Calder Voss]] (prisoner), the white G-45 armor and its faceless pilot, Valehart guards
@@ -48,15 +48,6 @@ aliases:
 9. **Downtime.** The crew has a short rest. Roma cooks, and anyone who eats gains a hit die. Baptiste ties Voss up in his room and pours candle wax on him; Voss says Baptiste "belongs to him" and Baptiste says it is training. Roma walks in and Baptiste knocks Voss back out. Linus recognises the serums: they are like ones the crew has met before and turn people into new beings, made from the blood of a friend of his who was experimented on; he suspects Nikolai was also working with the Marines. Linus takes Voss with a surgeon's kit and starts an interrogation that continues next session.
 10. **After.** Malphas, shaken after the fight, tells Baptiste that he may stay in the North. Baptiste says he'll back whatever Malphas chooses. Zim, bandaged and with a broken hand, says she's a spy, that she's useless and that the only people she cared for are gone. Baptiste tells her the crew came for her and that she can make use of the life they saved.
 
-## Links
-
-| Kind | Note |
-|------|------|
-| Transcript | [[Episode 22 - The Missing Piece]] |
-| Timeline | [[Timeline/Undated/[Event] The Missing Piece]] |
-| Prior | [[Session 021 — House of Justice]] |
-| Raw | `Transcripts/2026-03-08/Episode 22 - The Missing Piece.txt` |
-
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
@@ -77,5 +68,14 @@ Cross-session ledger: [[Open Threads]].
 - **Ship**: 560/600 HP after the cannon hit. Four bedrooms and a kitchen are all it has; ideas for more rooms cost money the crew has not spent.
 - **Prisoner**: Voss is held aboard.
 - **No level-up** this session.
+
+## Links
+
+| Kind | Note |
+|------|------|
+| Transcript | [[Episode 22 - The Missing Piece]] |
+| Timeline | [[Timeline/Undated/[Event] The Missing Piece]] |
+| Prior | [[Session 021 — House of Justice]] |
+| Raw | `Transcripts/2026-03-08/Episode 22 - The Missing Piece.txt` |
 
 ## Prep (before play)
