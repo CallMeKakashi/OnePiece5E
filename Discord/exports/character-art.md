@@ -2,7 +2,7 @@
 discord_channel_id: 1453435491117432916
 discord_channel_name: 🎨│character-art
 export_slug: character-art
-exported_at: 2026-09-26T06:00:56.796485+00:00
+exported_at: 2026-12-25T04:40:22.144524+00:00
 source: discord
 status: draft
 ---
@@ -11,7 +11,7 @@ status: draft
 
 Player character art, tokens, and portrait references.
 
-- Messages exported: 54
+- Messages exported: 65
 - Channel ID: `1453435491117432916`
 
 ---
@@ -23,10 +23,10 @@ Player character art, tokens, and portrait references.
 "Iron Skillet" Roma - Cook of the Lunarfold Pirates
 
 **Attachments:**
-- [Baptiste.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438949585453385/Baptiste.png?ex=6ab8a941&is=6ab757c1&hm=705a9c61095715d1fed4ecd35377c74821a83dc3c3a3e4fa2662b9bdc2b64846&)
-- [BOB.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438950168596745/BOB.png?ex=6ab8a941&is=6ab757c1&hm=c092d8ac4d45c241d02371ea149c9bed7ca0f2c45a554346644db0d5b3aa9f2d&)
-- [Malphas.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438950818709514/Malphas.png?ex=6ab8a941&is=6ab757c1&hm=b75c971479723a01cceb03cd1620ff2fe68f9821920d4ba2d8e8ccbfdd0c2206&)
-- [Roma.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438951535939686/Roma.png?ex=6ab8a941&is=6ab757c1&hm=98da551828f3e43519ce24359a00d4e6dafbf2f1ab995533ff40a7c2367a48ca&)
+- [Baptiste.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438949585453385/Baptiste.png?ex=6b2ea781&is=6b2d5601&hm=21e49658c92b5b1ab5b3ea0bbb74da1bd9e7b4a52f7ca7c94cf9f4c9ef8da1ed&)
+- [BOB.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438950168596745/BOB.png?ex=6b2ea781&is=6b2d5601&hm=7dbc8b006da27629a672121896d3055c67b5a43359e02ec0552ec6d1e0cafb83&)
+- [Malphas.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438950818709514/Malphas.png?ex=6b2ea781&is=6b2d5601&hm=a426382ba254e21241a769f7bfd146129e0ed168633552fa59af202699bfd01f&)
+- [Roma.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453438951535939686/Roma.png?ex=6b2ea781&is=6b2d5601&hm=86464081792db805fd5448dcabd10fb05064f5470d0a29bf3e53cfd7288ec387&)
 
 ---
 ### 2025-12-24 17:30 UTC — Not Kakashi
@@ -34,7 +34,7 @@ Player character art, tokens, and portrait references.
 Cade "Tigor" Hunt - Helmsman of the Lunarfold Pirates
 
 **Attachments:**
-- [Cade_Tigor_Hunt.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453439708209352734/Cade_Tigor_Hunt.png?ex=6ab8a9f6&is=6ab75876&hm=0a50f72a2e20efb2a35ce913610de878a10c893aff0e0607879168e8c6588f8a&)
+- [Cade_Tigor_Hunt.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453439708209352734/Cade_Tigor_Hunt.png?ex=6b2ea836&is=6b2d56b6&hm=69473deddac06d6b92c5572c883446194dcdf4c453a934f72ecdf654fdac2be3&)
 
 ---
 ### 2025-12-24 17:36 UTC — Not Kakashi *(edited)*
@@ -44,9 +44,9 @@ Graff Bolt - Retired Admiral | Current Owner of Sendai Kitetsu | ☠️  (Status
 Melina ||Celeste|| - Lieutenant for Commander Leon | Handler and Disciple of Ret. Admiral Graff | Holding a sealed Sandai Kitetsu | ❔ (Status - Unknown)
 
 **Attachments:**
-- [Calder_Voss.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441271241768960/Calder_Voss.png?ex=6ab8ab6a&is=6ab759ea&hm=174ce0601bfd9797a6e81f5891bbd27d4e13e3dc1b208904e1956345e3552368&)
-- [Graff_Boltt.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441271728439407/Graff_Boltt.png?ex=6ab8ab6a&is=6ab759ea&hm=e3156f7864c6240246476bd88f7d86c3662745d753b6b1d52e8a262a08901424&)
-- [Melina.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441272231624764/Melina.png?ex=6ab8ab6a&is=6ab759ea&hm=d26503b5aef70a7b3bbf2ac52ee395cdf0069e68ed411e5be5d2d8e7a5649e18&)
+- [Calder_Voss.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441271241768960/Calder_Voss.png?ex=6b2ea9aa&is=6b2d582a&hm=29d48934bbc4bfa52003ae6a9b92b4882a880310901b440921c7a76073319043&)
+- [Graff_Boltt.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441271728439407/Graff_Boltt.png?ex=6b2ea9aa&is=6b2d582a&hm=68f9780eb46bbea7e2855d2c5af3b8f3e9ec44fcc231b1e819250ef67ecb78a1&)
+- [Melina.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453441272231624764/Melina.png?ex=6b2ea9aa&is=6b2d582a&hm=422f893cd52f351b6901e8f50910e343bd74630630869861b64eab52b5c4bbe6&)
 
 ---
 ### 2025-12-24 17:41 UTC — Not Kakashi
@@ -56,9 +56,9 @@ Project Wonderland | Nightmare Version of Alice conjured by Malphas psyche
 Aegir Conduit | Prince Cecil Cindross | Nightmare Version conjured by Veyl and Serica
 
 **Attachments:**
-- [nightmare-pasha.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442373727027312/nightmare-pasha.png?ex=6ab8ac71&is=6ab75af1&hm=dec2823b777c0b3425bf3c9ead964b3863add8ffd448ae7b23a75b1ccc2544f2&)
-- [project-wonderland.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442374159306796/project-wonderland.png?ex=6ab8ac71&is=6ab75af1&hm=adbd49dc38fe1ef33cfc46858eb3566fc767ae6baecfa34c18ca614a6a7969be&)
-- [cecil-aegir-conduit.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442374624743464/cecil-aegir-conduit.png?ex=6ab8ac71&is=6ab75af1&hm=d5fb4ebeba4020b699b33ab861f94813280b3fee8963f63c9100177ba7894146&)
+- [nightmare-pasha.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442373727027312/nightmare-pasha.png?ex=6b2eaab1&is=6b2d5931&hm=15138d6f2167131b953c083e3426d272728ebb81cfcf9cf593d07bbe01e64cd6&)
+- [project-wonderland.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442374159306796/project-wonderland.png?ex=6b2eaab1&is=6b2d5931&hm=8c7d0f31bcd9160710b8534752e1a0a6cafb1d57aae6e0f322132ad8bea6150e&)
+- [cecil-aegir-conduit.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453442374624743464/cecil-aegir-conduit.png?ex=6b2eaab1&is=6b2d5931&hm=a3821e752bcdb13356bd7143fd3174e5000f409ba0891e848cdf6d1d32fd110c&)
 
 ---
 ### 2025-12-24 17:45 UTC — Not Kakashi
@@ -67,8 +67,8 @@ Enforcer Armor MK I | Constructed by Mugen Industries | Provisioned to G-45 recr
 Enforcer Armor MK II | Constructed by Mugen Industries | Provisioned to G-45 First class Recruits
 
 **Attachments:**
-- [MK1.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453443494034145380/MK1.png?ex=6ab8ad7c&is=6ab75bfc&hm=16450c61f89fb5062c24b318cec97479a5ba6417fa46e6cb030460fe6e9bc155&)
-- [MK2.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453443494826737718/MK2.png?ex=6ab8ad7c&is=6ab75bfc&hm=3ff63d91be50d5f8a0f2620564a7aae6ed010e2964b48d209d88eed87bc876b4&)
+- [MK1.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453443494034145380/MK1.png?ex=6b2eabbc&is=6b2d5a3c&hm=3c9b33217f3f7b73c1846f0766fe8743adf9f7d7b5a1fd6dfb71119031cb0415&)
+- [MK2.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453443494826737718/MK2.png?ex=6b2eabbc&is=6b2d5a3c&hm=88324a9ded2644893b22ea08b4a331468374f8995cc0e5122b4f440557f81a69&)
 
 ---
 ### 2025-12-24 17:50 UTC — Not Kakashi *(edited)*
@@ -77,7 +77,7 @@ Solaris Kaen | The Astral Guardian | ||[ This message is sealed. ]
 [ Only when balance is questioned will it be revealed. ]||
 
 **Attachments:**
-- [solaris-kaaen.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453444630434680983/solaris-kaaen.png?ex=6ab8ae8b&is=6ab75d0b&hm=2fd6d20675e5f7e4b0fc7a8c19dca8fd9eb83bd9fbd6ce340bb36c9dfb9b2fb7&)
+- [solaris-kaaen.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453444630434680983/solaris-kaaen.png?ex=6b2eaccb&is=6b2d5b4b&hm=23e5fae8db1830cebfeee21017ce609cbf745201ba3d11f7e6fa532b31271aa6&)
 
 ---
 ### 2025-12-24 18:15 UTC — Not Kakashi *(edited)*
@@ -91,13 +91,13 @@ Kirro "||Red Carapace||" King | Blackhand's 5th Fleet Commander | Captain of the
 ||Quill|| "Red" ||Clawson|| | Musician from Blackhand's 1st Fleet | ❔ (Status - Unknown)
 
 **Attachments:**
-- [SPOILER_Akira.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450962273566832/SPOILER_Akira.png?ex=6ab80bb1&is=6ab6ba31&hm=ee53193782cf0d5462ec7810fa8e7de557d63d781d776c03e2a1e8a6ffef3ac9&)
-- [Dreadnaught.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450962982141972/Dreadnaught.png?ex=6ab80bb1&is=6ab6ba31&hm=a43f17a79b9caf8b5d1d348018567336638b440985bd197bfd26f5b1546d30e9&)
-- [Droven_Calligos.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450963787579495/Droven_Calligos.png?ex=6ab80bb1&is=6ab6ba31&hm=8e1617bb4c7c9445e140fcf9ba7ed738c48a99e97aa3c5f47b24b6feb8b5f3c7&)
-- [SPOILER_Goro.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450964429443247/SPOILER_Goro.png?ex=6ab80bb1&is=6ab6ba31&hm=5fc229d725d805000960feb84cfe434fc9502106630fa16d9b1acfba6bd49cb5&)
-- [Kirro_King.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450964982829166/Kirro_King.png?ex=6ab80bb1&is=6ab6ba31&hm=aec27508044f8896a9c475906554f05fe96890ca209068cb1c3489b1d3fcea8e&)
-- [SPOILER_Mira-Curr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450965662437396/SPOILER_Mira-Curr.png?ex=6ab80bb2&is=6ab6ba32&hm=87ee8948ea8ed29ae594f2c2233b1d2063210fb3787f31ee419df90b3d1690bb&)
-- [SPOILER_Red.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450966128001045/SPOILER_Red.png?ex=6ab80bb2&is=6ab6ba32&hm=a52c3e35d3678d8fdf149735abf99b6b81b092d78ab03f436c505e582b47dece&)
+- [SPOILER_Akira.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450962273566832/SPOILER_Akira.png?ex=6b2eb2b1&is=6b2d6131&hm=a59513bc93cc99222d75c940b6fc731fbb656b926ebd2e4de70fdc00ffdd9da8&)
+- [Dreadnaught.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450962982141972/Dreadnaught.png?ex=6b2eb2b1&is=6b2d6131&hm=e25ecc374e3adaea57074b942d2a1a1b99fe34ab8b72abef3c258a96722bd2f4&)
+- [Droven_Calligos.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450963787579495/Droven_Calligos.png?ex=6b2eb2b1&is=6b2d6131&hm=df6db5c758dbf55b0d0c9235c967f27531a7cbb92b6c7b2363b0dd3bdb5de115&)
+- [SPOILER_Goro.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450964429443247/SPOILER_Goro.png?ex=6b2eb2b1&is=6b2d6131&hm=19a9823ddeb08ff1d0278e05f9df07c819c9f371b41ac31f59e799d564a85e65&)
+- [Kirro_King.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450964982829166/Kirro_King.png?ex=6b2eb2b1&is=6b2d6131&hm=dbab8518dab83cbe74aa42e5d98b867213ec7b346deda98a08113974559ad0e2&)
+- [SPOILER_Mira-Curr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450965662437396/SPOILER_Mira-Curr.png?ex=6b2eb2b2&is=6b2d6132&hm=3f4ac545122bacea12397d64ed39c98957eec0b975f110199058042449933ff7&)
+- [SPOILER_Red.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453450966128001045/SPOILER_Red.png?ex=6b2eb2b2&is=6b2d6132&hm=44ff6008c60fabdcf9117cc4c6064c9fdbff0aba0b54c2b93e8e2bb0c50c8c97&)
 
 ---
 ### 2025-12-24 18:18 UTC — Not Kakashi *(edited)*
@@ -106,8 +106,8 @@ RyeNera | An Amalgamation made by "The Doctor" | The founding members of Callist
 Hallow Gruff | Quartermaster at Callisto | 💀 (Status - Dead)
 
 **Attachments:**
-- [RyeNera.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453451781815271435/RyeNera.png?ex=6ab80c74&is=6ab6baf4&hm=da1aeeb920b5ed6656d3bb012fd18747bc5ddca6527232d53a422dd0fa1abf28&)
-- [Hallow_Gruff.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453451782297485599/Hallow_Gruff.png?ex=6ab80c74&is=6ab6baf4&hm=392d096aad67b06ba8be98d1716a639e699c6c390c1158ca19e029051ea4a5c9&)
+- [RyeNera.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453451781815271435/RyeNera.png?ex=6b2eb374&is=6b2d61f4&hm=4ca0500f9f55fb1721c3293f178230dd900660bf1b1373c18a7153e33e66d8cd&)
+- [Hallow_Gruff.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453451782297485599/Hallow_Gruff.png?ex=6b2eb374&is=6b2d61f4&hm=9599793e2bb29448f3b1e997015055a7051a04d6b011e549dd02fa9b13ef180e&)
 
 ---
 ### 2025-12-24 18:21 UTC — Not Kakashi
@@ -115,8 +115,8 @@ Hallow Gruff | Quartermaster at Callisto | 💀 (Status - Dead)
 Flint Ragg & Robb Lint - Greymire Bandits from the island of Driftroot | 👷 (Status - Alive)
 
 **Attachments:**
-- [Flint_Ragg.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453452503483023476/Flint_Ragg.png?ex=6ab80d20&is=6ab6bba0&hm=445cb5bef822ba073a9b0819b40adc91d3ef3e35b29e74d099a5dda0558ebe30&)
-- [Robb_Lint.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453452503944401057/Robb_Lint.png?ex=6ab80d20&is=6ab6bba0&hm=dea3acf09e5368f7a29fcd52a7d9063e3a0a841fdb0cbfc3e1c951ab593f5f44&)
+- [Flint_Ragg.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453452503483023476/Flint_Ragg.png?ex=6b2eb420&is=6b2d62a0&hm=68be48eaaeb310b9162760e080f2bd7f5ce030bd0303626f496305e584456433&)
+- [Robb_Lint.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453452503944401057/Robb_Lint.png?ex=6b2eb420&is=6b2d62a0&hm=c8af6e5869fc47d86620d511d92ae3d7f0d9ac206073025f8e28c510c7c974cb&)
 
 ---
 ### 2025-12-24 18:24 UTC — Not Kakashi
@@ -125,8 +125,8 @@ Jack S. Parrow | Captain of The High Roost Pirates | ❔ (Status - Unknown)
 Human Form
 
 **Attachments:**
-- [Jack_S_Parrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453453229500399698/Jack_S_Parrow.png?ex=6ab80dcd&is=6ab6bc4d&hm=b683dec51910808ac41d45c3d4a319c89fa4e8a1cec4a362557c63cd4ef44d5f&)
-- [SPOILER_Jack_Human.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453453229923893278/SPOILER_Jack_Human.png?ex=6ab80dcd&is=6ab6bc4d&hm=95e23766eec9905b02866069f7b425a20a4b7bbfccccce0b2f3ebc4dfe8e43f6&)
+- [Jack_S_Parrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453453229500399698/Jack_S_Parrow.png?ex=6b2eb4cd&is=6b2d634d&hm=fb62b3047962c301a368a45cf5ca3b86061ffc42ced28ab89ff2b620d6d3bccb&)
+- [SPOILER_Jack_Human.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453453229923893278/SPOILER_Jack_Human.png?ex=6b2eb4cd&is=6b2d634d&hm=ae1a1718ed4aae72875b662924057df5c06279b242f8873a70d3cac3562ae6ad&)
 
 ---
 ### 2025-12-24 18:34 UTC — Not Kakashi
@@ -138,11 +138,11 @@ Morrow | Chimera form of Mikey | ||❔ (Status - Unknown)||
 Nyx Vellencruz | Escaped |❔ (Status - Unknown)
 
 **Attachments:**
-- [Goru_Yamashita.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455840605376584/Goru_Yamashita.png?ex=6ab8103c&is=6ab6bebc&hm=a572a851113a61cf6f67b447e38ca711736f85c340efd7049937bc0c0bbe8dc7&)
-- [Laziel_Vellencruz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455841247236210/Laziel_Vellencruz.png?ex=6ab8103c&is=6ab6bebc&hm=8b5e50133f6afef752be9caabc26f5ae053a7e590ffb64af4a0a8333147cff86&)
-- [Mikey.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455842354659460/Mikey.png?ex=6ab8103c&is=6ab6bebc&hm=57905c06ddce5157294f8738ba80f844f5da7563ca2b80402729e3c9195aec66&)
-- [Morrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455842916569261/Morrow.png?ex=6ab8103c&is=6ab6bebc&hm=e464588b33facfb6f6b850d85ebfc1c5968cab20c765349c4b35aa47008b61d5&)
-- [Nyx_Vellencruz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455843637985522/Nyx_Vellencruz.png?ex=6ab8103d&is=6ab6bebd&hm=31cf44834ba2b2dd7d8f7798c1882909e648ddc887fcfa9138832767f15253e0&)
+- [Goru_Yamashita.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455840605376584/Goru_Yamashita.png?ex=6b2eb73c&is=6b2d65bc&hm=daa12e4ff2a91ce38e46868d345c0405e98ce57208081ab1913b011d763dd24e&)
+- [Laziel_Vellencruz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455841247236210/Laziel_Vellencruz.png?ex=6b2eb73c&is=6b2d65bc&hm=98e2ef61172fa63ab749cbe2af32c13f340c10d1540bf2fe699d7152b1e321d9&)
+- [Mikey.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455842354659460/Mikey.png?ex=6b2eb73c&is=6b2d65bc&hm=47bb51f8674369405b6d7b7897494ae138716330a707f7cc67b2744732f3851f&)
+- [Morrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455842916569261/Morrow.png?ex=6b2eb73c&is=6b2d65bc&hm=1d0f1113d4f8cc85f67429a005ab8b0cc38123bc54dc0301878734fd31a87baa&)
+- [Nyx_Vellencruz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455843637985522/Nyx_Vellencruz.png?ex=6b2eb73d&is=6b2d65bd&hm=6cf2e62f9717b10267b9c082da4005228221a008b8da2c352b15d62362363b70&)
 
 ---
 ### 2025-12-24 18:35 UTC — Not Kakashi
@@ -150,7 +150,7 @@ Nyx Vellencruz | Escaped |❔ (Status - Unknown)
 Sora | ❔ (Status - Unknown) | Unaffiliated
 
 **Attachments:**
-- [Sora.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455992066015242/Sora.png?ex=6ab81060&is=6ab6bee0&hm=16bfac3d2e4705dddea706131d21d3e3a4c8fe963d62c512f972acc059f9591e&)
+- [Sora.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453455992066015242/Sora.png?ex=6b2eb760&is=6b2d65e0&hm=faafa8729b66fb1de8a2937ff91153f4d29ef1e08c11ae67eb249dfd8cd57375&)
 
 ---
 ### 2025-12-24 18:43 UTC — Not Kakashi *(edited)*
@@ -161,10 +161,10 @@ Kalla | Shandian from Skypea | Scholar of the Gentle Giant Pirates | ❔ (Status
 Shako Flickerfinn | Mantis Shrimp Fishman | Helmsman and Shipwright and First Mate of the Gentle Giant Pirates | ❔ (Status - Headed to South Blue)
 
 **Attachments:**
-- [Dravos.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458055785353349/Dravos.png?ex=6ab8124c&is=6ab6c0cc&hm=74b85d9641d20c9461b7db88d5f360385a8698e26441d812d9be3d84b27d6913&)
-- [Fenris_WolfBlood.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458056263373012/Fenris_WolfBlood.png?ex=6ab8124c&is=6ab6c0cc&hm=3e8f5bff14ea8675433012426cd1a35cf01dfaca997304172108877242722124&)
-- [Kalla.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458056741519632/Kalla.png?ex=6ab8124c&is=6ab6c0cc&hm=60ec12da59095b3f1e5d4bb77dd28ba60a59b8f7ef7157993ec89f8445f867a2&)
-- [Shako.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458057190445264/Shako.png?ex=6ab8124c&is=6ab6c0cc&hm=c535575957ba6b2af6cf1fc79e3b59ea8feadf2534b6c62fab7ed0b7adb6fea5&)
+- [Dravos.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458055785353349/Dravos.png?ex=6b2eb94c&is=6b2d67cc&hm=64a9098df6c290c719625411da755a8b95ecd16b9593aa8af67555449028f540&)
+- [Fenris_WolfBlood.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458056263373012/Fenris_WolfBlood.png?ex=6b2eb94c&is=6b2d67cc&hm=c341cb12ddb70ce33e1859ed1fbf3be50a83b25d6a4c038f52d21be7e80ca0c3&)
+- [Kalla.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458056741519632/Kalla.png?ex=6b2eb94c&is=6b2d67cc&hm=097744e604f4654ab676b24d5bbfbe95b3f38910df17f6b4a8ea9b485dc4aded&)
+- [Shako.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453458057190445264/Shako.png?ex=6b2eb94c&is=6b2d67cc&hm=6b18002455007f04ae70c77f909d1dbdfad42860f8987b3e44ea3ade8eb31fee&)
 
 ---
 ### 2025-12-24 18:47 UTC — Not Kakashi *(edited)*
@@ -173,8 +173,8 @@ Facade | Unknown | Recent recruit of the Braveheart Pirates | ❔ (Status - Head
 Malak Samum | Doctor of the Braveheart Pirates | ❔ (Status - Headed to South Blue)
 
 **Attachments:**
-- [Facade.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453459044886118511/Facade.png?ex=6ab81338&is=6ab6c1b8&hm=5eba4d0e6661b36b3bd3589303bf8998bd2c7413f6be9ec41a3a522a673ccf57&)
-- [Malak.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453459045733109840/Malak.png?ex=6ab81338&is=6ab6c1b8&hm=dcb22b80367d60b64492a52d35cb7900bdf042cdafd72badbbece31ab9351976&)
+- [Facade.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453459044886118511/Facade.png?ex=6b2eba38&is=6b2d68b8&hm=26ed80620cd8cac4c22b7c09a0b9afd2f4e7fa93b5dfdfb89217d9c148929706&)
+- [Malak.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453459045733109840/Malak.png?ex=6b2eba38&is=6b2d68b8&hm=36c945c94b43306e16d1486d96ebac2c0676a93e7f55362b8497930867f5acc3&)
 
 ---
 ### 2025-12-24 18:53 UTC — Not Kakashi *(edited)*
@@ -183,8 +183,8 @@ Drez Crown | Captain for G-45 unit | ❔ (Status - Guarding Droven Calligos)
 Leon | Commander for G-9 unit | Holding the blade Magnolia | ❔ (Status - Guarding Droven Calligos)
 
 **Attachments:**
-- [Drez_Crown_1.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453460553371750451/Drez_Crown_1.png?ex=6ab8149f&is=6ab6c31f&hm=be5b86efffdea4cbb922cd2fd4fa04a970415ea560a805e72df00587a97d2200&)
-- [Leon.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453460554092904575/Leon.png?ex=6ab814a0&is=6ab6c320&hm=2eb8c5e43e0130c265926617700d21cc39e2c8ff847c679be5b11aab2752cab0&)
+- [Drez_Crown_1.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453460553371750451/Drez_Crown_1.png?ex=6b2ebb9f&is=6b2d6a1f&hm=5b8b5b38ef0722295b2032d9bcf647d0a7438c4cc4f47bae12a8aa15087d84d9&)
+- [Leon.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453460554092904575/Leon.png?ex=6b2ebba0&is=6b2d6a20&hm=da32b687c1ad2d41713e1b31fffa82b465af5faaa4a15541bb8abee2e28e96db&)
 
 ---
 ### 2025-12-24 18:57 UTC — Not Kakashi *(edited)*
@@ -193,8 +193,8 @@ Bessy Sr. | Alias - Bubbles D. Clown | Previous member of the Ring of Clowns | �
 Bessy | Base of the Ring of Clowns | Sea Beast Infant | ❔ (Status - Unknown)
 
 **Attachments:**
-- [Bessy_Sr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453461642238234645/Bessy_Sr.png?ex=6ab815a3&is=6ab6c423&hm=42cc99338c1fb5b0fd167c7d446b8ecb21d5b48ebd7a861551f50447c45ba9dc&)
-- [Bessy.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453461642678374521/Bessy.png?ex=6ab815a3&is=6ab6c423&hm=682c3b5fff5350861dfa89fe114a84613ec98bc6c4dc4e2bf8c99641935cf6ee&)
+- [Bessy_Sr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453461642238234645/Bessy_Sr.png?ex=6b2ebca3&is=6b2d6b23&hm=bfabdc0561320d07d05e4c507c9c71dc69fdc85eab05c4f515e2b5e828d779a9&)
+- [Bessy.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453461642678374521/Bessy.png?ex=6b2ebca3&is=6b2d6b23&hm=c8a7dc179efb4b241e24a267f7a524992659e08df0f3777126ed1f9a365b0ef2&)
 
 ---
 ### 2025-12-24 19:01 UTC — Not Kakashi
@@ -203,8 +203,8 @@ Kyle Bloodfin | Member of the Shadows guild | Scorpion Unit | Ranked 9 | 💀 (S
 Vesper Grimrose | Member of the Shadows guild | Scorpion Unit | Ranked 19 | ❔ (Status - Unknown)
 
 **Attachments:**
-- [Kyle.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453462667871387740/Kyle.png?ex=6ab81698&is=6ab6c518&hm=f29d3ea2334b39dfb567db36f41cb1ce8b9405578a3bfedf861316e9c5df509b&)
-- [Vesper.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453462668303274139/Vesper.png?ex=6ab81698&is=6ab6c518&hm=6a3a6821586db97f7dd95e8c271948bf2c3e15060a8a8ce038d843fb7a203ec0&)
+- [Kyle.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453462667871387740/Kyle.png?ex=6b2ebd98&is=6b2d6c18&hm=1ce3c8f37900e907089e3c7a9caa72379ef604d282e855cc0369d18aef3a771f&)
+- [Vesper.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453462668303274139/Vesper.png?ex=6b2ebd98&is=6b2d6c18&hm=24fd3742532dcdb6c4abe1c82cab35c6c72baadc40d3ab9bd10afbca6bb8a133&)
 
 ---
 ### 2025-12-24 19:10 UTC — Not Kakashi *(edited)*
@@ -218,13 +218,13 @@ Veyl "Quickstep" Corven | Page 6 of the Sixfolds | ❔ (Status - Unknown)
 Zim | Independent Informant/Spy | No known affiliations | ❔ (Status - Rescued)
 
 **Attachments:**
-- [Cline.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464938017194145/Cline.png?ex=6ab818b5&is=6ab6c735&hm=02bc67f4d30f4dea9d40c9c475763ead474c05e5ffda6719b031a9dbb951ea00&)
-- [Linus_Marrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464938558263296/Linus_Marrow.png?ex=6ab818b5&is=6ab6c735&hm=d7c9f1686bc4dc984ba85319b03d1d4de0e46fdb83785d42dd3ab98704327c47&)
-- [Liz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464939120431114/Liz.png?ex=6ab818b5&is=6ab6c735&hm=52f18d9ab174ac540014cd12626a8420fbb8d4903310835ca62d3d24a0dd04e6&)
-- [serica.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464939917475941/serica.png?ex=6ab818b5&is=6ab6c735&hm=76fa4bf277213149949b9c5b24ab4f6bda97b89f1daf83d6adab6f56446d9186&)
-- [veyl.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464940391305358/veyl.png?ex=6ab818b5&is=6ab6c735&hm=fae81847ad263934f7d8dc4ce90fb2625fedd938fb499cc9f7ee73d1dee9f8d9&)
-- [Vireth.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464940856742071/Vireth.png?ex=6ab818b5&is=6ab6c735&hm=904058000dbc2e35c63ea2a922510ab5a076cf17357d1f901a1a5aac4bd32fb7&)
-- [Zim.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464941423100040/Zim.png?ex=6ab818b6&is=6ab6c736&hm=bbf068ff2e0e938f1f7fd066138e6e1adc65b07112a124909c0a510e3d4cb12a&)
+- [Cline.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464938017194145/Cline.png?ex=6b2ebfb5&is=6b2d6e35&hm=5c17a251b0df77dc9d524b9658fa9ada1753c0ca0a760a668761269a3e343401&)
+- [Linus_Marrow.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464938558263296/Linus_Marrow.png?ex=6b2ebfb5&is=6b2d6e35&hm=2d6b535c82de15905ab4a0d12ed4de0c5970575c842a7834fed3bff5b3be251c&)
+- [Liz.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464939120431114/Liz.png?ex=6b2ebfb5&is=6b2d6e35&hm=7247499429886b448e2dbf3726731ba1c10e2cc9f438bbe1138f2a9302b3a5a8&)
+- [serica.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464939917475941/serica.png?ex=6b2ebfb5&is=6b2d6e35&hm=94562e7abf021f8710c406f10bf0484e25a2e1d40e05f870c9d5bc0d01068de9&)
+- [veyl.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464940391305358/veyl.png?ex=6b2ebfb5&is=6b2d6e35&hm=de45aa1e9ab1acef77cd3319c04c92d64bf818af5a681b9ea8e204a1e6ddc034&)
+- [Vireth.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464940856742071/Vireth.png?ex=6b2ebfb5&is=6b2d6e35&hm=ce5f3201de7ab38455342b90f1da181b6619f4d2d9efe25f29166877a6c98d00&)
+- [Zim.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453464941423100040/Zim.png?ex=6b2ebfb6&is=6b2d6e36&hm=da1fa5a98ca9503cea0d5f051baa52d12bcfe60a386c6cdeff56429056d0dcf3&)
 
 ---
 ### 2025-12-24 19:14 UTC — Not Kakashi
@@ -234,9 +234,9 @@ Chloe ||Tideborn|| | New recruit of the Spider's Nest Pirates | ❔ (Status - Un
 Daniel ||Tideborn|| | Lookout/Navigator/Helmsman of the Spider's Nest Pirates | ❔ (Status - Unknown)
 
 **Attachments:**
-- [Ben.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465945560318036/Ben.png?ex=6ab819a5&is=6ab6c825&hm=ad894c4a462649cea759d49f2aa3db922f4336a10ea7edd4444f206526a2d7fa&)
-- [Chloe.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465946214891662/Chloe.png?ex=6ab819a5&is=6ab6c825&hm=5dc3a7605a87ba80706bc88a0c561238be464247349171290891ba9ab6bd03a1&)
-- [Daniel.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465946680201256/Daniel.png?ex=6ab819a5&is=6ab6c825&hm=b43beb5bd09a21009d8740e0d3659dd01585df00b354b0af737ee11f8b7f3619&)
+- [Ben.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465945560318036/Ben.png?ex=6b2ec0a5&is=6b2d6f25&hm=8797d9ed1dbaa7033a8f2cbb3da932845e40ef11ce92db7c4f8b64d588dea47e&)
+- [Chloe.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465946214891662/Chloe.png?ex=6b2ec0a5&is=6b2d6f25&hm=14bb1bbed0fced7af693c0e5965ba7a3aa63aac999b1c6ce3dc26b1a52f051cf&)
+- [Daniel.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453465946680201256/Daniel.png?ex=6b2ec0a5&is=6b2d6f25&hm=67391d4c2372b696b504542e85750732e82bc16f72e1167a1c93d5de528e4ac8&)
 
 ---
 ### 2025-12-24 19:21 UTC — Not Kakashi
@@ -247,10 +247,10 @@ Unnamed - SSR | ||[The vessel that started it]|| | Brig sloop | Ship of the Luna
 Aracna | Brig sloop | Ship of the Spider's Nest Pirates
 
 **Attachments:**
-- [rustwing.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467561797619904/rustwing.png?ex=6ab81b26&is=6ab6c9a6&hm=7209f4131c89129a58eee267b293f8b3e88c8eeb8a4fe54a4d92dfbfcee01223&)
-- [stalker.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467562418503760/stalker.png?ex=6ab81b27&is=6ab6c9a7&hm=f4ad7fa7b54dc413c93641efa19fd5f065f43def2b32af9e442d62157faa2542&)
-- [ssr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467562968088771/ssr.png?ex=6ab81b27&is=6ab6c9a7&hm=483b6df651a7e8595c12451cc9fadb4e3f94d6b3a6a1eb2bbd48dbceac5ba1e4&)
-- [aracna.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467563983110186/aracna.png?ex=6ab81b27&is=6ab6c9a7&hm=db45963536364919023ca8e9e9710a4c7fd390bae16373e48d34af4f44139ad7&)
+- [rustwing.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467561797619904/rustwing.png?ex=6b2ec226&is=6b2d70a6&hm=b0a1bee5e53c30a20dca13fbc1c4c6396a3924633c234f5b25e37ab0f4e24b76&)
+- [stalker.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467562418503760/stalker.png?ex=6b2ec227&is=6b2d70a7&hm=63489fe12d576e760b2a9cd20ecb5ff364da9411de55bc098dcde246b7f58637&)
+- [ssr.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467562968088771/ssr.png?ex=6b2ec227&is=6b2d70a7&hm=510d0cf21af85040a8729e8cd6cec6dafb0b913311e93525b9147b5988e677a6&)
+- [aracna.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453467563983110186/aracna.png?ex=6b2ec227&is=6b2d70a7&hm=032d693a9acc6b83c5b1e97bb566965679ebe8afee1deea1a595ccf37de2ad48&)
 
 ---
 ### 2026-02-12 16:06 UTC — Not Kakashi *(edited)*
@@ -258,7 +258,7 @@ Aracna | Brig sloop | Ship of the Spider's Nest Pirates
 Obsidian | ??? | ❔ (Status - Unknown)
 
 **Attachments:**
-- [SPOILER_Obsidian.png](https://cdn.discordapp.com/attachments/1453435491117432916/1471537954341126325/SPOILER_Obsidian.png?ex=6ab89644&is=6ab744c4&hm=627c712290169d743b53b67ac7d61e04713e76b88b1e8b1fadd5d06e9ce31ac2&)
+- [SPOILER_Obsidian.png](https://cdn.discordapp.com/attachments/1453435491117432916/1471537954341126325/SPOILER_Obsidian.png?ex=6b2f3d44&is=6b2debc4&hm=edea169a8c1577e8bd71b75e62728488cd6f46097c3cbe593b404d28fde422f8&)
 
 ---
 ### 2026-03-29 18:07 UTC — Stijn
@@ -266,7 +266,7 @@ Obsidian | ??? | ❔ (Status - Unknown)
 Alice
 
 **Attachments:**
-- [image.png](https://cdn.discordapp.com/attachments/1453435491117432916/1487875887008321617/image.png?ex=6ab809e6&is=6ab6b866&hm=76c8a5ebef08b77e0b826f722a84c4ddfa3031665f2478c4b8673a60f35c6af0&)
+- [image.png](https://cdn.discordapp.com/attachments/1453435491117432916/1487875887008321617/image.png?ex=6b2eb0e6&is=6b2d5f66&hm=075eb4192d337c37157f79d4fdcdd489c952834b930309a1cc9eed08563470c5&)
 
 ---
 ### 2026-03-29 18:30 UTC — Stijn
@@ -274,7 +274,7 @@ Alice
 The Jack
 
 **Attachments:**
-- [the_jack.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1487881552145813716/the_jack.webp?ex=6ab80f2d&is=6ab6bdad&hm=daac13ad975339596954b7d275a69f0744c430636e659ff8aaa377d9ecac1c40&)
+- [the_jack.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1487881552145813716/the_jack.webp?ex=6b2eb62d&is=6b2d64ad&hm=9c35b287278d7e91d502d21f78f42d4c872cc631c20efb6df2697d99f4d25d7c&)
 
 ---
 ### 2026-04-04 12:46 UTC — Not Kakashi
@@ -282,7 +282,7 @@ The Jack
 BEAST |❔❔❔| ❔ (Status - Unknown)
 
 **Attachments:**
-- [Wolf.png](https://cdn.discordapp.com/attachments/1453435491117432916/1489969498319753246/Wolf.png?ex=6ab8677a&is=6ab715fa&hm=1619b923487594f9dadad4f7bf2bcb6aae31589b37e93902cfde4cf35e15c9ce&)
+- [Wolf.png](https://cdn.discordapp.com/attachments/1453435491117432916/1489969498319753246/Wolf.png?ex=6b2f0e7a&is=6b2dbcfa&hm=b551beb68da02f95fd2263d2d5bfbbb21427630e96579aae2fecfb9ab599ad60&)
 
 ---
 ### 2026-04-12 05:43 UTC — Not Kakashi
@@ -302,9 +302,9 @@ Tray Caneheart | Deckhand of the Braveheart Pirates | ⛵ (Status - 🤕 )
 Ju Lee Caneheart | Mascot of the Braveheart Pirates | ⛵ (Status - 🐉 )
 
 **Attachments:**
-- [Thompson_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770438533873836/Thompson_Caneheart.png?ex=6ab80c0e&is=6ab6ba8e&hm=ccda475d6f6f65899d4ba380301c5b2113e89ddb0b3411bf31f3e476d64ad06c&)
-- [Tray_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439062224916/Tray_Caneheart.png?ex=6ab80c0f&is=6ab6ba8f&hm=8b30c5b66855822d46642dd2021f319f08de2ca75adeefdd3acbd62c2012f8d5&)
-- [Ju_Lee_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439821525002/Ju_Lee_Caneheart.png?ex=6ab80c0f&is=6ab6ba8f&hm=1dd2fb6c73cdb68fd2db6b7447e418eff150014ce02c4b2791f291e8db629b50&)
+- [Thompson_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770438533873836/Thompson_Caneheart.png?ex=6b2eb30e&is=6b2d618e&hm=d79771bd538d8b3d6c930364969713b158c06b7943ac059b7f61e13d5163da41&)
+- [Tray_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439062224916/Tray_Caneheart.png?ex=6b2eb30f&is=6b2d618f&hm=665fce8bdc6641549aa880e2b667553ef4e130cfca11fc0a00a2c2b35473dc6f&)
+- [Ju_Lee_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439821525002/Ju_Lee_Caneheart.png?ex=6b2eb30f&is=6b2d618f&hm=e793dc77549dd92a622a39af12f3b1f3c806f96c0f201eed4c9e8cc634e0a13d&)
 
 ---
 ### 2026-05-14 16:55 UTC — Not Kakashi
@@ -312,7 +312,7 @@ Ju Lee Caneheart | Mascot of the Braveheart Pirates | ⛵ (Status - 🐉 )
 Arno Capone | Third Gun for the Capone Family | 🤠 : (Status - Alive)
 
 **Attachments:**
-- [Arno_capone.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504527500363960320/Arno_capone.jpg?ex=6ab8a1ac&is=6ab7502c&hm=6eb342058bff107abe036330293a737d4104ed81f67f810bc3e19d0457a9da9b&)
+- [Arno_capone.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504527500363960320/Arno_capone.jpg?ex=6b2e9fec&is=6b2d4e6c&hm=b4a1b0a842a5177d0a653807cf133ade8d734faba82f1aefadd73c50efbff10d&)
 
 ---
 ### 2026-05-14 17:01 UTC — Not Kakashi
@@ -326,13 +326,13 @@ Vodka Guiseppi | Youngest Daughter of the Guiseppi Family | 🍸 Status - Alive
 Whisky Guiseppi | Oldest Daughter of the Guiseppi Family | 🍱 Status - Alive
 
 **Attachments:**
-- [Gin_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529123551219834/Gin_Guiseppi.jpg?ex=6ab8a32f&is=6ab751af&hm=f9064b4edb49b9dcc9e17641f50b20df99800667e973a9ae908a35cb14bedaa9&)
-- [Brandy_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529123954135172/Brandy_Guiseppi.jpg?ex=6ab8a32f&is=6ab751af&hm=d453f75a37327e332648d6fc703008438b83b13ef3b69923485c80a9d40b9636&)
-- [rhum_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529124310384734/rhum_Guiseppi.jpg?ex=6ab8a330&is=6ab751b0&hm=a5ad78f8443c432113384d87c2fca7d9d8a35e995b32293285621af3e4f48b31&)
-- [Rum_Guisseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529124654579782/Rum_Guisseppi.jpg?ex=6ab8a330&is=6ab751b0&hm=6bf159ce5dc0fbad14e0eedcb5f26be75531eb6f259e6664920705cba16aef07&)
-- [Tequila_Guissepi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529125170483271/Tequila_Guissepi.jpg?ex=6ab8a330&is=6ab751b0&hm=16989c6aeec0a8572d8d851613cbdddb1a445db3fe14198a2df52eb75451ed9a&)
-- [vodka_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529125745098964/vodka_Guiseppi.jpg?ex=6ab8a330&is=6ab751b0&hm=8da49d609decc03b50f53b0377fc6f90705df1558e7d7b395f8b14f2f40e16c5&)
-- [Whisky_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529126256807966/Whisky_Guiseppi.jpg?ex=6ab8a330&is=6ab751b0&hm=e4ebadf33b8a3e3e557167e3ebacb5da6fafe54a7a6c8785b3da0a2a14cac469&)
+- [Gin_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529123551219834/Gin_Guiseppi.jpg?ex=6b2ea16f&is=6b2d4fef&hm=34f77eefd7c909867e0f081a1c6e73f8b89655bfdd3e4101089c7505997a2d47&)
+- [Brandy_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529123954135172/Brandy_Guiseppi.jpg?ex=6b2ea16f&is=6b2d4fef&hm=9e91ceec0a8a4f9fb71bd9c47374e584478add661157783455231b14e2aada99&)
+- [rhum_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529124310384734/rhum_Guiseppi.jpg?ex=6b2ea170&is=6b2d4ff0&hm=de4e3e75e31a3c7b2edf0b038989dea4b523fd3a17dba82d00e619b49580a82f&)
+- [Rum_Guisseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529124654579782/Rum_Guisseppi.jpg?ex=6b2ea170&is=6b2d4ff0&hm=f6024a4a50c27c5af914b22b1ea955aa7c27baed5ee8e637c31e770604d73183&)
+- [Tequila_Guissepi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529125170483271/Tequila_Guissepi.jpg?ex=6b2ea170&is=6b2d4ff0&hm=374991b185b7f0a109d120db702c72a2e93121cbe50f038152afb24643ba0b82&)
+- [vodka_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529125745098964/vodka_Guiseppi.jpg?ex=6b2ea170&is=6b2d4ff0&hm=370f737c92a9a16e2426cc4e5c3798b372b9d9e3363920dd4760733efac1e80d&)
+- [Whisky_Guiseppi.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529126256807966/Whisky_Guiseppi.jpg?ex=6b2ea170&is=6b2d4ff0&hm=309376b654b1e99960539dcfab9b8e374473e385da58000944a75a1e9ed1bbb1&)
 
 ---
 ### 2026-05-14 17:03 UTC — Not Kakashi
@@ -340,7 +340,7 @@ Whisky Guiseppi | Oldest Daughter of the Guiseppi Family | 🍱 Status - Alive
 Midori | Fishman from CragHammer | 🐢 Status - Alive
 
 **Attachments:**
-- [Midori_Taro.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529533728981062/Midori_Taro.jpg?ex=6ab8a391&is=6ab75211&hm=742a06e2db626c39d1b00be2dbb8a5cbe9826a711378077e2f835f0716be4b23&)
+- [Midori_Taro.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504529533728981062/Midori_Taro.jpg?ex=6b2ea1d1&is=6b2d5051&hm=9ded496d3d3f9c325187790e8d5f05d65d52a89b388dd85e70e0712f3eb0f6c6&)
 
 ---
 ### 2026-05-14 17:05 UTC — Not Kakashi
@@ -348,7 +348,7 @@ Midori | Fishman from CragHammer | 🐢 Status - Alive
 Crunch - SeaKing | Ju Lee's Friend | 🐲  Status - Alive
 
 **Attachments:**
-- [download_12.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530058939858985/download_12.jpg?ex=6ab8a40e&is=6ab7528e&hm=0ca8817904932f7a7ff90b6d26144dbfc865fc72159a974eb6ee02e4600837b8&)
+- [download_12.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530058939858985/download_12.jpg?ex=6b2ea24e&is=6b2d50ce&hm=cc355aeec579b74c64bddcce63223ef45ebd4dba977afd898ee106b0283b42da&)
 
 ---
 ### 2026-05-14 17:09 UTC — Not Kakashi *(edited)*
@@ -357,8 +357,8 @@ The Queen | Leader of the Royal Flush Gang | 👑  Status - Alive
 The King | Leader of the Royal Flush Gang | 👑 Status - Alive
 
 **Attachments:**
-- [Queen.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530992411705547/Queen.jpg?ex=6ab8a4ed&is=6ab7536d&hm=ab13244ff627a05c9ec72082eed2c929a732aab6790850e75d3bd7f8dde81c18&)
-- [The_King.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530993036525689/The_King.jpg?ex=6ab8a4ed&is=6ab7536d&hm=85a9067b7589dac30d9e8f4849f8891c225577c5766fbfc8f3b6ad133094654a&)
+- [Queen.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530992411705547/Queen.jpg?ex=6b2ea32d&is=6b2d51ad&hm=d638930c8961bb19a4197604c4a8bbfac306940e91b4f82a27b92fbe75b64f90&)
+- [The_King.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1504530993036525689/The_King.jpg?ex=6b2ea32d&is=6b2d51ad&hm=473c74350626ccb3c06cbd0aab4df60bea912ef8160158cc3e176ab5890e1a97&)
 
 ---
 ### 2026-05-14 17:10 UTC — Not Kakashi
@@ -366,7 +366,7 @@ The King | Leader of the Royal Flush Gang | 👑 Status - Alive
 Midori's Friend | SeaKing | 🦀 Status - Alive
 
 **Attachments:**
-- [Midoris_Friend.png](https://cdn.discordapp.com/attachments/1453435491117432916/1504531308276219914/Midoris_Friend.png?ex=6ab8a538&is=6ab753b8&hm=d340c65e29799edfa82a19b908192cbf35b57bc955d677bab675960cfdb739e6&)
+- [Midoris_Friend.png](https://cdn.discordapp.com/attachments/1453435491117432916/1504531308276219914/Midoris_Friend.png?ex=6b2ea378&is=6b2d51f8&hm=550821827e36c18fd8efa814a336bf2f5b526492f89a6bbf36cdca18157f2473&)
 
 ---
 ### 2026-07-27 08:48 UTC — Not Kakashi *(edited)*
@@ -375,8 +375,8 @@ Simon ||Tideborn|| | Captain of the 🕷️ 's Nest |  Status - Alive
 Zara ||Tideborn|| | First Mate of the 🕷️ 's Nest | Status - Alive
 
 **Attachments:**
-- [Simon.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723133771807/Simon.jpg?ex=6ab82f9b&is=6ab6de1b&hm=9a6fb30210ff78f2e2ac2db163b44a5be9002d07ca0091c893e64692640d8ae5&)
-- [Kara.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723469578260/Kara.jpg?ex=6ab82f9b&is=6ab6de1b&hm=763863ffd767f53adecb256f05bea578134f6606018b1cb077a5c0ce8feb7ce1&)
+- [Simon.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723133771807/Simon.jpg?ex=6b2ed69b&is=6b2d851b&hm=a12694dfccb6cf739f1c93c1ad1f7dd4cffab4058771d537aaa5f3f836d019a0&)
+- [Kara.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723469578260/Kara.jpg?ex=6b2ed69b&is=6b2d851b&hm=2db0ebb592c3fd70e8f6a02ccf36695b7d4fd180558c3b7543b2aae416216c13&)
 
 ---
 ### 2026-08-02 18:37 UTC — Not Kakashi
@@ -384,7 +384,7 @@ Zara ||Tideborn|| | First Mate of the 🕷️ 's Nest | Status - Alive
 Kara | Snow Leopard Mink | Status - Alive
 
 **Attachments:**
-- [kara-token.png](https://cdn.discordapp.com/attachments/1453435491117432916/1533544378490945596/kara-token.png?ex=6ab810ff&is=6ab6bf7f&hm=c54cd97a252cf4b81e3028a858a1daf7547ebcdc452c4f4ed150e68e7db76ae8&)
+- [kara-token.png](https://cdn.discordapp.com/attachments/1453435491117432916/1533544378490945596/kara-token.png?ex=6b2eb7ff&is=6b2d667f&hm=e8108b4f2fa6e724ec4efc2847eb08ea1b5af415b808feb448fc8189d8513b1e&)
 
 ---
 ### 2026-08-07 12:53 UTC — Not Kakashi
@@ -392,7 +392,7 @@ Kara | Snow Leopard Mink | Status - Alive
 Kurohime | Mythical Yokai | Abilities - ??? | Status - 👻
 
 **Attachments:**
-- [Kurohime.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535269555247652884/Kurohime.jpg?ex=6ab868f1&is=6ab71771&hm=4d2e573646507e5df9045c37bea6177612f3d602e7a78e8ed63312e3fb3b7c3e&)
+- [Kurohime.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535269555247652884/Kurohime.jpg?ex=6b2f0ff1&is=6b2dbe71&hm=5b4e876081cb7416c48d6a6d502fee1b649df53a6617e0a5972b13c1fa92aff2&)
 
 ---
 ### 2026-08-07 12:57 UTC — Not Kakashi
@@ -400,7 +400,7 @@ Kurohime | Mythical Yokai | Abilities - ??? | Status - 👻
 Aburasen | Transient Yokai | Abilities - ??? | Status - 👻
 
 **Attachments:**
-- [aburasen.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535270551369555988/aburasen.jpg?ex=6ab869df&is=6ab7185f&hm=bd4eb52808d3e35148b3b770660e3e0aa117d19e01d85f05c3689f8c16b28ef5&)
+- [aburasen.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535270551369555988/aburasen.jpg?ex=6b2f10df&is=6b2dbf5f&hm=c954947d2c541453d2333d60d5876fd06ccedabe63aa10725543bfae4cefbb45&)
 
 ---
 ### 2026-08-07 13:00 UTC — Not Kakashi
@@ -408,7 +408,7 @@ Aburasen | Transient Yokai | Abilities - ??? | Status - 👻
 Senju Gaki | Mythical Yokai | Abilities - ??? | Status - 👻
 
 **Attachments:**
-- [Senju_Gaki.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535271414591131669/Senju_Gaki.jpg?ex=6ab86aad&is=6ab7192d&hm=38ee490f9fd2b5321b26e461af8333546774b3ae5659cc14d1e40ce8fefaf83b&)
+- [Senju_Gaki.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535271414591131669/Senju_Gaki.jpg?ex=6b2f11ad&is=6b2dc02d&hm=238e94d250be81ef4518d87829f40b9c8293f23f34daab1902f7762c19756b0d&)
 
 ---
 ### 2026-08-07 13:01 UTC — Not Kakashi
@@ -416,7 +416,7 @@ Senju Gaki | Mythical Yokai | Abilities - ??? | Status - 👻
 Kagemegan | Mythical Yokai | Abilities - ??? | Status - 👻
 
 **Attachments:**
-- [Kagemegan.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535271774923657236/Kagemegan.jpg?ex=6ab86b03&is=6ab71983&hm=35b2055f474de6474f97a47e8269ec9f3488e2fe0460001b1926f6fe2c8fa33a&)
+- [Kagemegan.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535271774923657236/Kagemegan.jpg?ex=6b2f1203&is=6b2dc083&hm=0102c0abbaaca71757e121284d2e16a724a947f73b8709a402b07d73b51d5646&)
 
 ---
 ### 2026-08-07 13:03 UTC — Not Kakashi
@@ -424,7 +424,7 @@ Kagemegan | Mythical Yokai | Abilities - ??? | Status - 👻
 Shirō Hone-Oni | Ancient Yokai | Abilities - Cursed Blade, ??? | Status - 👻
 
 **Attachments:**
-- [Shiro_Hone-Oni.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535272186447921164/Shiro_Hone-Oni.jpg?ex=6ab86b65&is=6ab719e5&hm=e6511d1eb7d292ba202a068927fd6ab6282361fe091195553e1133024f3d3152&)
+- [Shiro_Hone-Oni.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535272186447921164/Shiro_Hone-Oni.jpg?ex=6b2f1265&is=6b2dc0e5&hm=0e383a20aa9d61cdf7f2980a474bb45f41d320a2f3b632774cd5162c2540e00f&)
 
 ---
 ### 2026-08-07 13:06 UTC — Not Kakashi
@@ -432,7 +432,7 @@ Shirō Hone-Oni | Ancient Yokai | Abilities - Cursed Blade, ??? | Status - 👻
 Kyōkan | Primordial Yokai | Abilities - Teleportation, ??? | Status - 👻
 
 **Attachments:**
-- [cropped-hands.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535272953887850639/cropped-hands.jpg?ex=6ab86c1c&is=6ab71a9c&hm=bed9b5bbb257ff6aa938fa6ec93924f9f434135787d4d7bf7c644d858ab6b2d7&)
+- [cropped-hands.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1535272953887850639/cropped-hands.jpg?ex=6b2f131c&is=6b2dc19c&hm=80abf7789e3e4a91311fa096766a4f33467bb88e4e54a774c4a51e6785856d07&)
 
 ---
 ### 2026-08-07 13:08 UTC — Not Kakashi
@@ -440,7 +440,7 @@ Kyōkan | Primordial Yokai | Abilities - Teleportation, ??? | Status - 👻
 Byakkōmaru | Ancient Yokai | Abilities - Merge, ??? | Status - 👻
 
 **Attachments:**
-- [Byakkomaru.png](https://cdn.discordapp.com/attachments/1453435491117432916/1535273454528503889/Byakkomaru.png?ex=6ab86c93&is=6ab71b13&hm=b9a6bbe40dc989db13d1bd3d6997323def5499cd2c1d41d5db2da89066b66015&)
+- [Byakkomaru.png](https://cdn.discordapp.com/attachments/1453435491117432916/1535273454528503889/Byakkomaru.png?ex=6b2f1393&is=6b2dc213&hm=8b0047de38fa95e70c01e63a4d531e6dfbb87369a87a0b449f9cc55e52363302&)
 
 ---
 ### 2026-08-07 13:33 UTC — Not Kakashi
@@ -448,7 +448,7 @@ Byakkōmaru | Ancient Yokai | Abilities - Merge, ??? | Status - 👻
 Yokai enhanced Zara | First Mate of the  's Nest | Status - ⏳
 
 **Attachments:**
-- [Yokai_Enhanced_Zara.png](https://cdn.discordapp.com/attachments/1453435491117432916/1535279687369228308/Yokai_Enhanced_Zara.png?ex=6ab87261&is=6ab720e1&hm=b262115e35698895cf38cf467be55648084aafa6509f3b92763ec5fc559c9cf9&)
+- [Yokai_Enhanced_Zara.png](https://cdn.discordapp.com/attachments/1453435491117432916/1535279687369228308/Yokai_Enhanced_Zara.png?ex=6b2f1961&is=6b2dc7e1&hm=362b10c7cdbd1203d8c7e2691950c6cd5042ad80496d85f359276fcb074975fd&)
 
 ---
 ### 2026-08-18 08:14 UTC — Not Kakashi
@@ -457,8 +457,8 @@ The Ace | Brain of the Royal Flush Gang | 🥇 Status - Alive
 The Joker | Mad Demon of the Royal Flush Gang | 🃏 Status - Alive
 
 **Attachments:**
-- [The_Ace.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539185831414341702/The_Ace.jpg?ex=6ab827c2&is=6ab6d642&hm=392246ff93a710b5db68bd88d3c065793a8560676547aa9ec50a6e81e2c3f5e0&)
-- [Joker.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539185831846088744/Joker.webp?ex=6ab827c3&is=6ab6d643&hm=abbf2611628b909c982d9ef9a1bf406d4a4b16bcaa0a7b7f7de80db68e7b6073&)
+- [The_Ace.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539185831414341702/The_Ace.jpg?ex=6b2ecec2&is=6b2d7d42&hm=f6ed043e7d963521bbcf3595b0e965841f353416d00740bc8a4b546575b208a1&)
+- [Joker.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539185831846088744/Joker.webp?ex=6b2ecec3&is=6b2d7d43&hm=35d3ab3e56a48fc895ecf7dd3e37a485d24742f8fef74ff3dce32d0cee04c6dd&)
 
 ---
 ### 2026-08-18 08:30 UTC — Not Kakashi
@@ -477,16 +477,16 @@ Salvatore | Enforcer of the Capone Family | 🦓 Status - Alive
 Zenzara | Witch of the Capone Family | 🐍 Status - Alive
 
 **Attachments:**
-- [Amareno.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189811632414730/Amareno.webp?ex=6ab82b77&is=6ab6d9f7&hm=9cfc76f308ca458cf7e2dfd10193786ab8af2710cffb9eda63e0c1e9b54ae803&)
-- [Arancio.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812467335178/Arancio.webp?ex=6ab82b78&is=6ab6d9f8&hm=2ad1e7880c11f773dfa632a12fd98abc0a04eeeee2d888814dd4632965385c98&)
-- [Arno_capone.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812743901264/Arno_capone.jpg?ex=6ab82b78&is=6ab6d9f8&hm=3279b10b912d1f7a2e51cde8d8c46338395e68dad11d4f19b163b53a789febcb&)
-- [Bosco.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812982972516/Bosco.jpg?ex=6ab82b78&is=6ab6d9f8&hm=33b44e32130e3830fc65542ef02be77e73ddbbe6c9df3bca15a388084bdadd45&)
-- [Cedro.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189813356273724/Cedro.webp?ex=6ab82b78&is=6ab6d9f8&hm=c8c34fbd915aea6447a61bbc42a6adff47fdec1cfa7bd89a412c3d12165bdac6&)
-- [Limonte.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189813683552266/Limonte.jpg?ex=6ab82b78&is=6ab6d9f8&hm=6984747a86e0787fb6d561b219bc6d154dd4dd7b800894a4d727ce87ff5ca985&)
-- [Nerolo.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189814241533962/Nerolo.webp?ex=6ab82b78&is=6ab6d9f8&hm=d89467b019075ebf8a1357b82e82019d6d5063b0f36064bd4253f9910e8ed4be&)
-- [Ribes.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189814752976957/Ribes.webp?ex=6ab82b78&is=6ab6d9f8&hm=1f168e54ab34a9427701f82fc9ccad15396198261e9a5d3a30129f26ccef34c6&)
-- [Salvatore.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189815176597564/Salvatore.jpg?ex=6ab82b78&is=6ab6d9f8&hm=a0b232393aa07b0113be0744a2976686051a666700bde2d9cfadd799715f07f8&)
-- [Zenzera.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189815440834580/Zenzera.webp?ex=6ab82b78&is=6ab6d9f8&hm=2e93fe23a3143d4f8371944e04427d79c1bd74f26d58c02022b1304754fad2dd&)
+- [Amareno.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189811632414730/Amareno.webp?ex=6b2ed277&is=6b2d80f7&hm=719499b65b10f12f916d7f4fd66028342903e31c0583ad16d4381d583f5d0658&)
+- [Arancio.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812467335178/Arancio.webp?ex=6b2ed278&is=6b2d80f8&hm=71cdbf52565b5cde51e92e295dbfddd9fafcab4e04026e199897f2648e21f713&)
+- [Arno_capone.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812743901264/Arno_capone.jpg?ex=6b2ed278&is=6b2d80f8&hm=d78fff5e722b9af77e1915cca0a7c3ccef8d266e447e565d288933cab194cf61&)
+- [Bosco.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189812982972516/Bosco.jpg?ex=6b2ed278&is=6b2d80f8&hm=bfb50de8b84f22e58efe942d5a619dac3ba10c382d467d6b3ffa257765ad224e&)
+- [Cedro.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189813356273724/Cedro.webp?ex=6b2ed278&is=6b2d80f8&hm=2f3f9f2fb33922f005c9f1e95744fe1afdfa7a814819fb134b9d57f45c8d0bae&)
+- [Limonte.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189813683552266/Limonte.jpg?ex=6b2ed278&is=6b2d80f8&hm=14b216d5dcf2ab8a665792b08cffd1cd15430ddf429882f2dfe8aaf782bea0ae&)
+- [Nerolo.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189814241533962/Nerolo.webp?ex=6b2ed278&is=6b2d80f8&hm=d19c4f6c10cdaa6b46598a256e308f42d5097fd0571a15dbb3871aa5df4864d0&)
+- [Ribes.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189814752976957/Ribes.webp?ex=6b2ed278&is=6b2d80f8&hm=c50cec8666e703f9da6e5c1cbf22b2d552d2e72c4fb7ebbb34628debaf0d532c&)
+- [Salvatore.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1539189815176597564/Salvatore.jpg?ex=6b2ed278&is=6b2d80f8&hm=48f7def49e590c30b0a33179ac414d9dc1664385fa821178d2f6270391772265&)
+- [Zenzera.webp](https://cdn.discordapp.com/attachments/1453435491117432916/1539189815440834580/Zenzera.webp?ex=6b2ed278&is=6b2d80f8&hm=a029fb8754b88b709106e659e460a594d9c8792ff9458d5bf96f7d1bd83e354a&)
 
 ---
 ### 2026-08-30 19:32 UTC — Not Kakashi
@@ -494,7 +494,7 @@ Zenzara | Witch of the Capone Family | 🐍 Status - Alive
 Heathcliff | Admiral Candidate | Status - Alive
 
 **Attachments:**
-- [Heathcliff.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1543705001174503544/Heathcliff.jpg?ex=6ab81dd0&is=6ab6cc50&hm=f70261a99e7f1687038383d7225d81a8327937e7e59cc3c665110b6206bcb11c&)
+- [Heathcliff.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1543705001174503544/Heathcliff.jpg?ex=6b2ec4d0&is=6b2d7350&hm=a4abdf07a1c362af4e6ef5ff26331905a50d94f4093e723d2bb9f86c7546eb4f&)
 
 ---
 ### 2026-09-06 17:16 UTC — Not Kakashi *(edited)*
@@ -503,37 +503,37 @@ Cline D. Davis | The Plague | Member of the Sixfolds | Status - Still Alive
 Luna | Status - Alive
 
 **Attachments:**
-- [child.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1546207367941718266/child.jpg?ex=6ab8a693&is=6ab75513&hm=6097f60ec51af1045041f24214b864b7d8a7aa4534f65256ba2d8f88955414e9&)
+- [child.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1546207367941718266/child.jpg?ex=6b2ea4d3&is=6b2d5353&hm=c6334fa8ad19e9e7ff6d27cad8b1998d6ce9ae4ef3c9f13e563768c321aebf2e&)
 
 ---
 ### 2026-09-06 17:22 UTC — Not Kakashi
 
 
 **Attachments:**
-- [Cline.png](https://cdn.discordapp.com/attachments/1453435491117432916/1546208957519896576/Cline.png?ex=6ab8a80e&is=6ab7568e&hm=27d2a47a607199dc3afe573d1d8ee948fc2dbe0e99e75d8090964a5e7b2df107&)
+- [Cline.png](https://cdn.discordapp.com/attachments/1453435491117432916/1546208957519896576/Cline.png?ex=6b2ea64e&is=6b2d54ce&hm=65425aed43ca9ddcc0b2db151baa5bee4922505b5e26326223270448c491e15c&)
 
 ---
 ### 2026-09-19 14:26 UTC — Not Kakashi
 
 
 **Attachments:**
-- [Aracna-Zero.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875700058390568/Aracna-Zero.jpg?ex=6ab87ecc&is=6ab72d4c&hm=fabdb380f9e9552d8f62d782e9aac1a6dd1b22eb2d9725869b61e5db1f956c7a&)
+- [Aracna-Zero.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875700058390568/Aracna-Zero.jpg?ex=6b2f25cc&is=6b2dd44c&hm=f785a567cc5a20045e1d9768ecb328d7e772638a8b5d014ba8fd4b84f398da3a&)
 
 ---
 ### 2026-09-19 14:26 UTC — Not Kakashi
 
 
 **Attachments:**
-- [Luka_The_Maniac.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834342973450/Luka_The_Maniac.jpg?ex=6ab87eec&is=6ab72d6c&hm=114fe8770695e2729498f313e1f9013e3bd6c5a2819a30d63703dd5b7e785963&)
-- [Maria_The_Alluring.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834653343845/Maria_The_Alluring.jpg?ex=6ab87eec&is=6ab72d6c&hm=18178a3bf841537f32dda07541a5dc265323862cace3e68b6bfdb3917f26073c&)
-- [Maya_The_Insidious.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834972114955/Maya_The_Insidious.jpg?ex=6ab87eec&is=6ab72d6c&hm=b3d164f205dec2da355576dab6cad1b56ca335d59ecfb25d144ccea72733d784&)
+- [Luka_The_Maniac.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834342973450/Luka_The_Maniac.jpg?ex=6b2f25ec&is=6b2dd46c&hm=2d9ec669ad6ac4e70ffe640d76b27942b1be35e95933bff66c48eed9098fdc22&)
+- [Maria_The_Alluring.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834653343845/Maria_The_Alluring.jpg?ex=6b2f25ec&is=6b2dd46c&hm=d40032269ad32d52988c85d4990daacd5a7a84e751699da6d5d8c76b83c57841&)
+- [Maya_The_Insidious.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834972114955/Maya_The_Insidious.jpg?ex=6b2f25ec&is=6b2dd46c&hm=4e6aff439f091cdc70f113fa11e454787a5e4280028b2c5bffb594c3f9dafe4e&)
 
 ---
 ### 2026-09-19 15:12 UTC — Not Kakashi
 
 
 **Attachments:**
-- [Omerta.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550887356947636265/Omerta.jpg?ex=6ab889a7&is=6ab73827&hm=ae4f99b2de005ee7ccd47feeb08431f138f05c8106cdbabd8b85ee6dbd343c58&)
+- [Omerta.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550887356947636265/Omerta.jpg?ex=6b2f30a7&is=6b2ddf27&hm=e44b65689b0cc03da5c79870090952ac7510a086f2dbe1a0b0465e44b762f225&)
 
 ---
 ### 2026-09-21 15:56 UTC — Not Kakashi
@@ -557,5 +557,85 @@ Omerta
 > **Reply to Not Kakashi:**
 
 Aracna Zero
+
+---
+### 2026-09-27 15:21 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Kanto.png](https://cdn.discordapp.com/attachments/1453435491117432916/1553788589744201758/Kanto.png?ex=6b2f32a3&is=6b2de123&hm=6531fb67a429f50f219b0f2305751aafbbfef98e4920ccf8cc6819b4cf45a056&)
+
+---
+### 2026-09-27 15:36 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Tyrell.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1553792459295957116/Tyrell.jpg?ex=6b2f363e&is=6b2de4be&hm=853947b486510d90636e0a7b4372d49e0eb64bdfce5f0cbaeb2d314bbc20022e&)
+
+---
+### 2026-09-27 15:37 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Kyle.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1553792821117321266/Kyle.jpg?ex=6b2f3694&is=6b2de514&hm=4730d4a671a07e30146fbb844d82f4950da724eb79f7c4eef96831c552510a3b&)
+
+---
+### 2026-09-27 15:49 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Andrew_Crowe.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1553795661932269729/Andrew_Crowe.jpg?ex=6b2f3939&is=6b2de7b9&hm=82e1b279c91486bb717c029895029314c3b0c55cd8db33b94b85fe4989475694&)
+
+---
+### 2026-09-27 16:54 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Mr._Hawthorne.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1553812109270188032/Mr._Hawthorne.jpg?ex=6b2e9fcb&is=6b2d4e4b&hm=c57fc3874fe80645cfee21cd032eec22a0ac2603ccc23eb8b2c996b320852369&)
+
+---
+### 2026-09-27 17:19 UTC — Not Kakashi
+
+
+**Attachments:**
+- [image.png](https://cdn.discordapp.com/attachments/1453435491117432916/1553818423044341850/image.png?ex=6b2ea5ac&is=6b2d542c&hm=c86d31613d89fbfc211d82c2166ab0128f2d8bf5065b8fd97dbe6f116b646052&)
+
+---
+### 2026-10-04 16:32 UTC — Not Kakashi
+
+
+**Attachments:**
+- [Jay.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1556343219120377906/Jay.jpg?backend=b2&ex=6b2f4352&is=6b2df1d2&hm=cbd6bc6f001d9e57c4149954604244a092d37a2211f754cd8a1f621286a465ca&)
+- [May.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1556343220575805610/May.jpg?backend=b2&ex=6b2f4353&is=6b2df1d3&hm=325b3daef1a89a821c61383f7b82f86956c81d3ded1b716d8214164a39f4734c&)
+
+---
+### 2026-10-16 05:57 UTC — Underwhelmed
+
+
+**Attachments:**
+- [c0db31239d98ae385a8dc1ca601206ff.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1560532238486212691/c0db31239d98ae385a8dc1ca601206ff.jpg?ex=6b2eaea6&is=6b2d5d26&hm=3bfc6037ec4678f1089a8af6c5ee5fdd5fdf0da3b45a98771d5d16f9d6193acf&)
+- [93ea21928d9cd19f2bc3bfbf21b45bbe.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1560532238821494844/93ea21928d9cd19f2bc3bfbf21b45bbe.jpg?ex=6b2eaea7&is=6b2d5d27&hm=997caaa390fc15a752d2c942c1364a16dbefada29e3917f529ff4e15a66abe81&)
+
+---
+### 2026-10-18 09:01 UTC — Not Kakashi
+
+> **Reply to Underwhelmed:**
+
+Jin Arashida
+
+---
+### 2026-10-18 14:03 UTC — Not Kakashi
+
+> **Reply to Not Kakashi:**
+
+<@1150174750467969046>
+
+---
+### 2026-12-20 14:55 UTC — Not Kakashi
+
+Drunk Marine
+
+**Attachments:**
+- [0b332c4278edc7972a8eb695652b38c6.png](https://cdn.discordapp.com/attachments/1453435491117432916/1584222838758440990/0b332c4278edc7972a8eb695652b38c6.png?ex=6b2f2cbe&is=6b2ddb3e&hm=37ed3a30af6aed2d177058dd0919f18ed00284c063bb2516cd7fc3051376001f&)
 
 ---

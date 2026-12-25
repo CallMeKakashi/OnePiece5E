@@ -2,7 +2,7 @@
 discord_channel_id: 1382564699228606474
 discord_channel_name: 🎲│downtime-actions
 export_slug: downtime-actions
-exported_at: 2026-09-26T06:00:56.796485+00:00
+exported_at: 2026-12-25T04:40:22.144524+00:00
 source: discord
 status: draft
 ---
@@ -538,7 +538,7 @@ Behind them, only silence remained.
 <@&1382565436012367934> Party 2 Driftroot Isle → South Blue
 
 **Attachments:**
-- [message.txt](https://cdn.discordapp.com/attachments/1382564699228606474/1452562338145107968/message.txt?ex=6ab81bd8&is=6ab6ca58&hm=fa670758d2515cf263362c19d19f2321a297e62714d3884a31b228ceba6e6f7d&)
+- [message.txt](https://cdn.discordapp.com/attachments/1382564699228606474/1452562338145107968/message.txt?ex=6b2ec2d8&is=6b2d7158&hm=1ebbd4a466d05297334211d436356359fa8062048b1119e9d3d1009a6a7bdff5&)
 
 ---
 ### 2026-03-14 19:38 UTC — Not Kakashi

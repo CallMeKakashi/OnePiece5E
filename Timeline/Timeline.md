@@ -85,6 +85,7 @@ SORT file.name ASC
 
 ## Related
 
+- [[Chronology]] — sessions, newspapers and lore drops in one list
 - [[Discord/_index|Discord channels]] — `#world-lore`, `🧬│bounty-posters`, and other export quarries
 - [[Discord/exports/world-lore|world-lore export]]
 - [[Dates]] — campaign year and historical anchors (1476–1478)

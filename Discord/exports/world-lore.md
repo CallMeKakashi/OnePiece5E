@@ -2,7 +2,7 @@
 discord_channel_id: 1382564722293080124
 discord_channel_name: 🗺️│world-lore
 export_slug: world-lore
-exported_at: 2026-09-26T06:00:56.796485+00:00
+exported_at: 2026-12-25T04:40:22.144524+00:00
 source: discord
 status: draft
 ---
@@ -11,7 +11,7 @@ status: draft
 
 In-world headlines and reactions to PC actions — quarry for Timeline newspapers.
 
-- Messages exported: 77
+- Messages exported: 83
 - Channel ID: `1382564722293080124`
 
 ---
@@ -529,7 +529,7 @@ The Grand Line Tribune — Delivering the Truth Across the Four Seas.
 Photo illustration - Taken by a surveilling den den mushi outside of the Shadows base just before the attack.
 
 **Attachments:**
-- [photo_illustration.png](https://cdn.discordapp.com/attachments/1382564722293080124/1482243523985281135/photo_illustration.png?ex=6ab8a45a&is=6ab752da&hm=681391ab5dc85d194fae394bd8160917da2d02969e032543a46c8bd6534e8612&)
+- [photo_illustration.png](https://cdn.discordapp.com/attachments/1382564722293080124/1482243523985281135/photo_illustration.png?ex=6b2ea29a&is=6b2d511a&hm=3b9afdfe7b6e84161f86d3ebd7655d55745ab0c203c2174936a3e9be4230ea33&)
 
 ---
 ### 2026-03-26 04:15 UTC — Not Kakashi
@@ -1539,7 +1539,7 @@ Delivering the Truth Across the Four Seas.*
 
 
 **Attachments:**
-- [Beast_Sketch.png](https://cdn.discordapp.com/attachments/1382564722293080124/1504543807595872275/Beast_Sketch.png?ex=6ab8b0dc&is=6ab75f5c&hm=f1430534a3db75760af61bcef1adf6f496dbc2af4f445d3ddd1dce2268a01d8a&)
+- [Beast_Sketch.png](https://cdn.discordapp.com/attachments/1382564722293080124/1504543807595872275/Beast_Sketch.png?ex=6b2eaf1c&is=6b2d5d9c&hm=04a7d13fa9d2e9d353c778fb063cbee9750849b6dd39930734eb9e839c431220&)
 
 ---
 ### 2026-06-19 15:21 UTC — Not Kakashi
@@ -2073,7 +2073,7 @@ Horus walked up to Eulisis as he put his hands on his shoulder standing beside h
 Mira's Journey Part 2
 
 **Attachments:**
-- [message.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1540584996325298226/message.txt?ex=6ab8a195&is=6ab75015&hm=7c2626c51c512625ee93e2b682639e6e337f4bdf009608c7bf0be95ebd2d4d54&)
+- [message.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1540584996325298226/message.txt?ex=6b2e9fd5&is=6b2d4e55&hm=bc128e07027668bf4f5159f6e4198eab47f56dc29f516ba4b5b4cabb85dd7f6e&)
 
 ---
 ### 2026-08-22 04:54 UTC — Not Kakashi
@@ -2086,7 +2086,7 @@ Mira's Journey Part 2
 World Map so far <@&1382565436012367934>
 
 **Attachments:**
-- [World_Map_-_2-compressed.png](https://cdn.discordapp.com/attachments/1382564722293080124/1542761991800754256/World_Map_-_2-compressed.png?ex=6ab8a411&is=6ab75291&hm=71a645e11d95e726c70e6e9f44962e7822249ad6603b81e7a18d867b13414abc&)
+- [World_Map_-_2-compressed.png](https://cdn.discordapp.com/attachments/1382564722293080124/1542761991800754256/World_Map_-_2-compressed.png?ex=6b2ea251&is=6b2d50d1&hm=0a8b02d62dd6b5128ccc5131a6c185d81207726982df36bb70f2f0801b19371b&)
 
 ---
 ### 2026-08-28 05:11 UTC — Not Kakashi
@@ -2131,7 +2131,7 @@ The next morning the group went to a nearby empty warehouse. Kink created a hous
 
 
 **Attachments:**
-- [ShortStory_BOB.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1550121489297309836/ShortStory_BOB.txt?ex=6ab86362&is=6ab711e2&hm=e820dd90f96ddaa8b2fadfa024bb9d4629de4988d2669bcb838e89b0ec09aa3b&)
+- [ShortStory_BOB.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1550121489297309836/ShortStory_BOB.txt?ex=6b2f0a62&is=6b2db8e2&hm=bbc9d22c37d63ddac8c373619cd14a2702cf714f46a8c5a7d00a04a084f4b05b&)
 
 ---
 ### 2026-09-19 13:30 UTC — Not Kakashi
@@ -2139,7 +2139,7 @@ The next morning the group went to a nearby empty warehouse. Kink created a hous
 Grand Line Tribune — 22nd Moon, 1478 (Evening)
 
 **Attachments:**
-- [message.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1550861585298497556/message.txt?ex=6ab871a7&is=6ab72027&hm=7fc945ba30ce9d203d6f940bd1f0e890bbb28703cc0ac2d3222fa25e1661ccbf&)
+- [message.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1550861585298497556/message.txt?ex=6b2f18a7&is=6b2dc727&hm=47068549659d58624a08ee409a4009cd7542b494c4c92e3d862fce63503942b6&)
 
 ---
 ### 2026-09-19 13:30 UTC — Not Kakashi
@@ -2151,7 +2151,7 @@ Grand Line Tribune — 22nd Moon, 1478 (Evening)
 
 
 **Attachments:**
-- [Roma_and_the_Lion_He_Forgot_take_2.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1552846680234401862/Roma_and_the_Lion_He_Forgot_take_2.txt?ex=6ab86a2b&is=6ab718ab&hm=825799f7a6277185c79c43d7adc008a9ec906e5e7ab4891e97f546411a5bb8c9&)
+- [Roma_and_the_Lion_He_Forgot_take_2.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1552846680234401862/Roma_and_the_Lion_He_Forgot_take_2.txt?ex=6b2f112b&is=6b2dbfab&hm=59965d6503fd0d29715081e39ece8ddcb62eb360b83e557800d38006115f9e48&)
 
 ---
 ### 2026-09-26 05:49 UTC — Not Kakashi
@@ -2167,5 +2167,85 @@ https://callmekakashi.github.io/OnePiece5E/
 ### 2026-09-26 05:49 UTC — Not Kakashi
 
 *(no text content)*
+
+---
+### 2026-09-28 11:12 UTC — Not Kakashi *(edited)*
+
+Seaking Tooth Casino
+Past Midnight of 1478-26moon
+
+An Ember Ignited
+
+**Attachments:**
+- [message.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1554088491992875038/message.txt?ex=6b2ef872&is=6b2da6f2&hm=74d743aa8be7baa2eb42e971727c2e18888b712cbfeff167031d41c3004b3d93&)
+
+---
+### 2026-09-28 11:14 UTC — Not Kakashi
+
+<@&1382565436012367934>
+
+---
+### 2026-09-29 09:13 UTC — Prince 🙇🏾♂
+
+
+**Attachments:**
+- [First_Mark.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1554420750868422666/First_Mark.txt?backend=b2&ex=6b2edc62&is=6b2d8ae2&hm=422a8da0c22d417b26f47263cd70d4198c4fa8d01e1604c205c4ed131e70783c&)
+
+---
+### 2026-10-08 07:48 UTC — Not Kakashi
+
+**Annihilation Awaits** 
+
+An unnamed island south of Drum Island
+
+"Stop! Leave them. Take me instead," as the man vomits blood with every breath.
+
+A spray of blood splatters onto the man as a look of agony and despair dawns on his face.
+
+He screams in rage and fury as his blood starts to boil, and he attacks the man wearing a Vice Admiral's coat standing in front of him.
+
+But before he can even make contact... a flame erupts from the side, burning him to a crisp.
+
+All that remains is the locket he wore around his neck of the Sun God Nika.
+
+"Took you long enough, Rookie." The Vice Admiral speaks to the man with embers still erupting from his hand, wearing a Captain's coat.
+
+"I apologize, sir. The last battle left some aching wounds, but I have dispatched the Logia user."
+
+"What of the machine?" The Vice Admiral questions as he searches through the body of the headless Fishman lying at his feet.
+
+"I am sorry, but he seems to have escaped... swam right into the ocean. I could not follow him." The Marine Captain says as he looks at the remains of a Skypiean near his feet.
+
+"Did we need to go this far, sir? They surrendered as soon as you destroyed the fishboat they called their ship," the Captain queried as his eyes wandered into the forest. He notices small creature footsteps coming up to the charred remains of the man he just killed, Fenris Wolfblood, one of the remaining Blackhand Pirates and the captain of his own unit.
+
+The Vice Admiral turns around to look at the monkey as he raises his fist and forms a claw, with the monkey in his peripheral vision. The other Marine reaches out and restrains the monkey.
+
+"What do you think you are doing, Rookie? Put him down so I can erase this poor creature?" the Vice Admiral barks at the lower-ranking Marine.
+
+"Horus, sir. I think this monkey can be of use to lure the rest of the Blackhand Pirates. Let me take him in as a prisoner," Leon pleads.
+
+Horus lowers his arm. "Fine."
+
+---
+### 2026-10-08 07:48 UTC — Not Kakashi
+
+A Marine recruit runs through the bloodied snow as he salutes the two high-ranking Marines.
+
+"Sir, we have a message from Sir Heathcliff. He encountered another unit, as our intel suggested. He is currently on hold and asked me to escort you to the communication array. He has something to show you."
+
+"Very well. Come, Rookie. We've got work to do," Horus exclaims as he hands the recruit a bag.
+
+"Take this into custody. Send them to Cipher Pol. I need the location of each remaining Pirate that still aligns themselves with Blackhand. Verify the identities of the dead Pirates behind us and rescind their bounties. I need them to know that I will be coming for them as well. Increase the bounty of fleeing Pirate."
+
+"Aye, aye, sir." The Marine salutes and runs to the Marine warship.
+
+Leon knocks out the monkey as he puts him on his shoulder, following Horus.
+
+Revealing a large gash in the mountain range behind them, almost as if something had bitten off a piece of the mountain.
+
+---
+### 2026-10-08 07:48 UTC — Not Kakashi
+
+<@&1382565436012367934>
 
 ---
