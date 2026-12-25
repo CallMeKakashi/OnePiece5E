@@ -52,6 +52,7 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 ## Episode 27
 
 - Wakes from alcohol poisoning and goes with Bob and Roma to Westtown, picks "Moriarty" for the Holmes and Watson game, and leads them in circles for hours because he did not want to go where Thompson sent him. Stunned by the creatures' screech, then hides behind Roma. Asks Bob to tell Thompson he helped; Roma tells him to fight ([[Session 027 — Testing Tempers|Episode 27]]).
+- Eighteen years old ("gonna be 19 this year"). Heals Bob after the fight, clothes included. Thompson has known Tray since they were kids (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 28
 

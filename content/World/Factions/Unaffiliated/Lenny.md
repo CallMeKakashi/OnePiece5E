@@ -23,6 +23,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 34
+
+- Held hostage and moved from Brooktown to the West Town docks, where the crew frees him; still the West Town sheriff (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Sessions
 
 - [[Session 030 — Something Are A Miss|Session 30]]

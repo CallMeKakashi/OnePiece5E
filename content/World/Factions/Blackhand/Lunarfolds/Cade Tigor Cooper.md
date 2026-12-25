@@ -377,6 +377,7 @@ traits:
 ## Episode 33
 
 - Turns a scorpion on the others, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
+- Gives his potion to Daniel (DM, 2026-12-25) ([[Session 033 — In the wild|Episode 33]]).
 
 ## Episode 34
 

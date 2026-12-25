@@ -449,6 +449,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 26
 
 - Cooks for Crunch, gets a toy kaiju from Julie, and is compelled by her head-pat after failing the Wisdom save. Stunned and floored by Mira in the training fight, and brought back by Tray ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Armament Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
@@ -461,6 +462,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 31
 
 - Meets Kara, remembers the Sulong rampage and starts training to control it ([[Session 031 — A walk through the town|Episode 31]]).
+- Mira tells Baptiste to keep Roma aboard until Roma has control (DM, 2026-12-25) ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Episode 32
 

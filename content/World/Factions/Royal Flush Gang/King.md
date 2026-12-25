@@ -32,6 +32,10 @@ Nothing established in play.
 
 - Warns Jack he will wish he had stayed back, then leaves by sub with Queen and Arno ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
+## Episode 34
+
+- Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

@@ -105,10 +105,12 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 ## Episode 29
 
 - As "Sato", refuses to brief Jack, takes Baptiste to the docks and on to Linus ([[Session 029 — Realizing your Power|Episode 29]]).
+- A star-shaped locket lies by the pillow in her room; Jack sees it and leaves it (DM, 2026-12-25) ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Episode 30
 
 - Refuses Jack's demand for Lunarfold's numbers, and says Rum is not supplying these drugs ([[Session 030 — Something Are A Miss|Episode 30]]).
+- Says Jack's side is being blamed for the drug trouble, and that Jack has a month before Rum's inquiry lands (DM, 2026-12-25) ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Episode 31
 

@@ -85,6 +85,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 ## Episode 25
 
 - Baptiste threatens the Commodore over the den den mushi about Voss. During the mist raid the hull section by his cell is torn away and Voss is taken ([[Session 025 — Fire Storm|Episode 25]]).
+- Is mutilated during the den den mushi call: cut, cauterized and gagged (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Related
 

@@ -232,7 +232,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Ashscale Basilisk]]
 - [[Bandit]]
 - [[Berserker]]
-- [[Burrowing Cave Beast]]
 - [[Carrion Stalker]]
 - [[Carrion Vulture]]
 - [[Cave Crawler]]

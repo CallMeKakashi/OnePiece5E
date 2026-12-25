@@ -242,14 +242,17 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 25
 
 - Aegir speaks in the rings ("I have recovered enough") and Linus says the rings are worsening. Baptiste threatens the Commodore over the den den mushi about Voss, boards Leon's warship first, and drinks the black vial mid-fight (Large, wings back, Con 20, temporary). Droven punches him afterwards and wants nothing to do with him. Nikolai's mist takes Voss from his cabin hold ([[Session 025 — Fire Storm|Episode 25]]).
+- During the call to the Commodore, Voss is mutilated and left gagged (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
 - Splits from Linus and Zim, reunites with Tray, and is hugged by Mira. Asks Mira and Rum about Bramble. Meets the Giuseppes with Jack. Tells Mira that Linus and the others are on the island. Loses to Mira first (unconscious by round two) and is the only one left standing after her Haki test; she says he may have potential in Conqueror's ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Once belonged to Mira's spy unit, mostly operating alone. Takes Conqueror's Haki on levelling up (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 28
 
 - Trains against a sea beast under Mira, manifests a horned void visor, escapes its gut and drives it off with Conqueror's Haki. Then beats Gin in the street and faces down Rhum ([[Session 028 — A Conqueror's Will|Episode 28]]).
+- Is briefed on Bob's and Jack's missions, including the likeness to Callisto (DM, 2026-12-25) ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
 ## Episode 29
 

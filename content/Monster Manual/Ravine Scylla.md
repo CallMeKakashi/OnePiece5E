@@ -21,6 +21,8 @@ foundry_live_slug: "ravine-scylla"
 
 ## Appearances
 
+- [[Session 032 — Spider's Head|Episode 32]]: a blind burrowing Scylla hunts B.O.B's group under the warehouse; B.O.B takes its head off (DM, 2026-12-25). A separate animal from the one killed in Episode 33.
+
 - [[Session 033 — In the wild|Session 33]] — two Scyllas; [[B.O.B]] finishes one, a giant serpent crushes the other.
 - **[[Session Prep - The Light Beyond the Horizon|Session 28]]** / **latest session** — Same Brook Town ravine as the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight (Jack, B.O.B, Daniel); Scylla not confirmed on table yet — add if it joins the fight.
 - **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
