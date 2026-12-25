@@ -91,6 +91,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on projections in West Town, struggling against [[Queen]] beside [[Thompson Caneheart|Thompson]]. Later black veins run through Daniel's face; what follows is unknown ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Ben]]

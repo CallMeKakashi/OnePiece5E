@@ -41,6 +41,10 @@ Nothing established in play.
 
 - Is not present; the Ace says he and Queen tried to block the attack on Lorenzo, Jack hears his voice faked in the mist, and Mira says she will pummel him if he gets in her way ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, crashing into a building with [[Mira the Unbreakable|Mira]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

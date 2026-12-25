@@ -41,6 +41,10 @@ Nothing established in play.
 
 - Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, fighting beside [[Brandy Guiseppi|Brandy]] against a green-haired boy wearing a cross and an older, white-haired man in a blue overcoat ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

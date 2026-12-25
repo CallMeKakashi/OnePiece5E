@@ -60,7 +60,7 @@ aliases:
 
 Cross-session ledger: [[Open Threads]].
 
-- **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control.
+- **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control. Update ([[Session 038 — Ganymede Trials|S38]]): the three rings come off Baptiste, with Aegir still in them (DM).
 - **Zim at G-45**: Zim split from the party to find the device that disables all devil fruit nearby, infiltrated G-45 at Spirit Cliff and was caught; [[Calder Voss]] says a North Blue hearing then execution, and wants Baptiste to watch. In [[Session 021 — House of Justice|S21]] her hearing is tomorrow on [[Lex Imperia]] before [[Judge Valehart]]. **Resolved** ([[Session 022 — The Missing Piece|S22]]): Roma and Linus free her.
 - **Droven**: captured by the Marines while rescuing [[Alice]]; Fenris wants him back (Mira told him). See [[Droven Calligos]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
 - **North Blue convergence**: Zim, Droven and an Alice sighting all point north; the [[Lunarfolds]] go there. **Resolved** ([[Session 025 — Fire Storm|S25]]): Zim and Droven are freed and Alice is found.

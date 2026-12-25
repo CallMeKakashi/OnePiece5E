@@ -29,3 +29,4 @@ Nothing established in play.
 - [[Session 029 — Realizing your Power|Session 29]]
 - [[Session 034 — Linus' Hunch|Session 34]]
 - [[Session 036 — Lost in the Mist|Session 36]]
+- [[Session 038 — Ganymede Trials|Session 38]]

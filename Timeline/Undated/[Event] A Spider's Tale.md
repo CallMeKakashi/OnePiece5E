@@ -18,6 +18,7 @@ related_world:
   - "[[Ganymede]]"
 related_events:
   - "[[Timeline/Undated/[Event] Lost in the Mist]]"
+  - "[[Timeline/Undated/[Event] Ganymede Trials]]"
   - "[[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders]]"
 ---
 

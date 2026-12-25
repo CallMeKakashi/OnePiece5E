@@ -489,6 +489,11 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Works out that others failed to blast the gate, reminds the crew that only Haki kills Nikolai's creatures and destroys two. Smashes copies of himself and B.O.B in the forge, drops to 0 when the Baptiste copy explodes and is brought back with black liquid ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Is dropped by a mechanical copy of [[Alice]], wakes under the black liquid's command to kill and attacks [[Matthew -The Jack- Burgess|Jack]], who shoots him unconscious. Wakes with no idea what happened ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Takes the copy's swords, loses the race for the [[Rings of Aegir]] to [[Baptiste]] but sees where he hides them, and eats a lunch meant for four ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

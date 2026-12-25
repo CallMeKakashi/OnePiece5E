@@ -41,3 +41,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 ## Episode 10
 
 - Power scales with the number worn: with only one ring the abilities are weaker ([[Session 010 — Sea of Nightmares|Episode 10]]).
+
+## Episode 39
+
+- All three rings slide off [[Baptiste]] when he breaks [[Aegir]]'s domain with his will. He keeps them hidden ([[Session 038 — Ganymede Trials|Episode 39]]).

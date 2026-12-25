@@ -51,6 +51,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Meets the crew in [[Ganymede]] holding four bodies, is introduced as Simon's first mate, who cannot talk, and leads the way down without fighting ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Waits for the crew before large gates in [[Ganymede]] to stall them. Knocks [[Matthew -The Jack- Burgess|Jack]] down, is stunned by [[Baptiste]], then merges with a tiger of smoke, [[Byakkōmaru]] (DM): spectral claws, a longer reach and Haki. The fight is unfinished ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Spider Nest Pirates]]

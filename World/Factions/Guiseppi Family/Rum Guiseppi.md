@@ -45,6 +45,10 @@ Nothing established in play.
 
 - Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, struggling beside [[Rhum Guiseppi|Rhum]] in a fight that involves a woman wrapped in three snakes, [[Salvatore]] and [[Bosco]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -90,7 +90,7 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - ~~**Spider's Nest still trapped** in their own shared nightmare.~~ Resolved in [[Session 011 — Welcome to the Jungle|Session 11]] (the crew won the nightmare).
-- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste.
+- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and the rings come off him; Aegir is still in them (DM).
 - **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update (DM, 2026-10-02): the nightmares did not return; Aegir takes things from Baptiste by mood instead.
 - **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): [[The Ace|Ace]]'s file places Bob at [[Basilisk Point]], raised by a woman called [[Elara]].
 - **Vireth "killed"** in the throne-room memory: resolved (DM, 2026-10-02). It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.

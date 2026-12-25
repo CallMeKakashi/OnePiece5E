@@ -67,10 +67,10 @@ Played outside the recorded episode and posted by the DM.
 
 ## Open threads
 
-- **Aegir and the rings**: contact renewed, rings worsening, he is trying to take control and threatens loss.
+- **Aegir and the rings**: contact renewed, rings worsening, he is trying to take control and threatens loss. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and all three rings come off him; Aegir is still in them (DM).
 - **Voss and the Commodore**: threat call with the Commodore; Voss taken from the hold by the mist.
 - **Nikolai/Anton**: controls a drone and mist that took Alice, Malphas and Voss. Linus knows his house (north of East Blue). Update ([[Session 036 — Lost in the Mist|S36]]): his mist and a drone find the crew again outside [[West Town]] (DM). Update ([[Session 037 — A Spider's Tale|S37]]): the mist scanned the crew to build mechanical copies of them.
-- **Malphas and Alice**: taken together; Alice knows "the code guy" and "the doctor". Their destination is unknown. Out of character, the DM says they return near the end of the campaign (DM, 2026-12-25).
+- **Malphas and Alice**: taken together; Alice knows "the code guy" and "the doctor". Their destination is unknown. Out of character, the DM says they return near the end of the campaign (DM, 2026-12-25). Update ([[Session 038 — Ganymede Trials|S38]]): the crew fights mechanical copies of both in [[Ganymede]]; the real ones are still missing.
 - **Droven freed**: aboard, furious at Baptiste for risking his brother. The old man and his captain were taken by the same mist.
 - **Unknown wolf-beast**: chained, red-eyed, "RED… ON…", presumed drowned.
 - **Goru**: blood under his mask (cause unknown); his grudge Marine is unnamed.

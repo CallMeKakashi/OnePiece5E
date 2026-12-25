@@ -65,6 +65,10 @@ Nothing established in play.
 
 - Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on projections in West Town, struggling against [[Queen]] beside [[Daniel]]. Later he bleeds from the gut, vomits blood and falls; his fate is unknown ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

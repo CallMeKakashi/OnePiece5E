@@ -41,3 +41,8 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 ## Episode 38
 
 - Under the [[West Town Factory]] the crew finds [[Ganymede]], a [[Mugen Industries]] facility ([[Session 037 — A Spider's Tale|Episode 38]]).
+
+## Episode 39
+
+- The battle spreads through the town: [[Mira the Unbreakable|Mira]]'s side and the [[Guiseppi Family|Giuseppes]] fight the [[Royal Flush Gang]], mafia men and several unknown fighters. The blood soaks into the ground, as [[Simon The One Armed Tyrant|Simon]] wants ([[Session 038 — Ganymede Trials|Episode 39]]).
+- [[Thompson Caneheart|Thompson]] falls with a gut wound ([[Session 038 — Ganymede Trials|Episode 39]]).

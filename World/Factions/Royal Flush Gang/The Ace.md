@@ -61,6 +61,11 @@ Nothing established in play.
 - Shows the crew a recording of the attack on [[Lorenzo Capone]] and asks them to find evidence in the [[West Town Factory]]. Gave Jack a 30% chance of surviving ([[Session 036 — Lost in the Mist|Episode 37]]).
 - At dawn, from above a building in West Town, signals Jack to stay away and mouths "he's here", meaning [[The Joker]] (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Faces [[Tray]] in West Town without taking the fight seriously. Hears about [[Matthew -The Jack- Burgess|Jack]]'s situation from [[The Joker]] and talks him through his fight with [[Roma]] over an earpiece snail ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Tells Jack to look around him during the fight with Zara, then to patch himself up and wait for an opening ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

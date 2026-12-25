@@ -510,6 +510,10 @@ And fate shifted.
 
 - Learns of the distress call at the mansion, flies ahead to the ship, takes command of the saber-tooth's whistles with Bob, calls lightning on Leon's fleet and catches a bullet. Reunites with his sister [[Alice]] on the sinking ship, helps pull a Marine from under a burning log, and is the only PC besides Tigor to resist her Conqueror's Haki. Alice invites him to leave at dawn, then Nikolai's mist takes them both ([[Session 025 — Fire Storm|Episode 25]]).
 
+## Episode 39
+
+- Is not present. [[Baptiste]] and [[B.O.B]] fight a [[Mechanical Copy|mechanical copy]] of him in [[Ganymede]], and Baptiste destroys it ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Foundry build
 
 Rebuilt 2026-10-11 as an NPC in the rehearsal world (`OP5E/Lunarfolds`): Lunarian Brawler 12 (Drunken Master), Wanderer, Navigator, CR 11, HP 215, AC 19. Devil fruit: [[Tori Tori no Mi — Model Raicho]] with one Hybrid Form and one Full Beast Form (the old Thunderbird Form 1 and 2 are retired). Details: `op5e/docs/NPC-BUILDS.md` (Malphas).

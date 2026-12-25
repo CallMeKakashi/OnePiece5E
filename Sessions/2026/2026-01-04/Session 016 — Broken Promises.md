@@ -101,7 +101,7 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 ## Open threads
 
 - **The Emperor is dead**: Rias woke as Riff approached, knew Aegir's rings and wanted them, and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
-- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening.
+- **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening. Update ([[Session 038 — Ganymede Trials|S38]]): all three come off Baptiste.
 - **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
 - **Anthem twins**: [[Sephra Anthem]] is dead (killed by [[Roma]] this session). [[Lady Soefra Anthem]] is alive and at large (DM, 2026-12-25; reverses the 2026-12-24 ruling), probably with some Anthem troops.
 - **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.

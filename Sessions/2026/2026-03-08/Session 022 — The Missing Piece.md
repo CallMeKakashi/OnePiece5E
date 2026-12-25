@@ -60,7 +60,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **Voss's interrogation**: Linus starts it; the answers come next session. Update ([[Session 025 — Fire Storm|S25]]): no answers are recorded; Voss is taken by the mist.
 - **Droven**: his ship docks on Noosehold in three days with two other captains, Leon (G-9) and Drez Crown (G-45). **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
-- **Mugen sites**: Io (south), Europa (west), Ganymede (marked New World) and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]] in the South Blue, not in the New World (DM).
+- **Mugen sites**: Io (south), Europa (west), Ganymede (marked New World) and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]] in the South Blue, not in the New World (DM). Update ([[Session 038 — Ganymede Trials|S38]]): Simon is waiting for Io to be "in position".
 - **The four serums** (033 white, 11 green, 44 red, 99 black): Roma holds them; Linus says they were made from a friend's blood and wants to learn what each does. Update ([[Session 025 — Fire Storm|S25]]): Linus reports green closes wounds, white reverts, blue speeds, red frenzies; black is spent.
 - **Saplea**: Nikolai's subject, kept alive by Linus; [[Pasha]] at Zou looks after her. Linus's lead is the New World.
 - **Zim's lost friend**: unrevealed; she is injured and despairing.

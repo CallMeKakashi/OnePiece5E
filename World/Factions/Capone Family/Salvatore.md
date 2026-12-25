@@ -45,6 +45,10 @@ Nothing established in play.
 - Introduces himself as a leader of Unit Four of the Capone Family with [[Bosco]], releases the last dock hostages and chooses to believe the Ace for now ([[Session 036 — Lost in the Mist|Episode 37]]).
 - Takes a beating from [[Limonte Russo]]'s cane without moving and signals the crew to leave. Gunshots follow; what happened to him is not known ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Alive: seen on a projection in West Town with [[Bosco]], in the same fight as [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Capone Family]]

@@ -72,6 +72,12 @@ Nothing established in play.
 - Speaks to the crew over the speakers in [[Ganymede]], introduces Zara and calls it their second Mugen plant. Sets corpses and [[Dr Nikolai Tesla|Nikolai]]'s creatures on them, and says one of "our" airships got stranded on the islands by a slight miscalculation ([[Session 037 — A Spider's Tale|Episode 38]]).
 - Tells them the first two parts of [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]], up to the eldest leaving home ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Shows the crew the battle in West Town and says his "process" needs blood from people with strong wills: the "fifth fleet" was not enough, "the old admiral was a fine specimen", and "the girl escaped". Once [[Io]] is in position, "Obsidian and Greyhound" will be deployed ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Sets mechanical copies of [[Alice]] and [[Malphas]] on the crew as "gifts" and shows what the serum does ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Carries [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]] on to the eldest brother's return, and calls [[Zara Tideborn|Zara]] his sister ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*
