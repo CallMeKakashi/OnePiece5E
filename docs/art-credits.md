@@ -30,8 +30,11 @@ Art pulled from Pinterest for Foundry portraits and tokens. Permission has **not
 | Cave Crawler | `Attachments/monsters/cave-crawler.webp` (from Foundry `Unused/efd929cd7e611fdf9935c5314b29fa3d.webp`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
 | Shelled Sea Beast | `Attachments/monsters/shelled-sea-beast.webp` (from Foundry `Unused/7e39d30107d9d99c7096e05855ba93c3.webp`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
 | Westtown Burrower | `Attachments/monsters/westtown-burrower.webp` (from Foundry `Unused/c961fe04a05164e3eb2220ce23af3299.webp`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
-| Lake Tentacle | `Attachments/monsters/lake-tentacle.jpg` (from Foundry `Seakings/aquatic-dragon-golden-fins-kelp-depths.jpg`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
+| Lake Tentacle | `Attachments/monsters/lake-tentacle.jpg` | [Pin](https://in.pinterest.com/pin/386817055513028614/) | Unknown. | The DM supplied this pin. | Not asked |
 | Grave Zombie | `Attachments/monsters/grave-zombie.webp` (from Foundry `Unused/53de7dfe7675bbd5a2229f4d5ac54696.webp`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
+| Jumping Cave Fish | `Attachments/monsters/jumping-cave-fish.jpg` (from Foundry `Juniper Islands/lampray.jpg`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
+| Palm-Covered Creature | `Attachments/monsters/palm-covered-creature.jpg` (from Foundry `Spider Nest Pirates/Yokais/cropped-hands.jpg`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
+| White G-45 Armor | `Attachments/monsters/white-g-45-armor.webp` (from Foundry `Marines/Mrk 4.webp`) | Source link not recorded | Unknown. | Already in the Foundry data folder; picked by the DM. | Not asked |
 
 ## Rejected candidates
 

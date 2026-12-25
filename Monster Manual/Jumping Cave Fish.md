@@ -9,7 +9,7 @@ aliases:
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/jumping-cave-fish.jpg|registry-image]]
 
 ## Role
 
