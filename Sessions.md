@@ -46,6 +46,7 @@ Sorted by `session_order`, then `date_played`.
 - **32** (2026-05-24) — [[Session 032 — Spider's Head]]
 - **33** (2026-06-14) — [[Session 033 — In the wild]]
 - **34** (2026-06-21) — [[Session 034 — Linus' Hunch]]
+- **35** (2026-06-28) — [[Session 035 — Heist for Hostages]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]
