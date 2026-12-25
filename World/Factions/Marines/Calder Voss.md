@@ -50,6 +50,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 - Commands response to the **[[World Government Bank]]** raid; first-class marines under his orders.
 - Faces the Blackhand-linked crew with [[Sixfold]] still acting for [[Delroth Halward|Halward]]; after [[Linus Marrow]] burns the deeds, threatens that it won't matter if everyone is dead. Clash unresolved at session end.
+- Did not know about [[Delroth Halward|Halward]]'s scheme; sees [[Baptiste]]'s wings ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Episode 10
 
@@ -62,6 +63,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 ## Episode 21
 
 - Answers the crew's radio calls with threats: Zim lives only because she did not snitch, Droven and she will die next week, and he is bringing in someone else. Drives to the judges' quarter in a carriage while armors fly overhead. Punches Malphas off his carriage and promises to beat the navigator before throwing him at his captain ([[Session 021 — House of Justice|Episode 21]]).
+- Has tortured Baptiste before ("like the good old days") ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episodes 21–25 (Lex Imperia)
 
@@ -71,7 +73,8 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 ## Episode 22
 
-- Beaten outside the Valehart mansion with his white G-45 armor; Baptiste spares him. Smiles and says he will be back. Carries serums (033, 11, 44, 99), Mugen site papers (Io, Europa, Ganymede, Callisto) and Droven's escort route. Held captive aboard the crew's ship; Baptiste burns him with candle wax and Linus starts an interrogation ([[Session 022 — The Missing Piece|Episode 22]]).
+- Beaten outside the Valehart mansion with his white G-45 armor; [[Malphas]] knocks him out and spares him. Smiles and says he will be back. Carries serums (033, 11, 44, 99), Mugen site papers (Io, Europa, Ganymede, Callisto) and Droven's escort route. Held captive aboard the crew's ship; Baptiste burns him with candle wax and Linus starts an interrogation ([[Session 022 — The Missing Piece|Episode 22]]).
+- Is knocked out and spared by [[Malphas]], whom he learns is a Lunarian. He came because "the commander is not happy about what you've done to Callisto" ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 

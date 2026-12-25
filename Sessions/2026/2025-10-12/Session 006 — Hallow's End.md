@@ -57,7 +57,7 @@ aliases:
 - **Escape (00:18–00:23)**: the Spiders are untied. Veyl's Speed Fruit carries Roma and B.O.B. to the workshop door, and B.O.B. fails his CON save and throws up. Serica loses the race and must mop the deck for a week.
 - **Hallow's workshop (00:23–00:57)**:
   - Baptiste reads Hallow's journal. Hallow came to the island hoping to change things for the better with "the Doctor". The Doctor built the core; Hallow tried to stop it but stayed a cog in the system. The same thing may be happening in other places. Hallow cared for the Spider's Nest kids.
-  - The Doctor gave Daniel his legs. Daniel must now report this to [REDACTED], and vows to destroy the core.
+  - The Doctor gave Daniel his legs. Daniel must now report this to **Kylas**, and vows to destroy the core.
   - Malphas asks about his sister and gets pointed to **[[G-45]]**.
   - The bank journal is probably on their ship.
   - Long rest.
@@ -65,7 +65,7 @@ aliases:
   - A siren goes off at dawn. Hallow waits in the graveyard with a remote and says he always meant to destroy the place. He drops RyeNera out of a tree to attack them.
   - Veyl leaves with Serica and Chloe to evacuate the civilians.
   - Baptiste's black hole pulls Hallow prone. With his last words Hallow tells them to destroy the machine, then **RyeNera crushes his head** (01:25).
-  - RyeNera heals and raises zombies from the graves. Roma grabs the remote (02:02) and cuts off a healing tendril, and **Ben kills the amalgam** (02:23).
+  - RyeNera heals and raises zombies from the graves. Roma grabs the remote (02:02) and swipes at a healing tendril but **misses**, and **Ben kills the amalgam** (02:23).
 - **Aftermath (02:26–02:52)**:
   - Veyl got the workers, many of them children, off the island on merchant ships.
   - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). The DM confirms it has a **Klabautermann** that went looking for its old crew.
@@ -75,12 +75,18 @@ aliases:
 - **Level 4 (03:02–03:35)**: Roma takes Berserker. Malphas takes the Mobile feat. B.O.B. takes Fey Touched (Misty Step, Silvery Barbs).
 - **Island destroyed (03:36)**: once they're safely at sea, Roma presses the red button. The core collapses inward and Callisto sinks completely.
 - **Post-session OOC**: they plan the crew ranking bracket, which is played in [[Session 008 — The Lunarfold Tournament Part 1]]. From about 03:38 to 03:55 the audio is unusable.
+- **Sixfold and the Spiders**: [[Vireth]] had sent the [[Sixfold]] after the eight original Spiders.
+- **[[Hallow]]** was a survivor of Borealis.
+- **Frame-up**: Hallow tells the crew "this gets blamed on you".
+- **The first ship**: [[Bramble]] had found it near [[Reverse Mountain]], and something [[Serica Corven|Serica]] did opened its sails.
+- **Level-up**: [[Baptiste]] takes +2 Dexterity.
 
 ## Open threads
 
 - **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island (DM, 2026-10-02). "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *[[The First Ship|Haruki's Moon]]*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update (DM, 2026-12-24): the crew got the ship back before leaving W.G.A.R.
 - **[[Alice]] at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
-- **[REDACTED]**: Daniel has to report to someone about the Doctor. Who?
+- **Kylas**: Daniel's contact, to be told about the Doctor. Who is Kylas?
+- **Zephia**: "what's happening with Zephia"; unidentified.
 - **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded; DM, 2026-10-02).
 - **Ring flare**: what set off the rings, and how is that tied to the earlier island's destruction? **Update**: the box holds two [[Rings of Aegir]] (Kirro's and the North Blue ring); in [[Session 010 — Sea of Nightmares|Episode 10]] they feed shared nightmares, and Baptiste now wears them.
 - **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto.
@@ -94,7 +100,6 @@ aliases:
 - **8 vials of conductive dust** (Malphas): add +1d4 lightning damage
 - **Targeting goggles** (B.O.B.): +1 to ranged spell attacks
 - **Rare-metal lump**: about 20 lb of silver, gold and platinum alloy, value unknown
-- **Grand Line Log Pose**
 - **Hallow's office key** (Baptiste)
 - **Glowing blue energy orb** (B.O.B.): could be slotted into his core
 - **฿200,000** from the chest in Hallow's office (Baptiste)

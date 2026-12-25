@@ -17,9 +17,9 @@ aliases:
 
 ## TL;DR
 
-- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[Sharkfin Pirates]] arrive at [[Freefield]], kill Mayor [[Rashid al-Saffar]] and loot his house.
-- The crew fights the Sharkfins alongside [[Khael Dhamar]]: Mitch and the teleporting fighter die, the pistol user is knocked out, and [[Eric]] is let go.
-- The crew recovers the loot bag and uses it to pay for the repairs. [[Khael Dhamar|Khael]]'s [[Sand Rats]] take the captives away. No level-up.
+- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[Sharkfin Pirates]] arrive at [[Freefield]], and kill Mayor [[Rashid al-Saffar]].
+- The crew fights the Sharkfins alongside [[Khael Dhamar]]: Mitch and the teleporting fighter die, the pistol user is knocked out, and [[Eric]] leaves with a second man.
+- [[Bramble]] turns in [[Joe -Mitchblade- Mitch|Mitch]]'s 100 million bounty: 50 million each, the crew's half taken as repairs and upgrades. [[Khael Dhamar|Khael]]'s [[Sand Rats]] take the captives away. No level-up.
 
 ## Cast
 
@@ -36,25 +36,28 @@ aliases:
 
 > What happened comes from the transcript ([[Episode 20 - Price of Freedom Part 2]]), which is mostly dice and rules chatter, so this is grilled with the DM on 2026-10-02. The prep below is not canon.
 
-1. **The Sharkfins arrive.** Once the crew and [[Khael Dhamar]]'s raiders stop fighting, Captain [[Joe -Mitchblade- Mitch|Joe Mitch]] and the Sharkfin Pirates show up, kill [[Rashid al-Saffar]] and take loot from his house.
+1. **The Sharkfins arrive.** Once the crew and [[Khael Dhamar]]'s raiders stop fighting, Captain [[Joe -Mitchblade- Mitch|Joe Mitch]] and the Sharkfin Pirates show up, kill [[Rashid al-Saffar]].
 2. **The fight.** The crew and Khael fight the Sharkfins.
    - [[Baptiste]] uses void arms and follows the teleporting fighter through the void, then finishes him with a punch through the sword.
    - [[Malphas]] lands Divine Smite and paladin bombs.
    - [[B.O.B]] knocks one out with smoke and cuts off the teleporter's escape.
    - Captain Mitch and the teleporter die; the pistol user is knocked out.
-3. **The bag.** The loot bag is dropped mid-fight; the crew picks it up. The Sharkfins' crewman [[Eric]], left without a captain, is sent away.
-4. **Aftermath.** The crew argues about taking the pirates in for the bounty, but as pirates they cannot claim Mitch's. [[Khael Dhamar|Khael]]'s Sand Rats take the captives to safety; no favour is owed. The bag pays for the repairs. The crew does not level up.
+3. **The bag.** The loot bag (the money and maps [[Malphas]] took from Rashid's room) is dropped mid-fight and picked up again. [[Eric]], left without a captain, is sent away with a second man (that man's bounty: 30,000).
+4. **Aftermath.** The crew cannot claim Mitch's bounty as pirates, so [[Bramble]] turns in the body: 100 million, split 50/50. The crew takes its half as ship repairs, with upgrades to choose later. [[Khael Dhamar|Khael]]'s Sand Rats take the captives to safety; no favour is owed. The crew does not level up.
 
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
 
 - **Sand Rats**: [[Khael Dhamar]] leaves with the freed captives; where they go is unrevealed.
-- **Sharkfin Pirates**: the captain is dead; the rest of the crew is scattered.
+- **Sharkfin Pirates**: the captain is dead; the rest of the crew is scattered. [[Eric]] left with a second man.
+- **Bramble's credit**: the crew's half of Mitch's bounty; upgrades to choose later.
+- **A second death** in the fight has no audible killer.
 
 ## Loot & changes
 
-- **Crew**: Rashid's loot bag pays for the ship repairs.
+- **Crew**: 50 million from Mitch's bounty as repairs and upgrades still owed by [[Bramble]].
+- **[[Malphas]]**: money and maps taken from Rashid.
 - **No level-up** this session.
 
 ## Links

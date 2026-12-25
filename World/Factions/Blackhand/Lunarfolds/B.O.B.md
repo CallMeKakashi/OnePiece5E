@@ -57,6 +57,7 @@ Nothing established in play.
 ## Episode 8
 
 - Spends the downtime in a storeroom, studying the crew's fighting styles; on the mission to find the missing Second Fleet commander, Goro ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]). Questions the crew about devil fruits. Loses tournament bout 1 to [[Veyl Corven]], who promises to explain Rokushiki. Takes [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s puzzle box (at least 100 days to solve) ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
+- Asks [[Baptiste]] about the fire at the cave. The crew suspects the puzzle box he takes holds a devil fruit ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Episode 9
 
@@ -70,7 +71,7 @@ Nothing established in play.
 ## Episode 11
 
 - Wakes from the Spider's Nest nightmare, then **crashes**: found cold, no pulse, a dim blue orb in his chest. [[Malphas]]'s shock does nothing; [[Roma]] pours four chemical jars from Bob's journal (ammonia, baking soda, acetic acid, methane, ethanol and salt) into his core and he reboots, remembering nothing. His fuel core runs on **salt** and he can crash again without it. Exhaustion still 4.
-- At [[W.G.A.R.]] he rips off [[Bore]]'s tail costume ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- At [[W.G.A.R.]] he rips off [[Bugor|Bore]]'s tail costume ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
@@ -96,7 +97,8 @@ Nothing established in play.
 
 ## Episode 18
 
-- Downtime in his rebuilt Necrotic Savant body: severely depressed, but out of his room more, training martial combat with Roma and with Baptiste and Nautilus. Wins Game 1 of the Davy Back Fight against Facade ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Downtime in his rebuilt Necrotic Savant body: severely depressed, but out of his room more, training martial combat with Roma and with Baptiste and [[Malphas]]. Wins Game 1 of the Davy Back Fight against Facade ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Builds the [[Pegasus]] mount during the week ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 
@@ -105,6 +107,7 @@ Nothing established in play.
 ## Episode 20
 
 - Knocks out one of the Sharkfins with smoke and cuts off the teleporter's escape ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Turns a horse into a miniature cyborg he controls by telepathy ([[Session 020 — Price of Freedom Part 1|Episode 20]]).
 
 ## Episode 22
 
@@ -112,7 +115,7 @@ Nothing established in play.
 
 ## Episode 23
 
-- Fires a swivel gun and necrotic bolt at the Marines, and moves ability scores into Dex with his new item to wear splint armor. Pulled from the sea by Roma and Linus. His mount, Pegasus, is a find-mount made over by Bob; Linus sets up a lab in his room ([[Session 023 — Choice for life|Episode 23]]).
+- Fires a swivel gun and necrotic bolt at the Marines, and moves ability scores into Dex with his new item to wear splint armor. Pulled from the sea by Roma and Linus. His mount, Pegasus, is a find-mount made over by Bob; Pegasus dies and Bob eats it; Linus sets up a lab in his room ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 

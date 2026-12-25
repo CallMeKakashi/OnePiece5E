@@ -19,9 +19,9 @@ The Sharkfin Pirates kill Rashid al-Saffar on [[Freefield]] and the crew and [[K
 
 ## Beats
 
-1. **The Sharkfins** — [[Joe -Mitchblade- Mitch|Joe Mitch]]'s crew kills [[Rashid al-Saffar]] and loots his house.
+1. **The Sharkfins** — [[Joe -Mitchblade- Mitch|Joe Mitch]]'s crew kills [[Rashid al-Saffar]].
 2. **Combat** — Baptiste's void arms, Malphas's Divine Smite, Bob's smoke; Mitch and the teleporter die.
-3. **Aftermath** — [[Eric]] is sent away; the loot pays for the repairs; the Sand Rats take the captives; no bounty, no level-up.
+3. **Aftermath** — [[Eric]] is sent away; Mitch's bounty share pays for the repairs, with upgrades still owed; the Sand Rats take the captives; no bounty, no level-up.
 
 ## Evidence
 

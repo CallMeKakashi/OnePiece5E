@@ -29,7 +29,6 @@ publish: true
 	- **[[Spider Nest Pirates]]**
 	- **[[Tremor]]**
 	- **Unaffiliated**
-		- [[Bore]]
 		- [[Bugor]]
 		- [[Jean]]
 		- [[Judge Valehart]]

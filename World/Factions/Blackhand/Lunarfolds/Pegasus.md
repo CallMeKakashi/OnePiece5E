@@ -11,7 +11,7 @@ foundry_live_slug: "pegasus"
 
 ## Description
 
-[[B.O.B]]'s mount, made by [[B.O.B|Bob]] from a find-mount.
+[[B.O.B]]'s mount, made by [[B.O.B|Bob]] from a find-mount. Dead: it dies in [[Session 023 — Choice for life|Episode 23]] and Bob eats it.
 
 ## Role
 

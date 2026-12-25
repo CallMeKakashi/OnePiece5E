@@ -44,6 +44,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Recognizes [[Informant (Loguetown)]] during confrontation on deck ("This one").
 
+## Episode 10
+
+- **Nightmare only**: attacks [[Baptiste]] in the crew's shared nightmare; in reality she is trapped in her own ([[Session 010 — Sea of Nightmares|Episode 10]]).
+
 ## Episode 11
 
 - Present in the Spider's Nest nightmare with [[Daniel]] and [[Ben]]. At [[W.G.A.R.]] she stays aboard ship ([[Session 011 — Welcome to the Jungle|Episode 11]]).

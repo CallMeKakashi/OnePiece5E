@@ -29,7 +29,7 @@ Nothing established in play.
 ## Episode 20
 
 - Offers to give the crew the money for [[Bramble]]'s ship repairs if they protect his plantation from pirates and bandits. Offers them captives "to pass the time", which is how the crew learns he is a slave trader ([[Session 020 — Price of Freedom Part 1|Part 1]]).
-- Killed by [[Joe -Mitchblade- Mitch|Joe Mitch]]'s Sharkfins, who loot his house. The loot bag later pays for the repairs ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- Killed by [[Joe -Mitchblade- Mitch|Joe Mitch]]'s Sharkfins. [[Malphas]] had taken money and maps from his room ([[Session 020 — Price of Freedom Part 2|Part 2]]).
 
 ## Build template (Foundry)
 

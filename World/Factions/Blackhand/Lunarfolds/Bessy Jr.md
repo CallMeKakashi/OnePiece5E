@@ -45,6 +45,14 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 12
+
+- Loses a limb in the [[Scorpion Unit]] fight (healed, not regrown) and is fed a butchered clown ([[Session 012 — Clown Tricks|Episode 12]]).
+
+## Episode 13
+
+- Leaves with [[Graff Bolt]] and [[Melina Celeste]] ([[Session 013 — The Reaper|Episode 13]]). She later rejoins the crew (DM, 2026-12-25).
+
 ## Episode 29
 
 - A wounded sea beast, not yet recognised by the crew as Bessie, arrives with Midori, and Linus expects her to recover in a few weeks ([[Session 029 — Realizing your Power|Episode 29]]).

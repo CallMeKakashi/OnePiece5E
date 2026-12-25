@@ -55,6 +55,15 @@ sources: [
 - **Contact made**: first meeting with [[Veyl Corven]] and [[Serica Corven]] of [[Sixfold]]; they “test the waters,” decline helping with the casino drink swap, and Veyl later removes nearby marines to prevent escalation.
 - **Mystery advanced**: [[Linus Marrow]] studies the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout and invites Saplea to the [[Armada|Armada]] to talk it through.
 - **Next-step set**: return toward Bramble’s office and proceed with the heist setup next session.
+- **Saplea in the flesh**: the crew sees [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] outside the Dreadnaught suit for the first time: a short girl with cat ears.
+- **Marines**: [[Roma]] and [[Baptiste]] each knock out one marine.
+- **[[Sixfold]] treaty**: the Sixfold mention a treaty ("we can't kill him"); its terms are unknown.
+- [[Bramble]] says [[Mira the Unbreakable|Mira]] warned them about [[Linus Marrow|Linus]].
+- **The ship**: salvaged near [[Reverse Mountain]], offered for ฿20,000,000 or for the job, with three weeks of supplies.
+- **Prep**: Saplea weights [[Bramble]]'s dice and brews an incapacitating drink, given to Baptiste.
+- **Casino intel**: [[Lucien]] runs it; [[Delroth Halward|Halward]] is reached by winning three games in turn.
+- **Linus** cannot phase through [[Seastone and Seastone Items|Sea Prism Stone]], refuses the heist and keeps the ring for now.
+- **Bounty**: the Dreadnaught's bounty is ฿50,000,000.
 
 ## Open threads
 
@@ -62,11 +71,12 @@ sources: [
 - **What’s in Bramble’s chest**: **Ongoing** — the chest is the job’s true objective; contents were not revealed in this session. **Update**: Bramble’s chest contained the **deed for his shop in Spirit Cliff**; he wanted it gone, and [[Delroth Halward|Halward]] later **increases the interest** pressure tied to it.
 - **Rings of Aegir (black ring)**: **Ongoing** — [[Linus Marrow]] is actively researching; Saplea has an open invitation to the [[Armada|Armada]] for details. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body via the rings, was beaten and is contained for now; the other two rings are still unaccounted for. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening and Aegir is trying to take control.
 - **Sixfold relationship**: **Ongoing** — the crew is on **good terms** with [[Veyl Corven]] and [[Serica Corven]]. **Ring familiarity** traces back to the **[[Virellis Kingdom|Virellis kingdom]] (New World)** thread. Update ([[Session 013 — The Reaper|S13]]): Veyl and Serica left for the South Blue.
+- **Sixfold treaty** ("we can't kill him"): terms unknown.
 
 ## Loot & changes
 
 - **Recovered from marines (market fight)**:
-  - 2 sets of special marine armor + boots
+  - 1 set of special marine armor, plus boots
   - Weapons tied to the armor (two blades + a gun powered by the suit, per table discussion)
   - Den Den Mushi **info phone** (face-ID “top bounties / local reports / connect to commander”) + Den Den Mushi **radio**; the info phone was destroyed by [[Veyl Corven]] the same session
 - **Operational changes**:

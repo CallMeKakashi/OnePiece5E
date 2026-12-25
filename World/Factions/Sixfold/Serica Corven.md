@@ -47,10 +47,12 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 ## Episode 4
 
 - Takes [[Roma]] and [[🎶 Red — “The Songbird of the Black Comet”|Red]] to the backyard for target practice with her gun arms and asks after [[Blackhand Cane|Black Hand]] ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Had a run-in with [[Blackhand Cane|Black Hand]], now reported missing, a couple of years back ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
 - Fights the crew at Spirit Cliff under [[Delroth Halward]]'s orders, mainly the transformed [[Roma]] at ground level, with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] also attacking her. Her cannon blast nearly wipes out the party.
+- Her cannon kills a marine guard ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
 
@@ -59,14 +61,16 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 ## Episode 6
 
 - [[Callisto]] facility: intimidates [[Daniel]]; helps evacuate civilians with [[Veyl Corven]]; island destruction aftermath.
+- Something she did opened the first ship's sails ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
 - Scrubs the deck for all three days of downtime. Tournament: beats [[Roma]] on captain [[Baptiste]]'s ruling (cannon ready); loses to [[Malphas]], who stays out of her reach in the air; guaranteed **3rd** ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
+- Is knocked out by [[Malphas]]'s neck strike ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Episode 9
 
-- Final crew rank **4th**; tells [[Malphas]] she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, accusing her over something involving "him"; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Final crew rank **4th**; tells [[Malphas]] she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, asking whether she knew what the fruit was when she sent "him" there; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 

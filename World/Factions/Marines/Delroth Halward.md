@@ -45,6 +45,7 @@ Nothing established in play.
 ## Episode 5
 
 - Ordered Sixfold to intercept the crew; target in the bank is the **chest** from [[Bramble]]'s job, not the decoy book or public ledger.
+- Appears in person and confronts [[Linus Marrow|Linus]] about the burned deeds. He held the town's debt deeds (no hostages) ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Related
 

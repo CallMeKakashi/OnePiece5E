@@ -55,6 +55,14 @@ Soefra was jealous of Cadence's childhood singing talent and had her masked earl
 
 The Emperor holds the **Voice Voice Fruit** (Special Paramecia), taken by killing the commoner who ate it before him.
 
+### Added at the re-grill (DM, 2026-12-25)
+
+- **Arrival** (recorded at the end of Episode 13's audio): the nobles take the crew's horses, and "Kira" says "she trapped me in a mirror world".
+- [[Coda]] offers the ship back if the crew leaves and lets the commoners die. The crew refuses.
+- The jaw-locks explode if the wearer goes too far away.
+- The fish-shaped healing chips are [[Roma]]'s own treats, not loot.
+- The other four of the [[Soundless 5]] show on the balcony, not matched to names: a huge armored man, a rope-and-gear man, a woman with a sniper rifle and a green-haired man with sickle blades.
+
 ## Open threads
 
 - **Vera (an [[Omen Sisters|Omen sister]])**: purpose on Decibella unknown; resembles Kira from a Baptiste/[[Kalla of Shandia|Kalla]] side mission; lied about ships to Riff; left after being freed by the crew. See [[Vera]]. Ledger.
@@ -62,15 +70,15 @@ The Emperor holds the **Voice Voice Fruit** (Special Paramecia), taken by killin
 - **Soundless Five keys**: five figures, one key each; only Coda named. The rest are filled in at the tower sessions. Update ([[Session 015 — Animal Within|S15]]): [[Synth]], [[Bass Tremor|Bass]] (House Tremor) and Coda fight; Synth is dead. Update ([[Session 016 — Broken Promises|S16]]): Rhythm, [[Treble]], Bass and Coda are dead or beaten, so all five are resolved.
 - **Override Disc**: held by [[Riff Sin]]. **Resolved** ([[Session 017 — Agony of Choas|S17]]): the jaw locks went off with the tower.
 - **The mermaid / Babylon**: Baptiste-only secret; later mermaid mentions (S17, S19, S24.5) unconfirmed until those are grilled. Update ([[Session 017 — Agony of Choas|S17]]): Baptiste dreams of the mermaid as a happy memory; the party still doesn't know. Update ([[Session 024.5 — Interstitial RP|S24.5]]): [[The Ace|Ace]] links Haruki's Gambino job to talk of a mermaid.
-- **Emperor stirring**: if he wakes fully, the crew "bows." [[Voice Voice Fruit]]. Update ([[Session 016 — Broken Promises|S16]]): he wakes when Riff pulls a cable and says "Hold"; the crew freezes. **Resolved** ([[Session 016 — Broken Promises|S16]]): Baptiste kills him.
+- **Emperor stirring**: if he wakes fully, the crew "bows." [[Voice Voice Fruit]]. Update ([[Session 016 — Broken Promises|S16]]): he wakes as Riff approaches and says "Hold"; the crew freezes. **Resolved** ([[Session 016 — Broken Promises|S16]]): Baptiste kills him.
 - **Sloan's council** vs Riff: the commoners distrust the crew and House Sin.
 - **Crew's ship**: Riff says House Tremor has probably seized it. Update ([[Session 016 — Broken Promises|S16]]): safe on the shore.
 
-Resolved this session: Soefra/Cadence history, the Opera House hostage, Cadence rescued, Woofer dead. (The twins survive and reappear in [[Session 016 — Broken Promises|S16]].)
+Resolved this session: Soefra/Cadence history, the Opera House hostage, Cadence rescued, Woofer dead. (The twins survive and reappear in [[Session 016 — Broken Promises|S16]], where [[Roma]] kills [[Sephra Anthem]].)
 
 ## Loot & changes
 
-- Four whistles or bells from the Echo spies and troopers; fish-shaped "pump-up" chips.
+- Four whistles or bells from the Echo spies and troopers. (The fish-shaped chips are Roma's treats, not loot.)
 - No baton, collars or dial in canon. Malphas's ear damage was temporary.
 - Baptiste: first sign of Conqueror's Haki. Everyone except Baptiste has inspiration and spends it on the bell shot.
 - Level-ups are triggered by the next session's 1v1 fights (Roma goes fighter for Action Surge).

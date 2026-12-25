@@ -25,6 +25,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 14
+
+- Appears on the balcony in a white coat with a microphone and offers the crew their ship back if they leave and let the commoners die. Refused, Coda sets the game of five keys ([[Session 014 — The Decibel Decree|Episode 14]]).
+
 ## Episode 15
 
 - Fights [[Baptiste]] at the top of the tower. The Emperor gave him the power of mimicry: he imitates techniques he has personally seen. Shows Unity War footage of [[Horus]]'s Devour Devour power erasing the battlefield, and fires a void attack from a ring of his fingers that deletes part of the wall. Pulls a rapier and a black-covered blade from a pocket-space (the Blackhand technique); the black blade misses and cuts half the tower.

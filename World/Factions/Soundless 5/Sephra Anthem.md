@@ -15,7 +15,7 @@ Twin sister of [[Lady Soefra Anthem]]; tall and glass-dressed, like her.
 
 ## Role
 
-The only Decibellan noble still alive; probably has some Anthem troops with her (DM, 2026-12-24).
+**Dead.** Killed by [[Roma]] in Episode 16 (DM, 2026-12-25).
 
 House Anthem, the Emperor's elite. Guards the Opera House with her sister.
 
@@ -29,8 +29,8 @@ Nothing established in play.
 
 ## Episode 14
 
-Pulls [[Cadence]] through a window mid-fight to take her hostage; the party rescues Cadence and the twins survive (the DM corrected an earlier note that they died) ([[Session 014 — The Decibel Decree|Session 14]]).
+Pulls [[Cadence]] through a window mid-fight to take her hostage; the party rescues Cadence and both twins survive that fight ([[Session 014 — The Decibel Decree|Session 14]]).
 
 ## Episode 16
 
-- Cannot speak (Riff crushed her throat). Escapes with her twin [[Lady Soefra Anthem]] ([[Session 016 — Broken Promises|Episode 16]]).
+- Cannot speak (Riff crushed her throat). Killed by [[Roma]]'s skillet; [[Lady Soefra Anthem]] escapes ([[Session 016 — Broken Promises|Episode 16]]).

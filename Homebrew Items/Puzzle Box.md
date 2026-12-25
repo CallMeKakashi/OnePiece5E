@@ -19,3 +19,7 @@ aliases:
 - [[Session 008 — The Lunarfold Tournament Part 1|Session 8]]
 - [[Session 009 — The Lunarfold Tournament Part 2|Session 9]]
 - [[Session 017 — Agony of Choas|Session 17]]
+
+## Episode 8
+
+- The crew suspects it holds a devil fruit ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).

@@ -10,5 +10,5 @@ Traveling circus-slave trade ring (also referenced as Ring of Clowns). A circus 
 ## Members
 
 - [[Giggles D. Cloud]] — captain, killed by the crew in Session 12
-- [[Bubbles D. Clown]] — handler of Bessie Jr, turned against the circle and now travels with the crew
+- [[Bubbles D. Clown]] — handler of Bessie Jr, turned against the circle and travelled with the crew until leaving with Graff Bolt and Melina Celeste
 - [[Rashid al-Saffar]]

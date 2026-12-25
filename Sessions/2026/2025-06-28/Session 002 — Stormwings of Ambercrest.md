@@ -18,7 +18,7 @@ sources: [
 ## TL;DR
 
 - On the docks at [[Ambercrest]], the crew loots a tent; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] integrates chain mail into the Dreadnaught suit while [[Roma]]’s breakfast reveals a grim detail about “[[Kirro King|Kirro]]” ([[Kirro King]]).
-- The party reunites with [[Linus Marrow]] and recruits [[Baptiste]] at the docks — the “winged ally.”
+- The party reunites with [[Linus Marrow]] at the inn and recruits [[Baptiste]] at the docks — the “winged ally.”
 - They set sail **southwest (~3 days)** toward [[Spirit Cliff]]; Saplea drops the fake voice and starts learning navigation.
 - A storm-driven **Sea King** encounter nearly wrecks the ship; [[Roma]] lands the finishing blow.
 - A Den Den Mushi call from [[Mira the Unbreakable|Mira]] warns: **Marine base at Spirit Cliff**, hide Baptiste’s wings, watch for [[🎶 Red — “The Songbird of the Black Comet”|Red]]’s past catching up, and head toward [[Bramble]] for a Grand Line–capable ship.
@@ -53,6 +53,11 @@ sources: [
 - **Conflict resolved**: Sea King defeated in storm; ship survives but is blood-soaked (later “cleaned” via Linus phasing the remains/blood out into the sea).
 - **Info revealed**: Mira warns about Spirit Cliff’s [[Marines]], secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[Sixfold]]; Red is warned about “[[Tusk]]’s men” operating near Spirit Cliff.
 - **Ambercrest context**: [[Ambercrest]] is an East Blue lumber island east of [[Blackwater Isle]]. Before departure, the crew had an encounter with [[Kirro King|Kirro]] near his forest stronghold, backed by hired bandits.
+- **Kirro**: [[Roma]] killed [[Kirro King]] in Episode 1; only Roma and [[🎶 Red — “The Songbird of the Black Comet”|Red]] ate the body.
+- **Sora leaves**: [[Sora]] leaves the crew, leaving [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] the map and navigation supplies.
+- **No answer from [[Blackhand]]**: the First Fleet does not respond, and [[Mira the Unbreakable|Mira]] has had no reply from [[Blackhand]] either.
+- **Backup**: Mira asks for backup and gives the route through [[Reverse Mountain]] and the [[Calm Belt]].
+- **Sea King**: [[Linus Marrow|Linus]] takes a blood sample to test for poison; no result yet.
 
 ## Open threads
 
@@ -62,20 +67,24 @@ sources: [
 - **[[Linus Marrow]] and [[Sixfold]]**: **Updated / resolved for now** — after Spirit Cliff, [[Linus Marrow|Linus]] split off to take care of [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]].
 - **Ship problem**: **Resolved** — the crew met [[Bramble]] and completed a job for him; in return, Bramble provided them a **new ship**.
 - **In-world dating**: Anchored approximately to `[[1478-03moon [Newspaper] Blackhand Shows True Colors — Ambercrest]]` (session is the day before).
+- **Blackhand unreachable**: the start of the missing-old-man thread ([[Blackhand Cane]]).
+- **Sea King poison test**: result pending.
 
 ## Loot & changes
 
-- **Loot recovered (Ambercrest tent / docks)**:
+- **Loot recovered (tent at the hideout)**:
   - Chain mail (integrated into Saplea’s Dreadnaught suit; AC increase per table ruling)
   - 17 pellets (ammo)
   - 8 sets of leather armor (sold/traded)
-  - “Schmidt tires” / “smitty tires” (sold)
+  - 4 scimitars (sold)
 - **Purchases / trades**:
   - Saplea: **Jet dial** (100,000 berries; immediately expended while testing), plus a captain wood carving (20,000 berries)
   - Red: **Studded leather armor** (trade/exchange arranged at marine surplus shop)
   - Roma: **Heat dial** (50,000 berries; “for boiling water”)
 - **Money gained**:
-  - Sold/traded bulk leather armor + tires for **150,000 berries** (per transcript shop deal)
+  - 4 scimitars sold for **100,000 berries**; leather sold for **50,000 berries**
+  - Saplea sold the scale mail for **75,000 berries**
+  - 10 days of rations bought for **25,000 berries**
 - **Notable “changes”**:
   - Saplea makes progress on the [[Puzzle Box|puzzle box]] (6 of 100).
   - Linus uses his phasing ability to remove Sea King remains/blood from the deck (ship state reset).

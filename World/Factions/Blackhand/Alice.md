@@ -47,6 +47,7 @@ Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 ## Episode 17
 
 - Malphas's sister is expected near the North Blue convergence: sightings point there along with Zim and Droven. Malphas recognises a name on a message piece Riff hands him ([[Session 017 — Agony of Choas|Episode 17]]).
+- Riff's message says she is escaping; Malphas confirms to Baptiste it is their sister ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 25
 

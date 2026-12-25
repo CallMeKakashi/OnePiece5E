@@ -34,7 +34,7 @@ RyeNera was part of the founding-era experiments on [[Callisto]]. Survivors of t
 
 ## Episode 6
 
-- Dropped out of a tree by [[Hallow]] in the graveyard; crushes his head. Heals and raises zombies from the graves, until [[Roma]] cuts off a healing tendril and [[Ben]] kills it ([[Session 006 — Hallow's End|Episode 6]]).
+- Dropped out of a tree by [[Hallow]] in the graveyard; crushes his head. Heals and raises zombies from the graves, until [[Ben]] kills it ([[Roma]]'s swipe at a healing tendril misses) ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Related
 

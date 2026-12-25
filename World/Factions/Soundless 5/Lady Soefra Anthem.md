@@ -14,7 +14,7 @@ Tall, slender woman wearing a dress made of stained glass and carrying a baton. 
 
 ## Role
 
-**Dead.** Of the Decibellan nobles only [[Sephra Anthem]] is still alive (DM, 2026-12-24).
+**Alive and at large**; probably has some Anthem troops with her (DM, 2026-12-25).
 
 One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
@@ -32,7 +32,7 @@ Twin sister of [[Sephra Anthem]]. Was jealous of [[Cadence]]'s childhood singing
 
 ## Episode 16
 
-- Heals the whole crew with a high note when [[Riff Sin]] holds a shotgun to her head, then escapes with her mute twin [[Sephra Anthem]] while the guards follow ([[Session 016 — Broken Promises|Episode 16]]).
+- Heals the whole crew with a high note when [[Riff Sin]] holds a shotgun to her head, then escapes with the guards. Her mute twin [[Sephra Anthem]] is killed by [[Roma]] ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Build template (Foundry)
 

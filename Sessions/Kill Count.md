@@ -8,32 +8,37 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-12-24). Sessions 35 onward have not been grilled yet.
+Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-12-24), plus the Episodes 2–23 re-grill (2026-12-25). Sessions 35 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
 | PC | Kills | Notes |
 |----|-------|-------|
-| [[Baptiste]] | 12 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
-| [[Roma]] | 12 + 10 to 20 | The storm Sea King, Treble; in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
-| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 13 | Malphas: an Echo spy (S14), Bass (S16); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
+| [[Baptiste]] | 13 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
+| [[Roma]] | 18 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
+| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 20 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
 | [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32; a Scylla in S33. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
 
 | Session | Who died | Killed by | Source |
 |---------|----------|-----------|--------|
+| Episode 1 (told in [[Session 002 — Stormwings of Ambercrest\|S2]]) | [[Kirro King]] | Roma | DM |
 | [[Session 002 — Stormwings of Ambercrest\|S2]] | Sea King (the storm) | Roma (finishing blow) | S2 TL;DR |
+| [[Session 012 — Clown Tricks\|S12]] | [[Kyle Bloodfin]] | Baptiste and Malphas (shared; counted for both) | S12, DM |
 | [[Session 014 — The Decibel Decree\|S14]] | Echo spies (count not given; one fled) | Malphas (1 spy, with his tuning fork); Baptiste's two were knocked out and poisoned themselves | S14, PC pages |
 | [[Session 014 — The Decibel Decree\|S14]] | [[Baron Woofer]] | Baptiste (ruptured his speaker armor); Malphas assisted (stomp shattered the armor) | S14 outcomes |
 | [[Session 014 — The Decibel Decree\|S14]] | Opera House backstage guard | Baptiste (punch) | S14 |
 | [[Session 014 — The Decibel Decree\|S14]] | A Mezzo trooper | Bob (shot to the head) | S14, DM |
 | [[Session 016 — Broken Promises\|S16]] | Rias Decibel (the Emperor) | Baptiste (swing that snapped his head) | S16, DM |
+| [[Session 016 — Broken Promises\|S16]] | [[Sephra Anthem]] | Roma (skillet) | S16, DM |
 | [[Session 016 — Broken Promises\|S16]] | Bass Tremor | Malphas | S16, DM |
 | [[Session 016 — Broken Promises\|S16]] | Treble | Roma (Sulong form) | S16 |
 | [[Session 016 — Broken Promises\|S16]] | Coda | Baptiste (head slam) | S16 |
 | [[Session 020 — Price of Freedom Part 2\|S20 P2]] | Sharkfin teleporting fighter | Baptiste (punch through the sword) | S20 P2 |
 | [[Session 021 — House of Justice\|S21]] | 2 Marines burned in the cathedral | Baptiste | S21 |
+| [[Session 023 — Choice for life\|S23]] | 3 boarders and 3 big-cannon crew | Malphas | S23, DM |
+| [[Session 023 — Choice for life\|S23]] | 4 Marines (air elemental whirlwind) | Roma | S23, DM |
 | [[Session 024 — The Friendly Baron\|S24]] | Robber (wooden knife) | Roma (pan) | S24 |
 | [[Session 024 — The Friendly Baron\|S24]] | Marine (knocked out, then killed) | Roma | S24 |
 | [[Session 024 — The Friendly Baron\|S24]] | Marine who shot Roma through the neck (33 damage) | Roma (battered his chest) | S24 |
@@ -60,16 +65,17 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 | S25 | Did the Marine Baptiste shot twice with his revolvers (badly hurt, still alive) die? Not counted. Also not counted: the saber-tooth's kill (Bob's pet), Goru's and Jack's kills, Alice's fire and the sinking ship. Malphas's lightning hit but no death was stated. |
 | S24 | How many civilians did Roma kill in the red-light district (his first victim had his face ripped off), and did Angelica or Luca die? Not counted. |
 | S24 | Exact number of Marines in the market (10 to 20, per the DM). Counted at the floor of 10. |
+| S20 P2 | A second man dies in the fight ("Alright, I'll kill him… He just died"): who, and by whom? Not counted |
 | S20 P2 | Who killed Captain [[Joe -Mitchblade- Mitch\|Joe Mitch]]? (Baptiste, Malphas or Bob; the note says only "Mitch and the teleporter die") |
 | S21 | Did the Marine Baptiste punched through the wall die? The Marines treat him as dead, but Baptiste did not know. |
-| S22 | Did the Marine gunners Malphas shot at as the ship left the cave die, and how many? |
-| S23 | Naval battle: how many Marines died and who killed each? Malphas's lightning exploded the big cannon and killed the top-deck crew; Bob's necrotic bolt dropped a boarder; boarders were also killed by shots and one thrown overboard (Baptiste's astral arms). No counts are given in the transcript, so none are counted. Did the chasing warship sink after the sea king? |
+| S23 | Naval battle: beyond Malphas's six and Roma's four, how many Marines died and who killed each? Did the chasing warship sink after the sea king? |
 | S14 | The other Mezzo troopers (the rest are said to be dead) and the second dead Echo spy: who killed them? |
-| S12 / S13 / S5.5 | Giggles and the Circle of Clowns, Kyle Bloodfin and the Core chimeras are credited to "the crew" only |
+| S12 / S5.5 | Giggles and the Circle of Clowns and the Core chimeras are credited to "the crew" only |
 | S21 | Should Roma's jailbreak (prisoners and civilians killed in the riot) count against Roma? Not counted for now |
 
 ## Not counted
 
+- **Raised zombies** (S6) do not count as kills.
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
-- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S23 (no confirmed counts; see "Needs DM confirmation"), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
+- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
 - **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6).

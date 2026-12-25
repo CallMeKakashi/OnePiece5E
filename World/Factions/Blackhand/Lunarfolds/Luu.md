@@ -35,6 +35,14 @@ Nothing established in play.
 - [[Session 026 — Daliance of Hearts|Session 26]]
 - [[Session 034 — Linus' Hunch|Session 34]]
 
+## Episode 18
+
+- Looked after with the animals Riff gave the crew (the "wolf" and "dog" are both Luu) ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+
+## Episode 19
+
+- Wins the Battle of Beasts in the [[Davy Back Fight]] ([[Session 019 — The Walking Dead|Episode 19]]).
+
 ## Related
 
 - [[Lunarfolds]]

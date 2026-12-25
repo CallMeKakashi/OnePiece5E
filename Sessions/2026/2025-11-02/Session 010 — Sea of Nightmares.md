@@ -70,11 +70,12 @@ aliases:
 - Everyone wakes exhausted (1 level; Bob 2). The Spider's Nest crew and Veyl and Serica are still asleep, sweating and clawing at their necks; nothing wakes them.
 - Bob's Detect Magic traces purple energy threads from each sleeper to **Veyl's blue box**, where the two rings are joined end to end like an infinity symbol and glowing purple. They are **[[Kirro King|Kirro's]] black ring** and **the ring Malphas and Bob brought from the North Blue** (DM, 2026-10-01).
 - After a skill challenge, **Baptiste puts both rings on** (ring finger and pinky). They latch onto him, can't be pulled off, and separate onto the two fingers. A Charisma check lets him sense flashes of the others' nightmares.
-- Bob casts Identify (paid for with about 100,000 berries' worth of stolen valuables): the familiar darkness and voices whisper "**connect the strings**". Bob's theory: the rings feed on emotions, objects or memories, here by feeding nightmares; a dreamer wakes only by willingly dying in the dream or by someone breaking the cycle; touching the ring connects you to a shared nightmare.
+- Bob casts Identify (paid for with about 100,000 berries' worth of stolen valuables): the familiar darkness and voices whisper "**connect the strings**", and a voice says "come and get me, free your friends" (speaker unnamed). Bob's theory: the rings feed on emotions, objects or memories, here by feeding nightmares; a dreamer wakes only by willingly dying in the dream or by someone breaking the cycle; touching the ring connects you to a shared nightmare.
 
 ### Nightmare 3 — Veyl and Serica's throne room
 
 - The crew enter by touching the ring: a bloodied hallway full of dead soldiers, leading to the **Virellis throne room**. Serica lies with one arm torn off. A floating figure covered in purple crystals, hollow-headed with golden strands leaking from its skull and wearing **all five rings**, holds Veyl by the neck. Serica, despairing: "He killed **[[Vireth]]**."
+- Baptiste reaches for the **bell fragment**, and the patron's head turns towards him.
 - Bob talks Serica back into fighting; Malphas shocks Veyl out of his despair ("I won't let yours be taken the same as mine"). The figure fights as a Hexblade warlock: Finger of Death kills Bob; later Circle of Death kills Veyl and Serica, leaves Baptiste unconscious and knocks Malphas out of bird form. Roma stays standing and talks to it.
 - The figure realises it is caught in one of its own conjured nightmares. It pulls Baptiste close: "**I am your patron.** Child, I became your patron as soon as you put those rings on." It wants Baptiste to **find its vessel and revive it** so it can conquer the world, and to find the rest of the rings. Baptiste's deception fails and he refuses; the patron vows to haunt him "every waking moment" until he gives in. "We will have our meeting next time."
 - *DM note*: the patron is **[[Aegir]]**; the party learns the name later. In the past it possessed **[[Cecil Cindross]]**, the usurping youngest son of [[Virellis Kingdom|Virellis]], through a single ring; the nightmare version wore all five.
@@ -99,6 +100,7 @@ Cross-session ledger: [[Open Threads]].
 - **Baptiste — Rings of Aegir (×2)**, treated as a magic item rather than a respec: Wisdom-based warlock casting with **8 ring slots** (Eldritch Blast, Hex, Hellish Rebuke, Darkness, Mirror Image; each use spends a slot), **two Warlock spell slots** with any two Warlock spells, Agonizing Blast, Devil's Sight. Each long rest: DC 13 Wisdom save, or nightmare visions and a level of exhaustion; failing three nights in a row temporarily shifts his alignment to evil.
 - **Inspiration**: 1 each; spends as a spontaneous haki trigger.
 - **Exhaustion**: 2 each; Bob 4.
+- **Ring power scales** with the number of rings: with only one, the abilities are weaker.
 
 ## Links
 

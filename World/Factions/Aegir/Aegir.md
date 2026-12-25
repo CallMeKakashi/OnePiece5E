@@ -13,6 +13,10 @@ Antagonist force — **Control** and **Dominian** forms.
 - [[Aegir (Control)]]
 - [[Aegir (Dominian)]]
 
+## Episode 10
+
+- First claims [[Baptiste]] in the throne-room nightmare ("I am your patron, child"), and turns towards Baptiste's bell fragment ([[Session 010 — Sea of Nightmares|Episode 10]]).
+
 ## Episode 16
 
 - Aegir offers to save Baptiste from [[Coda]] in exchange for being taken to his vessel; Baptiste refuses and makes his flames himself. Aegir says he had been away because taking Baptiste's wings was not that easy. A third ring of Aegir fuses onto Baptiste in the Emperor's control room ([[Session 016 — Broken Promises|Episode 16]]).

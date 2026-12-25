@@ -32,6 +32,10 @@ Nothing established in play.
 
 Brother of [[Dravos]], and [[Goro]]'s right hand in the Second Fleet.
 
+## Episode 9
+
+- [[Zim]] reports that he attacked a North Blue Marine post, where another white-haired, red-eyed flyer was seen, and has since been captured ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+
 ## Episode 17
 
 - Captured by the Marines while rescuing [[Alice]]. [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] wants him back, having heard from Mira; he is the only clue to Goro's missing Second Fleet ([[Session 017 — Agony of Choas|Episode 17]]).

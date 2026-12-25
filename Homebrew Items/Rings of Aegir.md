@@ -37,3 +37,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 - Origin (Aegir / Germa / Cipher Pol / Sixfold involvement).
 - Where are the other three rings, and what is the patron's vessel?
 - What it means for Kirro’s missing ship/crew thread.
+
+## Episode 10
+
+- Power scales with the number worn: with only one ring the abilities are weaker ([[Session 010 — Sea of Nightmares|Episode 10]]).

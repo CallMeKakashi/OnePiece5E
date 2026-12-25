@@ -56,7 +56,7 @@ aliases:
 2. Riff knocks Synth out with a rubber shot to the face, takes the key from his neck and spares him, since he is family. Cade stands over him.
 3. Within minutes Synth wakes and stabs himself in the neck with a vial marked "6/6" that forms an infinity symbol. He decays into a feral, llama-shaped beast with glowing yellow eyes and green liquid on his face. This is a serum similar to the chimera serum from earlier.
 4. The beast fills the arena with a lightning field between the rods (Hunger of Hadar-style damage). Riff and Cade both go down.
-5. [[Dravos]] arrives through a PVC pipe (his Toneru Toneru no Mi), pulls Cade out, and heals him with a vial in the neck. He says "the captain said you're supposed to help". He has grabbed the tower key from the downed Riff. He sends Cade back into the fight with a thumbs-up and tries to hold the beast with PVC pipes, but cannot.
+5. [[Dravos]] arrives through a PVC pipe (his Toneru Toneru no Mi), pulls Cade out, and heals him with a vial in the neck (he also heals the downed Riff, with the "Captain's special brew"). He says "the captain said you're supposed to help". He takes the tower key from the downed Riff and still holds it at the end. He sends Cade back into the fight with a thumbs-up and tries to hold the beast with PVC pipes, but cannot.
 6. Riff's rubber shot tears Synth apart (his skin breaks down), and he reverts to a wrinkled corpse in Cade's arms. Cade lays him down and closes his eyes. Riff leaves the body there and they start up the ladder.
 
 ### Malphas vs Bass
@@ -93,7 +93,8 @@ The session ends with a long argument about the promised mid-combat level-up, th
 ## Loot & changes
 
 - Cade healed by Dravos's vial (about 20 HP and 11 temp HP).
-- Riff holds the tower key taken from Synth. Synth is dead.
+- Dravos holds the tower key Riff took from Synth. Synth is dead.
+- [[Malphas]] and [[Baptiste]] still hold unused [[Callisto]] serums.
 - Table: no mid-combat level-up granted; the DM considers a flashback-style restoration for future boss fights.
 
 ## Links

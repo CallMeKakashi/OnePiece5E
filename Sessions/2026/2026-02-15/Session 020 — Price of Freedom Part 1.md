@@ -19,7 +19,7 @@ aliases:
 
 - The crew sails from [[Decibella Kingdom|Decibella]] under its own flag for the first time and leaves a spare with [[Riff Sin]].
 - They put in at [[Freefield]] for ship repairs and supplies. [[Bramble]] quotes the repair price and Mayor [[Rashid al-Saffar]] offers to cover it if the crew protects his chili plantation from pirates and bandits.
-- The crew meets [[Khael Dhamar]]'s raiders at the plantation and fights them. Talking to Rashid's captives shows the mayor is a slave trader (he offered them to the crew "to pass the time").
+- Talking to Rashid's captives shows the mayor is a slave trader (he offered them to the crew "to pass the time"). The crew goes out to meet [[Khael Dhamar]]'s raiders.
 
 ## Cast
 
@@ -39,20 +39,23 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 1. **Departure.** The crew raises its own flag at last and leaves a spare flag with [[Riff Sin]].
 2. **Freefield.** They stop for ship repairs and supplies, including materials to reinforce the cage for their pets (the sabre-toothed tiger and the other animals from Decibella).
 3. **The noble cover.** The crew passes itself off as nobles of a forgotten Lunar house that helped the Decibella rebellion and is rebuilding.
-4. **The offer.** [[Bramble]] quotes the repair price. Mayor [[Rashid al-Saffar]] offers to give the crew the money in exchange for protecting his chili plantation from pirates and bandits.
-5. **The truth.** The crew first moves to stop [[Khael Dhamar]]'s raiders. They talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Part 1 ends as the fighting starts.
+4. **The offer.** [[Bramble]] quotes the repair price: 20 million, bargained down to 10 million. Mayor [[Rashid al-Saffar]] offers to give the crew the money in exchange for protecting his chili plantation from pirates and bandits.
+5. **The truth.** First they talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Then [[Khael Dhamar]]'s raiders come and the crew goes out to see them; while the break-in goes on, [[Malphas]] takes money and maps from Rashid's room. The [[Sharkfin Pirates]] arrive after that.
+6. **The horse.** [[B.O.B|Bob]] turns a horse into a miniature cyborg he controls by telepathy.
 
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
 
-- **Bramble's quote**: the repair price itself is not recorded.
+- **Bramble's quote**: 20 million bargained to 10 million; superseded by Mitch's bounty in Part 2.
 - **The crew's flag**: design not recorded.
 - **Riff's spare flag**: left with Riff on Decibella.
 
 ## Loot & changes
 
 - **Crew**: own flag raised; spare flag left with [[Riff Sin]].
+- **[[Malphas]]**: money and maps from Rashid's room.
+- **[[B.O.B|Bob]]**: a miniature cyborg horse.
 
 ## Links
 

@@ -20,7 +20,8 @@ aliases:
 - The crew subdues the [[Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[B.O.B]] turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
 - Captain **[[Giggles D. Cloud]]** is questioned and killed; every other clown dies in combat.
 - A den den mushi reaches a slave-trade contact. [[Baptiste]] impersonates Bubbles and asks for a reward for delivering the ship intact.
-- The crew takes a long rest on Bessie Jr's back at sea and heads back to [[W.G.A.R.]], where they learn the [[Spider Nest Pirates|Spider's Nest]] has already left.
+- The crew takes a long rest on Bessie Jr's back at sea and heads back toward [[W.G.A.R.]].
+- The [[Shadow Guild]]'s Scorpion Unit attacks: [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]], and [[Esper Grimrose]] is captured.
 
 ## Cast
 
@@ -38,6 +39,8 @@ aliases:
 - [[Bubbles D. Clown]] — Bessie Jr's handler; the crew call him **Bessie Senior**
 - [[Bessy Jr|Bessie Jr]] — Giant Crab Sea King
 - Slave-trade contact on the den den mushi (name unknown)
+- [[Kyle Bloodfin]] — [[Shadow Guild]] Scorpion Unit (dies)
+- [[Esper Grimrose]] — Shadow Guild Scorpion Unit (captured)
 
 ## Where/When
 
@@ -52,23 +55,31 @@ aliases:
 - **Bessie Jr**: the ship is carried by a crab Sea King. She reaches up at the crew and grapples one of them; Veyl distracts her while [[Baptiste]] levitates [[Roma]] above the water to hit her. They try to stop the ship without killing the crab.
 - **The handler**: Bob feeds treats to the crab, then uses Animal Handling on the handler Bubbles instead ("he doesn't respect you or Bessie"). With promises of freedom, food and good treatment for both, Bubbles turns on the clowns and agrees to take them back toward W.G.A.R. The crew bonds with him and nicknames him **Bessie Senior**.
 - **Giggles**: questioned, he keeps yelling at Bubbles, and the crew kills him afterwards. All the other clowns die in combat. No slaves were aboard.
+- **Scorpion Unit attack**: the [[Shadow Guild]]'s Scorpion Unit comes after the crew ([[Kyle Bloodfin]], a bull shark fishman, and [[Esper Grimrose]]). Open season has been declared on all [[Blackhand]] crew since [[Blackhand Cane]]'s disappearance. [[Bessy Jr|Bessie Jr]] loses a limb; it is healed, not regrown. Kyle gets [[Roma]]'s neck in his jaws, and [[Baptiste]] and [[Malphas]] punch him in the head together and kill him.
+- **Esper**: captured and interrogated; she is after revenge for her brother in the [[Reaper Unit|Reaper unit]]. [[Veyl Corven|Veyl]] takes responsibility for her and stops the party from killing her.
+- **The clown's body**: Roma butchers and spices it and feeds it to Bessie.
+- **Deity scene**: [[Malphas]] refuses a deity's offer again ("He's immortal. He needs me more than I need him").
+- **Bounty posters** arrive: [[B.O.B|Bob]] is "Hex Machina", there is a "Guillotine Liz", and there is news of [[Cline The Plague|Cline]].
+- **The reporter**: [[Baptiste]] calls [[Zim]] and asks her to give the island evidence to a trusted reporter: "I want [[Mugen Industries|Mugen]] to go down."
 - **The call**: the crew searches the bodies and tries a den den mushi. A slave-trade contact picks up and says to bring the captured slaves to South Blue. Baptiste impersonates Bubbles and asks for a reward for returning the ship intact with the "captured crew". The clowns were already dead.
-- **Rest**: the crew takes a long rest on Bessie Jr's back mid-ocean, then rides her back to W.G.A.R. Arriving there they learn [[Daniel]], [[Ben]] and [[Chloe]] (the Spider's Nest) have already left.
+- **Rest**: the crew takes a long rest on Bessie Jr's back mid-ocean, heading back to the reserve island. The session ends at sea.
 
 ## Open threads
 
 Cross-session ledger: [[Open Threads]].
 
 - **The slave-trade contact**: unnamed, believes the clowns are bringing slaves and the ship to South Blue. What happens when nobody shows, or if the crew goes?
-- **Bessie Jr and Bubbles**: now travelling with the crew. Resolved in [[Session 013 — The Reaper|S13]]: [[Graff Bolt]] and [[Melina Celeste]] asked for them, the crew refused and was knocked out, and the pair now wait at the beach.
+- **Bessie Jr and Bubbles**: now travelling with the crew. Resolved in [[Session 013 — The Reaper|S13]]: they leave with [[Graff Bolt]] and [[Melina Celeste]] (DM, 2026-12-25).
 - **The Spider's Nest left W.G.A.R.** without the crew: where, and did they report to [[Simon The One Armed Tyrant|Simon]]? ([[Session 013 — The Reaper|S13]]: they fought off [[Kyle Bloodfin]] and [[Esper Grimrose]] and left before Graff arrived.)
 - **Clowns' ship and loot**: the den den mushi and ship's fate are not recorded.
+- **The reporter**: Zim is to find a trusted reporter to expose Mugen.
 
 ## Loot & changes
 
 - **Crew**: long rest taken on Bessie Jr's back. No deaths among the PCs. Roma's food and treats spent on the crab and handler.
 - **New allies**: Bessie Jr and Bubbles D. Clown ("Bessie Senior").
-- **Dead**: Giggles D. Cloud and the rest of the Circle of Clowns.
+- **Weapons**: [[Baptiste]] takes one of Esper's poison daggers; Bob and Roma help themselves to her weapons.
+- **Dead**: [[Kyle Bloodfin]]; Giggles D. Cloud and the rest of the Circle of Clowns.
 
 ## Links
 

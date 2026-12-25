@@ -55,6 +55,15 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **Keys lifted**: [[🎶 Red — “The Songbird of the Black Comet”|Red]] (in marine boots/guise) hides in the bathroom; Halward drinks the drugged wine (Saplea’s own) and passes out there, and Red drags him into a stall, takes his **keys** and glimpses a small notebook tied to Halward’s corruption.
 - **Also**: [[Linus Marrow]] checks Saplea’s catatonic shocks; Veyl drinks a test sample of the wine and passes out briefly; [[Serica Corven|Serica]] takes Roma and Red to target practice; [[Lucien]] offers Baptiste work for the World Government Bank.
 - **Exit without a fight**: marines get suspicious but don’t fully connect the dots before the crew leaves; the plan pivots to “hit the bank immediately” next session.
+- **Hybrids**: [[Linus Marrow|Linus]] talks about hybrids, the worst case being that "they die at birth"; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] says their body has been trying to kill them for 19 years.
+- **The armour** belonged to Linus's friend, who was Saplea's father.
+- **Ring lore**: a bigger ring "went out with a boom". [[Vireth]] and [[Liz]] found scriptures picturing the rings, and Linus sent [[Blackhand]] a copy.
+- **Card tricks**: [[Baptiste]] learns card tricks from [[Veyl Corven|Veyl]], a lasting gain.
+- **Black Hand** is reported missing; [[Serica Corven|Serica]] had a run-in with him a couple of years back.
+- A gambler called "Hooks" plays dice with Baptiste.
+- **Sixfold vs Linus**: Veyl and Linus disagree on whether the crew can be trusted with the ring business.
+- Linus asks Saplea to hold the ring for a while (it later passes to Veyl; DM).
+- The crew gets a private radio frequency and a den den mushi that is still locked.
 
 ## Open threads
 
@@ -63,6 +72,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **Rings of Aegir / scriptures**: **Ongoing** — who made the rings, what the “entities” are, and what happened to Kirro’s ship/crew. Update ([[Session 025 — Fire Storm|S25]]): [[Aegir]] is in the rings and three are on Baptiste (S17); Kirro's ship and crew are still unknown.
 - **Sixfold entanglement**: **Updated** — the crew is on **good terms** with [[Sixfold]] at this point. Sixfold are familiar with the ring from a prior encounter in the **[[Virellis Kingdom|Virellis kingdom]]** (New World).
 - **Ship purchase math**: **Resolved** — at this point the take is ~9.1M toward a ~20M ship quote (per table talk), but in the end the **chest job paid for the ship**: [[Bramble]] gave the crew a new ship for completing it (DM, 2026-10-02).
+- **Saplea's hybrid body**: it has been trying to kill them for 19 years.
 
 ## Loot & changes
 

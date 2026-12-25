@@ -47,7 +47,8 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Turned on party to escape with Chloe, then negotiated to help destroy the core.
 - Confirms the original Spider's Nest officers are dead ("six feet under") and that the old Tyrant **Silas** was killed by "our boss" ([[Simon The One Armed Tyrant|Simon]]).
-- "The Doctor" ([[Dr Nikolai Tesla]]) gave him his legs. He says he must report to [REDACTED], and later gives the party passage north on the Spiders' ship.
+- "The Doctor" ([[Dr Nikolai Tesla]]) gave him his legs. He says he must report to Kylas, and later gives the party passage north on the Spiders' ship.
+- His contact for the report about the Doctor is Kylas ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
@@ -55,7 +56,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 9
 
-- Shoots the rope tying Roma to the mast in bout 4; bets 20,000 berries on [[Malphas]]. Lends the brig and key for [[Zim]]; lets her take a lifeboat in exchange for [[Baptiste]] owing him a job (not against the Sixfold or Blackhand). Says the Spider's Nest came for Veyl and Serica, not the crew ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Shoots the rope tying Roma to the mast in bout 4; bets 5 berries on [[Malphas]]. Lends the brig and key for [[Zim]]; lets her take a lifeboat in exchange for [[Baptiste]] owing him a job (not against the Sixfold or Blackhand). Says the Spider's Nest came for Veyl and Serica, not the crew ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 

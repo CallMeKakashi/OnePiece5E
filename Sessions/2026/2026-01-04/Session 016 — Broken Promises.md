@@ -18,10 +18,10 @@ aliases:
 
 ## TL;DR
 
-- [[Riff Sin|Riff]]'s shotgun forces a [[House Anthem]] healer ([[Lady Soefra Anthem]]) to heal the whole crew; she and her mute twin ([[Sephra Anthem]]) escape with the guards. [[Cadence]] goes back to the hideout.
+- [[Riff Sin|Riff]]'s shotgun forces a [[House Anthem]] healer ([[Lady Soefra Anthem]]) to heal the whole crew; [[Roma]] kills her mute twin ([[Sephra Anthem]]) and Soefra escapes with the guards. [[Cadence]] goes back to the hideout.
 - The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and kills [[Bass Tremor]]. [[Baptiste]] refuses [[Aegir]]'s deal and beats [[Coda]] with his own flames.
 - Roma's uncontrolled Sulong then attacks Baptiste, who knocks him out in two rounds. Bob is revived as a Necrotic Savant (Ardent Soul, Necrotic Mania).
-- [[Riff Sin]] opens the control-room gate with the five keys and tries to pull a cable. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold"; Baptiste walks up and kills him. A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
+- [[Riff Sin]] opens the control-room gate with the five keys and approaches. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold"; Baptiste walks up and kills him. A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
 
 ## Cast
 
@@ -51,7 +51,7 @@ aliases:
 ### Opening: the healer
 
 1. The crew bargains with [[Lady Soefra Anthem]] for healing. Riff puts his shotgun to her head and she heals everyone with a high note (a full recovery). Her twin [[Sephra Anthem]] cannot speak (Riff crushed her throat). The guards back down at her word.
-2. The twins escape and the guards follow them; Tigor fails to grapple one. Riff lets them go, sends [[Cadence]] to the hideout and joins the crew.
+2. [[Roma]] kills [[Sephra Anthem]] with their skillet. [[Lady Soefra Anthem|Soefra]] escapes and the guards follow her; Tigor fails to grapple her. Riff lets them go, sends [[Cadence]] to the hideout and joins the crew.
 3. Baptiste takes a call on a den den mushi near the tower gate and pockets it. The content is not in the transcript.
 4. Riff takes the first floor; Cade stays behind to help him. The rest climb. Roma and Malphas prepare spells.
 
@@ -91,8 +91,8 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 ### The Emperor
 
 1. Riff opens the gate with the five keys. In the control room, a half-bodied man hangs in cables with a black orb in his chest. The Blackhand pirates all knew a bounty on him.
-2. Riff tries to pull a cable and the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "[[Lunarfolds|Lunarfold]] till we die".
-3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come. Baptiste resists, feigns obedience, walks up and kills him with a swing that snaps his head; everyone can move again. Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
+2. As Riff walks up, before he touches any cable, the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "[[Lunarfolds|Lunarfold]] till we die".
+3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come. Baptiste resists, feigns obedience, walks up and kills him with a swing that snaps his head; everyone can move again. (Before that, Rias recognises Baptiste's rings, "They're back for me now", and orders them brought to him.) Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
 
 ### Table notes (not canon)
 
@@ -100,10 +100,10 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 
 ## Open threads
 
-- **The Emperor is dead**: Rias woke when Riff pulled a cable and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
+- **The Emperor is dead**: Rias woke as Riff approached, knew Aegir's rings and wanted them, and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
 - **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening.
 - **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
-- **Anthem twins**: alive and loose with the guards. Update ([[Session 019 — The Walking Dead|S19]]): the trail of Sephra ends at sea. Update (DM, 2026-12-24): Sephra is the only noble still alive and probably has some Anthem troops.
+- **Anthem twins**: [[Sephra Anthem]] is dead (killed by [[Roma]] this session). [[Lady Soefra Anthem]] is alive and at large (DM, 2026-12-25; reverses the 2026-12-24 ruling), probably with some Anthem troops.
 - **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.
 - **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.

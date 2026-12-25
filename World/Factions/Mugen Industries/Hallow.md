@@ -42,6 +42,7 @@ Nothing established in play.
 
 - Waits in the graveyard and says he always meant to destroy the place. Releases RyeNera ("Near… you remember me?"), which crushes his head after Baptiste's black hole knocks him prone. His last words tell the party to destroy the machine.
 - Leaves behind his journal, a burnt photo of a young Hallow with Rye and Nera, his office key, ฿200,000 and the remote. Roma uses the remote to sink Callisto.
+- A survivor of Borealis. Tells the crew "this gets blamed on you" ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Related
 

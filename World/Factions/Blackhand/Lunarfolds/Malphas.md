@@ -437,6 +437,7 @@ And fate shifted.
 ## Episode 8
 
 - Downtime: meditates, trains with [[Veyl Corven]], and practises channelling lightning into his legs. Goal: find [[Alice]], then free the others who were captured. Beats [[Serica Corven]] in the tournament from the air ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
+- Knocks [[Serica Corven|Serica]] out with a neck strike ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Episode 9
 
@@ -454,10 +455,11 @@ And fate shifted.
 ## Episode 12
 
 - Already aboard the clowns' ship at the start of the session, knocking out clowns as they wake. Takes part in the fight against [[Bessy Jr|Bessie Jr]] and the questioning of [[Giggles D. Cloud]] ([[Session 012 — Clown Tricks|Episode 12]]).
+- Kills [[Kyle Bloodfin]] with [[Baptiste]] (a shared punch to the head) and so draws [[Esper Grimrose]]'s revenge. Refuses a deity's offer: "He's immortal. He needs me more than I need him" ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
-- With [[Baptiste]], a target of [[Esper Grimrose]]'s revenge for killing her brother's Reaper unit. Knocked out with the crew by [[Graff Bolt]]'s Conqueror's Haki; later goes aboard to look around ([[Session 013 — The Reaper|Episode 13]]).
+- Knocked out with the crew by [[Graff Bolt]]'s Conqueror's Haki; later goes aboard to look around ([[Session 013 — The Reaper|Episode 13]]).
 
 ## Episode 14
 
@@ -476,6 +478,10 @@ And fate shifted.
 
 - Fights Aegir in Baptiste's body above the tower; his electric flurry stops it. Carries Baptiste out before the collapse, falls exhausted onto a roof. Spars Shako through the night; gives Kalla a sketch for the crew's flag and talks to Baptiste about what Zim told him of Alice ([[Session 017 — Agony of Choas|Episode 17]]).
 
+## Episode 18
+
+- Trains during the downtime and is third in the crew's line-up for the [[Davy Back Fight]] ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+
 ## Episode 19
 
 - Finds [[Dravos]] in the forest with Baptiste. Does not join the twin hunt. Touches the ship's helm and tells its spirit they will let it go eventually, but for now it should stay ([[Session 019 — The Walking Dead|Episode 19]]).
@@ -490,7 +496,7 @@ And fate shifted.
 
 ## Episode 22
 
-- Flies up and slams Voss into the ground, is healed by Bob's Lay on Hands, and cuts down Marine gunners and is shot twice as the ship leaves. Afterwards tells Baptiste he may stay in the North, unsure about hearing more of Alice ([[Session 022 — The Missing Piece|Episode 22]]).
+- Flies up and slams Voss into the ground, is healed by Bob's Lay on Hands, breaks through with Armament Haki and knocks Voss out to spare him. Voss learns Malphas is a Lunarian too. Afterwards tells Baptiste he may stay in the North, unsure about hearing more of Alice ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 

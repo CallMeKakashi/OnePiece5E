@@ -23,5 +23,5 @@ None.
 
 ## Backstory
 
-- **Session 11:** introduces himself at the tent in the W.G.A.R. dome, claiming a ship on the south side and asking for help at night. When the fight starts he flees by speedboat toward the Calm Belt; [[Veyl Corven]] rams it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- **Session 11:** introduces himself at the tent in the W.G.A.R. dome, claiming a ship on the south side and asking for help at night. When the fight starts he tries to get away; [[B.O.B|Bob]] warps him back and [[Baptiste]] knocks him out ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - **Session 12:** brought back to the crew, he keeps yelling at [[Bubbles D. Clown|Bubbles]] while questioned; the crew kills him afterwards ([[Session 012 — Clown Tricks|Episode 12]]).

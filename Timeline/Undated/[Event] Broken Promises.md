@@ -22,9 +22,9 @@ Multi-floor **Soundless Five** assault; the Emperor wakes; a **third ring** fuse
 
 ## Beats
 
-1. **Healer** — Riff's shotgun makes the Anthem healer heal the crew; the twins escape.
+1. **Healer** — Riff's shotgun makes [[Lady Soefra Anthem|Soefra]] heal the crew; [[Roma]] kills [[Sephra Anthem|Sephra]] and Soefra escapes.
 2. **Gauntlet** — Bob vs Rhythm (Bob dies; Facade kills Rhythm); Roma vs Treble (serum, uncontrolled Sulong, Treble killed); Malphas vs Bass; Baptiste vs Coda (Baptiste refuses Aegir and wins). Roma then attacks Baptiste.
-3. **Control room** — Riff opens the gate with five keys and tries to pull a cable; the Emperor wakes and says "Hold".
+3. **Control room** — Riff opens the gate with five keys and approaches; before anything is touched the Emperor wakes and says "Hold".
 4. **Rings** — a third ring fuses onto [[Baptiste]] — cliffhanger into Ep 17.
 
 ## Evidence

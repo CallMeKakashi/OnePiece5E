@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Episode 20
 
-- Arrives at Freefield with his crew, kills Mayor [[Rashid al-Saffar]] and loots his house. Killed in the fight with the crew and [[Khael Dhamar]]; his crew is left scattered, and [[Eric]] is let go ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- Arrives at Freefield with his crew, kills Mayor [[Rashid al-Saffar]]. Killed in the fight with the crew and [[Khael Dhamar]]; [[Bramble]] turns in his ฿100,000,000 bounty; his crew is left scattered, and [[Eric]] leaves with a second man ([[Session 020 — Price of Freedom Part 2|Part 2]]).
 
 ## Related
 

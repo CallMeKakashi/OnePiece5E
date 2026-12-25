@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-Best-of-five contest with [[Dravos]] as the stake and no fruit powers; the crew won all five bouts.
+Three-game contest with [[Dravos]] as the stake (a three-on-three fight, a beast race, the captains); fruit powers were banned in the first game only. The crew won 3-0.
 
 ## Sessions
 

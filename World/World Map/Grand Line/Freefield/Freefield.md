@@ -14,5 +14,7 @@ An island the crew reaches after leaving [[Decibella Kingdom]]. They stop for sh
 ## Episode 20
 
 - The crew puts in for repairs, supplies and cage materials for its pets. [[Bramble]] quotes the repair price ([[Session 020 — Price of Freedom Part 1|Part 1]]).
+- [[Malphas]] takes money and maps from Rashid's room.
+- [[Bramble]] turns in [[Joe -Mitchblade- Mitch|Mitch]]'s bounty; the crew's half pays for repairs and upgrades.
 - Rashid offers to pay the bill if the crew guards his plantation. The crew meets [[Khael Dhamar]]'s [[Sand Rats]] raiding it and learns Rashid is a slave trader.
-- The [[Sharkfin Pirates]] kill Rashid and loot his house. The crew and Khael kill the captain, and the Sand Rats take the captives ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- The [[Sharkfin Pirates]] kill Rashid. The crew and Khael kill the captain, and the Sand Rats take the captives ([[Session 020 — Price of Freedom Part 2|Part 2]]).
