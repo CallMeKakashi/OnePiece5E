@@ -25,8 +25,7 @@ Part of the **York Town abandoned mine** distraction (Juniper Islands) alongside
 
 ## Appearances
 
-- Likely [[Session 027 — Testing Tempers|Session 27]] (Jack and Thompson's cave fight; DM to confirm).
-- **York Town abandoned mine** — **Two** encountered and **killed** by [[Thompson Caneheart]] + [[Matthew -The Jack- Burgess|Jack]] (same hunters as **[[Cave Render]]**). **[[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]** · **[[Session Prep - The Light Beyond the Horizon|Session 28]]** context; add fight link when filed.
+- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Two encountered and killed by [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]].
 
 ## Related
 

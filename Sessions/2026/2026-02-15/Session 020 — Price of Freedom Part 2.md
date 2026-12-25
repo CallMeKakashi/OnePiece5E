@@ -23,7 +23,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
+- PCs: [[Baptiste]], [[B.O.B]], [[Malphas]] ([[Roma]] and [[Cade Tigor Cooper|Cade]] waited at the ship (DM, 2026-12-25))
 - Sharkfin Pirates: [[Joe -Mitchblade- Mitch]] (captain), a teleporting fighter, a pistol user, [[Eric]]
 - Sand Rats: [[Khael Dhamar]]
 - Freefield: [[Rashid al-Saffar]] (killed by the Sharkfins)

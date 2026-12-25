@@ -15,7 +15,7 @@ Founding member of the [[Motley Crew]]. Mentored by [[Blackhand|Blackhand Cane]]
 
 ## Personal Quests
 
-(Unknown — to be developed)
+Nothing established in play.
 
 ## Backstory
 
