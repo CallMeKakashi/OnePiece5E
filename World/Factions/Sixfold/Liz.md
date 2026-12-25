@@ -41,7 +41,7 @@ Origin tied to [[[Backstory] Elizabeth Marrow — mortuary escape]]. Founding me
 
 ## Episode 11
 
-- [[Veyl Corven|Veyl]] tells [[Daniel]] that during the fight at Virellis she and Sister Elise were **fused with [[Vireth]]'s power** to hold an explosion. Liz now has only the barrier fruit and no memory of Elise ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- [[Veyl Corven|Veyl]] tells [[Daniel]] that during the fight at Virellis she and Sister Elise were **fused with [[Vireth]]'s power** to hold an explosion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Related
 

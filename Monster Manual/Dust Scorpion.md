@@ -28,7 +28,7 @@ Possibly the same creature as the [[Ashscale Basilisk]] (same caves, same fight;
 
 ## Stat block
 
-*Draft for DM review: adapted from the giant scorpion (SRD 5e). These are not the numbers used in play.*
+*Adapted from the giant scorpion (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Dust Scorpion

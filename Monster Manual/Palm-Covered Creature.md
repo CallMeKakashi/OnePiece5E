@@ -24,7 +24,7 @@ Palm-covered creature with a hollow in its chest; drags [[Thompson Caneheart|Tho
 
 ## Stat block
 
-*Draft for DM review: adapted from the ettercap (SRD 5e). These are not the numbers used in play.*
+*Adapted from the ettercap (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Palm-Covered Creature

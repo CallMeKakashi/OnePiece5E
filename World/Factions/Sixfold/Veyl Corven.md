@@ -75,7 +75,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Episode 11
 
-- Joins the crew in the Spider's Nest nightmare. Talks with [[Daniel]] in the crow's nest: during the fight at Virellis they had to **fuse [[Liz]] and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has only the barrier fruit and no memory of Elise; his lead to undo it is to find Vireth. Daniel refuses to join them.
+- Joins the crew in the Spider's Nest nightmare. Talks with [[Daniel]] in the crow's nest: during the fight at Virellis they had to **fuse [[Liz]] and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise; his lead to undo it is to find Vireth. Daniel refuses to join them.
 - At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with an escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12

@@ -25,7 +25,7 @@ Burrowing creature at the [[West Town|Westtown]] airship crash that regrows head
 
 ## Stat block
 
-*Draft for DM review: adapted from the troll (SRD 5e). These are not the numbers used in play.*
+*Adapted from the troll (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Westtown Burrower

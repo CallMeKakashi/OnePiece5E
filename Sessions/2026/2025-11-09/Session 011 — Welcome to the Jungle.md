@@ -60,7 +60,7 @@ aliases:
 ### Real — aftermath
 
 - Roma's **Sulong form** carries over to the waking world. He cannot control it yet, and it only triggers on a full moon. It was unlocked by being near Pasha's nightmare form, and the moon triggered it as it does for minks.
-- Veyl and Daniel talk in the crow's nest. Veyl tells him that during the fight at Virellis they had to **fuse Liz and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has only the barrier fruit and no memory of Elise. Veyl offers a lead to undo the fusion by finding Vireth. Daniel is shocked and refuses to join them: he has to report to **Simon** and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back.
+- Veyl and Daniel talk in the crow's nest. Veyl tells him that during the fight at Virellis they had to **fuse Liz and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise. Veyl offers a lead to undo the fusion by finding Vireth. Daniel is shocked and refuses to join them: he has to report to **Simon** and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back.
 - **Bob's crash**: Bob is found cold, with no pulse and a dim blue orb in his chest. Malphas's shock does nothing, so Roma pours four chemical jars from Bob's journal (ammonia, baking soda, acetic acid, methane, ethanol and salt) into his core, and he reboots. He has no memory of the crash. **Rule**: Bob has a fuel core that runs on **salt**; he can crash again without it.
 
 ### W.G.A.R.
@@ -84,7 +84,7 @@ Cross-session ledger: [[Open Threads]].
 - ~~**W.G.A.R. and the "Lord"**~~ — resolved in [[Session 013 — The Reaper|Session 13]]: there is no Lord; the staff were playing up their characters for visitors.
 - **Roma and Pasha**: the nightmare Pasha reminds Roma of someone from his backstory he doesn't remember. Unrevealed. Update ([[Session 022 — The Missing Piece|S22]]): [[Linus Marrow|Linus]] says Pasha, a former Sixfold friend, is at [[Zou]].
 - **Roma's Sulong form**: uncontrolled, full-moon only. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled. Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled; it triggers even in human form. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
-- **Liz and Elise**: fused with Vireth's power; Liz keeps only the barrier fruit. Veyl's lead to undo it is to find Vireth.
+- **Liz and Elise**: fused with Vireth's power; Liz has both the paper and barrier fruits. Veyl's lead to undo it is to find Vireth.
 - **Simon's reaction** to Daniel's crew helping destroy the Doctor's island.
 
 ## Loot & changes

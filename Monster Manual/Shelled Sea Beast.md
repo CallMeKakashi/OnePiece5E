@@ -23,7 +23,7 @@ Swallows [[Baptiste]] and flees from his Conqueror's Haki.
 
 ## Stat block
 
-*Draft for DM review: adapted from the giant crocodile, with a swallow taken from the giant toad (SRD 5e). These are not the numbers used in play.*
+*Adapted from the giant crocodile, with a swallow taken from the giant toad (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Shelled Sea Beast
