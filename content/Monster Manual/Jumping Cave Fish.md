@@ -26,7 +26,7 @@ Fish in the caves under Brooktown that leap onto prey and also attack each other
 
 ## Stat block
 
-*Draft for DM review: adapted from the swarm of quippers (SRD 5e). These are not the numbers used in play.*
+*Adapted from the swarm of quippers (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Jumping Cave Fish

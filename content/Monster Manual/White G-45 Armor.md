@@ -24,7 +24,7 @@ Tall armour with blue eyes and a faceless pilot who is not a normal person. Wrec
 
 ## Stat block
 
-*Draft for DM review: adapted from the helmed horror (SRD 5e). These are not the numbers used in play.*
+*Adapted from the helmed horror (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: White G-45 Armor

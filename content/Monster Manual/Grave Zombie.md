@@ -27,7 +27,7 @@ Dead raised from the Callisto graveyard by [[RyeNera]].
 
 ## Stat block
 
-*Draft for DM review: adapted from the zombie (SRD 5e). These are not the numbers used in play.*
+*Adapted from the zombie (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Grave Zombie

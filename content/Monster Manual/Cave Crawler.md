@@ -25,7 +25,7 @@ Blind creature of the [[Brooktown Cave]] that hunts by sound.
 
 ## Stat block
 
-*Draft for DM review: adapted from the grimlock (SRD 5e). These are not the numbers used in play.*
+*Adapted from the grimlock (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Cave Crawler

@@ -22,7 +22,7 @@ Nothing established in play.
 
 ## Backstory
 
-- [[Session 011 — Welcome to the Jungle|Session 11]]: [[Veyl Corven|Veyl]] tells [[Daniel]] about the fusion. Liz now has only the barrier fruit and no memory of Elise; Veyl's lead to undo it is to find Vireth ([[Open Threads]]).
+- [[Session 011 — Welcome to the Jungle|Session 11]]: [[Veyl Corven|Veyl]] tells [[Daniel]] about the fusion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise; Veyl's lead to undo it is to find Vireth ([[Open Threads]]).
 
 ## Related
 

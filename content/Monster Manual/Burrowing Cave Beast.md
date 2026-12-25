@@ -23,7 +23,7 @@ Blind armoured beast that hunts by tremorsense in the caves under Brooktown; [[B
 
 ## Stat block
 
-*Draft for DM review: adapted from the bulette (SRD 5e). These are not the numbers used in play.*
+*Adapted from the bulette (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Burrowing Cave Beast

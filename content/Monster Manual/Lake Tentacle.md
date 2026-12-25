@@ -23,7 +23,7 @@ A translucent tentacle from a creature in the lake outside [[Decibella Kingdom]]
 
 ## Stat block
 
-*Draft for DM review: adapted from the giant octopus (SRD 5e). These are not the numbers used in play.*
+*Adapted from the giant octopus (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Lake Tentacle

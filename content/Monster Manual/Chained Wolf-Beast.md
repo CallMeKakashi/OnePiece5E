@@ -25,7 +25,7 @@ A chained, red-eyed, black-and-white beast that says "RED… ON…". One arm rev
 
 ## Stat block
 
-*Draft for DM review: adapted from the werewolf (hybrid form) (SRD 5e). These are not the numbers used in play.*
+*Adapted from the werewolf (hybrid form) (SRD 5e). These are not the numbers used in play.*
 
 ```statblock
 name: Chained Wolf-Beast
