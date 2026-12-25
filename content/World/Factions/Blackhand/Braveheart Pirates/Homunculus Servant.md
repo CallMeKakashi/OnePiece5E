@@ -25,11 +25,11 @@ foundry_live_slug: "homunculus-servant"
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Built by OHM, the AI that powers [[Facade]].
 
 ## Appearances
 

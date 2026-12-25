@@ -9,7 +9,7 @@ publish: true
 
 ## Description
 
-*(Details TBD)*
+Crewman of the [[Sharkfin Pirates]].
 
 ## Role
 
@@ -17,11 +17,11 @@ Crewman of the [[Sharkfin Pirates]]. Left without a captain when [[Joe -Mitchbla
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 20
 

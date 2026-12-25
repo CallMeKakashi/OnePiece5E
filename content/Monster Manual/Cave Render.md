@@ -25,8 +25,7 @@ Found in an **abandoned mine** near **York Town** (Juniper Islands).
 
 ## Appearances
 
-- Likely [[Session 027 — Testing Tempers|Session 27]] (Jack and Thompson's cave fight; DM to confirm).
-- **Table play** — **Slain** by [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]]. Session note and transcript **not yet filed**.
+- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Slain by [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]].
 
 ## Related
 

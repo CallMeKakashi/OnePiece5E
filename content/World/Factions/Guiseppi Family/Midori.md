@@ -26,7 +26,7 @@ Temporary ally of the crew, not a member. An old travelling fishman, played by S
 
 ## Personal Quests
 
-(To be developed.)
+Nothing established in play.
 
 ## Backstory
 

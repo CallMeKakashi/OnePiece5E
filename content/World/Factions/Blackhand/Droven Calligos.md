@@ -22,11 +22,11 @@ Blackhand 2nd Fleet executive. Devil Fruit: [[Suraimu Suraimu no Mi]]. Status: c
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Brother of [[Dravos]], and [[Goro]]'s right hand in the Second Fleet.
 
 ## Episode 17
 

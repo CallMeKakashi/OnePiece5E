@@ -19,11 +19,11 @@ Searching for Chiru, now paused to teach Roma to control Sulong.
 
 ## Personal Quests
 
-(Details TBD)
+Find [[Chiru]].
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 31
 

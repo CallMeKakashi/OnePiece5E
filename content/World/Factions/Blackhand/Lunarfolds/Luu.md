@@ -17,15 +17,15 @@ The crew's wolf cub, [[Baptiste]]'s companion (also written Lou). Comes back to 
 
 ## Role
 
-*(Details TBD)*
+[[Baptiste]]'s companion.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

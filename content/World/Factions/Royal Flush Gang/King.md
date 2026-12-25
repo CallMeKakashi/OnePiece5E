@@ -13,7 +13,7 @@ foundry_live_slug: "king"
 
 ## Description
 
-*(Details TBD)*
+Leader of the [[Royal Flush Gang]] and a Conqueror's Haki user.
 
 ## Role
 
@@ -21,7 +21,7 @@ Leader of the [[Royal Flush Gang]]. Conqueror's Haki user; can build a house of 
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

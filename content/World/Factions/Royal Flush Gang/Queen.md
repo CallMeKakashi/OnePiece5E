@@ -13,7 +13,7 @@ foundry_live_slug: "queen"
 
 ## Description
 
-*(Details TBD)*
+Financier and spy of the [[Royal Flush Gang]].
 
 ## Role
 
@@ -21,7 +21,7 @@ Financier and spy of the [[Royal Flush Gang]]. Led talks with [[Arno Capone]] an
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

@@ -23,7 +23,7 @@ Marine lieutenant. Status unknown after Graff Bolt's death (newspaper threads).
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

@@ -11,7 +11,7 @@ foundry_live_slug: "drez-crown-captain-of-g-45"
 
 ## Description
 
-*(Details TBD)*
+Marine Captain in the G-45 unit at [[Spirit Cliff]].
 
 ## Role
 
@@ -19,11 +19,11 @@ foundry_live_slug: "drez-crown-captain-of-g-45"
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 22
 

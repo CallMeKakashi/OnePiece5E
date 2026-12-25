@@ -11,7 +11,7 @@ foundry_live_slug: "joe-mitchblade-mitch"
 
 ## Description
 
-*(Details TBD)*
+Captain of the [[Sharkfin Pirates]], killed on [[Freefield]].
 
 ## Role
 
@@ -19,11 +19,11 @@ Captain of the [[Sharkfin Pirates]]. Killed by the crew on [[Freefield]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 20
 

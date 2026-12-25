@@ -14,7 +14,7 @@ foundry_live_slug: "brandy"
 
 ## Description
 
-(Details TBD)
+Second older sister of the Guiseppi Family.
 
 ## Role
 
@@ -22,11 +22,11 @@ Second older sister.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

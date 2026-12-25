@@ -13,12 +13,16 @@ Wind-Takers leader. Agile compressed-air martial artist; mini-boss for the Galeh
 
 ## Role
 
-(Details TBD)
+Leader of the [[Wind-Takers]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
+
+## The Whistling Isle
+
+- Beaten by [[Shako]] and [[Kalla of Shandia|Kalla]], and lives ([[Session 10013 — ——Side Quest— The Whistling Isle & The Storm-Teller’s Debt——|Side quest]]).

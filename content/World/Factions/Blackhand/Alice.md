@@ -21,15 +21,15 @@ foundry_live_slug: "alice"
 
 ## Role
 
-(Details TBD)
+[[Malphas]]'s sister.
 
 ## Personal Quests
 
-(Details TBD)
+Says she has a lead on "that code guy" and warns of "the doctor" ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Backstory
 
-(Details TBD)
+Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 
 ## Lore
 

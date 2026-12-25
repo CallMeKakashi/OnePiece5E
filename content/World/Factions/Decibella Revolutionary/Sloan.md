@@ -11,19 +11,19 @@ foundry_live_slug: "sloan"
 
 ## Description
 
-*(Details TBD)*
+"Sloan Sick," the older masked elder of the Decibella commoners, who signs with chalkboards.
 
 ## Role
 
-*(Details TBD)*
+Elder of the Decibella commoners.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 14
 

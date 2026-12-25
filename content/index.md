@@ -36,7 +36,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Akira]]
 - [[Alice]]
-- [[Baptiste (Blackhand unit)]]
 - [[Blackhand]]
 - [[Blackhand (Cyber)]]
 - [[Blackhand Cane]]
@@ -210,11 +209,13 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Judge Valehart]]
 - [[Kara (Mink)]]
 - [[Kara -Many-Eyes- Kagemi]]
+- [[Karesh]]
 - [[Kenny]]
 - [[Lenny]]
 - [[Luca]]
 - [[Maro -Powderflash- Kel]]
 - [[Master Tsubaki]]
+- [[Mura]]
 - [[Omen Sisters]]
 - [[Rashid al-Saffar]]
 - [[Silas]]
@@ -285,6 +286,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | Note | owner | status |
 | --- | --- | --- |
 | [[Ame Ame no Mi]] | [[Sora]] | canon |
+| [[Bari Bari no Mi]] | Liz | draft |
 | [[Buki Buki no Mi]] | [[Serica Corven]] | canon |
 | [[Dabu Dabu no Mi]] | [[Irik -Two-Tide- Fen|Irik Fen]] | canon |
 | [[Devour Devour Fruit]] | [[Horus]] | draft |
@@ -293,6 +295,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | [[Fura Fura no Mi]] | [[Rhythm Echo]] | canon |
 | [[Hai Hai no Mi]] | [[Malak Samum]] | canon |
 | [[Ink Ink no Mi]] | [[Rhum Guiseppi]] | canon |
+| [[Kami Kami no Mi]] | Liz | draft |
 | [[Kamo Kamo no Mi]] | [[Vodka Guiseppi]] | canon |
 | [[Kaze Kaze no Mi]] | [[Mira the Unbreakable]] | canon |
 | [[Kobu Kobu no Mi]] | [[Gin Guiseppi]] | canon |
@@ -311,7 +314,9 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | [[Unknown Devil Fruit — Party 1]] | Party 1 (unclaimed) | canon |
 | [[Voice Voice Fruit]] | Emperor of Decibella (name TBD) | draft |
 | [[Yokai Yokai no Mi]] | [[Simon The One Armed Tyrant]] | canon |
+| [[Yugo Yugo no Mi]] | Ronan | draft |
 | [[Yuki Yuki no Mi — Model Yeti]] | [[Roma]] | canon |
+| [[Zushi Zushi no Mi]] | Astor | draft |
 
 
 ---

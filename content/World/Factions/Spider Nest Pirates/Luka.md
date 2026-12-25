@@ -23,11 +23,11 @@ Strategist. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status -
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## D&D 5e stat block
 

@@ -10,7 +10,7 @@ foundry_live_slug: "rum"
 
 ## Description
 
-(Details TBD)
+Head of the Guiseppi Family, who wears a fur coat and purple jacket.
 
 ## Role
 
@@ -20,11 +20,11 @@ During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old gr
 
 ## Personal Quests
 
-(Details TBD)
+Find [[Bramble]].
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

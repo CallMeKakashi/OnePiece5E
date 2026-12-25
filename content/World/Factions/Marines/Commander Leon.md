@@ -28,7 +28,7 @@ Devil Fruit: [[Mera Mera no Mi]].
 
 ## Personal Quests
 
-(To be developed)
+Nothing established in play.
 
 ## Backstory
 

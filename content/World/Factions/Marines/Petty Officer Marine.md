@@ -16,15 +16,15 @@ Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat 
 
 ## Role
 
-(Details TBD)
+Nothing established in play.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Foundry build
 

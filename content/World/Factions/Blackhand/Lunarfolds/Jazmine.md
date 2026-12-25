@@ -11,19 +11,19 @@ foundry_live_slug: "jazmine"
 
 ## Description
 
-*(Details TBD)*
+An air elemental bound to [[Roma]].
 
 ## Role
 
-*(Details TBD)*
+[[Roma]]'s companion.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Related
 

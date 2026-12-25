@@ -12,7 +12,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Successor of [[Nerolo Donatelli]].
 
 ## Role
 
@@ -20,11 +20,11 @@ Successor of [[Nerolo Donatelli]] in the [[Donatelli Family]]; part of the West 
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Related
 

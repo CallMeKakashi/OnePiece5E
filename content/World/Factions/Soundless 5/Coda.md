@@ -15,15 +15,15 @@ Leader of the [[Soundless 5]]; the role "was passed on to him". Distinct from [[
 
 ## Role
 
-(Details TBD)
+Leader of the [[Soundless 5]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 15
 

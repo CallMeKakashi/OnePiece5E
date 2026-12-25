@@ -13,15 +13,15 @@ A [[West Town]] drunk who blames [[Matthew -The Jack- Burgess|Jack]] for a frien
 
 ## Role
 
-(Details TBD)
+West Town drunk.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

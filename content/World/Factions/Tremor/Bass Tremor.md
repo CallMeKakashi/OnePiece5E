@@ -19,11 +19,11 @@ Leader of House Tremor, the Emperor's enforcers, and one of the figures in the t
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 15
 

@@ -37,7 +37,7 @@ foundry_live_slug: "b-o-b-old"
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

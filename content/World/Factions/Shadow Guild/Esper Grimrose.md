@@ -20,7 +20,7 @@ Revenge on [[Baptiste]] and [[Malphas]], for her brother in the Reaper unit and 
 
 ## Backstory
 
-*(Details TBD)*
+Her brother belonged to the Reaper unit, which [[Baptiste]] and [[Malphas]] killed.
 
 ## Episode 13
 

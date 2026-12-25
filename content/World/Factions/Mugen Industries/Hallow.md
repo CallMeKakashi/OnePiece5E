@@ -24,7 +24,7 @@ Human lineman/station master with a hammer and no devil fruit. Daniel first call
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

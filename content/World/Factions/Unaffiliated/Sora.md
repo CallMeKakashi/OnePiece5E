@@ -20,8 +20,8 @@ Devil Fruit: [[Ame Ame no Mi]] (Rain-Rain).
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.

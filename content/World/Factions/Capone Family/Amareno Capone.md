@@ -12,7 +12,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Current boss of the Capone Family, and a cook.
 
 ## Role
 
@@ -22,11 +22,11 @@ Workshop stat spec (build template, not the live sheet): Brawler (Sword Sage) 15
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|Session 34]]).
 
 ## Related
 

@@ -15,15 +15,15 @@ A teacher whose teachings [[Kara (Mink)|Kara]] asks [[Roma]] about.
 
 ## Role
 
-(Details TBD)
+Teacher of [[Kara (Mink)|Kara]] and [[Roma]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

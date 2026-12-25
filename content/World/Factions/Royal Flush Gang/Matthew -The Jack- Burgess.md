@@ -22,7 +22,7 @@ foundry_live_slug: "matthew-the-jack-burgess"
 
 ## Description
 
-(To be filled.)
+A grounded, observant and suspicious gunman of the [[Royal Flush Gang]].
 
 ## Role
 
@@ -34,7 +34,7 @@ Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspiciou
 
 ## Personal Quests
 
-(To be developed.)
+Nothing established in play.
 
 ## Backstory
 

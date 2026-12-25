@@ -13,15 +13,19 @@ Corrupt Marine officer tied to the Lunafang/Lumafang fighting pit blacksite and 
 
 ## Role
 
-(Details TBD)
+Ran the Lumafang fighting pit blacksite.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
+
+## Blood and Lumafang
+
+- Dies when [[Malak Samum]] and [[Shako]] break his serum trade; the shipment is destroyed ([[Session 10008 — Blood and Lumafang|Side quest]]).
 
 ## Stat block
 

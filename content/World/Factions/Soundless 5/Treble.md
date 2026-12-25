@@ -18,11 +18,11 @@ One of the [[Soundless 5]], the Emperor's enforcers. Her room is an indoor jungl
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Episode 16
 

@@ -25,7 +25,7 @@ Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

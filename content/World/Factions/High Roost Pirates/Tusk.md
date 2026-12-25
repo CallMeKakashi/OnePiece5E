@@ -19,11 +19,11 @@ Former captain of [[🎶 Red — “The Songbird of the Black Comet”|Red]] and
 
 ## Personal Quests
 
-*(Details TBD)* "Tusk's men" are operating near Spirit Cliff ([[Open Threads]], Red's past).
+Nothing established in play. "Tusk's men" are operating near Spirit Cliff ([[Open Threads]], Red's past).
 
 ## Backstory
 
-*(Details TBD)*
+Captained the Black Comet Pirates, hoarding their plunder and executing dissenters until [[🎶 Red — “The Songbird of the Black Comet”|Red]] mutinied.
 
 ## Related
 

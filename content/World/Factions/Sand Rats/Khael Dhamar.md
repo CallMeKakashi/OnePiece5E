@@ -22,7 +22,7 @@ Leader of the [[Sand Rats]], who free slaves smuggled out of Alabasta. Mentor to
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

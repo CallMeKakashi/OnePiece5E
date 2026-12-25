@@ -17,7 +17,7 @@ foundry_live_slug: "tigor"
 
 ## Description
 
-*(Details TBD)*
+A worker on [[W.G.A.R.]] who wears a tiger costume, and the younger brother of [[Bugor]], the bear who runs the island.
 
 ## Role
 
@@ -27,11 +27,11 @@ Helmsman of the [[Lunarfolds]], sailing under the [[Blackhand]] banner.
 
 ## Personal Quests
 
-*(Details TBD)*
+He always wanted to sail.
 
 ## Backstory
 
-*(Details TBD)*
+Worked at [[W.G.A.R.]] under his brother [[Bugor]], who asked the crew to take him: he wanted to sail, was wasting his potential there, and the reserve needed animals to restart ([[Session 013 — The Reaper|Episode 13]]).
 
 ### Cade "Tigor" Hunt (alternate Foundry sheet)
 

@@ -14,7 +14,7 @@ foundry_live_slug: "rhum"
 
 ## Description
 
-(Details TBD)
+Twin brother of [[Rum Guiseppi]].
 
 ## Role
 
@@ -24,11 +24,11 @@ As a Guiseppi, among those whose heads the [[Capone Family]] demanded during the
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

@@ -13,15 +13,15 @@ The [[West Town]] sheriff and brother of [[Kenny]]. Freed by the crew from the [
 
 ## Role
 
-(Details TBD)
+Sheriff of West Town.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

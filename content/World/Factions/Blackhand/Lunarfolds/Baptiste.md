@@ -26,7 +26,7 @@ A young Lunarian man with black wings and burning eyes. His movements carry the 
 
 ## Role
 
-Lunarian fighter and member of the [[Lunarfolds]]. Sails under [[Blackhand Cane]]. Not the Blackhand **unit** member at Spirit Cliff — see [[Baptiste (Blackhand unit)]].
+Lunarian fighter and member of the [[Lunarfolds]]. Sails under [[Blackhand Cane]]. Newspaper coverage of Spirit Cliff: [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]].
 
 Devil Fruit: [[Uchu Uchu no Mi]].
 

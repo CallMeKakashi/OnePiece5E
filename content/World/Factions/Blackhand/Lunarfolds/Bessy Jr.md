@@ -38,11 +38,11 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 29
 

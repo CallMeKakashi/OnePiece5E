@@ -13,15 +13,15 @@ Someone from [[Roma]]'s temple past whom [[Kara (Mink)|Kara]] looked after like 
 
 ## Role
 
-(Details TBD)
+Friend from [[Roma]]'s temple past.
 
 ## Personal Quests
 
-(Details TBD)
+Went looking for [[Roma]] without the elders' permission.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

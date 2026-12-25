@@ -30,7 +30,7 @@ Also a founding member of the [[Motley Crew]].
 
 ## Personal Quests
 
-(To be developed)
+Nothing established in play.
 
 ## Backstory
 

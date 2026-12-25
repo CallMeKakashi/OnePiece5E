@@ -21,11 +21,11 @@ House Anthem, the Emperor's elite. Guards the Opera House with her sister.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 14
 

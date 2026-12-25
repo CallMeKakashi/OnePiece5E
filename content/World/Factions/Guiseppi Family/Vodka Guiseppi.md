@@ -14,7 +14,7 @@ foundry_live_slug: "vodka"
 
 ## Description
 
-(Details TBD)
+Youngest daughter of the Guiseppi Family, a silent woman.
 
 ## Role
 
@@ -22,11 +22,11 @@ Youngest daughter. Devil Fruit: [[Kamo Kamo no Mi]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

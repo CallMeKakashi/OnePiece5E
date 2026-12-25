@@ -11,7 +11,7 @@ faction: "[[Marines]]"
 
 ## Description
 
-*(Details TBD)* A commander whose Second Fleet has gone missing. A pirate ship under Goro found and later contested [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
+Commander of the Second Fleet. A commander whose Second Fleet has gone missing. A pirate ship under Goro found and later contested [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
 
 ## Role
 
@@ -19,11 +19,11 @@ Commander of the Second Fleet. [[B.O.B]]'s mission is to learn what happened to 
 
 ## Personal Quests
 
-*(Details TBD)*
+Nothing established in play.
 
 ## Backstory
 
-*(Details TBD)* Faction needs checking: the Fenris page shows him leading a pirate ship, while Bob's mission treats him as a fleet commander.
+Nothing established in play. Faction needs checking: the Fenris page shows him leading a pirate ship, while Bob's mission treats him as a fleet commander.
 
 ## Related
 

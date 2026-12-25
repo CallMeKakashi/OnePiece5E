@@ -28,7 +28,7 @@ Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obe
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

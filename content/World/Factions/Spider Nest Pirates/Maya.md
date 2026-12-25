@@ -23,11 +23,11 @@ Saboteur. Discord caption: "???? | ??? of the Spider's Nest Pirates | Status - A
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## D&D 5e stat block
 
