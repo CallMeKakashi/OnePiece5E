@@ -1,4 +1,4 @@
-# Sync publishable vault content from `planning` into the orphan `v4` Quartz branch.
+# Sync publishable vault content from the pushed branch (`main` or `planning`) into the orphan `v4` Quartz branch.
 #
 # Strategy: content copy, not git merge.
 # `planning` and `v4` have unrelated histories (no merge-base). `v4` is the Quartz
@@ -15,12 +15,13 @@
 # on `v4` after each content sync (deploy.yaml must expose workflow_dispatch).
 # Dependabot targets `v4` npm/actions PRs only; this workflow touches `content/` only.
 
-name: Sync v4 from planning
+name: Sync v4 from planning or main
 
 on:
   push:
     branches:
       - planning
+      - main
   workflow_dispatch:
 
 permissions:
@@ -39,7 +40,7 @@ jobs:
       - name: Checkout planning
         uses: actions/checkout@v4
         with:
-          ref: planning
+          ref: ${{ github.ref_name }}
           path: planning
 
       - name: Checkout v4

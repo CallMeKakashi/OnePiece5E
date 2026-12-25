@@ -23,7 +23,7 @@ The family does not know about the crew except **[[Whisky Guiseppi]]**, who keep
 
 ## Appearances
 
-- **[[Sessions/Session 25 - Juniper Islands|Session 25 — Juniper Islands]]** (prep) — Gin's hidden grassroots crew noted in Guiseppi sibling briefs; add fight links when they hit the table.
+- **[[Session 025 — Juniper Islands|Session 25 — Juniper Islands]]** (prep) — Gin's hidden grassroots crew noted in Guiseppi sibling briefs; add fight links when they hit the table.
 
 ## Related
 

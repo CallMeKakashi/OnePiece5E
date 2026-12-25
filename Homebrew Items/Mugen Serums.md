@@ -10,11 +10,11 @@ aliases:
 
 ## Description
 
-Vials taken from [[Calder Voss|Voss]]: white 033 reverts mutations, green 11 closes wounds, blue grants speed, red 44 frenzy, black 99 growth.
+Vials taken from [[Calder Voss|Voss]] in Session 22: white 033 reverts mutations, green 11 closes wounds, red 44 causes frenzy, black 99 causes growth. A blue speed vial is listed with them in Session 25.
 
 ## Sessions
 
-- [[Session 022 — The Missing Piece|Session 22]], [[Session 22-08-26|Session 22]]
+- [[Session 022 — The Missing Piece|Session 22]]
 - [[Session 023 — Choice for life|Session 23]]
 - [[Session 024 — The Friendly Baron|Session 24]]
 - [[Session 025 — Fire Storm|Session 25]]

@@ -29,7 +29,7 @@ Multi-headed goose horror (session outline: "White Maw Hydra-Goose"). CR 5 contr
 ## Appearances
 
 - **West Town farm** — **Slain** by [[Matthew -The Jack- Burgess|Jack]], [[Tray]], and [[Midori]]. Session note and transcript **not yet filed**.
-- **[[Sessions/Session 27]]** — outline references **White Maw Hydra-Goose** (swamp encounter variant possible).
+- **Session 27** — outline references **White Maw Hydra-Goose** (swamp encounter variant possible).
 
 ## Related
 
@@ -38,7 +38,7 @@ Multi-headed goose horror (session outline: "White Maw Hydra-Goose"). CR 5 contr
 - [[Midori]] · [[Matthew -The Jack- Burgess]] · [[Tray]]
 - [[FarmBull]] · [[FarmPig]] — same West Town fight
 - [[Ashscale Basilisk]] · [[Carrion Vulture]] · [[Cave Render]] — other Juniper threats
-- [[Sessions/Session 25 - Juniper Islands]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

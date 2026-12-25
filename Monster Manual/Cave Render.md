@@ -33,7 +33,7 @@ Found in an **abandoned mine** near **York Town** (Juniper Islands).
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] · [[Carrion Stalker]] — paired airship distraction
 - [[Smiling Watcher]] — evolved aberration line (CR 3; strategizes; same mine, slain by Jack + Thompson)
 - [[Thompson Caneheart]] · [[Matthew -The Jack- Burgess]]
-- [[Sessions/Session 25 - Juniper Islands]] · [[Sessions/Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

@@ -17,7 +17,7 @@ aliases:
 
 ## TL;DR
 
-- Canon interstitial scenes after [[Session 024 — The Friendly Baron|Session 24]], played outside the recorded episode (DM, 2026-10-02): Ace (a woman) briefs Jack and tells him to ally with the [[Lunarfolds]], Thompson calls Baptiste for help, and Linus announces he and Dravos will leave at the next island.
+- Canon interstitial scenes after [[Session 024 — The Friendly Baron|Session 24]], played outside the recorded episode (DM, 2026-10-02): [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
 
 ## Cast
 
@@ -45,7 +45,7 @@ Aboard the crew's ship and the Valehart mansion, straight after [[Session 024 �
 
 “We don’t have a lot of time. Only respond with yes or no.”
 
-“The negotiations have broken down. There was a hit on the Boss, Lorenzo.”
+“The negotiations have broken down. There was a hit on the Boss, [[Lorenzo Capone|Lorenzo]].”
 
 “Fortunately, he’s alive. For the time being.”
 
@@ -53,11 +53,11 @@ Aboard the crew's ship and the Valehart mansion, straight after [[Session 024 �
 
 “We are looking at a gang war. And at a scale we have never seen before.”
 
-“I also got word from Joker after three months— ‘It ain’t them, dummy.’”
+“I also got word from [[The Joker|Joker]] after three months— ‘It ain’t them, dummy.’”
 
 “As much as I hate to agree with him… it seems that way to me too.”
 
-“Hold on. I have Queen on another line.”
+“Hold on. I have [[Queen]] on another line.”
 
 ---
 
@@ -79,23 +79,23 @@ _A few minutes later._
 
 “Now I’ll try to keep it brief, but I investigated a bit more about these pirates you’re with. Just a small background check.”
 
-“Starting with the mink, Roma. Not much is known about him. He’s from Zou, the Mink Island.”
+“Starting with the mink, Roma. Not much is known about him. He’s from [[Zou]], the Mink Island.”
 
-“He likes food and cooking. He was a wandering chef for a while, and apparently Blackhand picked him because he liked his food.”
+“He likes food and cooking. He was a wandering chef for a while, and apparently [[Blackhand]] picked him because he liked his food.”
 
-“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the Marines a lot, even before he joined the Blackhand Pirates.”
+“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[Marines]] a lot, even before he joined the Blackhand Pirates.”
 
 “Overall… a wildcard.”
 
 “Next is Cyborg BOB. Honestly, the easiest to get information on. The man is an open book.”
 
-“From the island of Basilisk Point in the East Blue. An orphan, raised by a woman called Elara—likely the one who gave him the cyber modifications.”
+“From the island of [[Basilisk Point]] in the East Blue. An orphan, raised by a woman called [[Elara]]—likely the one who gave him the cyber modifications.”
 
 “Picked up for researching an artifact for Blackhand.”
 
 “I have no information about the appearance change on the poster. So be careful with that one.”
 
-“Next is Malphas. Another unknown. No noteworthy appearances except for the last few months.”
+“Next is [[Malphas]]. Another unknown. No noteworthy appearances except for the last few months.”
 
 “Same goes for the rest of them as well.”
 
@@ -105,7 +105,7 @@ _A few minutes later._
 
 “Hardest to find any information on. But I am me.”
 
-“He went by the name Haruki four years ago when he was working for the Gambino family.”
+“He went by the name Haruki four years ago when he was working for the [[Gambino Family|Gambino]] family.”
 
 “The losers that kept bragging about a mermaid…”
 
@@ -127,7 +127,7 @@ _A few minutes later._
 
 “My intel suggests she only has three people and a child on her ship, including herself.”
 
-“King has tried his best to warn the Capone family not to make any hasty decisions.”
+“[[King]] has tried his best to warn the Capone family not to make any hasty decisions.”
 
 “His words, if I recall correctly, were— ‘That broad is wack.’”
 
@@ -296,7 +296,7 @@ A small pause.
 
 He exhales, steadier now.
 
-“I don’t think I would be here if it wasn’t for… Droven…”
+“I don’t think I would be here if it wasn’t for… [[Droven Calligos|Droven]]…”
 
 He catches himself, lets out a slight breath.
 

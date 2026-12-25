@@ -8,7 +8,7 @@ episode: [
 ]
 sources: [
    "[[Episode 17 - Agony of Choas]]",
-   "[[2026-05-24 — Howling Thunder (DM prep)]]",
+   "2026-05-24 — Howling Thunder (DM prep)",
    "[[Session 016 — Broken Promises]]"
 ]
 aliases:
@@ -18,9 +18,9 @@ aliases:
 
 ## TL;DR
 
-- Baptiste's burst of power in the Decibella tower let [[Aegir]] take his body while he fought the entity in an inner dominion. [[Roma]] goes down to a void blast, [[Dravos]] walls the possessed body in with PVC pipes, and [[Malphas]], [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] fight it until Malphas's electric punches end it. Aegir is contained "for now".
+- [[Baptiste]]'s burst of power in the [[Decibella Kingdom|Decibella]] tower let [[Aegir]] take his body while he fought the entity in an inner dominion. [[Roma]] goes down to a void blast, [[Dravos]] walls the possessed body in with PVC pipes, and [[Malphas]], [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] fight it until Malphas's electric punches end it. Aegir is contained "for now".
 - The tower collapses, and Tigor carries the unconscious crew to the shore, where the [[Gentle Giant Pirates]] ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s unit) patch everyone up.
-- Over the next days: Bob is rebuilt, Baptiste is bedridden and cannot walk, Riff and [[Cadence]] visit with gifts, and the crew learns of [[Zim]]'s capture at [[G-45]]. Mira speaks to Baptiste only by den den mushi. The crew heads for the North Blue while Fenris keeps hunting [[Cline The Plague|Cline]] D. Davis.
+- Over the next days: [[B.O.B|Bob]] is rebuilt, Baptiste is bedridden and cannot walk, Riff and [[Cadence]] visit with gifts, and the crew learns of [[Zim]]'s capture at [[G-45]]. [[Mira the Unbreakable|Mira]] speaks to Baptiste only by den den mushi. The crew heads for the North Blue while Fenris keeps hunting [[Cline The Plague|Cline]] D. Davis.
 
 ## Cast
 
@@ -35,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 17 - Agony of Choas]]), grilled with the DM on 2026-10-02. The recording is partly looped; the prep below is not canon. [[2026-05-24 — Howling Thunder (DM prep)]] is DM prep for the tower fights, not this recording.
+> What happened comes from the transcript ([[Episode 17 - Agony of Choas]]), grilled with the DM on 2026-10-02. The recording is partly looped; the prep below is not canon. 2026-05-24 — Howling Thunder (DM prep) is DM prep for the tower fights, not this recording.
 
 1. **Baptiste vs Aegir (the inner dominion).** When a burst of power surged through Baptiste, [[Aegir]] took over his physical body while Baptiste fought him inside a domain Aegir holds: a void-bodied foe who reconstructs, wields a shadow blade, casts Fireball (a purple and green copy of Baptiste's flames) and says "you've given me the gift of freedom". Baptiste, wingless, trades blows (Haste, element/domain form, flurries) and finally tears him apart. Aegir fades promising to return: "You think you have control? We'll see for how long."
 2. **The fight outside.** With Aegir in Baptiste's body, Roma is hit by a black-void blast, dropped to 0 and out of hybrid form. [[Dravos]] seals the thing in a 100 ft PVC pipe wall, then runs to fetch reinforcements. [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] stabilise Roma (medkit) and fly or climb to the top; Malphas flies up to about 110 ft; the body grapples him and punches with astral fists, and Malphas shoves it off the wall to the ground. Roma rages back in, Riff gives combat inspiration, and the group floors the body. Then Aegir uses Earthquake and Heat Metal on Roma's skillet. Malphas's electric flurry (Thunderbird form) lands three punches; the body shocks, collapses and Baptiste is back. Crystals form, the black spreads across his face and returns into the rings.
@@ -47,7 +47,7 @@ aliases:
 8. **Riff and Cadence.** Riff, now dressed as an aristocrat, tells Malphas that the rebels pushed the guards back and the jaw locks went off with the tower. [[Sloan]] is busy. Unnatural damage in the noble district is unexplained to him. Riff hands Malphas a torn message piece (a name Malphas recognises and says nothing about) and opens the armory. [[Cadence]] speaks aloud for the first time ("thank you") and writes that Riff has not stopped smiling since the crew arrived.
 9. **Armory and gifts.** See Loot below. Items are rolled on a d20 and a d9 against a table; Malphas's Talisman of the Sphere is rejected and rerolled.
 10. **Calls.** Baptiste calls Mira on the den den mushi; she says the old man's disappearance has left Blackhand-flag islands stranded and the unit cannot unify now, tells Baptiste to form his own crew, and says Rias was a personal grudge. Baptiste asks for permission to form a fleet; she says fleets mean nothing. Later at night a radio call comes from [[Calder Voss]]: Zim was caught infiltrating G-45 at [[Spirit Cliff]] while hunting the device that disables all devil fruit in its vicinity; she faces a hearing in the North Blue and then execution; he wants Baptiste to watch and says he will be waiting. Baptiste breaks the radio.
-11. **Decision.** The crew heads for the North Blue, where Zim, Droven and (by sighting) Alice are all expected to be. Fenris's Gentle Giants keep hunting Cline D. Davis; this is where the two units split. Mira has never appeared in person.
+11. **Decision.** The crew heads for the North Blue, where Zim, Droven and (by sighting) [[Alice]] are all expected to be. Fenris's Gentle Giants keep hunting Cline D. Davis; this is where the two units split. Mira has never appeared in person.
 12. **Downtime.** A banquet is planned for next session, then a week of training or proficiency work. Bob's [[Puzzle Box|puzzle box]] check makes it more likely to be solved but does not solve it. Roma is training with a skillet attunement under Kalla. Kalla makes the crew's flag, which is finished by the end of the session.
 
 ## Links
@@ -64,7 +64,7 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control.
-- **Zim at G-45**: Zim split from the party to find the device that disables all devil fruit nearby, infiltrated G-45 at Spirit Cliff and was caught; [[Calder Voss]] says a North Blue hearing then execution, and wants Baptiste to watch. In [[Session 021 — House of Justice|S21]] her hearing is tomorrow on [[Lex Imperia]] before Judge Valehart. **Resolved** ([[Session 022 — The Missing Piece|S22]]): Roma and Linus free her.
+- **Zim at G-45**: Zim split from the party to find the device that disables all devil fruit nearby, infiltrated G-45 at Spirit Cliff and was caught; [[Calder Voss]] says a North Blue hearing then execution, and wants Baptiste to watch. In [[Session 021 — House of Justice|S21]] her hearing is tomorrow on [[Lex Imperia]] before [[Judge Valehart]]. **Resolved** ([[Session 022 — The Missing Piece|S22]]): Roma and Linus free her.
 - **Droven**: captured by the Marines while rescuing [[Alice]]; Fenris wants him back (Mira told him). See [[Droven Calligos]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
 - **North Blue convergence**: Zim, Droven and an Alice sighting all point north; the [[Lunarfolds]] go there. **Resolved** ([[Session 025 — Fire Storm|S25]]): Zim and Droven are freed and Alice is found.
 - **Cline D. Davis**: Fenris's Gentle Giants keep hunting him; this is where the two units split. Mira has only ever been a den den mushi voice.

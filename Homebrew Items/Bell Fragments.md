@@ -4,7 +4,6 @@ status: draft
 publish: true
 aliases:
   - 'bell fragments'
-  - 'Liberty Bell'
 ---
 
 # Bell Fragments
@@ -15,6 +14,5 @@ aliases:
 
 ## Sessions
 
-- [[Session 014 — The Decibel Decree|Session 14]]
-- [[Session 015 — Animal Within|Session 15]]
 - [[Session 018 — Gentle Giant Pirates|Session 18]]
+- [[Session 025 — Fire Storm|Session 25]]

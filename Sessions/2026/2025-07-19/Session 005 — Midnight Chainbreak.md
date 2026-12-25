@@ -18,8 +18,8 @@ sources: [
 
 ## TL;DR
 
-- The crew uses Halward’s stolen keys to slip into the [[World Government Bank]] at [[Spirit Cliff]] while [[Roma]] runs a fountain distraction.
-- [[🎶 Red — “The Songbird of the Black Comet”|Red]] gets inside alone while [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] keeps watch as a fake guard, and Red secures **Bramble’s chest** from the director’s cabin without opening it.
+- The crew uses [[Delroth Halward|Halward]]’s stolen keys to slip into the [[World Government Bank]] at [[Spirit Cliff]] while [[Roma]] runs a fountain distraction.
+- [[🎶 Red — “The Songbird of the Black Comet”|Red]] gets inside alone while [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] keeps watch as a fake guard, and Red secures **[[Bramble]]’s chest** from the director’s cabin without opening it.
 - The op spirals into a street/rooftop clash: marines converge (casino fallout), [[Serica Corven]] goes hostile, [[Veyl Corven]] is present but conflicted, and [[Linus Marrow]] steps into the mess.
 - A shadowy pressure campaign is revealed: debt-collection leverage tied to **deeds**; Linus burns the stash in the bank, detonating everyone’s motives.
 - [[Baptiste]] reveals wings and takes off, then Red drops the chest and Linus comes out. Cliffhanger at ~midnight / full moon: [[Calder Voss]] threatens to kill everyone.
@@ -59,8 +59,8 @@ sources: [
 ## Open threads
 
 - **What’s in the chest?**: **Resolved** — the chest contained the **deed to Bramble’s shipwright company** on [[Spirit Cliff]].
-- **Why Sixfold were sicced on the crew**: **Resolved** — [[Delroth Halward|Delroth]] directed them to intercept the crew, but they turned and **joined the Blackhand unit**, driving back [[Calder Voss|Vorro]]'s forces; their pardon is void and full bounties were restored ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). They travel with the crew afterwards ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
-- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the [[Mugen Industries|Mugen]] **G-45 Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist.
+- **Why Sixfold were sicced on the crew**: **Resolved** — [[Delroth Halward|Delroth]] directed them to intercept the crew, but they turned and **joined the [[Blackhand]] unit**, driving back [[Calder Voss|Vorro]]'s forces; their pardon is void and full bounties were restored ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). They travel with the crew afterwards ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
+- **Marine escalation**: **Resolved → ongoing** — the crew escaped into the mist; Baptiste's Devil Fruit wrecked the [[Mugen Industries|Mugen]] **[[G-45]] Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist.
 - **Halward’s leverage**: **Clarified** — Halward was pressuring the town by taking inhabitants hostage, since many locals had deeds tied up with him at the bank.
 - **Deeds burned**: **Resolved** — [[Delroth Halward|Halward]] was detained for debt-based coercion ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
 - **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered [[Bramble]]'s chest (DM, 2026-10-01).

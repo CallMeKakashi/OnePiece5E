@@ -24,7 +24,7 @@ Part of the Juniper **West Town** horror beat: survivors barricaded in the barn 
 ## Appearances
 
 - **West Town farm** — Same **[[LunaFang Serum|Lunafang]]** fertilizer incident as the other farm mutates; of two mutated dogs, [[Matthew -The Jack- Burgess|Jack]] kills one and the [[FarmBull]] tramples the other ([[Session 030 — Something Are A Miss|Episode 30]]).
-- **[[Sessions/Session 27]]** — West Town farm arc prep (livestock and animals changed before people).
+- **Session 27** — West Town farm arc prep (livestock and animals changed before people).
 
 ## Related
 
@@ -32,7 +32,7 @@ Part of the Juniper **West Town** horror beat: survivors barricaded in the barn 
 - [[Dr Nikolai Tesla]] · [[LunaFang Serum]]
 - [[Simon The One Armed Tyrant]] · [[Zara Tideborn]] — cover-up killings
 - [[Matthew -The Jack- Burgess]] · [[Tray]] · [[Midori]]
-- [[Sessions/Session 25 - Juniper Islands]] · [[Sessions/Session 27]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · Session 27
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

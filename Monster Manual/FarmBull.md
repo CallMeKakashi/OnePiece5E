@@ -25,7 +25,7 @@ The farm family hid in the **barn basement**; **[[Simon The One Armed Tyrant|Sim
 
 ## Appearances
 
-- **West Town farm** — Same fight as **[[Hydra Goose]]**; **slain** by [[Midori]] ([[Session 030 — Something Are A Miss|Episode 30]]). [[Sessions/Session 27]] — farm lead / optional swamp stat reference.
+- **West Town farm** — Same fight as **[[Hydra Goose]]**; **slain** by [[Midori]] ([[Session 030 — Something Are A Miss|Episode 30]]). Session 27 — farm lead / optional swamp stat reference.
 
 ## Related
 

@@ -25,7 +25,7 @@ aliases:
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
 - [[Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
-- Decibella: [[Riff Sin]]
+- [[Decibella Kingdom|Decibella]]: [[Riff Sin]]
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
 
 ## Where/When

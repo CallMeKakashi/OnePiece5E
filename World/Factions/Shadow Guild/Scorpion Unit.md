@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-The [[Shadow Guild]] unit of [[Esper Grimrose|Esper]] and Kyle.
+The [[Shadow Guild]] unit of [[Esper Grimrose|Esper]] and [[Kyle Bloodfin|Kyle]].
 
 ## Sessions
 

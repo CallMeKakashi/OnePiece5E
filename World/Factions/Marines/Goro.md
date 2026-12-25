@@ -9,7 +9,7 @@ aliases:
 
 ## Description
 
-*(Details TBD)* A commander whose Second Fleet has gone missing. A pirate ship under Goro found and later contested [[Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
+*(Details TBD)* A commander whose Second Fleet has gone missing. A pirate ship under Goro found and later contested [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
 
 ## Role
 

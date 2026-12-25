@@ -19,13 +19,13 @@ foundry_live_slug: "swarm-of-quippers"
 
 **Generic SRD swarm** (CR 1) — **Blood Frenzy**, **Swarm** occupancy, underwater **Bites** (piercing). Filler for any shoal, river run, or flooded dungeon — **not a named NPC**.
 
-**Table reskin — Sneezefish Swarm:** **[[Kaen Solaris]]** astral trial **[[Sessions/Sidequests/THE ISLAND THAT BREATHES|The Island That Breathes]]** (Puff-Island lung tunnels) assigned **[[Malphas]]** and **[[Shako]]**. Use stock stats but swap damage to **bludgeoning** and add **Air Burst** (push) per sidequest prep — fish blow PCs into pit depressions rather than blood-frenzy to the death.
+**Table reskin — Sneezefish Swarm:** **[[Kaen Solaris]]** astral trial **The Island That Breathes** (Puff-Island lung tunnels) assigned **[[Malphas]]** and **[[Shako]]**. Use stock stats but swap damage to **bludgeoning** and add **Air Burst** (push) per sidequest prep — fish blow PCs into pit depressions rather than blood-frenzy to the death.
 
 **Behavior at the table:** Swarm **flees once enough were killed** — sidequest tactics: **never fights to the death**; **scatters at 10 HP or less** (same “break morale and run” beat).
 
 ## Appearances
 
-- **[[Sessions/Sidequests/THE ISLAND THAT BREATHES|The Island That Breathes]]** — **[[Kaen Solaris]]** trial; **[[Malphas]]** + **[[Shako]]**; Encounter 1 in warm **lung tunnels** (Sneezefish reskin). Session note and transcript **not yet filed**.
+- **The Island That Breathes** — **[[Kaen Solaris]]** trial; **[[Malphas]]** + **[[Shako]]**; Encounter 1 in warm **lung tunnels** (Sneezefish reskin). Session note and transcript **not yet filed**.
 
 ## Related
 

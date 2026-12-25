@@ -8,7 +8,7 @@ episode: [
 ]
 sources: [
    "[[Episode 25 - Fire Storm]]",
-   "[[2026-05-24 — Fire Storm (prep outline)]]",
+   "2026-05-24 — Fire Storm (prep outline)",
    "[[Session 024 — The Friendly Baron]]"
 ]
 aliases:
@@ -19,14 +19,14 @@ aliases:
 
 ## TL;DR
 
-- Roma and Bob recover at the Valehart mansion while a den den mushi repeats a Marine distress call: the Droven transport is under attack by a flying figure. [[Aegir]] speaks to Baptiste through the rings. Cassian prepares a ship and Goru, masked, takes Roma and Bob to the crew's ship.
-- The crew boards the escort fleet in a storm. Commander Leon, a Flame Logia, nearly wipes out the party, and Alice (Malphas's sister, who burned the Marine ship) ends the fight with a Conqueror's Haki burst that knocks out the whole ship. Linus and Dravos free Droven in the meantime.
-- Alice and Malphas reunite, but a drone and a mist controlled by Nikolai (calling himself Anton) take Alice, Malphas and the captive Voss off the ship.
+- [[Roma]] and [[B.O.B|Bob]] recover at the [[Cassian Valehart|Valehart]] mansion while a den den mushi repeats a Marine distress call: the [[Droven Calligos|Droven]] transport is under attack by a flying figure. [[Aegir]] speaks to [[Baptiste]] through the rings. Cassian prepares a ship and [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], masked, takes Roma and Bob to the crew's ship.
+- The crew boards the escort fleet in a storm. [[Commander Leon]], a Flame Logia, nearly wipes out the party, and [[Alice]] ([[Malphas]]'s sister, who burned the Marine ship) ends the fight with a Conqueror's Haki burst that knocks out the whole ship. [[Linus Marrow|Linus]] and [[Dravos]] free Droven in the meantime.
+- Alice and Malphas reunite, but a drone and a mist controlled by [[Dr Nikolai Tesla|Nikolai]] (calling himself Anton) take Alice, Malphas and the captive [[Calder Voss|Voss]] off the ship.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]]
-- Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]]), Luca the wolf cub
+- Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]]), [[Lou]] the wolf cub
 - Hosts: [[Cassian Valehart]], [[Jefferson Talley]]
 - [[Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
 - New or returning: [[Alice]], [[Droven Calligos]], [[Dr Nikolai Tesla]] (heard as "Anton"), an unknown [[Chained Wolf-Beast|wolf-beast]]
@@ -92,7 +92,7 @@ Played outside the recorded episode and posted by the DM.
 
 > Index only — curated recap not written yet.
 
-> **Note:** Prep outline [[2026-05-24 — Fire Storm (prep outline)]] — session number ≠ episode number.
+> **Note:** Prep outline 2026-05-24 — Fire Storm (prep outline) — session number ≠ episode number.
 
 ## Links
 
@@ -101,7 +101,7 @@ Played outside the recorded episode and posted by the DM.
 | Transcript | [[Episode 25 - Fire Storm]] |
 | Timeline | [[Timeline/Undated/[Event] Fire Storm]] |
 | Prior | [[Session 024 — The Friendly Baron]] |
-| Prep outline | [[2026-05-24 — Fire Storm (prep outline)]] |
+| Prep outline | 2026-05-24 — Fire Storm (prep outline) |
 | Raw | `Transcripts/2026-03-29/Episode 25 - Fire Storm.txt` |
 
 ### Prep outline (before play)

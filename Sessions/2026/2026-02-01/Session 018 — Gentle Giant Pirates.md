@@ -17,8 +17,8 @@ aliases:
 
 ## TL;DR
 
-- A second week of downtime on Decibella: Bob trains in his rebuilt Necrotic Savant body, Roma looks after the animals Riff gave the crew (bound for [[Cade Tigor Cooper|Tigor]]'s [[W.G.A.R.]] reserve), and [[Baptiste]] tests his bell fragment with [[Kalla of Shandia|Kalla]]'s.
-- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to [[Zim]]. Fenris will not give him up for free (finding Cline is hard and the [[Gentle Giant Pirates|Gentle Giants]] have no reason to fight the [[Sixfold]]) and proposes a [[Davy Back Fight]] with Dravos as the stake.
+- A second week of downtime on [[Decibella Kingdom|Decibella]]: [[B.O.B|Bob]] trains in his rebuilt Necrotic Savant body, [[Roma]] looks after the animals [[Riff Sin|Riff]] gave the crew (bound for [[Cade Tigor Cooper|Tigor]]'s [[W.G.A.R.]] reserve), and [[Baptiste]] tests his bell fragment with [[Kalla of Shandia|Kalla]]'s.
+- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to [[Zim]]. Fenris will not give him up for free (finding [[Cline The Plague|Cline]] is hard and the [[Gentle Giant Pirates|Gentle Giants]] have no reason to fight the [[Sixfold]]) and proposes a [[Davy Back Fight]] with Dravos as the stake.
 - Best of five, no devil fruit powers. Game 1: [[B.O.B]] beats [[Facade]]. Game 2, the Battle of Beasts, is next. The contest continues in [[Session 019 — The Walking Dead|S19]].
 
 ## Cast

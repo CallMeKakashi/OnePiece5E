@@ -23,8 +23,8 @@ foundry_live_slug: "river-serpent"
 
 ## Appearances
 
-- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Sessions/Session 28|Session 28]]**). Add `[[Sessions/…]]` if a serpent wakes during a return delve.
-- **[[Sessions/Session 25 - Juniper Islands|Juniper Islands prep]]** — region reference.
+- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session Prep - The Light Beyond the Horizon|Session 28]]**). Add `[[Sessions/…]]` if a serpent wakes during a return delve.
+- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
 
 ## Related
 
@@ -32,7 +32,7 @@ foundry_live_slug: "river-serpent"
 - [[Titan Ape]] — humongous bear-monster in the largest chamber (hibernating; unencountered)
 - [[Ashscale Basilisk]] · [[Crystalback Scorpion]] · [[Lamprey Horror]] · [[Carrion Vulture]] — same ravine ecology (less intelligent prey/competition)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
-- [[Sessions/Session 25 - Juniper Islands]] · [[Sessions/Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

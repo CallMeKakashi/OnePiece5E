@@ -40,7 +40,7 @@ Campaign-registered **mythical Zoan** devil fruit (**Raichō** — Japanese *thu
 
 ## Upgraded abilities
 
-Unlocked in play during the Soundless Five arc ([[Sessions/Session 17 - Howling Thunder|Session 17 — Howling Thunder]] prep / table):
+Unlocked in play during the Soundless Five arc ([[Session 017 — Agony of Choas|Session 17 — Howling Thunder]] prep / table):
 
 - **Raichō: Enhanced Form (Second Form)** — When a storm he has called meets conductive material (e.g. dust from his kit), lightning erupts and he snaps into a deeper thunderbird form—**Enhanced Form** benefits (sourcebook: chosen hybrid or beast form, +5 ft. reach, +1d8 damage, optional size increase; at table: refilled to max HP plus extra temporary HP). Once per long rest unless leveled to standard Enhanced Form cadence.
 

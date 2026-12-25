@@ -18,15 +18,15 @@ aliases:
 
 ## TL;DR
 
-- Baptiste dreams of [[Aegir]]'s defeat. The crew boards the noble ship at night and meets Goru Yamashita, Baron of [[Driftroot Isle|Driftroot]], who knows [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]. Goru agrees to land them on Lex Imperia and hide them at his cousin Cassian Valehart's mansion.
-- Mira orders Baptiste to kill or release Voss and keep clear of the [[Sixfold]]. Roma, now human from the white serum, kills two robbers and two [[Marines]] on a night walk, then goes Sulong under the full moon in a Noosehold brothel and slaughters 10 to 20 Marines.
-- Malphas lures Roma into the sea to drop the form, and Roma nearly drowns before Malphas and Bob drag him out. Baptiste takes Goru's ship back to the crew's ship.
+- [[Baptiste]] dreams of [[Aegir]]'s defeat. The crew boards the noble ship at night and meets [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru Yamashita]], Baron of [[Driftroot Isle|Driftroot]], who knows [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]. Goru agrees to land them on [[Lex Imperia]] and hide them at his cousin [[Cassian Valehart]]'s mansion.
+- [[Mira the Unbreakable|Mira]] orders Baptiste to kill or release [[Calder Voss|Voss]] and keep clear of the [[Sixfold]]. [[Roma]], now human from the white serum, kills two robbers and two [[Marines]] on a night walk, then goes Sulong under the full moon in a [[Noosehold]] brothel and slaughters 10 to 20 Marines.
+- [[Malphas]] lures Roma into the sea to drop the form, and Roma nearly drowns before Malphas and [[B.O.B|Bob]] drag him out. Baptiste takes Goru's ship back to the crew's ship.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]]
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]], [[Linus Marrow]], [[Zim]], [[Calder Voss]] (prisoner aboard)
-- Allies and hosts: [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru Yamashita]], [[Cassian Valehart]], [[Jefferson Talley]] (butler), Jack ([[Matthew -The Jack- Burgess|Jack]], Goru's hired escort), Mikey ([[Morrow]], Goru's spiked dog)
+- Allies and hosts: [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru Yamashita]], [[Cassian Valehart]], [[Jefferson Talley]] (butler), [[Matthew -The Jack- Burgess|Jack]] ([[Matthew -The Jack- Burgess|Jack]], Goru's hired escort), Mikey ([[Morrow]], Goru's spiked dog)
 - Voice: [[Mira the Unbreakable|Mira]] (den den mushi call)
 - Aegir (in Baptiste's dream)
 

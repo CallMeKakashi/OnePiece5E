@@ -18,7 +18,7 @@ aliases:
 ## TL;DR
 
 - [[Roma]] and [[Linus Marrow]] find [[Zim]] tortured in a seastone cell on [[Calder Voss]]'s warship and break her out.
-- [[Baptiste]], [[Malphas]] and [[B.O.B]] beat Voss and his white [[G-45]] armor outside the Valehart mansion. Baptiste spares Voss, who is taken prisoner with his car, serums and papers.
+- [[Baptiste]], [[Malphas]] and [[B.O.B]] beat Voss and his white [[G-45]] armor outside the [[Cassian Valehart|Valehart]] mansion. Baptiste spares Voss, who is taken prisoner with his car, serums and papers.
 - They drive the car through the mansion and out through the cave dock, and sail away under fire. Linus and Zim join them at sea. The interrogation of Voss is left for next session.
 
 ## Cast
@@ -38,7 +38,7 @@ aliases:
 > What happened comes from the transcript ([[Episode 22 - The Missing Piece]]), which is mostly dice and Foundry glitches, so this is grilled with the DM on 2026-10-02. The prep below is not canon.
 
 1. **Lou returns.** Lou comes back to the ship scratched, without Baptiste. Tigor reads that the captain is in trouble. Tigor stays to watch the helm, and Bob goes ashore to find out what happened. Bob is arrested in the Valehart mansion after posing as a doctor and is driven off in a Marine wagon, cuffed.
-2. **Roma and Linus.** Roma falls into a cell and meets Linus, who has just walked through a wall. Linus tells him that he found [[Dr Nikolai Tesla]]'s lab and research. [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], one of Nikolai's subjects, is being kept alive and was sent to [[Zou]] in the care of **Pasha**, a former [[Sixfold]] friend. Roma and Linus wait five minutes, then sneak to the warship at the dock.
+2. **Roma and Linus.** Roma falls into a cell and meets Linus, who has just walked through a wall. Linus tells him that he found [[Dr Nikolai Tesla]]'s lab and research. [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], one of Nikolai's subjects, is being kept alive and was sent to [[Zou]] in the care of **[[Pasha]]**, a former [[Sixfold]] friend. Roma and Linus wait five minutes, then sneak to the warship at the dock.
 3. **The Voss fight.** Baptiste and Malphas fight Voss and a new white G-45 armor outside the mansion. The armor fires radiant beams, drops shockwaves and recharges its powers; Voss uses finger-pistol Rokushiki. Baptiste is brought low. Bob is freed from his cuffs and joins. Bob drops to 0 and is revived, and Bob heals Malphas with Lay on Hands. Malphas flies up and slams Voss into the ground, and Baptiste's punches crack the armor open, revealing a faceless, non-human pilot. The armor is wrecked.
 4. **Voss is spared.** Voss's mask cracks and he looks like an ordinary man. He smiles and says "this isn't the end, I will be back". Baptiste chooses to knock him out instead of killing him.
 5. **Zim.** On the warship, Linus finds Zim in a seastone cell. She is tied to a chair with a broken nose, cut wrists and a black eye. Roma punches the seastone door off its frame, exhausting himself. Linus finds the key at the last moment. They steal a small boat, and Linus says he came north because of the device the Marines are building.

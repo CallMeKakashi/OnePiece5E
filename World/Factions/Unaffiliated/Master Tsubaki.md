@@ -11,8 +11,8 @@ aliases:
 
 ## Description
 
-A temple teacher of [[Roma]] and [[Kara (Mink)|Kara]].
+A teacher whose teachings [[Kara (Mink)|Kara]] asks [[Roma]] about.
 
 ## Sessions
 
-- [[Session 031 — A walk through the town|Session 31]], [[Session 31-08-26|Session 31]]
+- [[Session 031 — A walk through the town|Session 31]]

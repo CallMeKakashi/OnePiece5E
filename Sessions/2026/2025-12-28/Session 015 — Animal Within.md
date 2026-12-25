@@ -20,7 +20,7 @@ aliases:
 
 - In the tower trials, [[Cade Tigor Cooper|Cade]] and [[Riff Sin]] beat his cousin [[Synth]], who injects a [[6-6 Serum|"6/6" serum]] and turns into a feral llama-beast; [[Dravos]] arrives through PVC pipes and heals Cade, and Synth is finally shot dead.
 - [[Malphas]] fights [[Bass Tremor]] (armored hammer-and-shield leader of [[Tremor]]) and is hammered down.
-- [[Baptiste]] fights [[Coda]], the new leader of the [[Soundless 5]], who imitates techniques he has personally seen (Horus's void, [[Blackhand]]'s black blade), takes about 84 damage, and stabs Baptiste through the heart.
+- [[Baptiste]] fights [[Coda]], the new leader of the [[Soundless 5]], who imitates techniques he has personally seen ([[Horus]]'s void, [[Blackhand]]'s black blade), takes about 84 damage, and stabs Baptiste through the heart.
 - Both fights end unresolved; the rescues are deferred to the next session. [[Roma]] and [[B.O.B]]'s fights are teased.
 
 ## Cast

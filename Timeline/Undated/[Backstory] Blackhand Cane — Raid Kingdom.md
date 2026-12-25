@@ -53,5 +53,5 @@ He spat into the ocean, the salt and the promise mixing. "If they think ta take 
 
 ## See also
 
-- [[Characters/Baptiste]] — Germa rescue / recruitment (following arc)
+- [[World/Factions/Blackhand/Lunarfolds/Baptiste|Baptiste]] — Germa rescue / recruitment (following arc)
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]

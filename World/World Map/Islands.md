@@ -9,7 +9,7 @@ sources:
 
 Geography index for Blood & Brine. Interactive map: [[World Map]].
 
-> **Spelling:** Kingdom of **Virellis** in campaign prose; press/archive variants include *Virrellies*, *Verrelies* (Spirit Cliff Herald).
+> **Spelling:** Kingdom of **[[Virellis Kingdom|Virellis]]** in campaign prose; press/archive variants include *Virrellies*, *Verrelies* (Spirit Cliff Herald).
 
 ## North Blue
 
@@ -20,15 +20,15 @@ Geography index for Blood & Brine. Interactive map: [[World Map]].
 
 ## East Blue
 
-1. [[Driftroot Isle]] — Velencruz family
-2. [[Spirit Cliff]] — World Government bank and G-45
+1. [[Driftroot Isle]] — [[Velencruz]] family
+2. [[Spirit Cliff]] — World Government bank and [[G-45]]
 3. [[Ambercrest]] — lumber workers' island
 
 ## Grand Line
 
 _Old Notes listed "Grand Blue"; vault uses Grand Line._
 
-1. [[Callisto]]: Mugen Industries facility island (destroyed and sunk in Episode 6)
+1. [[Callisto]]: [[Mugen Industries]] facility island (destroyed and sunk in Episode 6)
 	1. Harpoon Cay harbour (TBD)
 	2. The Core ("Divine Furnace") (TBD)
 	3. Factory 1 (TBD)
@@ -44,7 +44,7 @@ Also in World Map (not in Old Notes list): [[Decibella Kingdom]]
 
 ## South Blue
 
-1. [[Juniper Islands]] — [[Brooktown]], [[Yorktown]] and [[West Town]]; home of the Giuseppe family and Mira's crew
+1. [[Juniper Islands]] — [[Brooktown]], [[Yorktown]] and [[West Town]]; home of the [[Guiseppi Family|Giuseppe family]] and [[Mira the Unbreakable|Mira]]'s crew
 
 ## Sea not yet stated
 

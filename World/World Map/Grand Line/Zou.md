@@ -13,5 +13,5 @@ publish: true
 ## Sessions
 
 - [[Session 011 — Welcome to the Jungle|Session 11]]
-- [[Session 022 — The Missing Piece|Session 22]], [[Session 22-08-26|Session 22]]
+- [[Session 022 — The Missing Piece|Session 22]]
 - [[Session 024.5 — Interstitial RP|Session 24.5]]

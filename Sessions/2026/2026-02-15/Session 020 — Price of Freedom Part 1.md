@@ -17,7 +17,7 @@ aliases:
 
 ## TL;DR
 
-- The crew sails from Decibella under its own flag for the first time and leaves a spare with [[Riff Sin]].
+- The crew sails from [[Decibella Kingdom|Decibella]] under its own flag for the first time and leaves a spare with [[Riff Sin]].
 - They put in at [[Freefield]] for ship repairs and supplies. [[Bramble]] quotes the repair price and Mayor [[Rashid al-Saffar]] offers to cover it if the crew protects his chili plantation from pirates and bandits.
 - The crew meets [[Khael Dhamar]]'s raiders at the plantation and fights them. Talking to Rashid's captives shows the mayor is a slave trader (he offered them to the crew "to pass the time").
 

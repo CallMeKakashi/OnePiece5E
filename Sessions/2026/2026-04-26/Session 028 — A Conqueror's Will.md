@@ -18,7 +18,7 @@ aliases:
 ## TL;DR
 
 - [[Mira the Unbreakable|Mira]] puts [[Baptiste]] against a huge shelled sea beast. He is swallowed, punches out through its neck and drives it off with Conqueror's Haki.
-- Back in Yorktown, Baptiste drags [[Gin Guiseppi]] into the street and beats him until [[Rhum Guiseppi]] stops the last punch and warns him off the family's people.
+- Back in [[Yorktown]], Baptiste drags [[Gin Guiseppi]] into the street and beats him until [[Rhum Guiseppi]] stops the last punch and warns him off the family's people.
 
 ## Cast
 

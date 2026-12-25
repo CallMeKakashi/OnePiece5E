@@ -27,5 +27,5 @@ Organized crew tied to the Capone conflict on the Juniper Islands arc. Operates 
 - [[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]
 - [[Guiseppi Family]] — opposing syndicate in the Juniper conflict
-- [[Sessions/Session 25 - Juniper Islands]]
-- [[Sessions/Session 27]] · [[Sessions/Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
+- Session 27 · [[Session Prep - The Light Beyond the Horizon|Session 28]]

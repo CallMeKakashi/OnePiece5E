@@ -35,3 +35,8 @@ Vireth is not one person. [[Ronan]] found a fusion fruit in the North Blue about
 
 - [[Sixfold]]
 - [[Liz]]
+
+## Fruits
+
+- [[Ronan]]: the fusion fruit.
+- [[Astor]]: the force fruit.

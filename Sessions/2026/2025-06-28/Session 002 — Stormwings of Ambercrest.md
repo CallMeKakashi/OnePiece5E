@@ -17,11 +17,11 @@ sources: [
 
 ## TL;DR
 
-- On the docks at [[Ambercrest]], the crew loots a tent; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] integrates chain mail into the Dreadnaught suit while [[Roma]]’s breakfast reveals a grim detail about “Kirro” ([[Kirro King]]).
+- On the docks at [[Ambercrest]], the crew loots a tent; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] integrates chain mail into the Dreadnaught suit while [[Roma]]’s breakfast reveals a grim detail about “[[Kirro King|Kirro]]” ([[Kirro King]]).
 - The party reunites with [[Linus Marrow]] and recruits [[Baptiste]] at the docks — the “winged ally.”
 - They set sail **southwest (~3 days)** toward [[Spirit Cliff]]; Saplea drops the fake voice and starts learning navigation.
 - A storm-driven **Sea King** encounter nearly wrecks the ship; [[Roma]] lands the finishing blow.
-- A Den Den Mushi call from [[Mira the Unbreakable|Mira]] warns: **Marine base at Spirit Cliff**, hide Baptiste’s wings, watch for Red’s past catching up, and head toward [[Bramble]] for a Grand Line–capable ship.
+- A Den Den Mushi call from [[Mira the Unbreakable|Mira]] warns: **Marine base at Spirit Cliff**, hide Baptiste’s wings, watch for [[🎶 Red — “The Songbird of the Black Comet”|Red]]’s past catching up, and head toward [[Bramble]] for a Grand Line–capable ship.
 
 ## Cast
 

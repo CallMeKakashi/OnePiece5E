@@ -47,5 +47,5 @@ Linn stood there, clutching the bag, heart pounding. The smell of death lingered
 
 ## See also
 
-- PC origin (same import, different arc): [[Characters/Baptiste]]
+- PC origin (same import, different arc): [[World/Factions/Blackhand/Lunarfolds/Baptiste|Baptiste]]
 - [[[Backstory] Blackhand Cane — Raid Kingdom]]

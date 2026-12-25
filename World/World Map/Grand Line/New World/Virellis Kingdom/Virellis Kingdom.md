@@ -6,8 +6,8 @@ sources:
   - "Timeline/1476/1476-01moon [Backstory] The Birth of the Motley Crew.md"
 related_world:
   - "[[Sixfold]]"
-  - "[[Aralia Cindross]]"
-  - "[[Captain Briggs]]"
+  - "Aralia Cindross"
+  - "Captain Briggs"
   - "[[Dr Nikolai Tesla]]"
   - "[[Mugen Industries]]"
 ---
@@ -17,7 +17,7 @@ related_world:
 ## Overview
 
 - **Type**: kingdom (monarchy).
-- **History**: one of the kingdoms that took part in the **Unity War** against the [[World Government]] ~30 years ago.
+- **History**: one of the kingdoms that took part in the **Unity War** against the World Government ~30 years ago.
 - **Location**: New World (exact chart placement TBD).
 
 ## Geography

@@ -55,7 +55,7 @@ The caves beneath the beach warehouse outside [[Brooktown]], opening onto a clif
 - **Jack**: in the sea below the cliff, hurt but conscious.
 - **Serpents and titan apes**: both giant serpents and both apes were alive when the session ended.
 - **Serica and Veyl**: Baptiste no longer remembers them.
-- **Simon's grudge**: Daniel turned Simon's people against him, which is why Simon came for Daniel (DM). Jack says Daniel has some explaining to do.
+- **[[Simon The One Armed Tyrant|Simon]]'s grudge**: Daniel turned Simon's people against him, which is why Simon came for Daniel (DM). Jack says Daniel has some explaining to do.
 
 ## Loot & changes
 

@@ -3,7 +3,7 @@ type: devil-fruit
 fruit_type: Paramecia
 publish: true
 status: canon
-owner: "[[Irik Fen]]"
+owner: "[[Irik -Two-Tide- Fen|Irik Fen]]"
 rarity: unique
 attunement: none
 sources:
@@ -20,14 +20,14 @@ related_source:
 
 | | |
 | --- | --- |
-| **Owner** | [[Irik Fen]] |
+| **Owner** | [[Irik -Two-Tide- Fen|Irik Fen]] |
 | **Registry** | [[Devil Fruits]] |
 
 ![[Attachments/dabu-dabu-no-mi.png|registry-image]]
 
 ## Description
 
-Campaign-registered **Paramecia** devil fruit (**Double-Double**). Current eater: [[Irik Fen]] (Sharkfin Pirates navigator). Statblock: [[Irik -Two-Tide- Fen]].
+Campaign-registered **Paramecia** devil fruit (**Double-Double**). Current eater: [[Irik -Two-Tide- Fen|Irik Fen]] (Sharkfin Pirates navigator). Statblock: [[Irik -Two-Tide- Fen]].
 
 ## Powers
 
@@ -44,5 +44,5 @@ Campaign-registered **Paramecia** devil fruit (**Double-Double**). Current eater
 ## See also
 
 - [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
-- Owner: [[Irik Fen]]
+- Owner: [[Irik -Two-Tide- Fen|Irik Fen]]
 - [[Irik -Two-Tide- Fen]]

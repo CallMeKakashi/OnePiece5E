@@ -19,7 +19,7 @@ sources: [
 
 ## TL;DR
 
-The crew executes the **casino phase** of the [[World Government Bank]] job at [[Spirit Cliff]]: they de-track Den Den Mushi/radios, go in disguised, win big, and successfully **poison and rob Branch Director Delroth Halward**—leaving with **~9.1M berries**, his **keys**, and momentum to attempt the **bank raid** next session.
+The crew executes the **casino phase** of the [[World Government Bank]] job at [[Spirit Cliff]]: they de-track Den Den Mushi/radios, go in disguised, win big, and successfully **poison and rob Branch [[Delroth Halward|Director Delroth Halward]]**—leaving with **~9.1M berries**, his **keys**, and momentum to attempt the **bank raid** next session.
 
 ## Cast
 
@@ -69,7 +69,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 ## Open threads
 
 - **World Government Bank raid**: **Immediate next step** — the keys are the lever for the director’s cabin and vault access. (Resolved in play in Episode 5; see [[Timeline/Undated/[Event] Shackles Broken]] and `[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]` for in-world reaction.)
-- **What’s in Bramble’s chest**: **Resolved** — the chest contained the **deed for Bramble’s shop** on Spirit Cliff; Halward was increasing the interest on it, so Bramble wanted it gone.
+- **What’s in [[Bramble]]’s chest**: **Resolved** — the chest contained the **deed for Bramble’s shop** on Spirit Cliff; Halward was increasing the interest on it, so Bramble wanted it gone.
 - **Rings of Aegir / scriptures**: **Ongoing** — who made the rings, what the “entities” are, and what happened to Kirro’s ship/crew. Update ([[Session 025 — Fire Storm|S25]]): [[Aegir]] is in the rings and three are on Baptiste (S17); Kirro's ship and crew are still unknown.
 - **Sixfold entanglement**: **Updated** — the crew is on **good terms** with [[Sixfold]] at this point. Sixfold are familiar with the ring from a prior encounter in the **[[Virellis Kingdom|Virellis kingdom]]** (New World).
 - **Ship purchase math**: **Resolved** — at this point the take is ~9.1M toward a ~20M ship quote (per table talk), but in the end the **chest job paid for the ship**: [[Bramble]] gave the crew a new ship for completing it (DM, 2026-10-02).

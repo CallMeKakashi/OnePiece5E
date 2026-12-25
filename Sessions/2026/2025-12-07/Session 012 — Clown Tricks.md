@@ -17,8 +17,8 @@ aliases:
 
 ## TL;DR
 
-- The crew subdues the [[Circle of Clowns]] aboard their ship and fights **Bessie Jr**, the Giant Crab Sea King that carries it. [[B.O.B]] turns the handler, **Bubbles D. Clown**, against the clowns.
-- Captain **Giggles D. Cloud** is questioned and killed; every other clown dies in combat.
+- The crew subdues the [[Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[B.O.B]] turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
+- Captain **[[Giggles D. Cloud]]** is questioned and killed; every other clown dies in combat.
 - A den den mushi reaches a slave-trade contact. [[Baptiste]] impersonates Bubbles and asks for a reward for delivering the ship intact.
 - The crew takes a long rest on Bessie Jr's back at sea and heads back to [[W.G.A.R.]], where they learn the [[Spider Nest Pirates|Spider's Nest]] has already left.
 

@@ -17,9 +17,9 @@ aliases:
 
 ## TL;DR
 
-- The crew enters the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning Virellis town square), beats a nightmare-only **Pasha**, and wakes. Roma unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs Baptiste.
-- [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were **fused with Vireth's power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
-- Bob's fuel core crashes and Roma revives him. The party reaches **W.G.A.R.** and meets the **Circle of Clowns**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, one clown escapes by speedboat (Malphas chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
+- The crew enters the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), beats a nightmare-only **[[Pasha]]**, and wakes. [[Roma]] unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs [[Baptiste]].
+- [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were **fused with [[Vireth]]'s power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
+- [[B.O.B|Bob]]'s fuel core crashes and Roma revives him. The party reaches **[[W.G.A.R.]]** and meets the **[[Circle of Clowns]]**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, one clown escapes by speedboat ([[Malphas]] chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
 
 ## Cast
 
@@ -55,7 +55,7 @@ aliases:
 - A red-eyed, blood-spattered **lion-mink** looking like Sixfold's Pasha attacks. Its roar forces Wisdom saves (frightened). It bites off Daniel's arm and his prosthetic legs fall apart, and Ben dies. Roma transforms into a **Sulong form** triggered by the moon and fights it; **Baptiste** lands the finishing blow with his astral arms, and the party then has to knock the still-raging Roma out of the form. The lion-mink reminds Roma of someone he can't place (see Open threads).
 - The crew wins with no deaths and no extra exhaustion; Daniel realises it is a nightmare, and Roma wakes everyone by hitting him.
 - **Nightmare-only Pasha**: the real Pasha is alive and has left Sixfold. Only one Sixfold member died at Virellis.
-- **Aegir's bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
+- **[[Aegir]]'s bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
 
 ### Real — aftermath
 

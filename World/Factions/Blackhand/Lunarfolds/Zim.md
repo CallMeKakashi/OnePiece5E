@@ -88,7 +88,7 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 ## Episode 25
 
-- Stays below deck and helps Tigor steer. Reluctantly takes the wolf Luca (Lou) from Roma to mind during the fight. Knocked out by Alice's Haki with the rest ([[Session 025 — Fire Storm|Episode 25]]).
+- Stays below deck and helps Tigor steer. Reluctantly takes the wolf Lou from Roma to mind during the fight. Knocked out by Alice's Haki with the rest ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 

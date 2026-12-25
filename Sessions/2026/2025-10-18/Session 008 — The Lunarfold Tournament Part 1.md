@@ -42,7 +42,7 @@ aliases:
 
 ## Where/When
 
-- **Location**: at sea aboard the Spider's Nest ship (the Lunarfolds' first ship sailed off at Callisto), after leaving [[Callisto]].
+- **Location**: at sea aboard the Spider's Nest ship (the Lunarfolds' first ship sailed off at [[Callisto]]), after leaving [[Callisto]].
 - **In-world date**: three days after [[Timeline/Undated/[Event] Hallow's End]]. Follows the downtime write-up [[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]].
 
 ## Actual play outcomes
@@ -84,7 +84,7 @@ There is **no Episode 7**; the numbering just skips. Ep 6 was recorded on 2025-1
 
 Cross-session ledger: [[Open Threads]].
 
-- **Halward's ledger**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
+- **[[The Black Ledger of Director Delroth Halward|Halward's ledger]]**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
 - **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
 - **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
 - **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain.

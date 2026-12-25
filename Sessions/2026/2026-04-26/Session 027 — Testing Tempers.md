@@ -17,9 +17,9 @@ aliases:
 
 ## TL;DR
 
-- The party splits on Mira's orders: [[Matthew -The Jack- Burgess|Jack]] goes with [[Thompson Caneheart]] to a cave off [[Brooktown]] and shoots his way through blind crawlers; [[Roma]], [[B.O.B]] and [[Tray]] go to a crash site in [[West Town|Westtown]].
+- The party splits on [[Mira the Unbreakable|Mira]]'s orders: [[Matthew -The Jack- Burgess|Jack]] goes with [[Thompson Caneheart]] to a cave off [[Brooktown]] and shoots his way through blind crawlers; [[Roma]], [[B.O.B]] and [[Tray]] go to a crash site in [[West Town|Westtown]].
 - At Westtown a crashed airship has released regenerating, stitched-together creatures. Nothing kills them until Bob remembers Mira's lesson and imbues his halberd with Armament Haki; Roma copies him.
-- Back at the [[Risky Choice]], [[Zim]] turns up in disguise as "Sato", secretary to [[Rum Guiseppi]]. Baptiste is absent: Mira took him away, and his scene is not in this recording.
+- Back at the [[Risky Choice]], [[Zim]] turns up in disguise as "Sato", secretary to [[Rum Guiseppi]]. [[Baptiste]] is absent: Mira took him away, and his scene is not in this recording.
 
 ## Cast
 
@@ -45,7 +45,7 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 9. **The amalgamation.** A huge creature of fused bodies with a long tongue bursts out of the airship, and its dread aura frightens everyone but Bob. Bob feeds Roma his blood and casts protection from evil and good on him; Roma shakes off the fear, frees Bob from the creature's grip and tears it apart. Inside are human bodies, as if someone fed it people.
 10. **The wreck.** The airship was crashed on purpose: its creature cylinders were broken before the crash, burned notes litter the deck, and there are no humans aboard. The last creature broke out of a big tube because of the noise. Bob concludes the creatures share one maker and have the same make as the mutations from [[Callisto]].
 11. **Tray's request.** Tray asks Bob to tell Thompson he helped. Bob negotiates, and Roma lectures Tray about not fighting. Tray says Mira will protect him, and Roma warns that someone stronger than Mira may come, such as Baptiste in his demon form.
-12. **Back at the inn.** Jack and Thompson, covered in blood, meet Bob's group at the docks. Whisky hands over the 600,000 berries, Jack downs a whiskey, and Roma takes a job cooking in Whisky's kitchen (Whisky pays him when he leaves; he is to keep an ingredient list). Thompson, upstairs, hears Bob's report. He says Tray has no clue, "even the old man is gone and Goro's gone", and waits for Mira and Baptiste to come back. He says Jack did come through in the end, and that the creatures had been there a long time: he doubts the recent discovery was accidental, and "they did send you to fight these things". Bob tells him Tray is useful as a healer.
+12. **Back at the inn.** Jack and Thompson, covered in blood, meet Bob's group at the docks. Whisky hands over the 600,000 berries, Jack downs a whiskey, and Roma takes a job cooking in Whisky's kitchen (Whisky pays him when he leaves; he is to keep an ingredient list). Thompson, upstairs, hears Bob's report. He says Tray has no clue, "even the old man is gone and [[Goro]]'s gone", and waits for Mira and Baptiste to come back. He says Jack did come through in the end, and that the creatures had been there a long time: he doubts the recent discovery was accidental, and "they did send you to fight these things". Bob tells him Tray is useful as a healer.
 13. **Zim as "Sato".** On the stairs Bob bumps into a hunched woman with black braids and glasses and clocks her as Zim. She holds a blade to his neck, tells him to call her "Sato" and to tell the crew to ignore her. She says she dressed up and took the secretary job of Rum Guiseppi, head of the Giuseppe family, and "this fool believed me". Bob does not tell the others.
 
 ## Open threads

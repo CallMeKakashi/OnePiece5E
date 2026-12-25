@@ -24,14 +24,14 @@ Ecology tier above **[[Ravine Scylla|Ravine Scyllas]]** and **[[River Serpent|Ri
 ## Appearances
 
 - **Brook Town ravine / largest chamber** — Ecology note; **not encountered by the party yet** (same status as **[[River Serpent]]**). Add `[[Sessions/…]]` if it wakes during a return delve.
-- **[[Sessions/Session 25 - Juniper Islands|Juniper Islands prep]]** · **[[Sessions/Session 28|Session 28]]** — region reference (party fought **[[Ashscale Basilisk|Ashscale Basilisks]]** elsewhere in the caves; Titan Ape untouched).
+- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** · **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — region reference (party fought **[[Ashscale Basilisk|Ashscale Basilisks]]** elsewhere in the caves; Titan Ape untouched).
 
 ## Related
 
 - [[River Serpent]] — fellow deep-cave apex; also hibernating; party has not met either yet
 - [[Ravine Scylla]] · [[Ashscale Basilisk]] · [[Lamprey Horror]] · [[Crystalback Scorpion]] · [[Carrion Vulture]] — Brook Town ravine ecology
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
-- [[Sessions/Session 25 - Juniper Islands]] · [[Sessions/Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

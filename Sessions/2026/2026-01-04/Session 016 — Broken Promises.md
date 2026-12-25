@@ -9,7 +9,7 @@ episode: [
 sources: [
    "[[Episode 16 - Broken Promises]]",
    "[[Session 015 — Animal Within]]",
-   "[[2026-05-24 — Howling Thunder (DM prep)]]"
+   "2026-05-24 — Howling Thunder (DM prep)"
 ]
 aliases:
   - 2026-01-04 — Broken Promises
@@ -18,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- Riff's shotgun forces a [[House Anthem]] healer ([[Lady Soefra Anthem]]) to heal the whole crew; she and her mute twin ([[Sephra Anthem]]) escape with the guards. [[Cadence]] goes back to the hideout.
+- [[Riff Sin|Riff]]'s shotgun forces a [[House Anthem]] healer ([[Lady Soefra Anthem]]) to heal the whole crew; she and her mute twin ([[Sephra Anthem]]) escape with the guards. [[Cadence]] goes back to the hideout.
 - The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and kills [[Bass Tremor]]. [[Baptiste]] refuses [[Aegir]]'s deal and beats [[Coda]] with his own flames.
 - Roma's uncontrolled Sulong then attacks Baptiste, who knocks him out in two rounds. Bob is revived as a Necrotic Savant (Ardent Soul, Necrotic Mania).
 - [[Riff Sin]] opens the control-room gate with the five keys and tries to pull a cable. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold"; Baptiste walks up and kills him. A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
@@ -105,7 +105,7 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 | Transcript | [[Episode 16 - Broken Promises]] |
 | Timeline | [[Timeline/Undated/[Event] Broken Promises]] |
 | Prior | [[Session 015 — Animal Within]] |
-| Prep (tower) | [[2026-05-24 — Howling Thunder (DM prep)]] |
+| Prep (tower) | 2026-05-24 — Howling Thunder (DM prep) |
 | Raw | `Transcripts/2026-01-04/Episode 16 - Broken Promises.txt` |
 | Next | [[Session 017 — Agony of Choas]] |
 
@@ -117,7 +117,7 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 - **Anthem twins**: alive and loose with the guards. Update ([[Session 019 — The Walking Dead|S19]]): the trail of Sephra ends at sea. Update (DM, 2026-12-24): Sephra is the only noble still alive and probably has some Anthem troops.
 - **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.
 - **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again.
-- **Mugen Industries**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
+- **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
 - **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the [[Davy Back Fight]].
 - **Resolved**: the crew's ship on Decibella (safe on the shore, per Malak).
 

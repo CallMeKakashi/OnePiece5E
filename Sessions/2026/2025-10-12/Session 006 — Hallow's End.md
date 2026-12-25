@@ -17,8 +17,8 @@ aliases:
 ## TL;DR
 
 - This picks up in the Core on [[Callisto]], straight after the unrecorded [[Session 005.5 — Callisto]]. [[Roma]] keeps [[Ben]] down while [[Daniel]] agrees to help destroy the facility.
-- Veyl's ring box flares. The party escapes to [[Hallow]]'s old workshop, reads his journal (which names "the Doctor", [[Dr Nikolai Tesla]]), loots the place and takes a long rest.
-- In the morning they face Hallow in the graveyard. His amalgam [[RyeNera]] kills him, and Ben lands the killing blow on the amalgam. Veyl and Serica evacuate the workers, most of them children.
+- [[Veyl Corven|Veyl]]'s ring box flares. The party escapes to [[Hallow]]'s old workshop, reads his journal (which names "the Doctor", [[Dr Nikolai Tesla]]), loots the place and takes a long rest.
+- In the morning they face Hallow in the graveyard. His amalgam [[RyeNera]] kills him, and Ben lands the killing blow on the amalgam. Veyl and [[Serica Corven|Serica]] evacuate the workers, most of them children.
 - Their ship has sailed off by itself. They get passage north on the Spiders' ship, name the crew the **[[Lunarfolds]]**, reach level 4, and sink Callisto with Hallow's red button.
 
 ## Cast
@@ -52,13 +52,13 @@ aliases:
 ## Actual play outcomes
 
 - **Deal with Daniel (00:03–00:10)**: Roma skillets Ben unconscious again. Daniel agrees to help destroy the facility in exchange for freedom for himself, Ben and Chloe.
-- **Interrogation (00:10–00:15)**: Serica and Veyl question Daniel. The original spiders are "six feet under", and **Silas**, the old Tyrant, was killed by "our boss" ([[Simon The One Armed Tyrant|Simon]]).
+- **Interrogation (00:10–00:15)**: Serica and Veyl question Daniel. The original spiders are "six feet under", and **[[Silas]]**, the old Tyrant, was killed by "our boss" ([[Simon The One Armed Tyrant|Simon]]).
 - **Ring flare (00:15–00:18)**: Veyl opens the small blue ring box to prove Sixfold didn't cause the earlier island's destruction. It flares white, the pooled blood evaporates, a cog opens, and the platform starts heating up. Nobody is teleported.
 - **Escape (00:18–00:23)**: the Spiders are untied. Veyl's Speed Fruit carries Roma and B.O.B. to the workshop door, and B.O.B. fails his CON save and throws up. Serica loses the race and must mop the deck for a week.
 - **Hallow's workshop (00:23–00:57)**:
   - Baptiste reads Hallow's journal. Hallow came to the island hoping to change things for the better with "the Doctor". The Doctor built the core; Hallow tried to stop it but stayed a cog in the system. The same thing may be happening in other places. Hallow cared for the Spider's Nest kids.
   - The Doctor gave Daniel his legs. Daniel must now report this to [REDACTED], and vows to destroy the core.
-  - Malphas asks about his sister and gets pointed to **G-45**.
+  - Malphas asks about his sister and gets pointed to **[[G-45]]**.
   - The bank journal is probably on their ship.
   - Long rest.
 - **Graveyard (00:58–02:24)**:
@@ -78,8 +78,8 @@ aliases:
 
 ## Open threads
 
-- **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island (DM, 2026-10-02). "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *Haruki's Moon*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update (DM, 2026-12-24): the crew got the ship back before leaving W.G.A.R.
-- **Alice at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
+- **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island (DM, 2026-10-02). "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *[[The First Ship|Haruki's Moon]]*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update (DM, 2026-12-24): the crew got the ship back before leaving W.G.A.R.
+- **[[Alice]] at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
 - **[REDACTED]**: Daniel has to report to someone about the Doctor. Who?
 - **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded; DM, 2026-10-02).
 - **Ring flare**: what set off the rings, and how is that tied to the earlier island's destruction? **Update**: the box holds two [[Rings of Aegir]] (Kirro's and the North Blue ring); in [[Session 010 — Sea of Nightmares|Episode 10]] they feed shared nightmares, and Baptiste now wears them.

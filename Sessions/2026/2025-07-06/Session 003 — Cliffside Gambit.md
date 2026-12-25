@@ -18,10 +18,10 @@ sources: [
 
 ## TL;DR
 
-- The crew arrives at [[Spirit Cliff]] (Marine presence visible: **G-45**) and meets [[Bramble]] at [[Bramble & Brothers]], who offers a **Grand Line–capable ship** for a job: steal a **small chest** from the [[World Government Bank]] director’s cabin.
+- The crew arrives at [[Spirit Cliff]] (Marine presence visible: **[[G-45]]**) and meets [[Bramble]] at [[Bramble & Brothers]], who offers a **Grand Line–capable ship** for a job: steal a **small chest** from the [[World Government Bank]] director’s cabin.
 - The party builds a heist plan around the **casino** (director is a regular): win through early tables to reach poker, get the director drunk, and lift his keys; Bramble provides **blueprints** and his workers supply **disguises**.
 - [[Linus Marrow]] begins examining the [[Rings of Aegir|black ring]] recovered from [[Kirro King]]’s hideout and invites [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] to [[Armada|the Armada]] to discuss it.
-- A market run turns violent when marines recognize Saplea’s bounty; the crew wins a quick scuffle, stashes bodies, and loots **marine gear** plus a **Den Den Mushi** “info phone” and radio; Veyl later crushes the info phone.
+- A market run turns violent when marines recognize Saplea’s bounty; the crew wins a quick scuffle, stashes bodies, and loots **marine gear** plus a **Den Den Mushi** “info phone” and radio; [[Veyl Corven|Veyl]] later crushes the info phone.
 - The crew has a tense first encounter with [[Veyl Corven]] and [[Serica Corven]] ([[Sixfold]] siblings with **redacted bounties**); they refuse to help with the casino scheme, but Veyl removes nearby marines to keep heat down.
 
 ## Cast
@@ -39,7 +39,7 @@ sources: [
 - [[Bramble]] (shipwright; job-giver)
 - [[Veyl Corven]] ([[Sixfold]] operative; “Whale/Wyll” in transcript)
 - [[Serica Corven]] ([[Sixfold]] operative; “Sarika” in transcript)
-- Branch director **Halward** ([[Delroth Halward|Director Delroth Halward]]) (target of the key-theft plan; not met on-table this session)
+- Branch director **[[Delroth Halward|Halward]]** ([[Delroth Halward|Director Delroth Halward]]) (target of the key-theft plan; not met on-table this session)
 
 ## Where/When
 

@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-A noble house of [[Decibella Kingdom|Decibella]].
+One of the houses of [[Decibella Kingdom|Decibella]].
 
 ## Sessions
 

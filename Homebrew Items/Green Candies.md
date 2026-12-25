@@ -10,7 +10,7 @@ aliases:
 
 ## Description
 
-Six untested candies [[Linus Marrow|Linus]] makes from a variant of the drug; [[Cade Tigor Cooper|Cade]] holds the jar.
+Six candies, not fully tested, [[Linus Marrow|Linus]] made from a variant of the drug; [[Cade Tigor Cooper|Cade]] holds the jar.
 
 ## Sessions
 

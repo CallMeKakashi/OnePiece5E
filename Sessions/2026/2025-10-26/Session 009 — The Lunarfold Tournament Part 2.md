@@ -18,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- The ranking tournament ends: [[Roma]] beats [[B.O.B|Bob]], [[Malphas]] beats [[Veyl Corven|Veyl]], and captain [[Baptiste]] beats Malphas in two rounds. Final order: **Baptiste · Malphas · Veyl · Serica · Roma · Bob**.
+- The ranking tournament ends: [[Roma]] beats [[B.O.B|Bob]], [[Malphas]] beats [[Veyl Corven|Veyl]], and captain [[Baptiste]] beats Malphas in two rounds. Final order: **Baptiste · Malphas · Veyl · [[Serica Corven|Serica]] · Roma · Bob**.
 - The crew fishes **[[Zim]]**, an informant who works with [[Marines]], off a log at sea. A rough night in the brig ends in an information trade.
 - Bob reads Zim's mind, Zim admits she is after a Marine device that could save [[Astor]], and [[Veyl Corven|Veyl]] then makes the big reveal: **[[Vireth]] is Astor and [[Ronan]] fused** by a devil fruit. Zim leaves for [[Loguetown]] with Veyl's radio.
 
@@ -54,7 +54,7 @@ aliases:
 ### Tournament, day 2
 
 - **Morning**: Malphas flies up to the crow's nest to apologise to Serica for their bout; she says he only won because she went easy on him, and she doesn't care about "these stupid rankings anyway". Bob hides in a cupboard; Veyl finds him and tells him he can't avoid fighting forever. Veyl has heard that "the old man", **[[Blackhand Cane]]**, is already missing.
-- **Bout 4 — Bob vs Roma (last place) → Roma.** Before the bell Bob offers a deal: if he puts up a fair fight, Roma lets him run tests on his devil fruit. Bob reveals he was an **interrogator in Blackhand's crew**: not the good cop or the bad cop, but the one behind the suspect reading their thoughts. Roma ties himself to the mast against levitation; [[Daniel]] shoots the rope apart. Bob's Mirror Image, Portent and two levitation attempts don't stop Roma, who knocks him out with a bent skillet.
+- **Bout 4 — Bob vs Roma (last place) → Roma.** Before the bell Bob offers a deal: if he puts up a fair fight, Roma lets him run tests on his devil fruit. Bob reveals he was an **interrogator in [[Blackhand]]'s crew**: not the good cop or the bad cop, but the one behind the suspect reading their thoughts. Roma ties himself to the mast against levitation; [[Daniel]] shoots the rope apart. Bob's Mirror Image, Portent and two levitation attempts don't stop Roma, who knocks him out with a bent skillet.
 - **Bout 5 — Malphas vs Veyl (1st/2nd) → Malphas.** Bets: Roma puts 5 berries on Veyl; Daniel puts 20,000 on "the birdman". Veyl uses Quick Blade, Action Surge, thumb darts and a sky-walk to 60 ft, and drops Malphas to 4 HP. Malphas wins by wing-slamming him through the deck. Veyl: "you improved really well, fast."
 - **Puzzle box**: Bob's progress reaches about 9%.
 
@@ -105,7 +105,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **The device**: a Marine-held device that permanently removes a devil fruit's power; Zim is asking her Loguetown contact where it is. Update ([[Session 017 — Agony of Choas|S17]]): Zim infiltrated [[G-45]] (Spirit Cliff) for it and was caught; [[Calder Voss|Voss]] plans a hearing then execution. Update ([[Session 022 — The Missing Piece|S22]]): Zim is freed; Linus says the Marines are building the device.
 - **Vireth heading south**, probably after Cline. Update ([[Session 013 — The Reaper|S13]]): Vireth strikes [[Marine Base G-5-5]] in the South Blue.
-- **Alice lead**: the white-haired, red-eyed flyer seen at the North Blue Marine post Droven attacked. Update ([[Session 017 — Agony of Choas|S17]]): Droven was captured while rescuing [[Alice]]; sightings point to the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice is found.
+- **[[Alice]] lead**: the white-haired, red-eyed flyer seen at the North Blue Marine post Droven attacked. Update ([[Session 017 — Agony of Choas|S17]]): Droven was captured while rescuing [[Alice]]; sightings point to the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice is found.
 - **Serica vs Zim**: what is Serica accusing her of?
 - **Daniel's favour**: Baptiste owes him a job (not against the Sixfold or Blackhand).
 - **Veyl–Baptiste rift** over how Zim was treated: partly healed by S13. They are on good terms, but Veyl still thinks Baptiste is unnecessarily cruel (DM, 2026-10-02).

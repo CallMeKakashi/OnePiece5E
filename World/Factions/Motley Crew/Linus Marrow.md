@@ -156,3 +156,7 @@ traits:
 - name: "Ambient Style: Requiem in D Minor"
   desc: 1/day. Linus drives a surgical blade into the target and releases a devastating phase resonance. The target must make a DC 15 Constitution save or take 6d8 force damage. Linus may distribute half the damage dealt as healing among creatures he touches within the next round.
 ```
+
+## Family
+
+- Older sister: Elizabeth Marrow, now part of [[Liz]].

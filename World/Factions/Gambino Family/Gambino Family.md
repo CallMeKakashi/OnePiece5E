@@ -11,7 +11,7 @@ aliases:
 
 ## Description
 
-A family [[Baptiste]] once secretly worked for. [[Tequila Guiseppi|Tequila]] says they are dead, leaving small children.
+A family [[Baptiste]] once worked for. [[Tequila Guiseppi|Tequila]] says they are dead, leaving small children.
 
 ## Sessions
 
