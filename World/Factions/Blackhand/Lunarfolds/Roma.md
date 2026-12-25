@@ -481,6 +481,10 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Keeps Bosco's brass knuckles and holds the door against Salvatore in the noodle suit, then in hybrid form ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Feeds Salvatore and Bosco sushi and offers Bosco a job. Hits Baptiste in the mist, taking him for a boar, gets out first and finds Mira by scent. Knocks out two in the factory ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -69,7 +69,7 @@ Played outside the recorded episode and posted by the DM.
 
 - **Aegir and the rings**: contact renewed, rings worsening, he is trying to take control and threatens loss.
 - **Voss and the Commodore**: threat call with the Commodore; Voss taken from the hold by the mist.
-- **Nikolai/Anton**: controls a drone and mist that took Alice, Malphas and Voss. Linus knows his house (north of East Blue).
+- **Nikolai/Anton**: controls a drone and mist that took Alice, Malphas and Voss. Linus knows his house (north of East Blue). Update ([[Session 036 — Lost in the Mist|S36]]): his mist and a drone find the crew again outside [[West Town]] (DM).
 - **Malphas and Alice**: taken together; Alice knows "the code guy" and "the doctor". Their destination is unknown. Out of character, the DM says they return near the end of the campaign (DM, 2026-12-25).
 - **Droven freed**: aboard, furious at Baptiste for risking his brother. The old man and his captain were taken by the same mist.
 - **Unknown wolf-beast**: chained, red-eyed, "RED… ON…", presumed drowned.

@@ -40,6 +40,11 @@ Nothing established in play.
 - Is searched by the crew, then found by other Capone men; drops in from the roof and ends up fighting Simon under Salvatore's truce. Alive ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 - Loses his brass knuckles to Roma and his keys to Baptiste ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Says he and [[Salvatore]] are orphans the Capones took in and that Salvatore raised him. His tattoos are used up and need new ink ([[Session 036 — Lost in the Mist|Episode 37]]).
+- Eats Roma's sushi, is offered a job, refuses to share the food with the hostages and throws the crew out ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Capone Family]]

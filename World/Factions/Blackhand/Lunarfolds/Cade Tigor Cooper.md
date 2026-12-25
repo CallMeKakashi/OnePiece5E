@@ -405,6 +405,10 @@ traits:
 
 - Brings the boat closer and rows the hostages away from the docks ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Is unaccounted for: Vodka has not seen him and the crew has heard nothing since he rowed the hostages away ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

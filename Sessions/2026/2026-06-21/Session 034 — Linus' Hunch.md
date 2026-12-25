@@ -63,7 +63,7 @@ aliases:
 - **Baptiste's hearing**: beasts and objects.
 - **Ben and Chloe**: probably caged by Simon.
 - **Linus' hunch**: the Spider Nest and Black Hand's disappearance.
-- **Joker**: not yet arrived.
+- **Joker**: not yet arrived. *[[Session 036 — Lost in the Mist|S36]]: Joker was among the dock hostages in disguise and is now in West Town (DM).*
 - **Bosco**: captured; his remaining tattoos could still heal him. *[[Session 035 — Heist for Hostages|S35]]: back on his feet, then under truce with the crew.*
 - **The Ace**: will try to free hostages at the Ace's end.
 

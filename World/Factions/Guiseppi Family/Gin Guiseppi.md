@@ -42,6 +42,10 @@ Nothing established in play.
 
 - Calls off his men after they ambush Baptiste, apologises and invites him to their ship ([[Session 029 — Realizing your Power|Episode 29]]).
 
+## Episode 37
+
+- Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -37,6 +37,10 @@ Nothing established in play.
 
 - Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 37
+
+- Is not present; the Ace says he and Queen tried to block the attack on Lorenzo, Jack hears his voice faked in the mist, and Mira says she will pummel him if he gets in her way ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

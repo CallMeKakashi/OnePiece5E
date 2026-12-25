@@ -30,6 +30,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 37
+
+- Is not present; Bosco says "Zen" makes the special ink for the family's tattoos ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Capone Family]]

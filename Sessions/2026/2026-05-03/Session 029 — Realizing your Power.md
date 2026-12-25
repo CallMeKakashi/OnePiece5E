@@ -57,7 +57,7 @@ aliases:
 
 - **The Gambino children**: still alive, per Tequila.
 - **The egg**: meant for Cade, now headed to the ship. *Settled: [[Ju Lee Caneheart|Julie]] gets it ([[Session 031 — A walk through the town|Episode 31]]).*
-- **Royal Flush war plans**: Joker may be called in; Ace wants Jack's answer within a few days and will call back tomorrow.
+- **Royal Flush war plans**: Joker may be called in; Ace wants Jack's answer within a few days and will call back tomorrow. *[[Session 036 — Lost in the Mist|S36]]: Joker is in West Town (DM).*
 - **Crunch**: Jack is told to kill it.
 - **Linus's notes and hands**: coded notes (Jack has a copy), burned palms and unexplained money.
 - **Linus and Mira**: she says he stole a lot of money from them; what it went on is unknown.

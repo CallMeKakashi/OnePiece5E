@@ -81,6 +81,7 @@ Backstory. Apart from the dated or numbered entries, the order among these is no
 | | ⏳ | [[Timeline/Undated/[Event] Capone Invasion — Time Skip\|Capone Invasion — Time Skip]] (about a month) |
 | 34 | [[Session 034 — Linus' Hunch]] | [[Timeline/Undated/[Event] Linus' Hunch\|Linus' Hunch]] |
 | 35 | [[Session 035 — Heist for Hostages]] | [[Timeline/Undated/[Event] Heist for Hostages\|Heist for Hostages]] |
+| 36 | [[Session 036 — Lost in the Mist]] | [[Timeline/Undated/[Event] Lost in the Mist\|Lost in the Mist]] |
 | | 📰 | [[Timeline/1478/1478-22moon [Newspaper] Grand Line Tribune — Evening\|22nd Moon: Grand Line Tribune, evening]] |
 | | 📜 | [[Timeline/1478/1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited\|26th Moon: Seaking Tooth Casino (lore drop)]] |
 

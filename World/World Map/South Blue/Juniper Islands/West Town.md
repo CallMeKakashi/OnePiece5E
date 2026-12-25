@@ -32,3 +32,8 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 ## Episode 35
 
 - The remaining hostages at the docks get away. [[Simon The One Armed Tyrant|Simon]] attacks [[Salvatore]] and [[Bosco]] there, and the fight tears up the Capones' ship ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
+## Episode 37
+
+- [[Limonte Russo]] arrives at the docks. In a forest outside the town the crew is caught in [[Dr Nikolai Tesla|Nikolai]]'s mist ([[Session 036 — Lost in the Mist|Episode 37]]).
+- At sunrise [[Mira the Unbreakable|Mira]] rings the town with a tornado and leads the attack on the Capones. The crew crosses the farmland under fire to the [[West Town Factory]] ([[Session 036 — Lost in the Mist|Episode 37]]).

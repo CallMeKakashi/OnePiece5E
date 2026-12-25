@@ -8,7 +8,7 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 035 — Heist for Hostages|Session 35]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 37 onward have not been grilled yet.
+Last updated: after the [[Session 036 — Lost in the Mist|Session 36]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 38 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
@@ -77,5 +77,5 @@ Last updated: after the [[Session 035 — Heist for Hostages|Session 35]] grill 
 
 - **Raised zombies** (S6) do not count as kills.
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
-- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
+- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
 - **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6).

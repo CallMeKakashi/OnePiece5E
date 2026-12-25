@@ -30,6 +30,10 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 37
+
+- Arrives at the West Town docks on a big ship, sits down and beats [[Salvatore]] over the head with his cane while shouting at him. Gunshots are heard after the crew leaves ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Russo Family]]

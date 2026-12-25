@@ -159,6 +159,10 @@ Nothing established in play.
 
 - Gets the hostages down to the boat and holds off three gunmen beside them ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
+## Episode 37
+
+- Keeps watch as the mist rolls in, is shot by Jack and swallowed by an illusory snake, and gets out last. Tackles a fleeing guard, heals Jack with his blood and fights in the factory ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Related
 
 - [[Lunarfolds]]

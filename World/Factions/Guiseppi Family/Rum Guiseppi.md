@@ -41,6 +41,10 @@ Nothing established in play.
 - Shares a drink with Jack at the Risky Choice; Zim warns that he is gathering information on Jack's side ([[Session 030 — Something Are A Miss|Episode 30]]).
 - His brother (unnamed) has left for the South Blue to look into Jack's side, giving Jack a month (DM, 2026-12-25) ([[Session 030 — Something Are A Miss|Episode 30]]).
 
+## Episode 37
+
+- Arrives at West Town by caravan and follows Mira in ([[Session 036 — Lost in the Mist|Episode 37]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*
