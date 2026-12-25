@@ -27,4 +27,22 @@ Dead raised from the Callisto graveyard by [[RyeNera]].
 
 ## Stat block
 
-TBD
+*Draft for DM review: adapted from the zombie (SRD 5e). These are not the numbers used in play.*
+
+```statblock
+name: Grave Zombie
+size: medium
+type: undead
+alignment: Unaligned
+ac: 8
+hp: 22
+speed: 20 ft.
+stats: [13, 6, 16, 3, 6, 5]
+cr: 0.25
+traits:
+- name: Undead Fortitude
+  desc: "At 0 HP, CON save (DC 5 + damage) to drop to 1 HP instead, unless the damage is radiant or a critical hit."
+actions:
+- name: Slam
+  desc: "+3 to hit. Hit: 1d6 + 1 bludgeoning."
+```

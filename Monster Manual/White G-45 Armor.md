@@ -24,4 +24,23 @@ Tall armour with blue eyes and a faceless pilot who is not a normal person. Wrec
 
 ## Stat block
 
-TBD
+*Draft for DM review: adapted from the helmed horror (SRD 5e). These are not the numbers used in play.*
+
+```statblock
+name: White G-45 Armor
+size: medium
+type: construct
+alignment: Unaligned
+ac: 20
+hp: 60
+speed: 30 ft., fly 30 ft.
+stats: [18, 13, 16, 10, 10, 10]
+cr: 4
+actions:
+- name: Multiattack
+  desc: "Two longsword attacks."
+- name: Longsword
+  desc: "+6 to hit. Hit: 1d8 + 4 slashing."
+- name: Laser
+  desc: "Ranged, +6 to hit. Hit: 18 radiant."
+```

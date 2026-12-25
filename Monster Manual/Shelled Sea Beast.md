@@ -23,4 +23,21 @@ Swallows [[Baptiste]] and flees from his Conqueror's Haki.
 
 ## Stat block
 
-TBD
+*Draft for DM review: adapted from the giant crocodile, with a swallow taken from the giant toad (SRD 5e). These are not the numbers used in play.*
+
+```statblock
+name: Shelled Sea Beast
+size: huge
+type: beast
+alignment: Unaligned
+ac: 17
+hp: 85
+speed: 30 ft., swim 50 ft.
+stats: [21, 9, 17, 2, 10, 7]
+cr: 5
+actions:
+- name: Bite
+  desc: "+8 to hit, reach 5 ft. Hit: 3d10 + 5 piercing; grappled (escape DC 16)."
+- name: Swallow
+  desc: "A grappled creature is swallowed: blinded, restrained and taking 3d6 acid at the start of each of the beast's turns."
+```
