@@ -28,11 +28,11 @@ Robbed at the casino ([[Session 004 — Masquerade of the Stolen Keys|S4]]); aut
 
 ## Personal Quests
 
-(To be developed)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Episode 3
 

@@ -28,7 +28,7 @@ Royal Flush Gang enforcer. Introduced himself in the South Blue as "Number One" 
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

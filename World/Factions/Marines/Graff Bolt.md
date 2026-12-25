@@ -16,7 +16,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Retired Admiral of the Marines.
 
 ## Role
 
@@ -24,7 +24,7 @@ Retired Admiral of the [[Marines]].
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

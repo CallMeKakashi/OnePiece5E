@@ -67,11 +67,11 @@ status: draft
 
 ## Role
 
-(Details TBD)
+Captain of the [[Gentle Giant Pirates]], leading his own unit in Blackhand's fleet.
 
 ## Personal Quests
 
-(Details TBD)
+Get [[Droven Calligos|Droven]] back, and keep searching for Cline D. Davis ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Backstory
 

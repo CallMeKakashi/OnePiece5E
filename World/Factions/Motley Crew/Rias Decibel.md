@@ -19,11 +19,11 @@ Devil Fruit: [[Shire Shire no Mi]] (deceased; fruit with [[Cadence]]).
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Episode 16
 

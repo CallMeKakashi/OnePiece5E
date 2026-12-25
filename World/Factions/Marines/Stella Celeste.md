@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-*(Details TBD)* The wife of a Marine; shares a surname with [[Melina Celeste]], and the relationship is not yet confirmed at the table.
+One of the "Tragic Three" of the Unity War, deceased. The wife of a Marine; shares a surname with [[Melina Celeste]], and the relationship is not yet confirmed at the table.
 
 ## Role
 

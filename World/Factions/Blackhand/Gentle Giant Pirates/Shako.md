@@ -87,6 +87,11 @@ Now, this timid yet monstrously strong mantis shrimp fishman sails the seas, shi
 
 - Fights Bob in the Davy Back Fight. Bob's Shield, Divine Smite and toxic vomit put him down ([[Session 019 — The Walking Dead|Episode 19]]).
 
+## Side quests
+
+- Breaks the Lumafang serum trade at Port Tenebra with [[Malak Samum]]; [[Captain Reddan Korr]] dies ([[Session 10008 — Blood and Lumafang|Side quest]]).
+- Finds the Wind Oracle on Whistling Isle with [[Kalla of Shandia|Kalla]] ([[Session 10013 — ——Side Quest— The Whistling Isle & The Storm-Teller’s Debt——|Side quest]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -37,6 +37,10 @@ Campaign devil fruit registry — image, power, and current owner. Template: [[D
 - [[Fura Fura no Mi]] — Rhythm Echo
 - [[Meshi Meshi no Mi]] — Blackhand Cane
 - [[Yokai Yokai no Mi]] — Simon Tideborn
+- [[Yugo Yugo no Mi]] — Ronan
+- [[Zushi Zushi no Mi]] — Astor
+- [[Bari Bari no Mi]] — Liz
+- [[Kami Kami no Mi]] — Liz
 
 Inventions (non-fruits): [[Rules/Inventions|Inventions folder]].
 

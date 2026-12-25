@@ -13,15 +13,15 @@ The old Tyrant, killed by the [[Spider Nest Pirates|Spider's Nest]]'s boss, [[Si
 
 ## Role
 
-(Details TBD)
+Former Tyrant of the Spider's Nest.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

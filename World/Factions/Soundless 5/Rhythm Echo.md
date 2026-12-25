@@ -21,11 +21,11 @@ Soundless Five enforcer. Devil Fruit: [[Fura Fura no Mi]] (Float-Float).
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 16
 

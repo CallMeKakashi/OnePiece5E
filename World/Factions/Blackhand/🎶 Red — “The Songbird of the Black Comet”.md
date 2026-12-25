@@ -91,7 +91,7 @@ status: draft
 
 ## Personal Quests
 
-(Details TBD)
+Find [[Blackhand Cane]] with the stranded supply crew, and recover his lost memories.
 
 ## Backstory
 

@@ -32,7 +32,7 @@ Workshop build spec (not a live sheet): human fighter (champion) level 19, CR 18
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

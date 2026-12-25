@@ -27,11 +27,11 @@ Child posted alongside [[Cline The Plague|Cline]] in Discord character art (2026
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(Unknown)
+Nothing established in play.
 
 ## Related
 

@@ -13,15 +13,15 @@ An armadillo-porcupine sea beast that [[Ju Lee Caneheart]] rides and [[Mira the 
 
 ## Role
 
-(Details TBD)
+[[Ju Lee Caneheart]]'s mount.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

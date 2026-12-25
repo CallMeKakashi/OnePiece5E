@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Capone Family enforcer.
 
 ## Role
 
@@ -24,11 +24,11 @@ Workshop stat spec (build template, not the live sheet): Brawler (Daredevil) 11,
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Episode 34
 

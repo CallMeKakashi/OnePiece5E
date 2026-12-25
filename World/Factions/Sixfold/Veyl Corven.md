@@ -34,7 +34,7 @@ Devil Fruit: [[Soku Soku no Mi]].
 
 ## Personal Quests
 
-(To be developed from episode threads)
+Nothing established in play.
 
 ## Backstory
 

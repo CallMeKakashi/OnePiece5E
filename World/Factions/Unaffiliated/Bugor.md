@@ -21,7 +21,7 @@ Restart the animal reserve. Gets his brother off the island.
 
 ## Backstory
 
-*(Details TBD)*
+Older brother of [[Cade Tigor Cooper|Tigor]].
 
 ## Episode 13
 

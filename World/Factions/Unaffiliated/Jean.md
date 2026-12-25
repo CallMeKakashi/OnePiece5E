@@ -15,15 +15,15 @@ Kitchen hand in [[Judge Valehart]]'s household, formerly the dishwasher. [[Roma]
 
 ## Role
 
-(Details TBD)
+Kitchen hand in [[Judge Valehart]]'s household.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 21
 

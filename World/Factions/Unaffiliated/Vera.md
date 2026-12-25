@@ -19,11 +19,11 @@ Appeared briefly to [[Baptiste]] on [[Decibella Kingdom]], seemed to know him, a
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 14
 

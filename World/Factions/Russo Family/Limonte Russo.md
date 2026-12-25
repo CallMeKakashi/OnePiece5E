@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Right-hand man of the Russo Family.
 
 ## Role
 
@@ -24,11 +24,11 @@ Workshop stat spec (build template, not the live sheet): Marksman (Bounty Hunter
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Related
 

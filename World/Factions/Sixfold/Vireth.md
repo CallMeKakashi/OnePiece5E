@@ -25,11 +25,11 @@ Sixfold leader tier (Page 1). Assault on Marine Base G-55 with [[Liz]] (Guilloti
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## The fusion
 

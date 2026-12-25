@@ -10,17 +10,7 @@ aliases:
 ---
 # Session 10010 — Rival Crew - Circus
 
-## TL;DR
-
-## Cast
-
-## Where/When
-
-## Actual play outcomes
-
-## Open threads
-
-## Loot & changes
+> Concept page that later became [[Session 012 — Clown Tricks]] (DM, 2026-12-25). Not a separate game.
 
 ## Prep (before play)
 

@@ -25,8 +25,8 @@ Captain. Devil Fruit: [[Tori Tori no Mi — Model Sparrow]] (canon, per the devi
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.

@@ -7,7 +7,7 @@ publish: true
 
 ## Description
 
-(To be developed)
+Founding member of the [[Motley Crew]], now dead.
 
 ## Role
 
@@ -15,11 +15,11 @@ Founding member of the [[Motley Crew]].
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Fate (Episode 9)
 

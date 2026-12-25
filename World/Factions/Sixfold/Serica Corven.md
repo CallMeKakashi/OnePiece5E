@@ -34,7 +34,7 @@ Devil Fruit: [[Buki Buki no Mi]].
 
 ## Personal Quests
 
-(To be developed from episode threads)
+Nothing established in play.
 
 ## Backstory
 

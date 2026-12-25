@@ -15,7 +15,7 @@ foundry_live_slug: "whisky"
 
 ## Description
 
-(Details TBD)
+Oldest daughter of the Guiseppi Family, who runs the Risky Choice bar.
 
 ## Role
 
@@ -23,11 +23,11 @@ Oldest daughter.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

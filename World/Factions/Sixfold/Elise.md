@@ -18,7 +18,7 @@ Fought at Virellis alongside [[Liz]]. During that fight she and Liz were **fused
 
 ## Personal Quests
 
-*(Details TBD)*
+Nothing established in play.
 
 ## Backstory
 

@@ -29,7 +29,7 @@ Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, C
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

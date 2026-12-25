@@ -20,7 +20,7 @@ foundry_live_slug: "arno-capone"
 
 ## Description
 
-*(Details TBD)*
+Negotiator of the Capone Family.
 
 ## Role
 
@@ -28,11 +28,11 @@ Negotiator of the [[Capone Family]]; part of the West Blue assault party. Sat at
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

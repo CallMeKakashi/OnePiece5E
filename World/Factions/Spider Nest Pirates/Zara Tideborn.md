@@ -29,7 +29,7 @@ First Mate of the Spider's Nest ([[Spider Nest Pirates]]); shares the surname Ti
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

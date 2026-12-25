@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Youngest son of the Marlon Family.
 
 ## Role
 
@@ -22,11 +22,11 @@ Youngest son of the [[Marlon Family]]; part of the West Blue assault party.
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Related
 

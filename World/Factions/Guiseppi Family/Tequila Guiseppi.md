@@ -11,7 +11,7 @@ foundry_live_slug: "tequila"
 
 ## Description
 
-(Details TBD)
+Middle son of the Guiseppi Family, who wears a raincoat.
 
 ## Role
 
@@ -19,11 +19,11 @@ Middle son of the family.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

@@ -11,19 +11,19 @@ foundry_live_slug: "saeva-longcast-virell"
 
 ## Description
 
-*(Details TBD)*
+Nothing established in play.
 
 ## Role
 
-*(Details TBD)*
+Nothing established in play.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Related
 

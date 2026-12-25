@@ -26,7 +26,7 @@ Grotesque **two-human amalgam** — Nikolai's earlier fusion prototype before th
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

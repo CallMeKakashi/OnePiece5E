@@ -32,7 +32,7 @@ Gaunt Germa-trained scientist: pale, sharp features, slicked-back white hair, he
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

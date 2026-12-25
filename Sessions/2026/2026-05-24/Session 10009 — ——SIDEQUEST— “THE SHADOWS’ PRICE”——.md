@@ -12,15 +12,31 @@ aliases:
 
 ## TL;DR
 
+- The Shadows capture [[Malphas]] to auction. [[Baptiste]] rescues Malphas and kills both of them.
+
 ## Cast
+
+- PCs: [[Baptiste]], [[Malphas]]
+- The Shadows: [[Karesh]], [[Mura]]
 
 ## Where/When
 
+An underground auction.
+
 ## Actual play outcomes
+
+> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+
+1. [[Malphas]] is rescued.
+2. [[Baptiste]] kills [[Karesh]] "The Whisper" and [[Mura]] "The Grin".
 
 ## Open threads
 
+None recorded.
+
 ## Loot & changes
+
+- **Dead**: [[Karesh]], [[Mura]].
 
 ## Prep (before play)
 

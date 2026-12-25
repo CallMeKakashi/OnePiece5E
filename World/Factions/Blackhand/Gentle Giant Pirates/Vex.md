@@ -13,15 +13,15 @@ faction: "[[Gentle Giant Pirates]]"
 
 ## Role
 
-(Details TBD)
+[[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s companion.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

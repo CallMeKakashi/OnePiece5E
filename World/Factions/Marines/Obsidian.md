@@ -23,8 +23,8 @@ Antagonist; identity partially unknown at time of poster.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.

@@ -12,15 +12,33 @@ aliases:
 
 ## TL;DR
 
+- [[Shako]] and [[Kalla of Shandia|Kalla]] find the missing Wind Oracle on Whistling Isle and leave with supplies and safe passage.
+
 ## Cast
+
+- PCs: [[Shako]], [[Kalla of Shandia|Kalla]]
+- [[Wind-Takers]]: [[Gale-Bite Roci]]
+- The Wind Oracle
 
 ## Where/When
 
+[[Galehome]], on Whistling Isle.
+
 ## Actual play outcomes
+
+> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+
+1. The Wind Oracle is found.
+2. [[Gale-Bite Roci]] is beaten and lives.
+3. Nobody dies.
 
 ## Open threads
 
+None recorded.
+
 ## Loot & changes
+
+- **Crew**: supplies and safe passage.
 
 ## Prep (before play)
 

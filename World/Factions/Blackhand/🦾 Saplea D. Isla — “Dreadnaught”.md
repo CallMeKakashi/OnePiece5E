@@ -69,7 +69,7 @@ status: draft
 
 ## Role
 
-(Details TBD)
+Engineer and armorer of [[Blackhand Cane]]'s crew.
 
 ## Personal Quests
 

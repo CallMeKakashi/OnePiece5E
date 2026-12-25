@@ -15,15 +15,15 @@ A guide in [[Noosehold]] who leads [[Roma]] to the [[Lunes Brothel]]; Roma pays 
 
 ## Role
 
-(Details TBD)
+Guide in [[Noosehold]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

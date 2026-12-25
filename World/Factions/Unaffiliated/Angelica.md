@@ -13,15 +13,15 @@ The top courtesan at the [[Lunes Brothel]] in [[Noosehold]].
 
 ## Role
 
-(Details TBD)
+Courtesan at the Lunes Brothel in [[Noosehold]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

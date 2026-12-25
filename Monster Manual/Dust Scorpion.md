@@ -9,7 +9,7 @@ aliases:
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/dust-scorpion.png|registry-image]]
 
 ## Role
 

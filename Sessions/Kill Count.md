@@ -14,7 +14,7 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 
 | PC | Kills | Notes |
 |----|-------|-------|
-| [[Baptiste]] | 10 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33) |
+| [[Baptiste]] | 12 | A backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
 | [[Roma]] | 12 + 10 to 20 | The storm Sea King, Treble; in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
 | [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 13 | Malphas: an Echo spy (S14), Bass (S16); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
 | [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32; a Scylla in S33. His saber-tooth's kill is not counted |
@@ -50,6 +50,8 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 | [[Session 032 — Spider's Head\|S32]] | Burrowing cave beast | Bob (halberd) | S32, DM |
 | [[Session 033 — In the wild\|S33]] | Cave scorpion | Baptiste | S33, DM |
 | [[Session 033 — In the wild\|S33]] | A Scylla | Bob (halberd) | S33, DM |
+| [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Karesh | Baptiste | Side quest, DM |
+| [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Mura | Baptiste | Side quest, DM |
 
 ## Needs DM confirmation
 

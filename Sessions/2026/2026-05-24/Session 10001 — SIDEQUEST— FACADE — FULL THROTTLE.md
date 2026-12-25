@@ -10,17 +10,7 @@ aliases:
 ---
 # SIDEQUEST: FACADE — FULL THROTTLE
 
-## TL;DR
-
-## Cast
-
-## Where/When
-
-## Actual play outcomes
-
-## Open threads
-
-## Loot & changes
+> Early prep for the Freefield arc, not a separate game (DM, 2026-12-25). What was played is in [[Session 020 — Price of Freedom Part 1]] and [[Session 020 — Price of Freedom Part 2]].
 
 ## Prep (before play)
 

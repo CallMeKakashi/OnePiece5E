@@ -25,7 +25,7 @@ Vice Admiral; campaigned against the [[Blackhand]] Pirates ("try to set foot in 
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

@@ -26,7 +26,7 @@ Member of the [[Spider Nest Pirates]]. [[Daniel]] risks everything to extract he
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

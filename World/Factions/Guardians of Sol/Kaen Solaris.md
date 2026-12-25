@@ -16,15 +16,15 @@ The golden-sapphire armoured man at the centre of the five figures who defeated 
 
 ## Role
 
-(Details TBD)
+One of the five who defeated Aegir; speaks to [[Baptiste]] from the astral plane.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 31
 

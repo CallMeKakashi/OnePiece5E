@@ -15,15 +15,15 @@ Head butler of the Valehart household on [[Lex Imperia]], and the only staff mem
 
 ## Role
 
-(Details TBD)
+Head butler of the Valehart household.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 24
 

@@ -16,15 +16,15 @@ Mayor of [[Freefield]] and owner of a chili plantation that fronts a slave trade
 
 ## Role
 
-(Details TBD)
+Mayor of [[Freefield]] and slave trader.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 20
 

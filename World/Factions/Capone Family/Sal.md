@@ -13,15 +13,15 @@ Capone sniper at the [[West Town]] docks, knocked out by [[Baptiste]].
 
 ## Role
 
-(Details TBD)
+Sniper for the [[Capone Family]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

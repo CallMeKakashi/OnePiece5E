@@ -13,15 +13,15 @@ The woman who raised [[B.O.B]] at [[Basilisk Point]].
 
 ## Role
 
-(Details TBD)
+Scholar who raised [[B.O.B]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

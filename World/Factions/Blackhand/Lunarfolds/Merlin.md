@@ -11,19 +11,19 @@ foundry_live_slug: "merlin"
 
 ## Description
 
-*(Details TBD)*
+[[B.O.B]]'s eyes in the field; Bob sees through Merlin.
 
 ## Role
 
-*(Details TBD)*
+[[B.O.B]]'s familiar.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Related
 

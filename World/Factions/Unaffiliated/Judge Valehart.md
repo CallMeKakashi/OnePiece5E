@@ -15,15 +15,15 @@ Judge of [[Lex Imperia]] who lives on [[Noosehold]]. Wears a judge's headpiece, 
 
 ## Role
 
-(Details TBD)
+Judge of [[Lex Imperia]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 21
 

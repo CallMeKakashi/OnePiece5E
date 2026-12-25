@@ -16,7 +16,7 @@ foundry_live_slug: "gin"
 
 ## Description
 
-(Details TBD)
+Youngest brother of the Guiseppi Family.
 
 ## Role
 
@@ -24,11 +24,11 @@ Youngest brother. Devil Fruit: [[Kobu Kobu no Mi]].
 
 ## Personal Quests
 
-(Details TBD)
+Prove himself against [[Baptiste]], whom he calls a rival.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 26
 

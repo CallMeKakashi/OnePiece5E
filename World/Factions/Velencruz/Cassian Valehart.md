@@ -19,15 +19,15 @@ Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fi
 
 ## Role
 
-(Details TBD)
+Lawyer at the high court on [[Lex Imperia]].
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Episode 21
 

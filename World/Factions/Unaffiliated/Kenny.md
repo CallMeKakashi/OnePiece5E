@@ -13,15 +13,15 @@ Sheriff in [[Brooktown]] and brother of [[Lenny]]. Orders the crew into the lock
 
 ## Role
 
-(Details TBD)
+Sheriff in Brooktown.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

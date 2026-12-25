@@ -23,15 +23,15 @@ foundry_live_slug: "kara-many-eyes-kagemi"
 
 ## Role
 
-(Details TBD)
+Nothing established in play.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Related
 

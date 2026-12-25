@@ -13,7 +13,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Boss of the Capone Family at the time of the Juniper Islands negotiations.
 
 ## Role
 
@@ -21,7 +21,7 @@ Boss of the [[Capone Family]] at the time of the Juniper Islands negotiations. [
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 

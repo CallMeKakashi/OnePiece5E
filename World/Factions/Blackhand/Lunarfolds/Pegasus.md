@@ -11,19 +11,19 @@ foundry_live_slug: "pegasus"
 
 ## Description
 
-*(Details TBD)*
+[[B.O.B]]'s mount, made by [[B.O.B|Bob]] from a find-mount.
 
 ## Role
 
-*(Details TBD)*
+[[B.O.B]]'s mount.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Related
 

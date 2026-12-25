@@ -24,11 +24,11 @@ Doctor. Devil Fruit: [[Hai Hai no Mi]]. Status: headed to South Blue (Discord ch
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Broke the Lumafang serum trade at Port Tenebra with [[Shako]] before the campaign.
 
 ## Episode 16
 
@@ -42,6 +42,10 @@ Doctor. Devil Fruit: [[Hai Hai no Mi]]. Status: headed to South Blue (Discord ch
 ## Episode 19
 
 - Fights [[Roma]] in the Davy Back Fight for [[Dravos]]. He heals 40 but loses to Roma's rage ([[Session 019 — The Walking Dead|Episode 19]]).
+
+## Blood and Lumafang
+
+- Before the campaign, breaks the Lumafang serum trade at Port Tenebra with [[Shako]]. [[Captain Reddan Korr]] dies and the shipment is destroyed ([[Session 10008 — Blood and Lumafang|Side quest]]).
 
 ## Live sheet (Foundry)
 

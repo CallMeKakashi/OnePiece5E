@@ -28,7 +28,7 @@ Current leader of the [[Sixfold]]. Headquarters at **Magnolia** aboard the **Arm
 
 ## Personal Quests
 
-(To be developed)
+Nothing established in play.
 
 ## Backstory
 

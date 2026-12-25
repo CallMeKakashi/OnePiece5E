@@ -16,8 +16,8 @@ Retired pit fighter and trainer in the underground boxing ring on [[CraggHammer 
 
 ## Personal Quests
 
-(TBD.)
+Nothing established in play.
 
 ## Backstory
 
-(TBD.)
+Nothing established in play.

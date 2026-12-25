@@ -33,7 +33,7 @@ Devil Fruit: [[Koru Koru no Mi]] (Coal-Coal).
 
 ## Personal Quests
 
-(Details TBD)
+Deal with [[Simon The One Armed Tyrant|Simon]], who wants him for turning Simon's people against their captain.
 
 ## Backstory
 

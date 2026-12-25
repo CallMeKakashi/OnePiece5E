@@ -40,7 +40,7 @@ Marine officer who began as a founding member of the [[Motley Crew]] under the n
 
 ## Personal Quests
 
-(To be developed from episode threads)
+Nothing established in play.
 
 ## Backstory
 

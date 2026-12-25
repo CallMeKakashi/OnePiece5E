@@ -17,15 +17,15 @@ Jonathan Jackson, his wife and their three children, on a farm outside [[West To
 
 ## Role
 
-(Details TBD)
+Farming family outside West Town.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

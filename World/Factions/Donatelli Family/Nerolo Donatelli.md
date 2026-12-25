@@ -15,7 +15,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Current boss of the Donatelli Family.
 
 ## Role
 
@@ -25,11 +25,11 @@ Workshop stat spec (build template, not the live sheet): Savant (Cold Indifferen
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Related
 

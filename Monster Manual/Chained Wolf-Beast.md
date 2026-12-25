@@ -9,7 +9,7 @@ aliases:
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/chained-wolf-beast.png|registry-image]]
 
 ## Role
 

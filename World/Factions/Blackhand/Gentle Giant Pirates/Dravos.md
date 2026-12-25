@@ -28,11 +28,11 @@ Navigator. Devil Fruit: [[Toneru Toneru no Mi]].
 
 ## Personal Quests
 
-(Details TBD)
+Free his brother [[Droven Calligos|Droven]] (done in [[Session 025 — Fire Storm|Episode 25]]).
 
 ## Backstory
 
-(Details TBD)
+Brother of [[Droven Calligos]].
 
 ## Episode 15
 

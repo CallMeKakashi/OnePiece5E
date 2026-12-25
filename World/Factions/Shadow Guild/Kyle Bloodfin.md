@@ -20,7 +20,7 @@ Hunt the Lunarfolds. Killed before he finished the job.
 
 ## Backstory
 
-*(Details TBD)*
+Nothing established in play.
 
 ## Episode 13
 

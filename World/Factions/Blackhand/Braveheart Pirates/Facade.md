@@ -25,11 +25,11 @@ Crew member (**[[Malak Samum]]** secured the unit as "Operation: Facade"). Statu
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Secured by [[Malak Samum]] as "Operation: Facade"; rescued by Malak from bandits. Cannot remember who mended him after a blowup ([[Session 019 — The Walking Dead|Episode 19]]).
 
 ## Episode 16
 

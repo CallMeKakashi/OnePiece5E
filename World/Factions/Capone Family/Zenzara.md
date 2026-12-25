@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-(To be developed)
+Witch of the Capone Family.
 
 ## Role
 
@@ -24,11 +24,11 @@ Workshop stat spec (build template, not the live sheet): Medic (Chemist) 14, CR 
 
 ## Personal Quests
 
-(Unknown)
+Nothing established in play.
 
 ## Backstory
 
-(To be developed)
+Nothing established in play.
 
 ## Related
 

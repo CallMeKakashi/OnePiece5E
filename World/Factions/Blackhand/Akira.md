@@ -13,15 +13,15 @@ Sent by [[Mira the Unbreakable|Mira]] to the North Blue; Mira has heard nothing 
 
 ## Role
 
-(Details TBD)
+One of [[Mira the Unbreakable|Mira]]'s people, on an errand in the North Blue.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 
-(Details TBD)
+Nothing established in play.
 
 ## Sessions
 

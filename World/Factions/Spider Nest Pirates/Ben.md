@@ -27,7 +27,7 @@ Muscle of the [[Spider Nest Pirates]]. Follows [[Daniel]] loyally.
 
 ## Personal Quests
 
-(Details TBD)
+Nothing established in play.
 
 ## Backstory
 

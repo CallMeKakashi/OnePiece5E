@@ -12,15 +12,31 @@ aliases:
 
 ## TL;DR
 
+- [[Malak Samum]] and [[Shako]] break the Lumafang serum trade at Port Tenebra. [[Captain Reddan Korr]] dies and the shipment is destroyed.
+
 ## Cast
+
+- PCs: [[Malak Samum]], [[Shako]]
+- Antagonist: [[Captain Reddan Korr]]
 
 ## Where/When
 
+The Underdocks of Port Tenebra, a few years before the campaign.
+
 ## Actual play outcomes
+
+> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+
+1. [[Captain Reddan Korr]] dies.
+2. The serum shipment inside the ship is taken and destroyed.
 
 ## Open threads
 
+None recorded.
+
 ## Loot & changes
+
+- The Lumafang shipment is destroyed.
 
 ## Prep (before play)
 
