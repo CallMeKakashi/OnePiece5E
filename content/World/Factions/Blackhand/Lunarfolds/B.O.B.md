@@ -153,6 +153,10 @@ Nothing established in play.
 
 - Trains with Thompson, swaps his heavy armor for a breastplate, and helps take the docks and beat Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Gets the hostages down to the boat and holds off three gunmen beside them ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Related
 
 - [[Lunarfolds]]

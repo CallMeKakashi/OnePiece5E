@@ -31,3 +31,7 @@ Nothing established in play.
 ## Backstory
 
 Nothing established in play.
+
+## Episode 35
+
+- A ghostly figure covered in eyes, draped in flowing cloth, that rises at the West Town docks and vanishes with Aburasen ([[Session 035 — Heist for Hostages|Episodes 35–36]]).

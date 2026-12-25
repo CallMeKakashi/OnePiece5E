@@ -383,6 +383,10 @@ traits:
 
 - Takes the jar of green candies and stays to guard the freed prisoners on the boat. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
+## Episode 35
+
+- Brings the boat closer and rows the hostages away from the docks ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

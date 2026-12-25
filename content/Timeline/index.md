@@ -102,6 +102,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Event] Fire Storm]]
 - [[[Event] Gentle Giant Pirates]]
 - [[[Event] Hallow's End]]
+- [[[Event] Heist for Hostages]]
 - [[[Event] House of Justice]]
 - [[[Event] In the wild]]
 - [[[Event] Interlude — Queen Anne's Revenge and Frosthaven]]
