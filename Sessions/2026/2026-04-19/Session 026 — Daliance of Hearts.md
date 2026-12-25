@@ -48,7 +48,7 @@ A waterfall cave off the [[Juniper Islands]], then Mira's ship, then Yorktown (t
 9. **Yorktown and the Giuseppes.** Mira takes Baptiste and Jack to the Risky Choice tavern. The old woman greets them, then they meet the family upstairs: [[Rum Guiseppi|Rum]] (head), twin [[Rhum Guiseppi|Rhum]] (leaves ink marks), [[Brandy Guiseppi|Brandy]], [[Tequila Guiseppi|Tequila]] (raincoat), [[Gin Guiseppi|Gin]] (youngest brother), [[Vodka Guiseppi|Vodka]] and [[Whisky Guiseppi|Whiskey]]. Baptiste had bumped into Gin outside and Mira told Gin to leave it alone. Baptiste asks Rum about Bramble: Rum says Bramble has been dodging the Giuseppes' collection calls too and tells Tequila to look for him. Vodka will assist the training. Whiskey blurts that Gin is busy with his own little crew of pirates, and Gin angrily says he told her that in confidence.
 10. **Training grounds.** On the walk there, Baptiste tells Mira that Linus and the others are on the island gathering information and trying not to associate with the crew. She curses that the bastard got away again and vows to pound him once she gets her hands on him. At the grounds Mira explains the next days, weeks or months are drills until each shows a form of Haki. Tray, who ate a fruit that instantly heals any injury, will heal anyone she beats. Mira beats Baptiste (unconscious by the second round), Bob (held out longest, 1 HP after a throw), Roma (stunned and floored) and Jack and Cade together (Jack landed the first hits on her, Cade scratched her with vampire claws).
 11. **Haki test.** Mira asks if they know Haki, then makes everyone roll Wisdom. Everyone, including Lou, Vodka and Tray, passes out; only Baptiste stays standing. Mira says he may have potential in Conqueror's and tells everyone to train with raw strength only, no Devil Fruit powers. She asks who has felt unnatural strength; she thinks observation suits Bob, and sees Roma needing both observation and armament.
-12. **Mira's lost contacts.** Her spy unit has disappeared and other pirates are not responding. She sent [[Akira]] to North Blue and has not heard back. She hopes to hear from Droven; if he finds [[Goro]], that helps them, otherwise they will have to go to him.
+12. **Mira's lost contacts.** Her spy unit has disappeared and other pirates are not responding. She sent [[Akira]] to North Blue and has not heard back. She hopes to hear from Droven; if he finds [[Goro]], that helps them, otherwise they will have to go to him. Baptiste once belonged to Mira's spy unit, mostly operating alone (DM, 2026-12-25).
 
 ## Open threads
 
@@ -62,7 +62,7 @@ A waterfall cave off the [[Juniper Islands]], then Mira's ship, then Yorktown (t
 
 ## Loot & changes
 
-- **Rules:** the party is now in a training arc (DM, out-of-character): Haki is chosen on a level-up (observation, armament or Conqueror's), with Conqueror's on-and-off for now.
+- **Rules:** the party is now in a training arc (DM, out-of-character): Haki is chosen on a level-up (observation, armament or Conqueror's), with Conqueror's on-and-off for now. The crew gains three levels over a month-long time skip. Haki picks: [[B.O.B|Bob]] and [[Roma]] Armament, [[Matthew -The Jack- Burgess|Jack]] Observation, [[Baptiste]] Conqueror's (DM, 2026-12-25).
 
 ## Links
 

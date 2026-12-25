@@ -39,6 +39,7 @@ Nothing established in play.
 ## Episode 30
 
 - Shares a drink with Jack at the Risky Choice; Zim warns that he is gathering information on Jack's side ([[Session 030 — Something Are A Miss|Episode 30]]).
+- His brother (unnamed) has left for the South Blue to look into Jack's side, giving Jack a month (DM, 2026-12-25) ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Live sheet (Foundry)
 

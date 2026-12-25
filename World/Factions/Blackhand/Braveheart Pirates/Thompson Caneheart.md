@@ -46,10 +46,12 @@ Nothing established in play.
 ## Episode 27
 
 - Hands out Mira's orders: Bob and Roma to the Westtown crash with Tray, and Jack to a Brooktown cave. In the cave he kills crawlers with his fists, is dragged off by a palm-covered creature and hung in slime, and collapses a wall to get out. Later hears Bob's report and says Tray thinks nothing can happen to him as long as Mira is around, but "the old man" and Goro are gone ([[Session 027 — Testing Tempers|Episode 27]]).
+- Warns Bob not to trust Jack just yet, and says he has known Tray since they were kids (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 29
 
 - Admits breaking the cave pin to test Jack, trains him and offers a truce, then watches his call with suspicion ([[Session 029 — Realizing your Power|Episode 29]]).
+- Knows about Ace (DM, 2026-12-25) ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Episode 30
 

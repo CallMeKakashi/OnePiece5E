@@ -36,6 +36,7 @@ Nothing established in play.
 ## Episode 34
 
 - Trains Jack at the other camp while the others do not know ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Related
 

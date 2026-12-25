@@ -128,10 +128,12 @@ Nothing established in play.
 ## Episode 26
 
 - Holds out longest against Mira (1 HP after a throw) and breathes toxic fumes on her as a hex. Goes unconscious to Mira, is healed by Tray, and avoids Julie ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Armament Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
 - Takes Thompson's orders to Westtown with Roma and Tray (his bong does nothing to Tray). Remembers Mira's lesson and uses Armament Haki on his halberd on purpose for the first time, which stops the creatures regenerating (7 Haki points left). Kills 3, feeds Roma his blood and casts protection from evil and good on him to break the fear, and is saved by Roma from the amalgamation. Meets Zim disguised as "Sato" and reports to Thompson ([[Session 027 — Testing Tempers|Episode 27]]).
+- Is healed by Tray, clothes and all, and hears Thompson's warning about Jack (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 29
 
@@ -143,7 +145,7 @@ Nothing established in play.
 
 ## Episode 32
 
-- Protects and wakes Daniel in the caves and kills a burrowing beast ([[Session 032 — Spider's Head|Episode 32]]).
+- Protects and wakes Daniel in the caves and kills a burrowing [[Ravine Scylla]] ([[Session 032 — Spider's Head|Episode 32]]).
 
 ## Episode 33
 

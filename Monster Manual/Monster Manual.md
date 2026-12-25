@@ -13,7 +13,6 @@ Bestiary entries only. Named NPCs live under [[World/World|World → Factions]].
 - [[Monster Manual/Ashscale Basilisk|Ashscale Basilisk]] — `NqTof1VIUi3bJVst`
 - [[Monster Manual/Bandit|Bandit]] — `diBH6dpz61G1xwp1`
 - [[Monster Manual/Berserker|Berserker]] — `xDMuyLj9J452tlmS`
-- [[Monster Manual/Burrowing Cave Beast|Burrowing Cave Beast]] — stats TBD
 - [[Monster Manual/Carrion Stalker|Carrion Stalker]] — `z5HDS6EkjItemvCS`
 - [[Monster Manual/Carrion Vulture|Carrion Vulture]] — `qPVTftQr3q7PPElq`
 - [[Monster Manual/Cave Crawler|Cave Crawler]] — stats TBD

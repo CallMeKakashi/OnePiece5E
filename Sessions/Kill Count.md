@@ -8,7 +8,7 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-12-24), plus the Episodes 2–23 re-grill (2026-12-25). Sessions 35 onward have not been grilled yet.
+Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-12-24), plus the Episodes 2–34 re-grill (2026-12-25). Sessions 35 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
@@ -16,8 +16,8 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 |----|-------|-------|
 | [[Baptiste]] | 13 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
 | [[Roma]] | 17 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
-| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 20 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
-| [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32; a Scylla in S33. His saber-tooth's kill is not counted |
+| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 21 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: a Marine shot through the head (S25), about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
+| [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing Ravine Scylla in S32; a Scylla in S33. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
 
@@ -45,13 +45,14 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 | [[Session 024 — The Friendly Baron\|S24]] | 10 to 20 Marines in the Noosehold market | Roma (Sulong form) | S24 |
 | [[Session 025 — Fire Storm\|S25]] | Marine on the escort warship (two halberd hits, 52 damage) | Bob | S25 |
 | [[Session 025 — Fire Storm\|S25]] | Marine Leon had ordered to flee | Roma (skillet to the head) | S25 |
+| [[Session 025 — Fire Storm\|S25]] | Marine shot through the head on the escort warship | Jack | DM |
 | [[Session 027 — Testing Tempers\|S27]] | About 9 blind cave crawlers in the Brooktown cave (Thompson killed the rest) | Jack (approximate; 3 with one ricocheting crit) | S27 |
 | [[Session 027 — Testing Tempers\|S27]] | 3 regenerating creatures at Westtown (2 stalkers, the burrower) | Bob (Armament Haki halberd) | S27 |
 | [[Session 027 — Testing Tempers\|S27]] | 5 regenerating creatures at Westtown (3 stalkers, the pig-bat brute, the final amalgamation) | Roma (Armament Haki claws) | S27 |
 | [[Session 030 — Something Are A Miss\|S30]] | A mutated dog at the Jacksons' farm | Jack | S30 |
 | [[Session 030 — Something Are A Miss\|S30]] | The three-headed goose | Jack | S30 |
 | [[Session 032 — Spider's Head\|S32]] | 2 giant vultures | Baptiste | S32, DM |
-| [[Session 032 — Spider's Head\|S32]] | Burrowing cave beast | Bob (halberd) | S32, DM |
+| [[Session 032 — Spider's Head\|S32]] | Burrowing cave Ravine Scylla | Bob (halberd) | S32, DM |
 | [[Session 033 — In the wild\|S33]] | Cave scorpion | Baptiste | S33, DM |
 | [[Session 033 — In the wild\|S33]] | A Scylla | Bob (halberd) | S33, DM |
 | [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Karesh | Baptiste | Side quest, DM |
@@ -61,7 +62,7 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 
 | Session | Open question |
 |---------|---------------|
-| S25 | Did the Marine Baptiste shot twice with his revolvers (badly hurt, still alive) die? Not counted. Also not counted: the saber-tooth's kill (Bob's pet), Goru's and Jack's kills, Alice's fire and the sinking ship. Malphas's lightning hit but no death was stated. |
+| S25 | Did the Marine Jack shot twice with revolvers (badly hurt, still alive) die? Not counted. Also not counted: the saber-tooth's kill (Bob's pet), Goru's kill, Alice's fire and the sinking ship. Malphas's lightning hit but no death was stated. |
 | S24 | How many civilians did Roma kill in the red-light district (his first victim had his face ripped off), and did Angelica or Luca die? Not counted. |
 | S24 | Exact number of Marines in the market (10 to 20, per the DM). Counted at the floor of 10. |
 | S20 P2 | A second man dies in the fight ("Alright, I'll kill him… He just died"): who, and by whom? Not counted |

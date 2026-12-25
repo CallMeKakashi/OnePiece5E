@@ -51,10 +51,12 @@ Nothing established in play.
 ## Episode 25
 
 - Boards with Goru as his escort and fires from range all fight under the table rule that natural 1s hit allies; one critical goes through Roma's leg, and his marked shots hit Alice. Refuses Linus's healing and guards Goru afterwards ([[Session 025 — Fire Storm|Episode 25]]).
+- Shoots two Marines with revolvers and shoots another dead through the head (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
 - Meets [[King]] and [[Queen]] on Mira's ship and tells Queen that Linus drank the money away and is on the island. Arno asks who called backup. Thompson warns him and he answers that he keeps his deals. Follows Baptiste and Mira to the Giuseppes, bows to Rum. At training he lands the first hits on Mira (9 each from two shots) and is knocked out ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Observation Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
@@ -83,6 +85,7 @@ Nothing established in play.
 ## Episode 34
 
 - Gets word of the crew to Mira, trains secretly with Queen, takes the Ace's call, poses as a guard at the docks, and helps fight Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Takes about 3,000–4,000 berries off Sal (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Related
 
