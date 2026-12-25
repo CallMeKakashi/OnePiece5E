@@ -45,3 +45,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 ## Episode 39
 
 - All three rings slide off [[Baptiste]] when he breaks [[Aegir]]'s domain with his will. He keeps them hidden ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- An old text headed "Aegir" describes the rings by their markings. The three that [[Baptiste]] has stand for the **terror of the unknown**, the **poison of malice** and the **bitterness of wanting**. He still has them ([[Session 039 — Paint it Black|Episode 40]]).

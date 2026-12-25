@@ -51,3 +51,7 @@ Minks can use their natural static as an attack. If you chose a mink race you ma
 ## Episode 22
 
 - Linus says Pasha, a former Sixfold friend now at Zou, is looking after Saplea ([[Session 022 — The Missing Piece|Episode 22]]).
+
+## Episode 40
+
+- Is not present; papers from [[Ganymede]] call him "patient zero" ([[Session 039 — Paint it Black|Episode 40]]).

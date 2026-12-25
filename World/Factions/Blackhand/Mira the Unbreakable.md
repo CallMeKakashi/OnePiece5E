@@ -133,6 +133,12 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 - Seen on a projection in West Town, crashing into a building with [[King]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Has saved the hostages, according to [[Zim]]. Her tornado has grown into a huge sandstorm ([[Session 039 — Paint it Black|Episode 40]]).
+- Walks into the [[West Town]] bar past talking and ready to level it, until [[King]] whisks her away ([[Session 039 — Paint it Black|Episode 40]]).
+- Meets [[Obsidian]]'s Conqueror's Haki with her own, closes the storm around herself, Obsidian and [[Chained Wolf-Beast|Greyhound]], and flings everyone else away ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

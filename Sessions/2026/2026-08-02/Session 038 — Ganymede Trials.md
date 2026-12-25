@@ -40,9 +40,9 @@ aliases:
    - [[Tray]] stands before a relaxed [[The Ace|Ace]].
    - [[Thompson Caneheart|Thompson]] and [[Daniel]] struggle against [[Queen]], while [[Mira the Unbreakable|Mira]] and [[King]] crash into a building behind them.
    - [[Gin Guiseppi|Gin]] fights a blue-haired swordsman.
-   - [[Tequila Guiseppi|Tequila]] and [[Brandy Guiseppi|Brandy]] fight a green-haired boy wearing a cross and an older, white-haired man in a blue overcoat.
-   - [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] struggle in a fight that involves a woman wrapped in three snakes, [[Salvatore]] and [[Bosco]]. A man in a chef's uniform waits behind them with a ladle.
-   - [[Ju Lee Caneheart|Julie]] and [[Crunch]] push through an army of mafia men towards a house. Two men stand on its roof, one in a purple coat and one in a black coat with a cane.
+   - [[Tequila Guiseppi|Tequila]] and [[Brandy Guiseppi|Brandy]] fight a green-haired boy wearing a cross and an older, white-haired man in a blue overcoat (likely [[Nerolo Donatelli|Nerolo]], DM).
+   - [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] struggle in a fight that involves a woman wrapped in three snakes ([[Zenzara]]), [[Salvatore]] and [[Bosco]]. A man in a chef's uniform ([[Amareno Capone|Amareno]], DM) waits behind them with a ladle.
+   - [[Ju Lee Caneheart|Julie]] and [[Crunch]] push through an army of mafia men towards a house. Two men stand on its roof, one in a purple coat and one in a black coat with a cane ([[Limonte Russo|Limonte]], DM).
    - Then every projection turns to the ground, where the blood is soaking in.
 4. **Simon explains.** "Massacring your fifth fleet wasn't really enough." Kirro was useful, but the blood of common pirates was not enough "to recreate the process". People with stronger wills "work splendidly": "The old admiral was a fine specimen. Unfortunate the girl escaped." Once [[Io]] is in position they will deploy "Obsidian and Greyhound", and even Mira could not stop it.
 5. **Two names.** The floor marks light up. Baptiste studies the tube and can read only two words, written in Lunarian: Malphas and Alice. The tube does not break.
@@ -70,16 +70,16 @@ aliases:
 
 ## Open threads
 
-- **The fight with [[Zara Tideborn|Zara]]**: unfinished; she has just merged with the smoke tiger.
-- **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown.
-- **[[Simon The One Armed Tyrant|Simon]]'s process**: he needs the blood of the strong-willed. What it is for, and what Io, "Obsidian" and "Greyhound" will do, is unknown.
+- **The fight with [[Zara Tideborn|Zara]]**: unfinished; she has just merged with the smoke tiger. *[[Session 039 — Paint it Black|S39]]: Settled: the crew beats her, and small blue arms take her away alive.*
+- **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.*
+- **[[Simon The One Armed Tyrant|Simon]]'s process**: he needs the blood of the strong-willed. What it is for, and what Io, "Obsidian" and "Greyhound" will do, is unknown. *[[Session 039 — Paint it Black|S39]]: Io arrives and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]; an unknown voice speaks of a "perfect being".*
 - **The old admiral and the girl who escaped**: not identified.
-- **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[Aegir]] is still in them, and still wants his vessel.
-- **The black liquid**: it heals, and later orders the user to kill. Baptiste holds two more injections.
-- **[[The Joker]]**: helps Jack from out of sight. Why is unknown.
-- **The spiders' tale**: told up to the eldest's return; who the eldest is has not been said.
-- **The evidence** about [[Lorenzo Capone]]: still nothing.
-- **The battle in [[West Town]]**: several fighters on the projections are unknown to the crew.
+- **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[Aegir]] is still in them, and still wants his vessel. *[[Session 039 — Paint it Black|S39]]: Baptiste still has them, and learns what the three stand for.*
+- **The black liquid**: it heals, and later orders the user to kill. Baptiste holds two more injections. *[[Session 039 — Paint it Black|S39]]: [[Rhum Guiseppi|Rhum]] had the black veins when he shot Lorenzo.*
+- **[[The Joker]]**: helps Jack from out of sight. Why is unknown. *[[Session 039 — Paint it Black|S39]]: Joker shows himself and nearly kills the crew.*
+- **The spiders' tale**: told up to the eldest's return; who the eldest is has not been said. *[[Session 039 — Paint it Black|S39]]: told to the end; the eldest is still not named.*
+- **The evidence** about [[Lorenzo Capone]]: still nothing. *[[Session 039 — Paint it Black|S39]]: settled: a recording shows [[Rhum Guiseppi|Rhum]] firing.*
+- **The battle in [[West Town]]**: several fighters on the projections are unknown to the crew. *[[Session 039 — Paint it Black|S39]]: the crew meets [[Amareno Capone|Amareno]], [[Limonte Russo|Limonte]] and [[Zenzara]]; Mira's storm scatters everyone.*
 
 ## Loot & changes
 

@@ -20,6 +20,7 @@ related_world:
   - "[[West Town]]"
 related_events:
   - "[[Timeline/Undated/[Event] A Spider's Tale]]"
+  - "[[Timeline/Undated/[Event] Paint it Black]]"
   - "[[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders]]"
 ---
 

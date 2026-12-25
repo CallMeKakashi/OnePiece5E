@@ -8,7 +8,7 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 038 — Ganymede Trials|Session 38]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 40 onward have not been grilled yet.
+Last updated: after the [[Session 039 — Paint it Black|Session 39]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 41 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
@@ -82,5 +82,5 @@ Last updated: after the [[Session 038 — Ganymede Trials|Session 38]] grill (20
 - **Mechanical copies** of the crew (S37) and of Alice and Malphas (S38) are machines and do not count (DM).
 - **Shared:** one of Nikolai's creatures, worn down by both Jack and Roma (S37), is not counted (DM).
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
-- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S37 for Baptiste (the corridor men were knocked out), S38 (mechanical copies only; Roma and Bob knocked out by crewmates), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
-- **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6).
+- **No PC kills:** S3, S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S37 for Baptiste (the corridor men were knocked out), S38 (mechanical copies only; Roma and Bob knocked out by crewmates), S39 (Zara beaten but taken away alive; DM), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
+- **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6); Joker cut down the horde of creatures in Ganymede and beheaded [[Aburasen]], which returned to Simon (S39).

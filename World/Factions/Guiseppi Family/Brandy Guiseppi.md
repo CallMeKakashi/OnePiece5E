@@ -41,6 +41,10 @@ Nothing established in play.
 
 - Seen on a projection in West Town, fighting beside [[Tequila Guiseppi|Tequila]] against a green-haired boy wearing a cross and an older, white-haired man in a blue overcoat ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Is tied up in the [[West Town]] bar with the rest of the family, to be executed after a last meal. [[Amareno Capone|Amareno]] lets them go when [[Io]] arrives ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-A [[Mugen Industries]] site in the south.
+A [[Mugen Industries]] site in the south: a giant floating sphere ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Sessions
 
@@ -17,3 +17,7 @@ A [[Mugen Industries]] site in the south.
 ## Episode 39
 
 - [[Simon The One Armed Tyrant|Simon]] says that once Io is "in position", "Obsidian and Greyhound" will be deployed ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- Slides over [[West Town]] and darkens the sky, too big to enter [[Mira the Unbreakable|Mira]]'s sandstorm. An unknown voice welcomes everyone to "the building blocks of the Red Circle" and grants them "the true power of Io". It drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]] in capsules, with many smaller objects ([[Session 039 — Paint it Black|Episode 40]]).

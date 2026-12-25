@@ -46,6 +46,10 @@ Nothing established in play.
 
 - Seen on a projection in West Town, holding off [[Thompson Caneheart|Thompson]] and [[Daniel]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Tells [[Baptiste]] how [[Daniel]] stabbed [[Thompson Caneheart|Thompson]] and sealed himself in. Says the gang is gathering ships to take the [[Guiseppi Family|Giuseppes]] to West Blue for punishment, and calls [[King]] back ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

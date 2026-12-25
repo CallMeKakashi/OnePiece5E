@@ -49,6 +49,10 @@ Nothing established in play.
 
 - Alive: seen on a projection in West Town with [[Salvatore]], in the same fight as [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Lies upstairs in the [[West Town]] bar: [[Limonte Russo|Limonte]] shot him in the leg with Haki for trying to explain, and [[Zenzara]] cannot fix the wound. Eats everything [[Roma]] cooks ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Capone Family]]

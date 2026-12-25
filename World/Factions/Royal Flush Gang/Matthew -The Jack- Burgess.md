@@ -104,6 +104,12 @@ Nothing established in play.
 - Destroys a mechanical copy of [[Alice]] with a shot to its core and one to the head. Shoots [[Roma]] unconscious to end the black liquid's hold on him, with [[The Ace|Ace]] calling Roma's moves over an earpiece ([[Session 038 — Ganymede Trials|Episode 39]]).
 - Is knocked down by [[Zara Tideborn|Zara]], gets back up and plays dead. Senses something breaking through reality before the smoke tiger appears ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Reads a page headed "Mist Frame" in the middle of the fight with [[Zara Tideborn|Zara]] and presses the button she dropped, which lets in a horde of monsters ([[Session 039 — Paint it Black|Episode 40]]).
+- Talks [[The Joker|Joker]] out of killing the crew by handing him the blueprints. Finds vials of serum 22 and 33 ([[Session 039 — Paint it Black|Episode 40]]).
+- Shows [[Amareno Capone|Amareno]] the recording of the attack on [[Lorenzo Capone]] and blames [[Simon The One Armed Tyrant|Simon]]. Amareno apologises to him for forcing the [[Royal Flush Gang]] into the war ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

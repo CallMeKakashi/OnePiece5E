@@ -19,7 +19,7 @@ Rogue marine-designated threat **"Obsidian"** — 600,000,000฿ bounty per [[Di
 
 ## Role
 
-Antagonist; identity partially unknown at time of poster.
+Antagonist; who is behind the visor is unknown. Dropped on [[West Town]] from [[Io]].
 
 ## Personal Quests
 
@@ -28,3 +28,7 @@ Nothing established in play.
 ## Backstory
 
 Nothing established in play.
+
+## Episode 40
+
+- Drops from [[Io]] in a capsule: a man in metal armour from head to toe, with a visor and what is left of a captain's hat and clothes. His Conqueror's Haki clashes with [[Mira the Unbreakable|Mira]]'s and [[King]]'s and blackens the sky. Mira shuts herself in the storm with him ([[Session 039 — Paint it Black|Episode 40]]).

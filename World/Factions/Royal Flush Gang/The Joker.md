@@ -47,6 +47,12 @@ Nothing established in play.
 
 - Drops an earpiece to [[Matthew -The Jack- Burgess|Jack]] through the roof with a chained blade, cuts open the door of his chamber and leaves supplies with a note: "see you on the other side" (DM). Nobody sees him ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Lures a horde of [[Dr Nikolai Tesla|Nikolai]]'s creatures around with music in the dark and cuts all of them down. Tells [[Baptiste]] that they have met before ([[Session 039 — Paint it Black|Episode 40]]).
+- Wants to kill [[Zara Tideborn|Zara]] to "balance the nature of things". Baptiste's Conqueror's Haki forces him to his knees, which only [[King]] had done before. Backs off after [[Matthew -The Jack- Burgess|Jack]] hands him the blueprints and [[The Ace|Ace]] shouts at him ([[Session 039 — Paint it Black|Episode 40]]).
+- Gives the crew medkits, asks [[B.O.B]] how many people he has killed, beheads [[Aburasen]] and carries the evidence out of [[Ganymede]]. Eats ramen in [[Amareno Capone|Amareno]]'s bar ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[The Ace]] · [[Matthew -The Jack- Burgess]]

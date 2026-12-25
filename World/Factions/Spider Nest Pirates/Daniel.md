@@ -95,6 +95,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Seen on projections in West Town, struggling against [[Queen]] beside [[Thompson Caneheart|Thompson]]. Later black veins run through Daniel's face; what follows is unknown ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Has stabbed [[Thompson Caneheart|Thompson]] and sealed himself in a black cocoon in the [[West Town]] bar. Nobody can get him out, and he does not answer ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Ben]]

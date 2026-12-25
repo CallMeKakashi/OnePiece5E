@@ -69,6 +69,10 @@ Nothing established in play.
 
 - Seen on projections in West Town, struggling against [[Queen]] beside [[Daniel]]. Later he bleeds from the gut, vomits blood and falls; his fate is unknown ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Was stabbed by [[Daniel]] and lies bleeding in the [[West Town]] bar until [[Tray]] heals him ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

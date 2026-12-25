@@ -53,7 +53,7 @@ A waterfall cave off the [[Juniper Islands]], then Mira's ship, then Yorktown (t
 ## Open threads
 
 - **Mira's missing network**: Akira (sent to North Blue), the spy unit and other pirates have gone silent. See [[Open Threads]].
-- **The Giuseppe–Capone feud**: Lorenzo Capone in a coma; who tried to kill him is unsolved. Update ([[Session 036 — Lost in the Mist|S36]]): the Ace's recording shows a Giuseppe-marked pistol was used; the shooter is still unknown.
+- **The Giuseppe–Capone feud**: Lorenzo Capone in a coma; who tried to kill him is unsolved. Update ([[Session 036 — Lost in the Mist|S36]]): the Ace's recording shows a Giuseppe-marked pistol was used; the shooter is still unknown. Update ([[Session 039 — Paint it Black|S39]]): a recording shows [[Rhum Guiseppi|Rhum]] firing, with black veins on his neck.
 - **Gin's secret crew**: Whiskey exposed that Gin runs his own pirate crew. Update ([[Session 028 — A Conqueror's Will|S28]]): Gin boasts the crew's name will soon be known.
 - **Bramble**: Tequila searches for him; Rum says the Giuseppes also have an unpaid claim.
 - **Jack and Thompson**: Thompson distrusts Jack and the Royal Flush Gang.

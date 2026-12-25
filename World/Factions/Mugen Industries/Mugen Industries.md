@@ -36,3 +36,8 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 ## Episode 39
 
 - In [[Ganymede]] [[Simon The One Armed Tyrant|Simon]] says that blood from strong-willed people is needed "to recreate the process". The black liquid found there heals its user and later orders them to kill ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- [[Ganymede]] is destroyed. Its machinery turned the dark liquid into a green one and pumped it away before the end. Papers name serum 11, the drug that has been going round for about two years, and serums 22 and 33 ([[Session 039 — Paint it Black|Episode 40]]).
+- [[Io]] arrives over [[West Town]]. An unknown voice speaks of the "Red Circle" and of using the dead to create "the perfect being" ([[Session 039 — Paint it Black|Episode 40]]).

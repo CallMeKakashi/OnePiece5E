@@ -49,6 +49,10 @@ Nothing established in play.
 
 - Alive: seen on a projection in West Town with [[Bosco]], in the same fight as [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] ([[Session 038 — Ganymede Trials|Episode 39]]).
 
+## Episode 40
+
+- Vouches for the crew and says [[Amareno Capone|Amareno]] never wanted this war. [[Limonte Russo|Limonte]] threatens him with a gun. Knocks [[Roma]] out for biting him, then unties [[Baptiste]] and lets Roma cook for [[Bosco]] ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Capone Family]]

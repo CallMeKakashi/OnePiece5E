@@ -6,11 +6,12 @@ sources:
   - "[[Episode 37 - Lost in the Mist]]"
   - "[[Episode 38 - A Spider's Tale Part 1]]"
   - "[[Episode 39 - Ganymede Trials]]"
+  - "[[Episode 40 - Paint it Black]]"
 ---
 
 # West Town Factory
 
-Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions. The [[Mugen Industries]] facility [[Ganymede]] lies underneath it.
+Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions. The [[Mugen Industries]] facility [[Ganymede]] lay underneath it. Both are destroyed ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 37
 
@@ -23,3 +24,7 @@ Half-built factory in [[West Town]], marked by two large industrial chimneys. St
 ## Episode 39
 
 - The crew is still in [[Ganymede]] below it, an hour or two after going in ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- The chimney falls on the entrance hall as the crew runs out, and the factory goes up with [[Ganymede]] ([[Session 039 — Paint it Black|Episode 40]]).

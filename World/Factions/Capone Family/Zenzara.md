@@ -34,6 +34,14 @@ Nothing established in play.
 
 - Is not present; Bosco says "Zen" makes the special ink for the family's tattoos ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- The woman wrapped in three snakes on a projection of the battle in West Town ([[Session 038 — Ganymede Trials|Episode 39]]).
+
+## Episode 40
+
+- Heals the crew with tattoos that fade as they work. Wears three snakes, which bite and paralyse [[Roma]]; when he swats one she petrifies him with her gaze until something else draws her eye ([[Session 039 — Paint it Black|Episode 40]]).
+
 ## Related
 
 - [[Capone Family]]

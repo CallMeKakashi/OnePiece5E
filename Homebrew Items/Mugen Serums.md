@@ -18,3 +18,4 @@ Vials taken from [[Calder Voss|Voss]] in Session 22: white 033 reverts mutations
 - [[Session 023 — Choice for life|Session 23]]
 - [[Session 024 — The Friendly Baron|Session 24]]
 - [[Session 025 — Fire Storm|Session 25]]
+- [[Session 039 — Paint it Black|Session 39]] — serum 11 is the drug that has been going round for about two years. Vials of serum 22 and serum 33 are found in [[Ganymede]]; what they do is unknown.
