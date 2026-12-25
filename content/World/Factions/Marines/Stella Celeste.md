@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-One of the "Tragic Three" of the Unity War, deceased. The wife of a Marine; shares a surname with [[Melina Celeste]], and the relationship is not yet confirmed at the table.
+One of the "Tragic Three" of the Unity War, deceased. Shares a surname with [[Melina Celeste]], and the relationship is not yet confirmed at the table.
 
 ## Role
 
@@ -21,7 +21,7 @@ None (deceased).
 ## Backstory
 
 - **Unity War**: the Marine version has three Marine heroes, Blackhand (Eulisis), [[Horus]] and Stella. One was punished for failing to stop another from murdering the third; Stella was killed and Horus was punished ([[Session 013 — The Reaper|Session 13]], told to [[Baptiste]] by [[Graff Bolt]]). Linus implies the Marine version is not the full truth.
-- Her son [[Astor]] is the son of "the same Marine"; Astor does not know ([[Timeline/Undated/[Backstory] Linus — The Motley Crew]]).
+- Her son [[Astor]] does not know ([[Timeline/Undated/[Backstory] Linus — The Motley Crew]]).
 
 ## Related
 

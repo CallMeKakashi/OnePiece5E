@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/burrowing-cave-beast.jpg|registry-image]]
 
 ## Role
 
