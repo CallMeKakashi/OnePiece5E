@@ -287,6 +287,12 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 - Recognises Zara, stuns the three-headed creature and kicks another into a vat. Drinks a green vial and grows armadillo scales and a snout for a while. Tears out the forge's cogs ([[Session 037 — A Spider's Tale|Episode 38]]).
 - Revives Roma with an unknown black liquid. [[Aegir]] seizes his hand to keep him from injecting it himself (DM); he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Reads the names Malphas and Alice in [[Ganymede]]'s glass tube and destroys a [[Mechanical Copy|mechanical copy]] of [[Malphas]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+- The black liquid orders him to kill, and he beats [[B.O.B]] unconscious while [[Aegir]] demands that he beg. He refuses, breaks Aegir's domain and stops his last blow in time ([[Session 038 — Ganymede Trials|Episode 39]]).
+- All three [[Rings of Aegir]] slide off him, and he hides them on himself. Stuns [[Zara Tideborn|Zara]] at the last gates ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

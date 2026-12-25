@@ -43,6 +43,10 @@ Nothing established in play.
 - Says he and [[Salvatore]] are orphans the Capones took in and that Salvatore raised him. His tattoos are used up and need new ink ([[Session 036 — Lost in the Mist|Episode 37]]).
 - Eats Roma's sushi, is offered a job, refuses to share the food with the hostages and throws the crew out ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Alive: seen on a projection in West Town with [[Salvatore]], in the same fight as [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Capone Family]]

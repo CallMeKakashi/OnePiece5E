@@ -12,6 +12,7 @@ Machine double of a living person, built in the forge of [[Ganymede]] from a sca
 ## Appearances
 
 - [[Session 037 — A Spider's Tale|Session 37]] — copies of [[Roma]] (two), [[Matthew -The Jack- Burgess|Jack]], [[B.O.B]] and a half-made [[Baptiste]] with one arm. All are destroyed, and the belts that made them are stopped.
+- [[Session 038 — Ganymede Trials|Session 38]] — copies of [[Alice]] (two swords, fireballs) and [[Malphas]] (claws, lightning), set on the crew by [[Simon The One Armed Tyrant|Simon]]. Both are destroyed.
 
 ## Related
 

@@ -165,6 +165,11 @@ Nothing established in play.
 
 - Knocks out his opponents in the corridor instead of killing them. Kills two of Nikolai's creatures, cleaving three heads at once, is grabbed by a hand from a vat and destroys a Roma copy and the half-made Baptiste copy ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Shakes off the black liquid's command to kill, then only dodges while [[Baptiste]] attacks him, saying he trusts him, until he is slammed unconscious ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Swaps his broken armour for heavy splint armour. His hit on [[Zara Tideborn|Zara]] is followed by the smoke tiger, which throws him back ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Lunarfolds]]

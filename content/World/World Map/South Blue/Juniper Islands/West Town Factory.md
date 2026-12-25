@@ -5,6 +5,7 @@ status: draft
 sources:
   - "[[Episode 37 - Lost in the Mist]]"
   - "[[Episode 38 - A Spider's Tale Part 1]]"
+  - "[[Episode 39 - Ganymede Trials]]"
 ---
 
 # West Town Factory
@@ -18,3 +19,7 @@ Half-built factory in [[West Town]], marked by two large industrial chimneys. St
 ## Episode 38
 
 - The crew knocks out everyone in the corridor. The door at its far end opens on its own, onto stairs down to [[Ganymede]] ([[Session 037 — A Spider's Tale|Episode 38]]).
+
+## Episode 39
+
+- The crew is still in [[Ganymede]] below it, an hour or two after going in ([[Session 038 — Ganymede Trials|Episode 39]]).

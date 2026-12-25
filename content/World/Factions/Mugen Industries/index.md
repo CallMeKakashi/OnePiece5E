@@ -32,3 +32,7 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 ## Episode 38
 
 - [[Ganymede]] is a Mugen facility under the [[West Town Factory]] in the South Blue (DM). [[Simon The One Armed Tyrant|Simon]] welcomes the crew there; it holds [[Dr Nikolai Tesla|Nikolai]]'s creatures and a forge that builds [[Mechanical Copy|mechanical copies]] of people ([[Session 037 — A Spider's Tale|Episode 38]]).
+
+## Episode 39
+
+- In [[Ganymede]] [[Simon The One Armed Tyrant|Simon]] says that blood from strong-willed people is needed "to recreate the process". The black liquid found there heals its user and later orders them to kill ([[Session 038 — Ganymede Trials|Episode 39]]).

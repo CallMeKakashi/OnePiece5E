@@ -101,6 +101,7 @@ Entries without a pinned in-world start date. **Table play order** (episode/reco
 - [[[Event] Daliance of Hearts]]
 - [[[Event] Fated Encounter]]
 - [[[Event] Fire Storm]]
+- [[[Event] Ganymede Trials]]
 - [[[Event] Gentle Giant Pirates]]
 - [[[Event] Hallow's End]]
 - [[[Event] Heist for Hostages]]

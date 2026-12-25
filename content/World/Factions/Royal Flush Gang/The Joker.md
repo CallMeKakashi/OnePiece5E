@@ -40,6 +40,10 @@ Nothing established in play.
 
 - Follows [[Matthew -The Jack- Burgess|Jack]] unseen inside [[Ganymede]]; Jack senses someone behind him, and the crew does not know who ([[Session 037 — A Spider's Tale|Episode 38]]; DM).
 
+## Episode 39
+
+- Drops an earpiece to [[Matthew -The Jack- Burgess|Jack]] through the roof with a chained blade, cuts open the door of his chamber and leaves supplies with a note: "see you on the other side" (DM). Nobody sees him ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[The Ace]] · [[Matthew -The Jack- Burgess]]

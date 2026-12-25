@@ -41,6 +41,10 @@ Nothing established in play.
 
 - Is not present; the Ace says she and King tried to block the attack on Lorenzo ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, holding off [[Thompson Caneheart|Thompson]] and [[Daniel]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

@@ -86,6 +86,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Faces [[The Ace]] in West Town, shouting that he is third in command of the [[Braveheart Pirates]]. She barely reacts ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

@@ -38,6 +38,10 @@ Nothing established in play.
 
 - Stops Baptiste's last punch on Gin and warns him not to touch the family's people ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, struggling beside [[Rum Guiseppi|Rum]] in a fight that involves a woman wrapped in three snakes, [[Salvatore]] and [[Bosco]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

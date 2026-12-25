@@ -97,6 +97,11 @@ Nothing established in play.
 
 - Shoots a rifle out of a man's hands, kills two of Nikolai's creatures and shoots his own copy through the head. Twice senses something nearby in [[Ganymede]] that nobody else notices; the second time it is [[The Joker]] (DM), unknown to the crew. Finds the blueprints that show the mist scanned the crew ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 39
+
+- Destroys a mechanical copy of [[Alice]] with a shot to its core and one to the head. Shoots [[Roma]] unconscious to end the black liquid's hold on him, with [[The Ace|Ace]] calling Roma's moves over an earpiece ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Is knocked down by [[Zara Tideborn|Zara]], gets back up and plays dead. Senses something breaking through reality before the smoke tiger appears ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

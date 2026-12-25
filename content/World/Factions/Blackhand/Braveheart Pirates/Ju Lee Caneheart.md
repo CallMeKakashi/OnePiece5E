@@ -50,6 +50,10 @@ Saved as a baby from a raid by Shu, who named her; freed with Shu and [[Tray]] b
 
 - Meets the crew outside West Town at dawn and follows Mira into the tornado ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, pushing through an army of mafia men with [[Crunch]] towards a house with two men on its roof ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

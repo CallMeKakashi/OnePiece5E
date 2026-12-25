@@ -37,3 +37,8 @@ Antagonist force — **Control** and **Dominian** forms.
 ## Episode 38
 
 - Takes hold of Baptiste's hand to stop him injecting an unknown black liquid (DM); Baptiste tells him to stop interfering and does it anyway ([[Session 037 — A Spider's Tale|Episode 38]]).
+
+## Episode 39
+
+- Pulls [[Baptiste]] into his domain while the black liquid makes Baptiste attack [[B.O.B]], and tells him to beg or watch B.O.B die by his own hands. Says he does not want to be free but to see Baptiste grovel ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Baptiste refuses and breaks the domain with his will. The three rings slide off Baptiste ([[Session 038 — Ganymede Trials|Episode 39]]).

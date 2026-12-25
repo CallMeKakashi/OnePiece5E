@@ -5,6 +5,7 @@ publish: true
 sources:
   - "[[Episode 22 - The Missing Piece]]"
   - "[[Episode 38 - A Spider's Tale Part 1]]"
+  - "[[Episode 39 - Ganymede Trials]]"
 ---
 
 # Ganymede
@@ -18,6 +19,9 @@ Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visito
 - **Entrance hall** — a wide, bright room below the factory stairs. Its spongy floor soaks up blood without a trace. The gate has scorch marks from people who failed to blast it open.
 - **Laboratory** — vats and cylinders holding [[Dr Nikolai Tesla|Nikolai]]'s creatures, with papers that name the [[LunaFang Serum|Lunafang serum]]. The green suspension fluid melts the creatures and stops them healing.
 - **Forge** — a furnace, mechanical arms and conveyor belts feeding vats that turn out [[Mechanical Copy|mechanical copies]]. Pipes carry a thick fluid further down, and stairs lead the same way.
+- **Machine room** — a glass tube of encrypted script, in which the names Malphas and Alice can be read, and two weight plates that open the doors to the twin chambers.
+- **Twin chambers** — two sealed rooms about 30 feet high, each with an inner door for whatever its visitors have to fight.
+- **Last hall** — at the end of a long dark corridor, with large gates that block the way on.
 
 ## Episode 22
 
@@ -27,3 +31,8 @@ Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visito
 
 - The crew fights through risen corpses, Nikolai's creatures and copies of themselves, and stops the forge's belts ([[Session 037 — A Spider's Tale|Episode 38]]).
 - They take research papers, green vials, black injections and the blueprints of their own bodies ([[Session 037 — A Spider's Tale|Episode 38]]).
+
+## Episode 39
+
+- The crew sees the battle above projected on the walls, is split over the twin chambers and fights mechanical copies, then each other ([[Session 038 — Ganymede Trials|Episode 39]]).
+- [[Zara Tideborn|Zara]] holds the last hall; the fight there is unfinished ([[Session 038 — Ganymede Trials|Episode 39]]).

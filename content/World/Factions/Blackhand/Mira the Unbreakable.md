@@ -125,6 +125,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 - Raises a tornado around West Town at sunrise and throws a house full of hostages into the sky to keep them safe ([[Session 036 — Lost in the Mist|Episode 37]]).
 - Allows the crew to wreck things but not to kill, gives them an hour in the factory and leads the others into the town ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 39
+
+- Seen on a projection in West Town, crashing into a building with [[King]] ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.
