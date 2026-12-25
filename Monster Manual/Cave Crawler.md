@@ -9,7 +9,7 @@ aliases:
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/cave-crawler.webp|registry-image]]
 
 ## Role
 

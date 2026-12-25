@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/lake-tentacle.jpg|registry-image]]
 
 ## Role
 

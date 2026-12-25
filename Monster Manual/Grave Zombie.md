@@ -9,7 +9,7 @@ aliases:
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/grave-zombie.webp|registry-image]]
 
 ## Role
 

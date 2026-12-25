@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/westtown-burrower.webp|registry-image]]
 
 ## Role
 

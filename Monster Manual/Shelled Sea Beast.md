@@ -7,7 +7,7 @@ publish: true
 
 ## Visuals
 
-TBD
+![[Attachments/monsters/shelled-sea-beast.webp|registry-image]]
 
 ## Role
 

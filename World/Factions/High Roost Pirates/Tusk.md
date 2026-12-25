@@ -11,7 +11,7 @@ faction: "[[High Roost Pirates]]"
 
 ## Description
 
-Boar-faced mink, infamous in East Blue. Captain of the **Black Comet Pirates**.
+Boar-faced mink, infamous in East Blue. Captain of the **Tusk Pirates**.
 
 ## Role
 
@@ -23,7 +23,7 @@ Nothing established in play. "Tusk's men" are operating near Spirit Cliff ([[Ope
 
 ## Backstory
 
-Captained the Black Comet Pirates, hoarding their plunder and executing dissenters until [[🎶 Red — “The Songbird of the Black Comet”|Red]] mutinied.
+Captained the Tusk Pirates, hoarding their plunder and executing dissenters until [[🎶 Red — “The Songbird of the Black Comet”|Red]] mutinied.
 
 ## Related
 

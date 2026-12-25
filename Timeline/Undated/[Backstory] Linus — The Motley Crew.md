@@ -318,7 +318,7 @@ _"By the war's end, two of those nations had ceased to exist. Virellis remained 
 
 _"Astor was the son of a Marine."_
 
-_"The same Marine whose wife, Stella Celeste, was allegedly killed by Blackhand."_
+_"Stella Celeste was allegedly killed by Blackhand."_
 
 _"Astor still doesn't know that."_
 
