@@ -15,7 +15,7 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 | PC | Kills | Notes |
 |----|-------|-------|
 | [[Baptiste]] | 13 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, the Sharkfin teleporter, 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
-| [[Roma]] | 18 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and two Marines on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
+| [[Roma]] | 17 + 10 to 20 | Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 5 Westtown creatures in S27 |
 | [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 20 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30 |
 | [[B.O.B]] | 7 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing beast in S32; a Scylla in S33. His saber-tooth's kill is not counted |
 
@@ -40,7 +40,6 @@ Last updated: after the [[Session 034 — Linus' Hunch|Session 34]] grill (2026-
 | [[Session 023 — Choice for life\|S23]] | 3 boarders and 3 big-cannon crew | Malphas | S23, DM |
 | [[Session 023 — Choice for life\|S23]] | 4 Marines (air elemental whirlwind) | Roma | S23, DM |
 | [[Session 024 — The Friendly Baron\|S24]] | Robber (wooden knife) | Roma (pan) | S24 |
-| [[Session 024 — The Friendly Baron\|S24]] | Marine (knocked out, then killed) | Roma | S24 |
 | [[Session 024 — The Friendly Baron\|S24]] | Marine who shot Roma through the neck (33 damage) | Roma (battered his chest) | S24 |
 | [[Session 024 — The Friendly Baron\|S24]] | Second robber (fled, a javelin in the leg) | Roma (javelin through the chest) | S24 |
 | [[Session 024 — The Friendly Baron\|S24]] | 10 to 20 Marines in the Noosehold market | Roma (Sulong form) | S24 |

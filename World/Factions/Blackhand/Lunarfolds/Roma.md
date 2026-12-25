@@ -445,7 +445,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 24
 
-- Waits on the crew's ship with Bob (pizza ready) while Baptiste and Malphas board the noble ship, and treats the dog Mikey's snarl with food. Goes into Noosehold alone, kills two robbers and two Marines (taking a 33-damage neck shot) and frames the scene. Pays 200,000 Beli for the courtesan Angelica at the Lunes brothel, goes Sulong under the full moon despite the white serum, and kills 10 to 20 Marines and an unknown number of civilians. Chases Malphas to the beach, jumps into the sea, drops the form and nearly drowns before Malphas and Bob pull him out ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Waits on the crew's ship with Bob (pizza ready) while Baptiste and Malphas board the noble ship, and treats the dog Mikey's snarl with food. Goes into Noosehold alone, kills two robbers and one Marine (taking a 33-damage neck shot), leaving a second Marine knocked out, and frames the scene. Pays 200,000 Beli for the courtesan Angelica at the Lunes brothel, goes Sulong under the full moon despite the white serum, and kills 10 to 20 Marines and an unknown number of civilians. Chases Malphas to the beach, jumps into the sea, drops the form and nearly drowns before Malphas and Bob pull him out ([[Session 024 — The Friendly Baron|Episode 24]]).
 
 ## Episode 25
 
