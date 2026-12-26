@@ -24,7 +24,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]] (with [[Luu|Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]] ([[Luu|Lou]], the dog, is with Baptiste until handed to Malphas before the cathedral fight)
 - Ship: [[Dravos]] (unconscious after the tunnel), [[Cade Tigor Cooper|Tigor]], [[B.O.B]] (stayed with the ship)
 - Noosehold: [[Judge Valehart]], [[Cassian Valehart]], [[Jean]] (a kitchen hand), the Valehart head butler and household
 - Marines: [[Calder Voss]], a new white G-45 armor, ordinary Marines
@@ -44,7 +44,7 @@ Morning after leaving [[Freefield]]. [[Noosehold]], the execution island, and th
 4. **Noosehold.** Baptiste and Malphas find a cathedral with Marines building a gallows platform and signposts to Lex Imperia and Noosehold's docks. They work out it is an execution island ("people get hanged here"), and that the judging happens on Lex Imperia.
 5. **Wanted posters.** Malphas finds new bounties and tears down the posters: [[Obsidian]] 600M, Baptiste 130M, Roma 65M, Malphas 75M, Bob 25,000, plus a new poster for [[🎶 Red — “The Songbird of the Black Comet”|Red]] in human form at 25M.
 6. **What Roma learns.** The household belongs to Judge Valehart, one of the Lex Imperia judges. He refuses a feast until the executions are done. He is the only judge on Zim's case; her hearing is tomorrow, and charges (prison or execution) are undecided. Droven gets no trial at all; the Marines will execute him within a couple of weeks.
-7. **The note.** Roma slips a forged note, meant to lure Cassian to the docks for an ambush, into lunch for the judge's son Cassian, a lawyer at the Lex Imperia high court who holds a public line of petitioners. Cassian sees it is not his father's hand, kicks Roma out of the window, and fires him. Jean, the kitchen hand, says he is scared of Cassian.
+7. **The note.** Roma slips a forged note, meant to lure Cassian to the docks for an ambush, into lunch for the judge's son Cassian, a lawyer at the Lex Imperia high court who holds a public line of petitioners. Cassian sees it is not his father's hand, kicks Roma out of the window, and fires him. Jean, the kitchen hand, calls Cassian kind and "cool", and apologises for being too scared to speak up.
 8. **Two radio calls with Voss.** Roma's information reaches Baptiste. Baptiste uses the radio, and Voss answers, having tortured Baptiste before ("like the good old days"): Droven and Zim will be executed next week whatever it takes. The crew was expected, and he will not pick up again.
 9. **The cathedral.** Baptiste's frustration breaks and he punches a man in the cathedral. He charges and smashes one Marine, another calls for Voss, and five Marines surround him. He kneels, then burns two of them to death with fire, punches three more unconscious, and white-steps out to Malphas. The crowd flees and the cathedral is locked down.
 10. **The jailbreak.** Roma gets into the basement cells on a visitor pass with John, a civilian petitioner, feeds a guard a treat, knocks him out with a pan to the head and takes his keys, then opens every cell. About 1,900 cells hold roughly 600 real criminals. The prisoners riot, take hostages and kill people in the courtroom. Roma goes down to the docks, attacks an armored recruit Marine by the warship and flees back upstairs with the warship Marines behind him. They fire into the crowd, killing prisoners and civilians alike.

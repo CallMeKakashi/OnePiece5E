@@ -40,7 +40,7 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 2. **Freefield.** They stop for ship repairs and supplies, including materials to reinforce the cage for their pets (the sabre-toothed tiger and the other animals from Decibella).
 3. **The noble cover.** The crew passes itself off as nobles of a forgotten Lunar house that helped the Decibella rebellion and is rebuilding.
 4. **The offer.** [[Bramble]] quotes the repair price: 20 million, bargained down to 10 million. Mayor [[Rashid al-Saffar]] offers to give the crew the money in exchange for protecting his chili plantation from pirates and bandits.
-5. **The truth.** First they talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Then [[Khael Dhamar]]'s raiders come and the crew goes out to see them; while the break-in goes on, [[Malphas]] takes money and maps from Rashid's room. The [[Sharkfin Pirates]] arrive after that.
+5. **The truth.** First they talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Then [[Khael Dhamar]]'s raiders come and the crew goes out to see them, talks them round, offers help and agrees to get the captives off the island; while the break-in goes on, [[Malphas]] takes money and maps from Rashid's room. The [[Sharkfin Pirates]] arrive after that.
 6. **The horse.** [[B.O.B|Bob]] turns a horse into a miniature cyborg he controls by telepathy.
 
 ## Open threads

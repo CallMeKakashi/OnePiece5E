@@ -51,12 +51,12 @@ sources: [
 - **New job acquired**: [[Bramble]] offers a **Grand Line ship** if the crew retrieves a **small chest** from the [[World Government Bank]] director’s cabin.
 - **Heist approach chosen**: casino run → win through games → get close to the director → lift keys; fallback discussed as direct infiltration with blueprints (no secret entrance).
 - **Disguises secured**: Bramble’s workers provide cloaks, masks, hats, etc. to reduce recognition in town.
-- **Combat / heat spike**: market confrontation with special-armor marines; the crew knocks them out and hides the bodies before backup arrives.
+- **Combat / heat spike**: market confrontation with special-armor marines; the crew takes them down (one dies) and hides the bodies before backup arrives.
 - **Contact made**: first meeting with [[Veyl Corven]] and [[Serica Corven]] of [[Sixfold]]; they “test the waters,” decline helping with the casino drink swap, and Veyl later removes nearby marines to prevent escalation.
 - **Mystery advanced**: [[Linus Marrow]] studies the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout and invites Saplea to the [[Armada|Armada]] to talk it through.
-- **Next-step set**: return toward Bramble’s office and proceed with the heist setup next session.
+- **Next-step set**: return to [[Linus Marrow|Linus]]’s place and proceed with the heist setup next session.
 - **Saplea in the flesh**: the crew sees [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] outside the Dreadnaught suit for the first time: a short girl with cat ears.
-- **Marines**: [[Roma]] and [[Baptiste]] each knock out one marine.
+- **Marines**: [[Roma]] kills one marine with the pan (DM); [[Baptiste]] takes on the other.
 - **[[Sixfold]] treaty**: the Sixfold mention a treaty ("we can't kill him"); its terms are unknown.
 - [[Bramble]] says [[Mira the Unbreakable|Mira]] warned them about [[Linus Marrow|Linus]].
 - **The ship**: salvaged near [[Reverse Mountain]], offered for ฿20,000,000 or for the job, with three weeks of supplies.
@@ -76,9 +76,9 @@ sources: [
 ## Loot & changes
 
 - **Recovered from marines (market fight)**:
-  - 1 set of special marine armor, plus boots
+  - 2 sets of special marine armor: one full set ([[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]); head, chest and legs of the second, with its boots going to [[🎶 Red — “The Songbird of the Black Comet”|Red]]
   - Weapons tied to the armor (two blades + a gun powered by the suit, per table discussion)
-  - Den Den Mushi **info phone** (face-ID “top bounties / local reports / connect to commander”) + Den Den Mushi **radio**; the info phone was destroyed by [[Veyl Corven]] the same session
+  - 2 Den Den Mushi **phones** (face-ID “top bounties / local reports / connect to commander”) + 2 Den Den Mushi **radios**; one phone was destroyed by [[Veyl Corven]] the same session, the other still works but is locked
 - **Operational changes**:
   - Saplea considers swapping arcane armor infusion onto captured marine armor for the heist.
   - The crew now has disguises suitable for moving around [[Spirit Cliff]] with less attention.

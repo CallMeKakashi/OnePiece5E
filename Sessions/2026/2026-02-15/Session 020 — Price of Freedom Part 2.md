@@ -38,8 +38,8 @@ aliases:
 
 1. **The Sharkfins arrive.** Once the crew and [[Khael Dhamar]]'s raiders stop fighting, Captain [[Joe -Mitchblade- Mitch|Joe Mitch]] and the Sharkfin Pirates show up, kill [[Rashid al-Saffar]].
 2. **The fight.** The crew and Khael fight the Sharkfins.
-   - [[Baptiste]] uses void arms and follows the teleporting fighter through the void, then finishes him with a punch through the sword.
-   - [[Malphas]] lands Divine Smite and paladin bombs.
+   - [[Baptiste]] uses void arms and punches Captain Mitch onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with the void arms, killing him (DM). Baptiste then follows the teleporting fighter through the void and hits the back of his head.
+   - [[B.O.B|Bob]] lands Divine Smites with his halberd.
    - [[B.O.B]] knocks one out with smoke and cuts off the teleporter's escape.
    - Captain Mitch and the teleporter die; the pistol user is knocked out.
 3. **The bag.** The loot bag (the money and maps [[Malphas]] took from Rashid's room) is dropped mid-fight and picked up again. [[Eric]], left without a captain, is sent away with a second man (that man's bounty: 30,000).

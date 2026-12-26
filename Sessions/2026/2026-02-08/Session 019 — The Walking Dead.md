@@ -17,7 +17,7 @@ aliases:
 
 ## TL;DR
 
-- The [[Davy Back Fight]] for [[Dravos]] ends with the crew winning all three games. After Game 1 in S18, [[B.O.B]] beats [[Shako]], [[Roma]] beats [[Malak Samum]], [[Luu]] wins the Battle of Beasts, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
+- The [[Davy Back Fight]] for [[Dravos]] ends with the crew winning all three games. Game 1, the three-on-three, began in S18 with Bob beating Facade and ends with [[B.O.B]] beating [[Shako]] and [[Roma]] beating [[Malak Samum]]; [[Luu]] wins the Battle of Beasts, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
 - [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[Marines]], and Dravos agrees to work with the crew for now.
 - Roma tries to take [[Riff Sin]] along in a barrel; Baptiste makes it conditional on finding the surviving twin. Roma and Bob chase her trail to the sea and lose it. The crew leaves at sunrise.
 
@@ -36,7 +36,7 @@ aliases:
 
 > What happened comes from the transcript ([[Episode 19 - The Walking Dead]]), grilled with the DM on 2026-10-02. The prep below is not canon.
 
-1. **The Davy Back Fight finishes (the crew wins 3-0; three games, starting in [[Session 018 — Gentle Giant Pirates|S18]] with Bob over Facade).** Devil fruit powers were banned in the first game only.
+1. **The Davy Back Fight finishes (the crew wins 3-0; three games, starting in [[Session 018 — Gentle Giant Pirates|S18]] with Bob over Facade, the first bout of Game 1).** Devil fruit powers were banned in the first game only.
    - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the [[Cursed Bloodstone]] (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
    - **Roma vs Malak Samum** (called Malik). Roma rolls a natural 20 on initiative and rages. Malak heals 40 but Roma wins.
    - **Battle of Beasts.** [[Luu]], Baptiste's wolf cub, wins the race; Fenris's monkey passes out. Roma accuses the other side of cheating with a banana.

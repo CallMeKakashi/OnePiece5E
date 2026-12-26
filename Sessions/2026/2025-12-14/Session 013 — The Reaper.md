@@ -21,6 +21,7 @@ aliases:
 - Next morning Veyl and [[Serica Corven|Serica]] read the news of [[Vireth]]'s attack on a South Blue Marine base, take the [[Scorpion Unit]]'s ship and Esper, and leave through the [[Calm Belt]].
 - At W.G.A.R. the crew stands off with retired Admiral [[Graff Bolt]] and his disciple [[Melina Celeste]], who want the clown and the crab; Graff knocks the crew out with Conqueror's Haki.
 - They wake in the worker settlement. Graff puts them to work on repairs, tells [[Baptiste]] the Marine version of the Unity War, then splits off with Melina to follow the slave-trader trail. [[Cade Tigor Cooper|Tigor]] joins as helmsman.
+- The crew sails on to a silent island ([[Decibella Kingdom]]), meets a woman calling herself "Kira", and [[Baptiste]] punches down the capital gate.
 
 ## Cast
 
@@ -48,17 +49,19 @@ aliases:
 
 ## Actual play outcomes
 
-> The recording has **no DM audio** and the later transcript is looped garbage, so the usable detail ends early. This recap comes from the DM's account at the grill (2026-10-02), with the Marine standoff partly visible in the transcript.
+> The recording has **no DM audio** and the later transcript is looped garbage, so detail is thin. Outcomes 1–9 come from the DM's account at the grill (2026-10-02), with the Marine standoff partly visible in the transcript; 10–11 come from the transcript and the recap in [[Episode 14 - The Decibel Decree]].
 
 1. **Sixfold leave**: the crew sleeps with [[Esper Grimrose]] tied up (the Scorpion Unit fight is in [[Session 012 — Clown Tricks|Session 12]]). Next morning, while they travel back toward the island, Veyl and Serica read the news of [[Vireth]] ("Vireth Strikes [[Marine Base G-5-5|G-5-5]]", [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Tribune 1478-12moon]]) hitting a South Blue Marine base and taking down a group of Vice Admirals. Veyl reads it as a beacon: *I'm here, come to me.* They take the Scorpion Unit's ship, take Esper, and leave through the Calm Belt for the South Blue.
 2. **W.G.A.R. standoff**: approaching the smoking island, the crew sees an old man fishing; Roma goes to startle him. The crew arrives at the island, which is wrecked. They meet [[Graff Bolt]] and [[Melina Celeste]], who ask them to stand down and hand over the clown and the crab while tracking slave-trader rumours. The [[Marines]] want Bessie so they can cross the Calm Belt uninterrupted. The party refuses, calling it slavery (and objecting to cuffs on the clown), offers to cooperate and tag along as a middle ground, and demands verification of any promise; things escalate and Graff knocks out the crew with Conqueror's Haki.
 3. **Waking**: the crew wakes in the W.G.A.R. worker settlement and finds Veyl and Serica gone with Esper. Graff is waiting and puts them to work repairing the damage.
 4. **What had happened**: Kyle and Esper had hit W.G.A.R. earlier, destroying the island in search of the [[Lunarfolds]], and went away after the [[Spider Nest Pirates|Spider's Nest]] fought them off. The Spiders left before Graff arrived.
 5. **Unity War**: Graff tells Baptiste the Marine-side story of the war: three Marines ([[Blackhand Cane|Eulisis]], [[Horus]] and [[Stella Celeste]]) and a tragedy that ends with Stella allegedly killed by Blackhand and Horus punished for failing to stop it (see [[Timeline/Undated/[Backstory] Linus — The Motley Crew|Linus's account]]). Melina already knew it and doesn't react.
-6. **The old ship**: someone on the island finds the crew's old ship; the crew stays back to deal with it. This is the ship they sail to the next island, where they later lose it (not played yet).
+6. **The old ship**: someone on the island finds the crew's old ship; the crew stays back to deal with it. This is the ship they sail to the next island, where House Tremor later probably seizes it ([[Session 014 — The Decibel Decree|S14]]).
 7. **Graff and Melina split** from the party to follow the slave-trader trail to the South Blue.
 8. **Tigor**: [[Bugor]] asks the crew to take his younger brother Tigor, who always wanted to sail and is wasting his potential on the island, and who needs animals to restart the reserve. Tigor is a skilled helmsman, which the crew needed, and reluctantly agrees.
 9. **The Lord is a bit**: the townsfolk and staff were playing up their characters about a "Lord" to keep visitors entertained; there is no Lord.
+10. **The silent island**: on the way to their next island the crew stops at [[Decibella Kingdom]], partly to find animals for [[Bugor]]. The villagers are eerily quiet and shy away from [[Roma]]'s shouting. [[B.O.B|Bob]] scouts with his owl and spots an underground cave. A woman calling herself "Kira" talks with the crew about the nobles and [[House Sin]], then vanishes. Roma throws a guard into a lake, and the crew takes the guards' horses; another rider blows a whistle and flees.
+11. **The gate**: [[Baptiste]] rides to the capital posing as a noble, is rebuffed, charges back and punches the gate down with a burst of Haki, taking the guards with it (see [[Session 014 — The Decibel Decree|S14]]).
 
 ### Added at the re-grill (DM, 2026-12-25)
 
@@ -82,7 +85,7 @@ Cross-session ledger: [[Open Threads]].
 
 ## Loot & changes
 
-- **Bought**: two log poses, one Eternal Pose and one normal log pose aligned to the next island.
+- **Log poses**: two, one Eternal Pose and one normal log pose aligned to the next island. [[Baptiste]] pocketed a log pose from a W.G.A.R. gift shop (the one the crew follows next).
 - **Crew**: [[Cade Tigor Cooper|Tigor]] joins as helmsman. Veyl and Serica leave.
 - **Ship**: the old ship is recovered.
 

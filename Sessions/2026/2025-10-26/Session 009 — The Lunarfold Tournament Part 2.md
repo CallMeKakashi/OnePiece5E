@@ -53,7 +53,7 @@ aliases:
 
 ### Tournament, day 2
 
-- **Morning**: Malphas flies up to the crow's nest to apologise to Serica for their bout; she says he only won because she went easy on him, and she doesn't care about "these stupid rankings anyway". Bob hides in a cupboard; Veyl finds him and tells him he can't avoid fighting forever. Veyl has heard that "the old man", **[[Blackhand Cane]]**, is already missing.
+- **Morning**: Malphas flies up to the crow's nest to apologise to Serica for their bout; she shrugs it off, and [[Veyl Corven|Veyl]] warns him: "I tried to go easy on Bob, but don't think I'll go easy on you. You're almost as fast as me now." Bob hides in a cupboard; Veyl finds him and tells him he can't avoid fighting forever. Veyl has heard that "the old man", **[[Blackhand Cane]]**, is already missing.
 - **Bout 4 — Bob vs Roma (last place) → Roma.** Before the bell Bob offers a deal: if he puts up a fair fight, Roma lets him run tests on his devil fruit. Bob reveals he was an **interrogator in [[Blackhand]]'s crew**: not the good cop or the bad cop, but the one behind the suspect reading their thoughts. Roma ties himself to the mast against levitation; [[Daniel]] shoots the rope apart. Bob's Mirror Image, Portent and two levitation attempts don't stop Roma, who knocks him out with a bent skillet.
 - **Bout 5 — Malphas vs Veyl (1st/2nd) → Malphas.** Bets: Roma puts 5 berries on Veyl; Daniel puts 5 berries on "the birdman". Veyl uses Quick Blade, Action Surge, thumb darts and a sky-walk to 60 ft, and drops Malphas to 4 HP. Malphas wins by wing-slamming him through the deck. Veyl: "you improved really well, fast."
 - **Puzzle box**: Bob's progress reaches about 9%.

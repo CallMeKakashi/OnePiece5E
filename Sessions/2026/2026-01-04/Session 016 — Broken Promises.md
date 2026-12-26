@@ -53,7 +53,7 @@ aliases:
 1. The crew bargains with [[Lady Soefra Anthem]] for healing. Riff puts his shotgun to her head and she heals everyone with a high note (a full recovery). Her twin [[Sephra Anthem]] cannot speak (Riff crushed her throat). The guards back down at her word.
 2. [[Roma]] kills [[Sephra Anthem]] with their skillet. [[Lady Soefra Anthem|Soefra]] escapes and the guards follow her; Tigor fails to grapple her. Riff lets them go, sends [[Cadence]] to the hideout and joins the crew.
 3. Baptiste takes a call on a den den mushi near the tower gate and pockets it. The content is not in the transcript.
-4. Riff takes the first floor; Cade stays behind to help him. The rest climb. Roma and Malphas prepare spells.
+4. Riff takes the first floor; Cade stays behind to help him. The rest climb. B.O.B prepares new spells (Chromatic Orb, Hold Person).
 
 ### Floor 2: B.O.B vs Rhythm
 
@@ -85,8 +85,8 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 
 ### Dravos and Malik
 
-1. [[Dravos]] (the Mole) makes PVC pipes to reach the floors. He introduces himself to Roma and shifts the weight of Roma's skillet with his devil fruit. Blackhand hired him, and he now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], a Blackhand captain with his own unit.
-2. [[Malak Samum]] ("Malik") of the [[Braveheart Pirates]] warns the crew about "Rias", a pirate the Brave Hearts wanted. He leaves a transponder and says the crew's ship is safe on the shore.
+1. [[Dravos]] (the Mole) makes PVC pipes to reach the floors. He introduces himself to Roma and shows his devil fruit on his own pipe wrench, which turns from feather-light to very heavy in Roma's hands; Roma then offers him the frying pan. Blackhand hired him, and he now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], a Blackhand captain with his own unit.
+2. [[Malak Samum]] ("Malik") of the [[Braveheart Pirates]] warns the crew about "Rias", a pirate the Brave Hearts wanted. He gives [[Malphas]] a transponder and says the crew's ship is safe on the shore.
 
 ### The Emperor
 
@@ -113,7 +113,8 @@ Foundry caused many token and music problems, and the DM ran the fights in separ
 ## Loot & changes
 
 - Party level 5. Baptiste swaps Fireball for Mote of Hell; Malphas unlocks Thunderbird form 2; Bob is replaced by a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]], [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]]).
-- Baptiste: three rings of Aegir, a Brave Heart transponder, the den den mushi. He still has no wings (lost earlier, at [[W.G.A.R.]]).
+- Malphas: a Brave Heart transponder.
+- Baptiste: three rings of Aegir, the den den mushi. He still has no wings (lost earlier, at [[W.G.A.R.]]).
 - All five tower keys collected; Treble's key came from Roma's hat.
 
 ## Links

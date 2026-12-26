@@ -17,11 +17,11 @@ aliases:
 
 ## TL;DR
 
-- The crew subdues the [[Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[B.O.B]] turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
+- The crew subdues the [[Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[Baptiste]], on [[B.O.B]]'s prompt, turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
 - Captain **[[Giggles D. Cloud]]** is questioned and killed; every other clown dies in combat.
-- A den den mushi reaches a slave-trade contact. [[Baptiste]] impersonates Bubbles and asks for a reward for delivering the ship intact.
-- The crew takes a long rest on Bessie Jr's back at sea and heads back toward [[W.G.A.R.]].
+- A den den mushi reaches a slave-trade contact. [[Baptiste]] poses as the clowns' new recruit.
 - The [[Shadow Guild]]'s Scorpion Unit attacks: [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]], and [[Esper Grimrose]] is captured.
+- The crew takes a long rest on Bessie Jr's back at sea and heads back toward [[W.G.A.R.]].
 
 ## Cast
 
@@ -52,17 +52,17 @@ aliases:
 > The transcript is badly degraded (looped lines, no DM audio for long stretches); this recap combines it with the DM's account at the grill.
 
 - **Opening**: [[Malphas]] is already aboard the clowns' ship. [[Veyl Corven|Veyl]], who rammed the speedboat, catches up fast with his speed-boosting fruit and is back at Bessie. The crew knocks clowns out as they wake.
-- **Bessie Jr**: the ship is carried by a crab Sea King. She reaches up at the crew and grapples one of them; Veyl distracts her while [[Baptiste]] levitates [[Roma]] above the water to hit her. They try to stop the ship without killing the crab.
-- **The handler**: Bob feeds treats to the crab, then uses Animal Handling on the handler Bubbles instead ("he doesn't respect you or Bessie"). With promises of freedom, food and good treatment for both, Bubbles turns on the clowns and agrees to take them back toward W.G.A.R. The crew bonds with him and nicknames him **Bessie Senior**.
+- **Bessie Jr**: the ship is carried by a crab Sea King. She reaches up at the crew and grapples one of them; Veyl distracts her while [[B.O.B|Bob]] levitates [[Roma]] above the water to hit her. They try to stop the ship without killing the crab.
+- **The handler**: Bob feeds treats to the crab, then whispers to Baptiste to try Animal Handling on the handler Bubbles instead; Baptiste makes the pitch ("he doesn't respect you or Bessie"). With promises of freedom, food and good treatment for both, Bubbles turns on the clowns and agrees to take them back toward W.G.A.R. The crew bonds with him and nicknames him **Bessie Senior**.
 - **Giggles**: questioned, he keeps yelling at Bubbles, and the crew kills him afterwards. All the other clowns die in combat. No slaves were aboard.
+- **The call**: the crew searches the bodies and tries a den den mushi. A slave-trade contact picks up and says to bring the captured slaves to South Blue. Baptiste poses as the new recruit ("Bozo 2.0": the captain died, "we still have the merchandise"). The clowns were already dead. Later, reporting the two dead Scorpion members to the same contact, the ask is a promotion, or else "a mermaid".
+- **Bounty posters** arrive ("it's all of us"): [[B.O.B|Bob]] is "Hex Machina" (24), Malphas 30, Serica 150, and there is a "Guillotine Liz". There is news of [[Cline The Plague|Cline]]: [[Malphas]] says Cline saved him from "the experiment thing" (they were captured on a transport together) and he owes a debt.
 - **Scorpion Unit attack**: the [[Shadow Guild]]'s Scorpion Unit comes after the crew ([[Kyle Bloodfin]], a bull shark fishman, and [[Esper Grimrose]]). Open season has been declared on all [[Blackhand]] crew since [[Blackhand Cane]]'s disappearance. [[Bessy Jr|Bessie Jr]] loses a limb; it is healed, not regrown. Kyle gets [[Roma]]'s neck in his jaws, and [[Baptiste]] and [[Malphas]] punch him in the head together and kill him.
-- **Esper**: captured and interrogated; she is after revenge for her brother in the [[Reaper Unit|Reaper unit]]. [[Veyl Corven|Veyl]] takes responsibility for her and stops the party from killing her.
+- **Esper**: captured and interrogated; she is after revenge for her brother in the [[Reaper Unit|Reaper unit]]. Baptiste tells her the brother "knew things he shouldn't have known" and had to be taken care of, and offers to send her to join him; Roma threatens her toes. [[Veyl Corven|Veyl]] takes responsibility for her and stops the party from killing her.
 - **The clown's body**: Roma butchers and spices it and feeds it to Bessie.
-- **Deity scene**: [[Malphas]] refuses a deity's offer again ("He's immortal. He needs me more than I need him").
-- **Bounty posters** arrive: [[B.O.B|Bob]] is "Hex Machina", there is a "Guillotine Liz", and there is news of [[Cline The Plague|Cline]].
-- **The reporter**: [[Baptiste]] calls [[Zim]] and asks her to give the island evidence to a trusted reporter: "I want [[Mugen Industries|Mugen]] to go down."
-- **The call**: the crew searches the bodies and tries a den den mushi. A slave-trade contact picks up and says to bring the captured slaves to South Blue. Baptiste impersonates Bubbles and asks for a reward for returning the ship intact with the "captured crew". The clowns were already dead.
 - **Rest**: the crew takes a long rest on Bessie Jr's back mid-ocean, heading back to the reserve island. The session ends at sea.
+- **Deity scene**: [[Malphas]] refuses a deity's offer again ("He's immortal. He needs me more than I need him").
+- **The reporter**: [[Baptiste]] calls [[Zim]] and asks her to give the island evidence to a trusted reporter: "I want [[Mugen Industries|Mugen]] to go down."
 
 ## Open threads
 

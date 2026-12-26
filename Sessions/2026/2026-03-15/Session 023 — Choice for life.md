@@ -23,7 +23,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (Bob is away for the next few weeks; with [[Luu|Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (Bob has to leave sessions early for the next few weeks; with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
 - [[Marines]]: [[Commodore Briggs]] (on the den den mushi), [[Calder Voss]] (prisoner), Lex Imperia warship crews
@@ -39,8 +39,8 @@ At sea off [[Noosehold]] and [[Lex Imperia]], straight after [[Session 022 — T
 1. **Briggs's call.** A den den mushi rings on the top deck. [[Commodore Briggs]] speaks in an altered voice, says taking the vehicle was a mistake, and demands the crew hand over Voss. His aide reports they have arrived at Decibella, where the new king is waiting. Baptiste refuses, and Briggs vows to collect Voss's corpse. Linus finds a device on the car's wheel and throws it overboard. Linus doubts the choice, and Baptiste says it was never theirs to decide for Decibella. The call tells Briggs that the crew holds Voss and has ties to [[Riff Sin|Riff]], so Riff's fate and his "choice" are left for next session.
 2. **The naval battle.** Warships from Lex Imperia close in. The ship is at 560/600 HP with one swivel gun. A first volley costs it 32 HP, and a huge cannon hit takes 213, leaving it at about 300 with irreparable damage. The horses panic and a sabre-toothed tiger breaks its cage. Roma's air elemental whirlwinds Marines off the enemy bow. Baptiste jumps aboard the enemy ship and dodges their volleys. Malphas's call lightning explodes the big cannon; Baptiste is caught in the blast and badly hurt. Later, trying to cut a rope and swing, he falls into the sea and drowns, and Roma pulls him out. Bob drowns too (his armor is heavy) and is hauled up with Roma and Linus. A cannonball then knocks Baptiste out, and Linus brings him back up. Tigor handles the helm and Malphas uses gust of wind to gain distance.
 3. **The sea king.** Linus's bait draws a sea king that wraps the chasing warship, bites off two of its top-deck cannons and keeps tearing at it. The chase ends, and the second warship is left behind. The sabre-tooth kills the two horses below deck, including [[B.O.B|Bob]]'s [[Pegasus]], which Bob eats. [[Baptiste]]'s astral arms punch the tiger back into its cage; next day Bob ties it and, with [[Cade Tigor Cooper|Cade]], starts making it a cyborg.
-4. **Voss.** Baptiste carves the [[Lunarfolds|Lunarfold]] symbol into Voss's chest with fire, and Voss says "you are not me" before passing out. Later Voss wakes, and Roma's sheet prank rips at him. Baptiste uses force blows until Voss is mutilated and unconscious, then hangs him from a steel beam in his room. Linus warns him not to keep Voss aboard.
-5. **The serums.** Linus works all night. Roma drinks the white serum (033) and turns fully human, losing his Yeti form (not confirmed permanent). Linus says the white serum should revert "mutated monsters" and that the serums were made for mink blood. Baptiste licks a dab of the green serum (11), gets goosebumps and a sense of a bad omen, and keeps the vial. Linus is out of sea king lure, and making more needs organs from a smaller sea king.
+4. **Voss.** Baptiste carves the [[Lunarfolds|Lunarfold]] symbol into Voss's chest with fire, and Voss asks how it feels to be caged, gets out "You are..." and passes out. Later Voss wakes, and Roma's sheet prank rips at him. Baptiste uses force blows until Voss is mutilated and unconscious, then hangs him from a steel beam in his room. Linus warns him not to keep Voss aboard.
+5. **The serums.** Linus works all night. Roma drinks the white serum (033) and turns fully human, losing his mink form; he keeps the Yeti Devil Fruit (not confirmed permanent). Linus says the white serum should revert "mutated monsters" and that the serums were made for mink blood. Roma pockets the green serum (11); Baptiste fails to force it down him and sends him to make food. Walking off, Roma licks a dab, gets goosebumps and a sense of a bad omen, and keeps the vial. Linus is out of sea king lure, and making more needs organs from a smaller sea king.
 6. **The plan.** Baptiste weighs two ideas: retake the [[Cassian Valehart|Valehart]] mansion as a base, or ambush the new Baron Lazarus's ship before he reaches Lex Imperia. [[Zim]] points to the channel nobles use between islands. Malphas flies her up above the clouds to look, and finds it unguarded. Dravos is awake but his powers are out for about a week and he can only teleport within 120 ft, and warships are seastone-guarded. The crew anchors near the channel at a safe distance and waits for a noble ship.
 7. **After.** The crew decides not to tell [[Mira the Unbreakable|Mira]] about the captive for now. The next newspaper is due in four or five days. A local repair costs millions the crew does not have.
 
@@ -59,12 +59,12 @@ Cross-session ledger: [[Open Threads]].
 - **New Baron Lazarus**: resolved in [[Session 024 — The Friendly Baron|S24]]: he is Goru Yamashita (born Lazarus Valencruz), Baron of [[Driftroot Isle|Driftroot]], due at the trial on Lex Imperia.
 - **Zim's hearing and book**: her hearing was due that afternoon; her magic book is still missing. Update ([[Session 024 — The Friendly Baron|S24]]): [[Cassian Valehart|Cassian]] refuses the case; the book is still missing.
 - **Voss**: held aboard, branded and mutilated; Briggs wants him back. **Resolved** ([[Session 025 — Fire Storm|S25]]): taken off the ship by the mist.
-- **Roma's human form**: in [[Session 024 — The Friendly Baron|S24]] the full moon forces Sulong anyway; whether the Yeti form returns is still unresolved. The white serum is spent; Baptiste holds the green 11 vial. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again.
+- **Roma's human form**: in [[Session 024 — The Friendly Baron|S24]] the full moon forces Sulong anyway; whether his mink form returns is still unresolved. The white serum is spent; Roma holds the green 11 vial. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again, and his fur returns after the fight.
 - **Linus**: out of sea king lure; making more needs sea king organs. Update (DM, 2026-12-24): closed; no longer a problem.
 - **Dravos**: "about a week" is unclear (his brother's timeline or his own recovery). **Resolved** ([[Session 025 — Fire Storm|S25]]): Dravos is using his pipes again and [[Droven Calligos|Droven]] is freed.
 - **Ship**: about 300/600 HP, irreparable; needs real money (the 10-million Reinforced Keel would raise max HP but not repair the damage).
 - **Mira**: not told about the captive by the crew, but she learns of it from the other family; in [[Session 024 — The Friendly Baron|S24]] she orders Baptiste to kill or release Voss. The next newspaper is due in four or five days. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss, ending the matter of the captive.
-- **Bob**: away for a few weeks of sessions. **Resolved** ([[Session 024 — The Friendly Baron|S24]]): Bob is back.
+- **Bob**: has to leave sessions early for a few weeks. **Resolved** ([[Session 024 — The Friendly Baron|S24]]): Bob is back.
 
 ## Loot & changes
 
@@ -73,7 +73,7 @@ Cross-session ledger: [[Open Threads]].
 - **Bob:** new stat-moving item (moved points to Dex for splint armor), finger-gun made from his old arm; his [[Pegasus]] is dead.
 - **Ship:** about 300/600 HP, cracked rudder, irreparable damage.
 - **Prisoner:** Voss, branded and mutilated.
-- **Serums:** white 033 spent on Roma; green 11 with Baptiste; red 44 and black 99 untouched.
+- **Serums:** white 033 spent on Roma; green 11 with Roma; red 44 and black 99 untouched.
 - **Rests:** a long rest, then a short rest. No level-up.
 
 ## Links

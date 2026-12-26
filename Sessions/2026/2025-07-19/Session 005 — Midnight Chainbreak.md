@@ -52,7 +52,7 @@ sources: [
 - **Heat exploded**: an exterior scuffle and comms mishaps snowballed into a multi-party confrontation (marines + Sixfold + crew).
 - **Motives surfaced**: the conflict was not “just marines” — a debt/deed leverage scheme was in play, and Sixfold were being directed at the crew.
 - **New ally posture**: Linus forcibly intervenes by burning the deed cache, changing what everyone is fighting for.
-- **Fight**: Roma transforms into a Yeti and mauls Serica; Veyl throws Baptiste off the roof, later restrains Serica, takes the diary and offers free hits as a truce, then steps back and the fight resumes; Serica’s cannon blast nearly wipes out the party.
+- **Fight**: Roma transforms into a Yeti and mauls Serica; Veyl throws Baptiste off the roof; the crew proposes free hits on Veyl (three, raised to six) so they can talk, and Veyl accepts and stands to take them; later he restrains Serica, takes the diary, then steps back and the fight resumes; Serica’s cannon blast nearly wipes out the party.
 - **Saplea** attacks Serica, is badly hurt and orders the chest handed over.
 - **[[Delroth Halward|Halward]] in person**: he shows up and confronts [[Linus Marrow|Linus]] about the burned deeds.
 - **Secret order**: [[Baptiste]]'s order is that "Blackhand were to make sure Sapia lives".

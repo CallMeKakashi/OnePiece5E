@@ -53,9 +53,9 @@ aliases:
 ### Nightmare — Spider's Nest
 
 - Everyone touches the rings, and Veyl and Serica join. They land in a burning Virellis town square. Daniel, Ben and Chloe are already there; none of it happened that way, because the Spider's Nest were unconscious during the real events.
-- A red-eyed, blood-spattered **lion-mink** looking like Sixfold's Pasha attacks. Its roar forces Wisdom saves (frightened). It bites off Daniel's arm and his prosthetic legs fall apart, and Ben dies. Roma transforms into a **Sulong form** triggered by the moon and fights it; **Baptiste** lands the finishing blow with his astral arms, and the party then has to knock the still-raging Roma out of the form. The lion-mink reminds Roma of someone he can't place (see Open threads).
+- A red-eyed, blood-spattered **lion-mink** looking like Sixfold's Pasha attacks. Its roar forces Wisdom saves (frightened). It bites off Daniel's arm and his prosthetic legs fall apart, and Ben dies. Roma transforms into a **Sulong form** triggered by the moon and loses control; the lion-mink rushes him. [[Serica Corven|Serica]] blows off its arm and **Baptiste** lands the finishing blow with his astral arms, and the party then has to knock the still-raging Roma out of the form. The lion-mink reminds Roma of someone he can't place (see Open threads).
 - In his rampage Roma pounds [[Veyl Corven|Veyl]] down twice.
-- The crew wins with no deaths and no extra exhaustion; Daniel realises it is a nightmare, and Roma wakes everyone by hitting him.
+- The crew wins with no deaths and no extra exhaustion; as Daniel realises it is a nightmare, Roma wakes everyone by hitting [[Chloe]] in the head.
 - **Nightmare-only Pasha**: the real Pasha is alive and has left Sixfold. Only one Sixfold member died at Virellis.
 - **[[Aegir]]'s bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
 
@@ -70,12 +70,12 @@ aliases:
 
 - The dome island is empty except for a sign. The crew pays **600 berries** (six people, after Roma haggles from 6,000) to **[[Bugor|Bore]]**, a ticket-taker in a bear costume. Daniel and Ben go to the shops; Chloe stays aboard.
 - The staff wear animal costumes and say they are "gifted by our God to entertain". They claim their Lord is inside everyone and that "the Lord perished all the devils". Their story: visitors from the World Government once came to make a habitat, but only sent one animal, so the staff took over the animals' roles.
-- Baptiste frees one staffer ("I relieve you from your duties… return to the world"), who sheds his costume and runs off. Roma threatens to cut Bore to find the Lord, and Bob rips off Bore's tail costume.
+- Baptiste frees one staffer ("I relieve you from your duties… return to the world"), who sheds his costume and runs off. Roma threatens to cut Bore to find the Lord, and Roma rips off the tail of Bore's costume; Bob objects and starts mending it.
 
 ### Circle of Clowns
 
 - A tent sits in a hole cut in the dome. **Giggles D. Cloud**, a man in a half porcelain mask, introduces himself as captain of the Circle of Clowns, a traveling circus "stranded for about a year". Their front is a circus; they are slave traders (revealed this session). He claims there is a ship on the south side and wants help at night.
-- Veyl cuts the drapes and the **Spider's Nest ship sails away** as promised; the clowns are unrelated. Roma starts the fight after a clown throws a bowling pin at Baptiste. The clowns use laughing gas, grease and fire; one has an inflating body that halves damage.
+- Veyl cuts down the drapes: they are on a ship, and the crew sees **itself sailing away** from the island. Roma starts the fight after a clown throws a bowling pin at Baptiste. The clowns use laughing gas, grease and fire; one has an inflating body that halves damage.
 - **The captain is captured**: Bob Vortex Warps him back as he tries to get away, and [[Baptiste]] knocks him out; he is tied up with the other captured clowns.
 - **Cliffhanger**: the circus is a floating slave-trade platform that was being towed; the tow chain is broken and the crew is adrift at sea, away from W.G.A.R. Another clown escapes by speedboat toward the Calm Belt. Malphas chases, and Veyl uses his thunderclap to run on the water at high speed and collides with the boat to stop it.
 
@@ -95,7 +95,7 @@ Cross-session ledger: [[Open Threads]].
 - **Roma**: Sulong form unlocked (see above).
 - **Bob**: fuel core runs on salt.
 - **Gold**: 600 berries paid at the gate.
-- **Exhaustion**: everyone 1 after one long rest; Bob still 4. Ben took an extra level (NPC).
+- **Exhaustion**: everyone 1 after one long rest; Bob 3. Ben took an extra level (NPC).
 
 ## Links
 

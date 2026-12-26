@@ -58,7 +58,7 @@ aliases:
 - **Hallow's workshop (00:23–00:57)**:
   - Baptiste reads Hallow's journal. Hallow came to the island hoping to change things for the better with "the Doctor". The Doctor built the core; Hallow tried to stop it but stayed a cog in the system. The same thing may be happening in other places. Hallow cared for the Spider's Nest kids.
   - The Doctor gave Daniel his legs. Daniel must now report this to **Kylas**, and vows to destroy the core.
-  - Malphas asks about his sister and gets pointed to **[[G-45]]**.
+  - Baptiste asks Malphas for news of his sister; Malphas has nothing on her, but had traced a lead to **[[G-45]]** in the East Blue.
   - The bank journal is probably on their ship.
   - Long rest.
 - **Graveyard (00:58–02:24)**:
