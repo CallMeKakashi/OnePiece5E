@@ -17,6 +17,9 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 - [[Renzo]] — right-hand man, hammerhead shark fishman
 - [[Morley]] — veteran crew member (deceased — killed protecting [[Ronan]])
 - [[Tray]] — crew member, part of Mira's inner circle
+- [[Heinz]] — cook in Renzo's crew
+- [[Vinegar]] — kitchen hand
+- [[John (Blackhand)|John]] — crew member
 
 ## Blackhand Unit (field operatives)
 

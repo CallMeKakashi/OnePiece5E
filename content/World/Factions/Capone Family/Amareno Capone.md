@@ -42,6 +42,10 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 - Sees the recording and insists that [[Rhum Guiseppi|Rhum]] must die, controlled or not, but has the crew healed and hears more about [[Simon The One Armed Tyrant|Simon]] ([[Session 039 — Paint it Black|Episode 40]]).
 - When [[Io]] arrives he cuts [[Zim]] loose, lets the Giuseppes go and apologises to the crew and to [[Matthew -The Jack- Burgess|Jack]]. Says this is the Capones' fight, and wants someone's head ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Is not seen. [[The Ace|Ace]] tells [[Matthew -The Jack- Burgess|Jack]] that "the boss" (Amareno, DM) has to get out safely before anyone else ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Capone Family]]

@@ -96,6 +96,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Has stabbed [[Thompson Caneheart|Thompson]] and sealed himself in a black cocoon in the [[West Town]] bar. Nobody can get him out, and he does not answer ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Is not seen; his black cocoon is gone from the bar ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Ben]]

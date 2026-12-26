@@ -29,3 +29,7 @@ Nothing established in play.
 ## Episode 40
 
 - Drops from [[Io]] in a capsule: a man in metal armour from head to toe, with a visor and what is left of a captain's hat and clothes. His Conqueror's Haki clashes with [[Mira the Unbreakable|Mira]]'s and [[King]]'s and blackens the sky. Mira shuts herself in the storm with him ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 41
+
+- Is still in the storm with [[Mira the Unbreakable|Mira]]. [[Baptiste]] realises that this is what she is trapped with (DM) ([[Session 040 — My Foe|Episode 41]]).

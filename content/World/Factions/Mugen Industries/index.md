@@ -41,3 +41,7 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 - [[Ganymede]] is destroyed. Its machinery turned the dark liquid into a green one and pumped it away before the end. Papers name serum 11, the drug that has been going round for about two years, and serums 22 and 33 ([[Session 039 — Paint it Black|Episode 40]]).
 - [[Io]] arrives over [[West Town]]. An unknown voice speaks of the "Red Circle" and of using the dead to create "the perfect being" ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 41
+
+- Suits of armour drop on [[West Town]] in pods like [[Obsidian]]'s. The people inside are missing [[Blackhand]] crew. [[Ribes Donatelli|Ribes]] and [[Zenzara]] are under the black serum ([[Session 040 — My Foe|Episode 41]]).

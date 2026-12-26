@@ -26,9 +26,17 @@ Nothing established in play.
 
 Nothing established in play.
 
+## Episode 39
+
+- The green-haired boy with the cross who fights [[Tequila Guiseppi|Tequila]] and [[Brandy Guiseppi|Brandy]] on a projection of the battle in West Town ([[Session 038 — Ganymede Trials|Episode 39]]).
+
 ## Episode 40
 
 - Is in the [[West Town]] bar with the Capones and the other families while the crew is held there ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 41
+
+- Has black veins and attacks his friend [[Arancia Marlon|Arancia]]. Fights with a spinning cross and with a written sheet of paper that works as a trap. Lands on it himself and is webbed to the ceiling; Arancia knocks him out and takes him to safety ([[Session 040 — My Foe|Episode 41]]).
 
 ## Related
 

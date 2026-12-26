@@ -70,5 +70,6 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 36 | [[Episode 38 - A Spider's Tale Part 1]] | [[Session 037 — A Spider's Tale]] | high | |
 | 37 | [[Episode 39 - Ganymede Trials]] | [[Session 038 — Ganymede Trials]] | high | |
 | 38 | [[Episode 40 - Paint it Black]] | [[Session 039 — Paint it Black]] | high | |
+| 39 | [[Episode 41 - My Foe]] | [[Session 040 — My Foe]] | high | |
 
 **Unmapped / future:** [[Session 025 — Juniper Islands]] (family notes, no episode); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].

@@ -85,6 +85,7 @@ Backstory. Apart from the dated or numbered entries, the order among these is no
 | 37 | [[Session 037 — A Spider's Tale]] | [[Timeline/Undated/[Event] A Spider's Tale\|A Spider's Tale]] |
 | 38 | [[Session 038 — Ganymede Trials]] | [[Timeline/Undated/[Event] Ganymede Trials\|Ganymede Trials]] |
 | 39 | [[Session 039 — Paint it Black]] | [[Timeline/Undated/[Event] Paint it Black\|Paint it Black]] |
+| 40 | [[Session 040 — My Foe]] | [[Timeline/Undated/[Event] My Foe\|My Foe]] |
 | | 📰 | [[Timeline/1478/1478-22moon [Newspaper] Grand Line Tribune — Evening\|22nd Moon: Grand Line Tribune, evening]] |
 | | 📜 | [[Timeline/1478/1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited\|26th Moon: Seaking Tooth Casino (lore drop)]] |
 

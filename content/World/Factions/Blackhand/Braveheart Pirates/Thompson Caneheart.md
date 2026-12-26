@@ -71,6 +71,10 @@ Nothing established in play.
 
 - Was stabbed by [[Daniel]] and lies bleeding in the [[West Town]] bar until [[Tray]] heals him ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Disappears from the bar while [[Tray]] is fighting. The crew finds him unconscious against a wall, next to [[Queen]]'s fight with [[Zenzara]]. [[Baptiste]] has his sword ([[Session 040 — My Foe|Episode 41]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

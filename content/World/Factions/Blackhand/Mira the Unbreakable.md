@@ -135,6 +135,10 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 - Walks into the [[West Town]] bar past talking and ready to level it, until [[King]] whisks her away ([[Session 039 — Paint it Black|Episode 40]]).
 - Meets [[Obsidian]]'s Conqueror's Haki with her own, closes the storm around herself, Obsidian and [[Chained Wolf-Beast|Greyhound]], and flings everyone else away ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Is still shut in her storm with [[Obsidian]] (DM). The storm has shrunk and grown stronger. The [[Royal Flush Gang]] promises to help get her out ([[Session 040 — My Foe|Episode 41]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

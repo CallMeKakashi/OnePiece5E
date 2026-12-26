@@ -50,6 +50,10 @@ Nothing established in play.
 - Wants to kill [[Zara Tideborn|Zara]] to "balance the nature of things". Baptiste's Conqueror's Haki forces him to his knees, which only [[King]] had done before. Backs off after [[Matthew -The Jack- Burgess|Jack]] hands him the blueprints and [[The Ace|Ace]] shouts at him ([[Session 039 — Paint it Black|Episode 40]]).
 - Gives the crew medkits, asks [[B.O.B]] how many people he has killed, beheads [[Aburasen]] and carries the evidence out of [[Ganymede]]. Eats ramen in [[Amareno Capone|Amareno]]'s bar ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Walks out of the sandstorm, throws [[Baptiste]] [[Thompson Caneheart|Thompson]]'s sword with the warning not to draw it, and adds a vial of ink lifted from [[Zenzara]]. Leaves hanging by his chains from a flying suit of armour ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[The Ace]] · [[Matthew -The Jack- Burgess]]
