@@ -49,6 +49,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 ## Episode 11
 
 - Present in the Spider's Nest nightmare with [[Daniel]] and [[Ben]]. At [[W.G.A.R.]] she stays aboard ship ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- [[Roma]] wakes everyone from the nightmare by hitting her in the head ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Related
 

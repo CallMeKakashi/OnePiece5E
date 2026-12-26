@@ -41,7 +41,7 @@ Secured by [[Malak Samum]] as "Operation: Facade"; rescued by Malak from bandits
 
 ## Episode 18
 
-- Fights Bob in Game 1 of the Davy Back Fight and loses ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Fights Bob in the first bout of Game 1 of the Davy Back Fight and loses ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
 

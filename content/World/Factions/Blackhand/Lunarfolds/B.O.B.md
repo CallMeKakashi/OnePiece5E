@@ -68,12 +68,12 @@ Nothing established in play.
 
 ## Episode 11
 
-- Wakes from the Spider's Nest nightmare, then **crashes**: found cold, no pulse, a dim blue orb in his chest. [[Malphas]]'s shock does nothing; [[Roma]] pours four chemical jars from Bob's journal (ammonia, baking soda, acetic acid, methane, ethanol and salt) into his core and he reboots, remembering nothing. His fuel core runs on **salt** and he can crash again without it. Exhaustion still 4.
-- At [[W.G.A.R.]] he rips off [[Bugor|Bore]]'s tail costume ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Wakes from the Spider's Nest nightmare, then **crashes**: found cold, no pulse, a dim blue orb in his chest. [[Malphas]]'s shock does nothing; [[Roma]] pours four chemical jars from Bob's journal (ammonia, baking soda, acetic acid, methane, ethanol and salt) into his core and he reboots, remembering nothing. His fuel core runs on **salt** and he can crash again without it. Exhaustion 3.
+- At [[W.G.A.R.]] he objects when [[Roma]] rips the tail off [[Bugor|Bore]]'s costume, and starts mending it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
-- Tries to calm [[Bessy Jr|Bessie Jr]] with treats, then uses Animal Handling on the handler instead. Promises [[Bubbles D. Clown|Bubbles]] and the crab freedom and good treatment ("we can treat you nicely"), and turns the handler against the Circle of Clowns. Bonds with them afterwards (rock-paper-scissors, names) and asks Bubbles to take the crew back to W.G.A.R. ([[Session 012 — Clown Tricks|Episode 12]]).
+- Tries to calm [[Bessy Jr|Bessie Jr]] with treats, then whispers to [[Baptiste]] to try Animal Handling on the handler; Baptiste makes the pitch that turns [[Bubbles D. Clown|Bubbles]] against the Circle of Clowns. Levitates [[Roma]] above the water to hit the crab. Bonds with them afterwards (rock-paper-scissors, names) and asks Bubbles to take the crew back to W.G.A.R. ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
@@ -91,11 +91,11 @@ Nothing established in play.
 
 ## Episode 17
 
-- Rebuilt in a blood cocoon over three days into a mostly human body with the core fused into his chest. [[Malak Samum]] says he has no heartbeat. Necrotic Savant, chaotic neutral. Memory fragments: a mechanical spider at the core, an ash cloud, a huge hand taking an arm and leg. Receives a luck stone from Riff and machine parts; the puzzle box is closer to solved ([[Session 017 — Agony of Choas|Episode 17]]).
+- Rebuilt in a blood cocoon over three days into a mostly human body with the core fused into his chest. [[Malak Samum]] says he has no heartbeat. Necrotic Savant, chaotic neutral. Memory fragments: a mechanical spider at the core, an ash cloud, a huge hand taking an arm and leg. Receives a luck stone from Riff and machine parts; the puzzle box is closer to solved, and he hands it to [[Malphas]] ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 
-- Downtime in his rebuilt Necrotic Savant body: severely depressed, but out of his room more, training martial combat with Roma and with Baptiste and [[Malphas]]. Wins Game 1 of the Davy Back Fight against Facade ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
+- Downtime in his rebuilt Necrotic Savant body: severely depressed, but out of his room more, training martial combat with Roma and with Baptiste and [[Malphas]]. Wins the first bout of Game 1 of the Davy Back Fight against Facade ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 - Builds the [[Pegasus]] mount during the week ([[Session 018 — Gentle Giant Pirates|Episode 18]]).
 
 ## Episode 19
@@ -104,7 +104,7 @@ Nothing established in play.
 
 ## Episode 20
 
-- Knocks out one of the Sharkfins with smoke and cuts off the teleporter's escape ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Knocks out one of the Sharkfins with smoke and cuts off the teleporter's escape, and lands Divine Smites with his halberd ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 - Turns a horse into a miniature cyborg he controls by telepathy ([[Session 020 — Price of Freedom Part 1|Episode 20]]).
 
 ## Episode 22
@@ -121,7 +121,7 @@ Nothing established in play.
 
 ## Episode 25
 
-- Resuscitates Roma at the mansion. In the fleet fight he coats his halberd in dark blood (dim light becomes darkness), cuts down a Marine, goes down and is revived with the green vial, and is later dropped again by Leon's flame slashes. His saber-tooth dies; he keeps the whistles ([[Session 025 — Fire Storm|Episode 25]]).
+- Resuscitates Roma at the mansion. In the fleet fight he coats his halberd in dark blood (dim light becomes darkness), cuts down a Marine, goes down and is revived by Baptiste with a med kit, and is later dropped again by Leon's flame slashes. His saber-tooth dies; he keeps the whistles ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 

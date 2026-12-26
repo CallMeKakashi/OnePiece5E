@@ -61,7 +61,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 11
 
-- In the Spider's Nest nightmare (a burning Virellis town square) a lion-mink that looks like [[Pasha]] bites off his arm and his prosthetic legs fall apart. He realises it is a nightmare and [[Roma]] wakes everyone by hitting him.
+- In the Spider's Nest nightmare (a burning Virellis town square) a lion-mink that looks like [[Pasha]] bites off his arm and his prosthetic legs fall apart. He realises it is a nightmare and [[Roma]] wakes everyone by hitting [[Chloe]] in the head.
 - [[Veyl Corven|Veyl]] tells him in the crow's nest that [[Liz]] and Sister Elise were fused with [[Vireth]]'s power. Shocked, he refuses to join them: he has to report to [[Simon The One Armed Tyrant|Simon]] and explain why they helped destroy the Doctor's island. He will drop the crew at the next island and head back. At [[W.G.A.R.]] he goes to the shops with [[Ben]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 31

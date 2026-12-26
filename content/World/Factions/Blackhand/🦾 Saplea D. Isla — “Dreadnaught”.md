@@ -213,6 +213,7 @@ Engineer and armorer of [[Blackhand Cane]]'s crew.
 
 - Meets [[Bramble]] at [[Bramble & Brothers]]; the crew takes his job (steal a small chest from the [[World Government Bank]] director's cabin) for a Grand Line–capable ship. Marines recognize her bounty in the market, sparking a scuffle. [[Linus Marrow]] invites her to the [[Armada]] to discuss the [[Rings of Aegir|black ring]] ([[Session 003 — Cliffside Gambit|Episode 3]]).
 - Seen outside the suit for the first time (a short girl with cat ears). Weights [[Bramble]]'s dice and brews an incapacitating drink for [[Baptiste]]. Her Dreadnaught bounty is ฿50,000,000 ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Gets one full set of the marines' special armor after the market fight ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 

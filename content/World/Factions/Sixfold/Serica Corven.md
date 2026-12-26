@@ -64,7 +64,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Episode 9
 
-- Final crew rank **4th**; tells [[Malphas]] she went easy on him and doesn't care about rankings. Bangs on [[Zim]]'s cell at night, asking whether she knew what the fruit was when she sent "him" there; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Final crew rank **4th**; shrugs off [[Malphas]]'s apology for their bout. Bangs on [[Zim]]'s cell at night, asking whether she knew what the fruit was when she sent "him" there; later calms Veyl down ("we've tried everything… it never works") ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
@@ -73,6 +73,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 ## Episode 11
 
 - Joins the crew in the [[Spider Nest Pirates|Spider's Nest]] nightmare, a burning [[Virellis Kingdom|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Blows off the nightmare lion-mink's arm as it rushes [[Roma]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 13
 

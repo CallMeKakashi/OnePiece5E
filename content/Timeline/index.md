@@ -64,7 +64,6 @@ All timeline entries in 1478 (events, newspapers, backstory).
 - [[1478-12moon [Newspaper] Grand Line Tribune — Morning]]
 - [[1478-16sun [Newspaper] Grand Line Tribune — Evening]]
 - [[1478-22moon [Newspaper] Grand Line Tribune — Evening]]
-- [[1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited]]
 
 
 ## Undated

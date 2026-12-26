@@ -147,7 +147,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 5
 
-- [[Veyl Corven]] offers to take three free hits from him as a truce. Reveals wings and takes off; the newspapers later say his Devil Fruit wrecked the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- [[Veyl Corven]] accepts the crew's proposal of free hits on him (three, raised to six) and stands to take them. Reveals wings and takes off; the newspapers later say his Devil Fruit wrecked the Mugen G-45 Enforcer Armors ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 - Ordered to make sure "Sapia lives". [[Calder Voss|Voss]] sees his wings ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
@@ -183,7 +183,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 12
 
-- Casts levitate on [[Roma]] so he can hit the crab Sea King [[Bessy Jr|Bessie Jr]] from above the water while she grapples at the crew. After the fight, **impersonates [[Bubbles D. Clown|Bubbles]]** on the clowns' den den mushi to a slave-trade contact (name unknown), asking a reward for bringing the ship back intact with the "captured crew" — the clowns were already dead ([[Session 012 — Clown Tricks|Episode 12]]).
+- Makes the pitch that turns the handler [[Bubbles D. Clown|Bubbles]] against the clowns, on [[B.O.B]]'s prompt. After the fight, **poses as the clowns' new recruit** ("Bozo 2.0") on their den den mushi to a slave-trade contact (name unknown): the captain died, "we still have the merchandise" — the clowns were already dead ([[Session 012 — Clown Tricks|Episode 12]]).
 - Kills [[Kyle Bloodfin]] with [[Malphas]] (a shared punch to the head), interrogates [[Esper Grimrose]] and takes one of her poison daggers. Asks [[Zim]] to find a trusted reporter to expose [[Mugen Industries|Mugen]] ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
@@ -202,7 +202,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 16
 
-- Takes a call on a den den mushi at the tower gate and pockets it (content unknown). Receives a transponder from [[Malak Samum]].
+- Takes a call on a den den mushi at the tower gate and pockets it (content unknown).
 - Stabbed through the chest by [[Coda]], he hears [[Aegir]] offer help for a ride to his vessel and refuses. His flames fuse into his void arms on their own; he levels to 5 (Mote of Hell replaces Fireball) and kills Coda after a serum transformation.
 - Knocks out the berserk [[Roma]] in two rounds and carries him up. In the control room he resists, feigns obedience, walks up to the Emperor ([[Rias Decibel]]) and kills him with a swing that snaps his head; a third ring of Aegir then fuses onto his hand ([[Session 016 — Broken Promises|Episode 16]]). His wings have been gone since W.G.A.R.
 
@@ -220,7 +220,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 20
 
-- Follows the teleporting Sharkfin fighter through the void with void arms and finishes him with a punch through the sword ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Punches Captain [[Joe -Mitchblade- Mitch|Mitch]] onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with his void arms, killing him (DM). Follows the teleporting fighter through the void and hits the back of his head ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 
@@ -230,10 +230,11 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 22
 
 - Fights Voss and a white G-45 armor outside the Valehart mansion, ends up low on HP, and strikes with black lightning (a Conqueror's Haki coating). Drives Voss's car through the mansion to the ship, ties Voss up in his room and pours candle wax on him. Tells Malphas he will support whatever he decides, and tells Zim the crew came for her ([[Session 022 — The Missing Piece|Episode 22]]).
+- Punches Voss out when Linus knocks, and hands Linus Voss's four serums ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 
-- Refuses Briggs's demand on the den den mushi, and the crew flees Noosehold's warships. Jumps onto the pursuing warship, dodges Marine volleys, is caught in the exploding cannon (down to 3 HP), later falls into the sea and drowns until Roma hauls him out, and is knocked out by a cannonball before Linus brings him back up. Fires a firebolt at boarders and throws a Marine overboard with his astral arms. Brands the Blackhand mark on Voss's chest with flames, then batters him with force until he passes out, and hangs him from a steel beam. Licks the green serum (11), feels a bad omen, and keeps the vial. Backs Zim's plan to ambush a noble ship in the channel ([[Session 023 — Choice for life|Episode 23]]).
+- Refuses Briggs's demand on the den den mushi, and the crew flees Noosehold's warships. Jumps onto the pursuing warship, dodges Marine volleys, is caught in the exploding cannon (down to 3 HP), later falls into the sea and drowns until Roma hauls him out, and is knocked out by a cannonball before Linus brings him back up. Fires a firebolt at boarders and throws a Marine overboard with his astral arms. Brands the Blackhand mark on Voss's chest with flames, then batters him with force until he passes out, and hangs him from a steel beam. Tries and fails to force the green serum (11) down Roma, who keeps the vial. Backs Zim's plan to ambush a noble ship in the channel ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 
@@ -241,7 +242,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 25
 
-- Aegir speaks in the rings ("I have recovered enough") and Linus says the rings are worsening. Baptiste threatens the Commodore over the den den mushi about Voss, boards Leon's warship first, and drinks the black vial mid-fight (Large, wings back, Con 20, temporary). Droven punches him afterwards and wants nothing to do with him. Nikolai's mist takes Voss from his cabin hold ([[Session 025 — Fire Storm|Episode 25]]).
+- Aegir speaks in the rings ("I have recovered enough") and Linus says the rings are worsening. Baptiste threatens the Commodore over the den den mushi about Voss, boards Leon's warship first, revives Bob with a med kit, and at 1 HP drinks the black vial mid-fight (Large, wings back, Con 20, temporary). Droven punches him afterwards and wants nothing to do with him. Nikolai's mist takes Voss from his cabin hold ([[Session 025 — Fire Storm|Episode 25]]).
 - During the call to the Commodore, Voss is mutilated and left gagged (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26

@@ -47,7 +47,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Episode 5
 
-- Present during bank crisis; attacks [[Baptiste]] on the roof and throws him off; tries to reason with crew and takes free hits as a truce offer; reads the diary [[🎶 Red — “The Songbird of the Black Comet”|Red]] hands over; conflict with [[Delroth Halward]]'s agenda vs party survival.
+- Present during bank crisis; attacks [[Baptiste]] on the roof and throws him off; tries to reason with crew and accepts the crew's proposed free hits and stands to take them; reads the diary [[🎶 Red — “The Songbird of the Black Comet”|Red]] hands over; conflict with [[Delroth Halward]]'s agenda vs party survival.
 - Restrains [[Serica Corven|Serica]], takes [[Delroth Halward|Halward]]'s diary and offers a truce, then steps back as the fight resumes ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Session 005.5
@@ -64,7 +64,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Episode 9
 
-- Finds Bob in the cupboard and tells him "the old man" ([[Blackhand Cane]]) is missing. Loses the 1st/2nd bout to [[Malphas]]; rank **3rd**. Recognises [[Zim]] and asks about [[Astor]]; stops Roma dangling her over the sea and falls out with [[Baptiste]] ("maybe I was wrong about you"). Pins Zim the next morning until Serica calms him; explains that [[Vireth]] is Astor and [[Ronan]] fused, and Liz's paper IDs; gives Zim his radio ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- Finds Bob in the cupboard and tells him "the old man" ([[Blackhand Cane]]) is missing. Warns Malphas that he tried to go easy on Bob but will not on him, who is almost as fast now. Loses the 1st/2nd bout to [[Malphas]]; rank **3rd**. Recognises [[Zim]] and asks about [[Astor]]; stops Roma dangling her over the sea and falls out with [[Baptiste]] ("maybe I was wrong about you"). Pins Zim the next morning until Serica calms him; explains that [[Vireth]] is Astor and [[Ronan]] fused, and Liz's paper IDs; gives Zim his radio ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Episode 10
 
@@ -73,7 +73,7 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 ## Episode 11
 
 - Joins the crew in the Spider's Nest nightmare. Talks with [[Daniel]] in the crow's nest: during the fight at Virellis they had to **fuse [[Liz]] and Sister Elise** with [[Vireth]]'s power to hold an explosion. Liz now has Elise's barrier fruit as well as the paper fruit, and no memory of Elise; his lead to undo it is to find Vireth. Daniel refuses to join them.
-- At [[W.G.A.R.]] he cuts the clowns' drapes so the Spider's Nest ship sails away, then uses his thunderclap to run on the water and collides with another escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- At [[W.G.A.R.]] he cuts down the clowns' drapes, showing they are on a ship and that it is sailing away from the island, then uses his thunderclap to run on the water and collides with another escaping clown's speedboat before it reaches the Calm Belt ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Is pounded down twice by [[Roma]] in the nightmare ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12

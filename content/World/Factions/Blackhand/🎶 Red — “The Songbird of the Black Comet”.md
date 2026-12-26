@@ -203,7 +203,7 @@ Red blacks out — memory fractured ever since.
 
 ## Episode 3
 
-- In the market fight with marines, the crew knocks them out and stashes the bodies. First tense meeting with [[Veyl Corven]] and [[Serica Corven]] ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- In the market fight with marines, the crew takes them down (one dies) and hides the bodies; Red gets the boots of the second armor set. First tense meeting with [[Veyl Corven]] and [[Serica Corven]] ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 

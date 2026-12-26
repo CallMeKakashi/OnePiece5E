@@ -27,7 +27,7 @@ Older brother of [[Cade Tigor Cooper|Tigor]].
 
 ## Episode 11
 
-- Takes the crew's entry fee at the dome gate as "Bore" (also heard as "Buvar") the bear: **600 berries** for six after [[Roma]] haggles down from 6,000. Says the Lord is inside everyone and that "the Lord perished all the devils". [[Roma]] threatens to cut him open and [[B.O.B|Bob]] rips off his tail costume ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Takes the crew's entry fee at the dome gate as "Bore" (also heard as "Buvar") the bear: **600 berries** for six after [[Roma]] haggles down from 6,000. Says the Lord is inside everyone and that "the Lord perished all the devils". [[Roma]] threatens to cut him open and rips the tail off his costume ([[B.O.B|Bob]] objects and starts mending it) ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 13
 
