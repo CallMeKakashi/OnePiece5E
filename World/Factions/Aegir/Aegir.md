@@ -32,7 +32,7 @@ Antagonist force — **Control** and **Dominian** forms.
 ## Episode 33
 
 - Asks Baptiste for control and, refused, takes Baptiste's memories of Serica and Veyl ([[Session 033 — In the wild|Episode 33]]).
-- Says his goal is closer now that Baptiste is heading this way, and asks "What about her?" (DM, 2026-12-25) ([[Session 033 — In the wild|Episode 33]]).
+- Says his goal is much closer than he thought it would be, and that he worried when Baptiste went the other way; asks "What about her?" (DM, 2026-12-25) ([[Session 033 — In the wild|Episode 33]]).
 
 ## Episode 38
 

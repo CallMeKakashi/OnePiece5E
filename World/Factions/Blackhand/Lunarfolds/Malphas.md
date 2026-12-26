@@ -456,6 +456,7 @@ And fate shifted.
 
 - Already aboard the clowns' ship at the start of the session, knocking out clowns as they wake. Takes part in the fight against [[Bessy Jr|Bessie Jr]] and the questioning of [[Giggles D. Cloud]] ([[Session 012 — Clown Tricks|Episode 12]]).
 - Kills [[Kyle Bloodfin]] with [[Baptiste]] (a shared punch to the head) and so draws [[Esper Grimrose]]'s revenge. Refuses a deity's offer: "He's immortal. He needs me more than I need him" ([[Session 012 — Clown Tricks|Episode 12]]).
+- Says [[Cline The Plague|Cline]] saved him from the experiment when they were captured on a transport together, and that he owes a debt ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
@@ -473,10 +474,12 @@ And fate shifted.
 
 - Kills [[Bass Tremor]] on floor 4 after Bass takes a 6/6 serum and becomes a rhino hybrid. Levels to Brawler 5 and unlocks his second Thunderbird form (feathers, wings, lightning calling). Collapses from exhaustion.
 - Follows [[Dravos]]'s PVC pipes with [[Malak Samum]] and sees [[Facade]] working on [[B.O.B]]. Arrives later to find [[Baptiste]] carrying Roma ([[Session 016 — Broken Promises|Episode 16]]).
+- [[Malak Samum]] gives him a transponder and says the crew's ship is safe on the shore ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 
 - Fights Aegir in Baptiste's body above the tower; his electric flurry stops it. Carries Baptiste out before the collapse, falls exhausted onto a roof. Spars Shako through the night; gives Kalla a sketch for the crew's flag and talks to Baptiste about what Zim told him of Alice ([[Session 017 — Agony of Choas|Episode 17]]).
+- Takes over the [[Puzzle Box|puzzle box]] from Bob; an Intelligence check makes it more likely to be solved ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 
@@ -488,7 +491,7 @@ And fate shifted.
 
 ## Episode 20
 
-- Lands Divine Smite and paladin bombs against the [[Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Fights the [[Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 

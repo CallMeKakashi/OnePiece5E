@@ -39,7 +39,7 @@ Nothing established in play.
 
 ## Episode 24
 
-- Goru's cousin. Goru calls him with Zim's story; he refuses to take the case, but agrees to harbour the crew for a week. Waits alone at the bottom of the back-channel stairs, sends his guards and staff away, and shakes Goru's hand. Does not recognise Roma (DM, 2026-12-25). Tells the crew the mansion damage was hard to explain to his father, and says he will not tell the Marines. Sits in on the rescue planning and explains the checkpoints and the three-warship escort. Follows Goru's ship out afterwards ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
+- Goru's cousin. Goru calls him with Zim's story; he refuses to take the case, but agrees to harbour the crew for a week. Waits alone at the bottom of the back-channel stairs, sends his guards and staff away, and shakes Goru's hand. Does not recognise Roma (DM, 2026-12-25). Tells the crew the mansion damage was hard to explain to his father, and offers a week and no more, or he will tell the Marines. Sits in on the rescue planning and explains the checkpoints and the three-warship escort. Follows Goru's ship out afterwards ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
 
 ## Episode 25
 

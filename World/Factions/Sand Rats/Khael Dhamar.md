@@ -32,6 +32,7 @@ Khael guarded Alabasta's royal caravans, then smuggled slaves to foreign merchan
 
 - Raids the chili plantations on [[Freefield]], which hide smuggled slaves behind a spice trade. The crew, guarding [[Rashid al-Saffar]]'s plantation, first moves against him, then learns from the captives that Rashid is a slave trader ([[Session 020 — Price of Freedom Part 1|Part 1]]).
 - Fights the [[Sharkfin Pirates]] alongside the crew, then takes the freed captives away. The crew takes no bounty; no favour is owed ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- Talked round by the crew, who offer help and agree to get the captives off the island; he stabs Joe Mitch in the back as Baptiste kills him (DM) ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Related
 

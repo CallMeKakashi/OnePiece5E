@@ -18,7 +18,7 @@ foundry_live_slug: "cadence"
 
 ## Description
 
-Once forced into silence by the kingdom's iron jaw-lock. The lock came off when [[Rias Decibel]] was killed—she can speak again.
+Once forced into silence by the kingdom's iron jaw-lock. The lock came off when [[Rias Decibel]] was killed, but she has not spoken since birth and cannot yet get words out.
 
 ## Role
 
@@ -45,7 +45,7 @@ Ran wild with [[Riff Sin]] in the slums of [[Decibella Kingdom]], making music i
 
 ## Episode 17
 
-- Speaks aloud for the first time ("thank you") to Malphas, then writes that Riff has not stopped smiling since the crew came ([[Session 017 — Agony of Choas|Episode 17]]).
+- Tries to tell Malphas "thank you" but cannot get it out (she has not spoken since birth), then writes that Riff has not stopped smiling since the crew came ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ![[Cadence - CharacterSheetComplete.pdf]]
 ## Foundry build (bb-rehearsal, 2026-10-10)

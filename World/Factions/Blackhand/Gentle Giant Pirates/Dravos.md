@@ -41,7 +41,7 @@ Brother of [[Droven Calligos]].
 
 ## Episode 16
 
-- Introduces himself to Roma as Dravos the Mole and shifts the weight of Roma's skillet with his devil fruit. He makes PVC pipes to move the crew between floors.
+- Introduces himself to Roma as Dravos the Mole and shows his devil fruit on his own pipe wrench, which turns from feather-light to very heavy in Roma's hands. He makes PVC pipes to move the crew between floors.
 - Hired originally by Blackhand; now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], another Blackhand fleet captain who leads his own unit. "The captain" of [[Session 015 — Animal Within|Episode 15]] is Fenris ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
@@ -75,7 +75,7 @@ Brother of [[Droven Calligos]].
 
 ## Episode 25
 
-- Opens the pipe to the middle warship (the edge of his range) and, off-session, drills into the flooding lower deck and frees his brother [[Droven Calligos|Droven]], calling himself "Ser Dravos the Mole, the great knight of Driftroot". Brings Linus and Droven out through another pipe and later calms Droven when he punches Baptiste ([[Session 025 — Fire Storm|Episode 25]]).
+- Cannot reach the middle warship, so opens the pipe to one within range and, off-session, drills into the flooding lower deck and frees his brother [[Droven Calligos|Droven]], calling himself "Ser Dravos the Mole, the great knight of Driftroot". Brings Linus and Droven out through another pipe and later calms Droven when he punches Baptiste ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Related
 

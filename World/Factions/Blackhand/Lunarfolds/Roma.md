@@ -357,8 +357,8 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 3
 
-- With the crew in the Spirit Cliff market, knocks out the special-armor marines and stashes the bodies; the crew loots marine armor, an info-phone Den Den Mushi (later crushed by [[Veyl Corven]]) and a radio ([[Session 003 — Cliffside Gambit|Episode 3]]).
-- Knocks out one of the marines ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- With the crew in the Spirit Cliff market, takes down the special-armor marines and stashes the bodies; the crew loots two sets of marine armor, two info-phone Den Den Mushi (one later crushed by [[Veyl Corven]], the other locked) and two radios ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Kills one of the marines with the pan (DM) ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
@@ -393,14 +393,14 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 11
 
-- In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and fights it; [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting Daniel.
+- In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and loses control; the lion-mink rushes him, [[Serica Corven|Serica]] blows off its arm, [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting [[Chloe]] in the head.
 - The Sulong form carries over to the waking world: he can't control it yet and it triggers only on a full moon, unlocked by being near Pasha's nightmare form.
-- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bugor|Bore]] open to find "the Lord", and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bugor|Bore]] open to find "the Lord", rips the tail off Bore's costume, and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Pounds [[Veyl Corven|Veyl]] down twice in his nightmare rampage ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
-- Levitated by [[Baptiste]] above the water to strike at the crab Sea King [[Bessy Jr|Bessie Jr]]. Provides the food and treats the crew uses to win over Bessie and her handler ([[Session 012 — Clown Tricks|Episode 12]]).
+- Levitated by [[B.O.B]] above the water to strike at the crab Sea King [[Bessy Jr|Bessie Jr]]. Provides the food and treats the crew uses to win over Bessie and her handler ([[Session 012 — Clown Tricks|Episode 12]]).
 - Grabbed by [[Kyle Bloodfin]], who gets Roma's neck in his jaws; [[Baptiste]] and [[Malphas]] kill him. Butchers and spices a clown to feed [[Bessy Jr|Bessie Jr]] ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
@@ -415,7 +415,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Fights [[Treble]] in her indoor jungle of hung bodies (Roma thought they were minks). Shot through the shoulder, he rages with the skillet and eats his treats, but she keeps hiding. His skillet turns black with Armament Haki on one swing. She injects him with a serum and he falls into a dream of chasing Chiru. His Sulong is triggered and he cannot control it.
 - As a beast he kills Treble, tearing her in half, and puts her key in his hat. He then attacks [[Baptiste]], who knocks him out in two rounds. He wakes at the top with no memory.
-- Levels to 5 (Fighter). Meets [[Dravos]], who shifts the weight of his skillet. Answers the Emperor's question "Lunarfold till we die" ([[Session 016 — Broken Promises|Episode 16]]).
+- Levels to 5 (Fighter). Meets [[Dravos]], who shows his weight-shifting fruit on his pipe wrench; Roma then offers him the frying pan. Answers the Emperor's question "Lunarfold till we die" ([[Session 016 — Broken Promises|Episode 16]]).
 - Kills [[Sephra Anthem]] with their skillet in the opening, before the tower ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
@@ -437,19 +437,19 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 22
 
-- Reunited with Linus in the cells. Finds Zim on Voss's warship and punches out the seastone cell door. Takes Voss's four serums. Cooks the crew a meal afterwards, then walks in on Baptiste and Voss ([[Session 022 — The Missing Piece|Episode 22]]).
+- Reunited with Linus in the cells. Finds Zim on Voss's warship and punches out the seastone cell door. Cooks the crew a meal afterwards, then walks in on Baptiste and Voss ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 
-- Summons an air elemental in the kitchen, and its whirlwind flings Marines off the warship's bow. Pulls the drowning Baptiste and Bob out of the sea. Cooks the dead horses, then drinks the white serum (033) and becomes fully human, losing his Yeti form. Ties a sheet to Voss and the door handle as a prank. Mimes taking the green serum ([[Session 023 — Choice for life|Episode 23]]).
+- Summons an air elemental in the kitchen, and its whirlwind flings Marines off the warship's bow. Pulls the drowning Baptiste and Bob out of the sea. Cooks the dead horses, then drinks the white serum (033) and becomes fully human, losing his mink form but keeping the Yeti fruit. Ties a sheet to Voss and the door handle as a prank. Keeps the green serum (11) and licks a dab, getting a sense of a bad omen ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 24
 
-- Waits on the crew's ship with Bob (pizza ready) while Baptiste and Malphas board the noble ship, and treats the dog Mikey's snarl with food. Goes into Noosehold alone, kills two robbers and one Marine (taking a 33-damage neck shot), leaving a second Marine knocked out, and frames the scene. Pays 200,000 Beli for the courtesan Angelica at the Lunes brothel, goes Sulong under the full moon despite the white serum, and kills 10 to 20 Marines and an unknown number of civilians. Chases Malphas to the beach, jumps into the sea, drops the form and nearly drowns before Malphas and Bob pull him out ([[Session 024 — The Friendly Baron|Episode 24]]).
+- Waits on the crew's ship with Bob (pizza ready) while Baptiste and Malphas board the noble ship, and treats the dog Mikey's snarl with food. Goes into Noosehold alone, kills two robbers and one Marine (taking a 33-damage neck shot), leaving a second Marine knocked out, and means to frame the scene, but only lines the bodies up side by side. Pays 200,000 Beli for the courtesan Angelica at the Lunes brothel, goes Sulong under the full moon despite the white serum, and kills 10 to 20 Marines and an unknown number of civilians. Chases Malphas to the beach, jumps into the sea, drops the form and nearly drowns before Malphas and Bob pull him out ([[Session 024 — The Friendly Baron|Episode 24]]).
 
 ## Episode 25
 
-- Wakes choking at the Valehart mansion with Bob resuscitating him; wears a chef's outfit and must return it intact. On the escort warship he goes hybrid and rages, smashes a fleeing Marine's head with his skillet, and is dropped to 1 HP, then through the leg by Jack's critical bullet (33). Leon's flame slashes drop him and Bob; Linus heals them afterwards ([[Session 025 — Fire Storm|Episode 25]]).
+- Wakes choking at the Valehart mansion with Bob resuscitating him; wears a chef's outfit and must return it intact. On the escort warship he goes hybrid and rages, smashes a fleeing Marine's head with his skillet, takes a stray shot from Jack (9), and keeps the green vial unused. Leon's flame slashes drop him and Bob; Linus heals them afterwards ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
@@ -458,7 +458,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 27
 
-- Gathers the poker chips and is credited with 600,000 berries. Goes to Westtown with Bob and Tray, slaps Bob for trusting Tray's directions, and fights the regenerating creatures: his skillet and hailstorm spell do nothing lasting until he copies Bob and imbues his claws with Armament Haki. Kills 5 and rips the amalgamation apart to free Bob. Tells Tray he must fight, and takes a job cooking in Whisky's kitchen ([[Session 027 — Testing Tempers|Episode 27]]).
+- Gathers the poker chips and is credited with 600,000 berries. Goes to Westtown with Bob and Tray, slaps Bob for trusting Tray's directions, and fights the regenerating creatures: his skillet and hailstorm spell do nothing lasting until he copies Bob and imbues his claws with Armament Haki. Kills 4 and rips the amalgamation apart to free Bob. Tells Tray he must fight, and takes a job cooking in Whisky's kitchen ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 29
 

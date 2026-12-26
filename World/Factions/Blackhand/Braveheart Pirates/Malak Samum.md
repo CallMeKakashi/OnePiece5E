@@ -32,7 +32,7 @@ Broke the Lumafang serum trade at Port Tenebra with [[Shako]] before the campaig
 
 ## Episode 16
 
-- Called "Malik" in play. Sent by [[Mira the Unbreakable|Mira]] to warn the crew about Rias, a pirate the Brave Hearts hunted and thought dead, now ruler of Decibella. Gives Baptiste a transponder and offers to send [[Facade]] if needed.
+- Called "Malik" in play. Sent by [[Mira the Unbreakable|Mira]] to warn the crew about Rias, a pirate the Brave Hearts hunted and thought dead, now ruler of Decibella. Gives [[Malphas]] a transponder and offers to send [[Facade]] if needed.
 - Says three Brave Hearts came inside; the rest guard the crew's ship on the shore ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17

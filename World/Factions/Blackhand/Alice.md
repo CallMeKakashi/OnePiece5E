@@ -51,7 +51,7 @@ Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 
 ## Episode 25
 
-- The flying figure that burned the Marine warship, there to help Droven. Reunites with [[Malphas]] on the sinking ship and recognises him in his hybrid form. Jack's shots hit her (6, then 56). Her Conqueror's Haki knocks out the whole ship but Malphas and Tigor. Aboard the crew's ship she says she has a lead on "that code guy" and warns of "the doctor", then is taken with Malphas by Nikolai's mist ([[Session 025 — Fire Storm|Episode 25]]).
+- The flying figure that burned the Marine warship, there to help Droven. Reunites with [[Malphas]] on the sinking ship and recognises him in his hybrid form. A Marine sniper's shots hit her (6, then 56). Her Conqueror's Haki knocks out the whole ship but Malphas and Tigor. Aboard the crew's ship she says she has a lead on "that code guy" and warns of "the doctor", then is taken with Malphas by Nikolai's mist ([[Session 025 — Fire Storm|Episode 25]]).
 - Tells Malphas that the Doctor has already experimented on them. Will return, with Malphas, near the end of the campaign (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 39

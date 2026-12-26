@@ -97,6 +97,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Episode 22
 
 - Tells Roma he found Nikolai's lab and that Saplea, one of Nikolai's subjects, is being kept alive; she is with Pasha at Zou. Finds Zim, finds the key at the last moment, steals a boat, then takes up an interrogation of Voss aboard the ship ([[Session 022 — The Missing Piece|Episode 22]]).
+- Takes Voss's four serums to study; they are like ones the crew has met before, made from the blood of an experimented-on friend ([[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Episode 23
 
