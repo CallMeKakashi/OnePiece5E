@@ -51,3 +51,8 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 
 - [[Mira the Unbreakable|Mira]]'s tornado has become a sandstorm. In a bar with one wall torn open [[Amareno Capone|Amareno]] holds the crew, the [[Guiseppi Family|Giuseppes]] and [[Zim]], then lets them go ([[Session 039 — Paint it Black|Episode 40]]).
 - [[Io]] covers the sky and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]. Mira closes the storm around herself and them and flings everyone else away ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 41
+
+- [[White G-45 Armor|Armour suits]] drop on the town in pods. The upper floor of the bar falls in, and [[The Ace|Ace]] makes the bar the meeting point for everyone lost in the storm ([[Session 040 — My Foe|Episode 41]]).
+- In a broken building nearby the crew helps [[Arancia Marlon|Arancia]] stop [[Ribes Donatelli|Ribes]], and finds [[Queen]] and [[Thompson Caneheart|Thompson]] with a controlled [[Zenzara]] ([[Session 040 — My Foe|Episode 41]]).

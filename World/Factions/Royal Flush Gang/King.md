@@ -50,6 +50,10 @@ Nothing established in play.
 - Keeps [[Mira the Unbreakable|Mira]] busy outside the bar, crashes in and kisses [[Queen]]. When Mira wants to level the place, two cards close on her and both of them vanish ([[Session 039 — Paint it Black|Episode 40]]).
 - Meets [[Obsidian]]'s Conqueror's Haki with his own beside Mira. She tells him something that the crew cannot hear ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Fights suits of armour in the air above [[West Town]]. Has told [[The Ace|Ace]] that whoever is in the storm with [[Mira the Unbreakable|Mira]] is bad news ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

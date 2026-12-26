@@ -71,6 +71,11 @@ Nothing established in play.
 - Screams at [[The Joker|Joker]] over the earpiece until he leaves the crew alone. Has beaten [[Tray]] and sits on the box he is locked in, calling it the most entertaining and boring fight of her life ([[Session 039 — Paint it Black|Episode 40]]).
 - Reads the papers from [[Ganymede]]: the blueprint looks like a genetic make-up, and the mist needs stable surroundings to work ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Fights the suits of armour beside [[Tray]] with a wounded leg. Her eyes turn blue, with letters running through them, when she tells [[Baptiste]] where to strike ([[Session 040 — My Foe|Episode 41]]).
+- Apologises to the crew and offers a deal: they bring everyone in, and the [[Royal Flush Gang]] helps get [[Mira the Unbreakable|Mira]] out. Finds out how to shut the suits down. Keeps Tray with her and waits in the bar ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

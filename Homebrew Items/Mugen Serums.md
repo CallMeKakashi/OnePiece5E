@@ -19,3 +19,4 @@ Vials taken from [[Calder Voss|Voss]] in Session 22: white 033 reverts mutations
 - [[Session 024 — The Friendly Baron|Session 24]]
 - [[Session 025 — Fire Storm|Session 25]]
 - [[Session 039 — Paint it Black|Session 39]] — serum 11 is the drug that has been going round for about two years. Vials of serum 22 and serum 33 are found in [[Ganymede]]; what they do is unknown.
+- [[Session 040 — My Foe|Session 40]] — the vials of serum 22 and 33 are broken (DM). Ace speaks of serum 22, "the black one", which has been used on some of the people in the armour suits. [[Ribes Donatelli|Ribes]] and [[Zenzara]] show the black veins.

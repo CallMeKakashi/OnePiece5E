@@ -62,7 +62,7 @@ The same night as [[Session 035 — Heist for Hostages|Session 35]]: the [[Capon
 - **The factory**: the crew is mid-fight in its corridor and has an hour to find evidence about the attack on Lorenzo. *[[Session 037 — A Spider's Tale|S37]]: the crew wins the fight and finds [[Ganymede]] below; no evidence yet.* *[[Session 038 — Ganymede Trials|S38]]: still no evidence.* *[[Session 039 — Paint it Black|S39]]: settled: a recording shows [[Rhum Guiseppi|Rhum]] shooting Lorenzo; the factory is destroyed.*
 - **[[The Joker]]**: posed as a rescued writer, slipped away, and is now in West Town. *[[Session 037 — A Spider's Tale|S37]]: Joker follows Jack into Ganymede (DM).* *[[Session 039 — Paint it Black|S39]]: Joker shows himself to the whole crew.*
 - **[[Limonte Russo]] and the gunshots**: what happened to [[Salvatore]] and [[Bosco]] after the crew left is unknown. *[[Session 038 — Ganymede Trials|S38]]: Salvatore and Bosco are alive, seen on a projection.* *[[Session 039 — Paint it Black|S39]]: Limonte has shot Bosco in the leg.*
-- **[[Cade Tigor Cooper|Cade]]**: unaccounted for since rowing the hostages away.
+- **[[Cade Tigor Cooper|Cade]]**: unaccounted for since rowing the hostages away. *[[Session 040 — My Foe|S40]]: still not found.*
 - **[[Dr Nikolai Tesla|Nikolai]]'s mist**: it and the drone found the crew again; why is unknown. *[[Session 037 — A Spider's Tale|S37]]: it scanned them to build mechanical copies.*
 - **The house in the sky**: most of the remaining hostages are inside. *[[Session 039 — Paint it Black|S39]]: Zim says that Mira saved the hostages.*
 - **The ships**: several left the shore for the island; whose they are is unknown.

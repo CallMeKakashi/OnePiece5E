@@ -17,6 +17,7 @@ Tall armour with blue eyes and a faceless pilot who is not a normal person. Wrec
 
 - [[Session 021 — House of Justice|Session 21]]
 - [[Session 022 — The Missing Piece|Session 22]]
+- [[Session 040 — My Foe|Session 40]] — a similar model drops on [[West Town]] in pods, in numbers. It flies, punches and fires beams, and a badly damaged one beeps, turns red and implodes. Pulling the power cell shuts it down. Inside are missing [[Blackhand]] crew with burnt, melted faces: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others.
 
 ## Related
 

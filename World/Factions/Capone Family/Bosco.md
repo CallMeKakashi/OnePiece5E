@@ -53,6 +53,10 @@ Nothing established in play.
 
 - Lies upstairs in the [[West Town]] bar: [[Limonte Russo|Limonte]] shot him in the leg with Haki for trying to explain, and [[Zenzara]] cannot fix the wound. Eats everything [[Roma]] cooks ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Is gone from the upstairs room when the crew wakes up there ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Capone Family]]

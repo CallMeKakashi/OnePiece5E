@@ -71,15 +71,15 @@ aliases:
 ## Open threads
 
 - **The fight with [[Zara Tideborn|Zara]]**: unfinished; she has just merged with the smoke tiger. *[[Session 039 — Paint it Black|S39]]: Settled: the crew beats her, and small blue arms take her away alive.*
-- **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.*
+- **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.* *[[Session 040 — My Foe|S40]]: Thompson is found unconscious, and Daniel's cocoon is gone.*
 - **[[Simon The One Armed Tyrant|Simon]]'s process**: he needs the blood of the strong-willed. What it is for, and what Io, "Obsidian" and "Greyhound" will do, is unknown. *[[Session 039 — Paint it Black|S39]]: Io arrives and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]; an unknown voice speaks of a "perfect being".*
 - **The old admiral and the girl who escaped**: not identified.
 - **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[Aegir]] is still in them, and still wants his vessel. *[[Session 039 — Paint it Black|S39]]: Baptiste still has them, and learns what the three stand for.*
-- **The black liquid**: it heals, and later orders the user to kill. Baptiste holds two more injections. *[[Session 039 — Paint it Black|S39]]: [[Rhum Guiseppi|Rhum]] had the black veins when he shot Lorenzo.*
+- **The black liquid**: it heals, and later orders the user to kill. Baptiste holds two more injections. *[[Session 039 — Paint it Black|S39]]: [[Rhum Guiseppi|Rhum]] had the black veins when he shot Lorenzo.* *[[Session 040 — My Foe|S40]]: the injections are broken (DM); [[Ribes Donatelli|Ribes]] and [[Zenzara]] have the black veins.*
 - **[[The Joker]]**: helps Jack from out of sight. Why is unknown. *[[Session 039 — Paint it Black|S39]]: Joker shows himself and nearly kills the crew.*
 - **The spiders' tale**: told up to the eldest's return; who the eldest is has not been said. *[[Session 039 — Paint it Black|S39]]: told to the end; the eldest is still not named.*
 - **The evidence** about [[Lorenzo Capone]]: still nothing. *[[Session 039 — Paint it Black|S39]]: settled: a recording shows [[Rhum Guiseppi|Rhum]] firing.*
-- **The battle in [[West Town]]**: several fighters on the projections are unknown to the crew. *[[Session 039 — Paint it Black|S39]]: the crew meets [[Amareno Capone|Amareno]], [[Limonte Russo|Limonte]] and [[Zenzara]]; Mira's storm scatters everyone.*
+- **The battle in [[West Town]]**: several fighters on the projections are unknown to the crew. *[[Session 039 — Paint it Black|S39]]: the crew meets [[Amareno Capone|Amareno]], [[Limonte Russo|Limonte]] and [[Zenzara]]; Mira's storm scatters everyone.* *[[Session 040 — My Foe|S40]]: the blue-haired swordsman is [[Arancia Marlon|Arancia]], and the green-haired boy with the cross is [[Ribes Donatelli|Ribes]].*
 
 ## Loot & changes
 

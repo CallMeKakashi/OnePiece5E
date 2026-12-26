@@ -79,16 +79,16 @@ aliases:
 
 ## Open threads
 
-- **[[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]**: shut in the storm with [[Mira the Unbreakable|Mira]]. Who or what they are is unknown.
+- **[[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]**: shut in the storm with [[Mira the Unbreakable|Mira]]. Who or what they are is unknown. *[[Session 040 — My Foe|S40]]: Baptiste realises that Mira is trapped with Obsidian (DM); the [[Royal Flush Gang]] offers to help free her.*
 - **The voice from [[Io]]**: not identified. What the "Red Circle" and the "perfect being" are is unknown.
 - **What Mira told King**: the crew could not hear it.
-- **Everybody is scattered**: the storm flung the crew's friends and enemies all over the area.
-- **[[Daniel]]**: sealed in the black cocoon in the bar. [[Thompson Caneheart|Thompson]] is back on his feet.
+- **Everybody is scattered**: the storm flung the crew's friends and enemies all over the area. *[[Session 040 — My Foe|S40]]: the crew starts to gather them at the bar; [[Arancia Marlon|Arancia]], [[Ribes Donatelli|Ribes]], [[Brandy Guiseppi|Brandy]], [[Queen]] and [[Thompson Caneheart|Thompson]] are found.*
+- **[[Daniel]]**: sealed in the black cocoon in the bar. [[Thompson Caneheart|Thompson]] is back on his feet. *[[Session 040 — My Foe|S40]]: the cocoon is gone from the bar, and Thompson is found unconscious.*
 - **[[Rhum Guiseppi|Rhum]]**: the shooter, while under the serum. [[Amareno Capone|Amareno]] let the [[Guiseppi Family|Giuseppes]] go, but wants someone's head.
 - **[[Crunch]] and [[Ju Lee Caneheart|Julie]]**: gone underground.
 - **[[Zara Tideborn|Zara]]**: taken away alive by the blue arms. [[Simon The One Armed Tyrant|Simon]] is still at large.
-- **The papers**: the Aegir text, the Lunafang page and the vials are meant for Linus.
-- **[[Rings of Aegir]]**: Baptiste still has all three.
+- **The papers**: the Aegir text, the Lunafang page and the vials are meant for Linus. *[[Session 040 — My Foe|S40]]: the papers are taken and the vials broken (DM).*
+- **[[Rings of Aegir]]**: Baptiste still has all three. *[[Session 040 — My Foe|S40]]: he still has them.*
 - **Limonte**: threatens Salvatore and shot Bosco; the families do not agree with each other.
 
 ## Loot & changes

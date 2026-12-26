@@ -42,6 +42,10 @@ Nothing established in play.
 
 - Heals the crew with tattoos that fade as they work. Wears three snakes, which bite and paralyse [[Roma]]; when he swats one she petrifies him with her gaze until something else draws her eye ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Is under the black serum, with black veins on her neck and arms, and hunts [[Queen]] through a broken building. Her gaze works only if she makes eye contact. [[Baptiste]] covers her in darkness, and the fight begins ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Capone Family]]

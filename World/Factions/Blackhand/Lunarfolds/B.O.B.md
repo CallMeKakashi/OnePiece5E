@@ -177,6 +177,11 @@ Nothing established in play.
 - Hacks off one of [[Zara Tideborn|Zara]]'s mechanical arms and heals [[Roma]] with Lay on Hands before he is knocked out. Helps throw Zara at [[Baptiste]] ([[Session 039 — Paint it Black|Episode 40]]).
 - Tells [[The Joker]] that he will need an hour or so to remember how many people he has killed. Gets out of [[Ganymede]] with Baptiste's help and is healed by [[Zenzara]]'s tattoos (DM) ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Has lost his armour, weapons and [[Hallow]]'s goggles. Takes the Armor of Sorrow and two hand axes, and is the first to see that there are people inside the suits ([[Session 040 — My Foe|Episode 41]]).
+- Recognises [[John (Blackhand)|John]], whom he met when [[Mira the Unbreakable|Mira]] hired him to decipher artifacts for [[Blackhand]]. Heals [[Brandy Guiseppi|Brandy]], who shoves him away ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Lunarfolds]]

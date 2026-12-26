@@ -110,6 +110,11 @@ Nothing established in play.
 - Talks [[The Joker|Joker]] out of killing the crew by handing him the blueprints. Finds vials of serum 22 and 33 ([[Session 039 — Paint it Black|Episode 40]]).
 - Shows [[Amareno Capone|Amareno]] the recording of the attack on [[Lorenzo Capone]] and blames [[Simon The One Armed Tyrant|Simon]]. Amareno apologises to him for forcing the [[Royal Flush Gang]] into the war ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Has one revolver left and finds a sawed-off shotgun with a blade. On [[The Ace|Ace]]'s call he shoots an impact dial into two suits of armour, which ends the fight in the bar ([[Session 040 — My Foe|Episode 41]]).
+- Is told by Ace that [[Amareno Capone|Amareno]] (DM) has to get out safely before anyone else. Gets a new ear snail and a supply of shells ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Royal Flush Gang]]

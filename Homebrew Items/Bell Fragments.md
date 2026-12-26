@@ -18,3 +18,4 @@ Both fragments are pieces of the Liberty Bell of [[Decibella Kingdom]] (DM, 2026
 
 - [[Session 018 — Gentle Giant Pirates|Session 18]]
 - [[Session 025 — Fire Storm|Session 25]]
+- [[Session 040 — My Foe|Session 40]] — [[Baptiste]]'s fragment survives the storm.

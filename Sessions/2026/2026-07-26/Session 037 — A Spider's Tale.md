@@ -60,7 +60,7 @@ The same morning as [[Session 036 — Lost in the Mist|Session 36]], within the 
 - **[[Simon The One Armed Tyrant|Simon]] and [[Zara Tideborn|Zara]]**: he works with [[Dr Nikolai Tesla|Nikolai]]'s creations; what he wants from the crew is unknown. *[[Session 038 — Ganymede Trials|S38]]: Zara fights the crew at the last gates.* *[[Session 039 — Paint it Black|S39]]: Zara is beaten and taken away; Simon blows up Ganymede.*
 - **The spiders' tale**: unfinished; who the eldest spider is has not been said. *[[Session 038 — Ganymede Trials|S38]]: told on up to the eldest's return.* *[[Session 039 — Paint it Black|S39]]: told to the end; the eldest is still not named.*
 - **The copies**: the mist scanned the crew to build them. The belts have stopped. *[[Session 038 — Ganymede Trials|S38]]: copies of [[Alice]] and [[Malphas]] are waiting further down; both are destroyed.*
-- **The green vials and the black liquid**: neither is identified. Aegir did not want the black liquid in Baptiste. *[[Session 038 — Ganymede Trials|S38]]: the black liquid later orders its users to kill.*
+- **The green vials and the black liquid**: neither is identified. Aegir did not want the black liquid in Baptiste. *[[Session 038 — Ganymede Trials|S38]]: the black liquid later orders its users to kill.* *[[Session 040 — My Foe|S40]]: the black injections are broken (DM).*
 - **[[The Joker]]**: follows Jack inside the facility (DM); the crew does not know. *[[Session 038 — Ganymede Trials|S38]]: Joker sends Jack an earpiece and leaves supplies; Jack learns through Ace that Joker is about.* *[[Session 039 — Paint it Black|S39]]: Joker shows himself to the whole crew.*
 
 ## Loot & changes

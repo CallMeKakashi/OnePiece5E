@@ -304,6 +304,12 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 - Carries [[Roma]] and then [[B.O.B]] through the collapsing [[Ganymede]] and holds off the falling chimney with his astral arms ([[Session 039 — Paint it Black|Episode 40]]).
 - Wakes in sea prism cuffs in a [[West Town]] bar, argues with [[Amareno Capone|Amareno]] for the [[Guiseppi Family|Giuseppes]] and is untied. Frees [[Tray]] from the box ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Wakes in the [[West Town]] bar without his supplies and arms himself with brass knuckles that he holds together with void. Their blast goes through a suit of armour and through [[B.O.B]] ([[Session 040 — My Foe|Episode 41]]).
+- Makes the deal with [[The Ace|Ace]] and talks [[Roma]] into it. Recognises [[Heinz]] and two others from [[Blackhand]] in the suits, and realises that [[Mira the Unbreakable|Mira]] is shut in the storm with [[Obsidian]] (DM) ([[Session 040 — My Foe|Episode 41]]).
+- Is given [[Thompson Caneheart|Thompson]]'s sword by [[The Joker|Joker]]. His Conqueror's Haki shuts down all the suits around [[Arancia Marlon|Arancia]], who now owes him. Covers [[Zenzara]] in darkness and charges her ([[Session 040 — My Foe|Episode 41]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

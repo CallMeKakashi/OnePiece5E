@@ -51,6 +51,7 @@ Sorted by `session_order`, then `date_played`.
 - **37** (2026-07-26) — [[Session 037 — A Spider's Tale]]
 - **38** (2026-08-02) — [[Session 038 — Ganymede Trials]]
 - **39** (2026-08-16) — [[Session 039 — Paint it Black]]
+- **40** (2026-08-22) — [[Session 040 — My Foe]]
 - **10001** (2026-05-24) — [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - **10008** (2026-05-24) — [[Session 10008 — Blood and Lumafang]]
 - **10009** (2026-05-24) — [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]

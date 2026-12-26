@@ -45,6 +45,10 @@ Nothing established in play.
 
 - Is tied up in the [[West Town]] bar with the rest of the family, to be executed after a last meal. [[Amareno Capone|Amareno]] lets them go when [[Io]] arrives ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Lies unconscious in a broken building until [[B.O.B]] heals her. Shoves him away and stumbles into the storm towards the bar ([[Session 040 — My Foe|Episode 41]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

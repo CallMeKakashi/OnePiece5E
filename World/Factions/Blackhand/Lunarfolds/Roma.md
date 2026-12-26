@@ -500,6 +500,11 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 - Is carried through the collapsing [[Ganymede]] as a wrecking ball, gets out first and catches Baptiste ([[Session 039 — Paint it Black|Episode 40]]).
 - Bites [[Salvatore]] and is knocked out. Cooks his own version of [[Amareno Capone|Amareno]]'s dish for [[Bosco]], swats one of [[Zenzara]]'s snakes and is petrified by her ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Has lost his pan and his spice jar and fights with a metal "Kura 3" rolling pin, which soaks up his cold in hybrid form. Throws a suit that is about to explode across the bar ([[Session 040 — My Foe|Episode 41]]).
+- Refuses to help [[The Ace|Ace]] until [[Baptiste]] talks him round, and wants full back tattoos for it. Recognises [[Heinz]] and [[Vinegar]] from [[Blackhand]]'s kitchens and is angrier than ever before ([[Session 040 — My Foe|Episode 41]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

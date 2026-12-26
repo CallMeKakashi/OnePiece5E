@@ -99,6 +99,10 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 - Lost to [[The Ace|Ace]], who has locked him in a metal box. From inside he tells [[Matthew -The Jack- Burgess|Jack]] that Jack betrayed their trust. [[Baptiste]] lets him out, and he punches [[Thompson Caneheart|Thompson]] back to health ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Holds off six suits of armour in the [[West Town]] bar while arguing with [[The Ace|Ace]]. Was told to watch [[Thompson Caneheart|Thompson]] and has lost him. Heals Ace and the whole crew, and stays behind with her ([[Session 040 — My Foe|Episode 41]]).
+
 ## Build template (Foundry)
 
 > **Build template only** — not the live Foundry sheet. Running stats live in the Pi world `blood-and-brine` → `data/actors/`.

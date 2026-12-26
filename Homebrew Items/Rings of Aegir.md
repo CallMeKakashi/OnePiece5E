@@ -49,3 +49,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 ## Episode 40
 
 - An old text headed "Aegir" describes the rings by their markings. The three that [[Baptiste]] has stand for the **terror of the unknown**, the **poison of malice** and the **bitterness of wanting**. He still has them ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 41
+
+- [[Baptiste]] still has his three rings after the storm. The old text about them has been taken (DM) ([[Session 040 — My Foe|Episode 41]]).

@@ -50,6 +50,10 @@ Nothing established in play.
 
 - Tells [[Baptiste]] how [[Daniel]] stabbed [[Thompson Caneheart|Thompson]] and sealed himself in. Says the gang is gathering ships to take the [[Guiseppi Family|Giuseppes]] to West Blue for punishment, and calls [[King]] back ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 41
+
+- Gave [[The Joker|Joker]] [[Thompson Caneheart|Thompson]]'s sword. Leaps around a broken building to stay out of [[Zenzara]]'s sight and warns the crew not to look her in the eye ([[Session 040 — My Foe|Episode 41]]).
+
 ## Related
 
 - [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]

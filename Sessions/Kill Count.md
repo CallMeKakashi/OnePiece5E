@@ -8,16 +8,16 @@ publish: false
 
 Running count of kills by the party, updated after every session grill (from [[Session 023 — Choice for life|Session 23]] on). A kill is an NPC or creature that died because of a specific PC's action in play. Knock-outs, NPC-on-NPC deaths and nightmare-only deaths do not count. Malphas and Jack share one row because the same player moved from Malphas to Jack. This ledger is for the DM only: it is not published and the session notes do not link to it.
 
-Last updated: after the [[Session 039 — Paint it Black|Session 39]] grill (2026-12-25), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 41 onward have not been grilled yet.
+Last updated: after the [[Session 040 — My Foe|Session 40]] grill (2026-12-26), plus the Episodes 2–34 re-grill (2026-12-25). Episodes 42 onward have not been grilled yet.
 
 ## Totals (confirmed)
 
 | PC | Kills | Notes |
 |----|-------|-------|
-| [[Baptiste]] | 13 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, Captain Joe Mitch (S20, with Khael), 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest) |
-| [[Roma]] | 19 + 10 to 20 | a Marine in S3, Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 4 Westtown creatures in S27; 2 of Nikolai's creatures in S37 |
-| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 24 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: a Marine shot through the head (S25), about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30; a lamprey in S32; 2 of Nikolai's creatures in S37 |
-| [[B.O.B]] | 9 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing Ravine Scylla in S32; a Scylla in S33; 2 of Nikolai's creatures in S37. His saber-tooth's kill is not counted |
+| [[Baptiste]] | 15 | Kyle Bloodfin (S12, shared with Malphas), a backstage guard (S14), Woofer, Rias (S16), Coda, Captain Joe Mitch (S20, with Khael), 2 Marines, two giant vultures (S32), a cave scorpion (S33), Karesh and Mura (side quest), 2 people in armour suits (S40) |
+| [[Roma]] | 21 + 10 to 20 | a Marine in S3, Kirro King, the storm Sea King, Sephra (S16), Treble, 4 Marines (S23); in S24 two robbers and one Marine on his walk, plus 10 to 20 Marines in the full-moon rampage (floor of 10 counted; civilians in the red-light district not counted); a Marine in S25; 4 Westtown creatures in S27; 2 of Nikolai's creatures in S37; 2 people in armour suits in S40 |
+| [[Malphas]] / [[Matthew -The Jack- Burgess\|Jack]] | 25 | Malphas: Kyle Bloodfin (S12, shared), an Echo spy (S14), Bass (S16), 3 boarders and 3 gunners (S23); assisted on Woofer. Jack: a Marine shot through the head (S25), about 9 cave crawlers in S27 (approximate); a mutated dog and the three-headed goose in S30; a lamprey in S32; 2 of Nikolai's creatures in S37; a person in an armour suit in S40 |
+| [[B.O.B]] | 10 | A Mezzo trooper (S14); a Marine on the escort warship in S25 (halberd); 3 Westtown creatures in S27; a burrowing Ravine Scylla in S32; a Scylla in S33; 2 of Nikolai's creatures in S37; a person in an armour suit in S40. His saber-tooth's kill is not counted |
 
 ## Confirmed kills
 
@@ -60,6 +60,12 @@ Last updated: after the [[Session 039 — Paint it Black|Session 39]] grill (202
 | [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede (one beheaded, one three-headed) | Bob (Armament Haki halberd) | S37, DM |
 | [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede | Roma (Armament Haki skillet) | S37, DM |
 | [[Session 037 — A Spider's Tale\|S37]] | 2 of Nikolai's creatures in Ganymede, soaked in suspension fluid | Jack (guns) | S37, DM |
+| [[Session 040 — My Foe\|S40]] | 2 people in armour suits, upstairs in the [[West Town]] bar | Baptiste (threw one suit into another as it blew up) | S40, DM |
+| [[Session 040 — My Foe\|S40]] | A person in an armour suit, upstairs in the bar | Bob (axe with Divine Smite; the suit blew up) | S40, DM |
+| [[Session 040 — My Foe\|S40]] | A person in an armour suit in the bar | Roma (set the suit off and threw it) | S40, DM |
+| [[Session 040 — My Foe\|S40]] | A person in an armour suit in the bar | Jack (shot an impact dial into the suit) | S40, DM |
+| [[Session 040 — My Foe\|S40]] | A second person in the suit Roma's thrown blast took | Roma | S40, DM |
+| [[Session 040 — My Foe\|S40]] | A second person in the impact-dial blast | Jack | S40, DM |
 | [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Karesh | Baptiste | Side quest, DM |
 | [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——\|Side quest]] | Mura | Baptiste | Side quest, DM |
 
@@ -84,4 +90,5 @@ Last updated: after the [[Session 039 — Paint it Black|Session 39]] grill (202
 - **Shared:** one of Nikolai's creatures, worn down by both Jack and Roma (S37), is not counted (DM).
 - **Nightmare only:** S10 (Roma on Daniel, Marines; Bob on Voss), S11 (Baptiste on nightmare Pasha).
 - **No PC kills:** S4, S5, S6, S8, S9, S15, S17 (Aegir contained, not killed), S18, S19, S22 (Voss spared, the white armor wrecked), S26 (training fights only), S29 (training and knock-outs only), S31 (no PC kills), S34 (guards and Bosco knocked out), S35 (guards and gunmen knocked out; Simon withdrew), S36 (guards and factory men knocked out), S37 for Baptiste (the corridor men were knocked out), S38 (mechanical copies only; Roma and Bob knocked out by crewmates), S39 (Zara beaten but taken away alive; DM), S28 (the sea beast fled; Gin was beaten, not killed), S24 for Baptiste, Malphas and Bob (two guards knocked out). S27: Baptiste was absent.
-- **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6); Joker cut down the horde of creatures in Ganymede and beheaded [[Aburasen]], which returned to Simon (S39).
+- **Alive, not killed:** the people in the suits that were shut down in S40, [[Heinz]], [[Vinegar]] and [[John (Blackhand)|John]] among them (DM); Ribes was knocked out.
+- **Credited to others:** Facade killed Rhythm (S16); Riff shot Synth (S15); Ben killed RyeNera (S6); Joker cut down the horde of creatures in Ganymede and beheaded [[Aburasen]], which returned to Simon (S39); Arancia cut down a person in an armour suit (S40).

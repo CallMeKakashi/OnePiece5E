@@ -29,6 +29,7 @@ related_world:
   - "[[Io]]"
 related_events:
   - "[[Timeline/Undated/[Event] Ganymede Trials]]"
+  - "[[Timeline/Undated/[Event] My Foe]]"
   - "[[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders]]"
 ---
 
