@@ -11,7 +11,7 @@ related_world:
 
 # Roma — The Lion He Forgot
 
-About a year before the present, a wandering Roma meets the Lion Mink [[Pasha]] — the isolated child he barely remembers from Zou — in Wano. They share a fire, fight a giant armored lizard in abandoned ruins and become real friends; on their last night Pasha uses his glowing markings to erase himself from Roma's memory before heading back to Zou, leaving only a pouch of Zou spices. Story by player THE OLD MAN.
+About a year before the present, a wandering Roma meets the Lion Mink [[Pasha]] — the isolated child he barely remembers from Zou — in Wano. They share a fire, fight a giant armored lizard in abandoned ruins and become real friends; on their last night Pasha uses his glowing markings to erase himself from Roma's memory before heading back to Zou, leaving only a pouch of Zou spices.
 
 ---
 

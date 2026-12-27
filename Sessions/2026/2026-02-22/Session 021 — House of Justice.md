@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-02-22
 session_order: 21
@@ -36,7 +37,7 @@ Morning after leaving [[Freefield]]. [[Noosehold]], the execution island, and th
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 21 - House of Justice]]) and the DM's answers at the grill (2026-10-02). The prep below is not canon.
+> Source: [[Episode 21 - House of Justice]]. The prep below is not canon.
 
 1. **The tunnel.** Baptiste wakes from a dream of his body being cut up to feed a sick person and of blood drawn onto himself, ending in hatred and endless suffering. Dravos is pacing nervously; after a failed attempt in the past he tries again and opens a Thousand-Mile Tunnel to carry the ship north. A teleportation mishap drops the ship out of the tunnel in free fall: everyone takes 13 damage, the ship takes 30 ([[Bramble]]'s reinforcements save it) and Dravos passes out. Tigor puts him to bed.
 2. **Twin islands.** The crew sees two islands joined by a bridge. Marine ships crowd the right-hand island and civilian boats the left. They take a long loop around Noosehold, and Tigor finds a cave dock. Tigor, Bob and the animals stay with the ship; Roma cooks breakfast, and the crew's short rest includes his treats (extra d8 HP).
@@ -57,7 +58,7 @@ Cross-session ledger: [[Open Threads]].
 
 - **Zim's hearing**: Judge Valehart was due to preside; [[Session 022 — The Missing Piece|S22]] frees her from Voss's warship before it happens.
 - **Droven's execution**: set for next week (Voss) or within weeks (the judge) on the Noosehold gallows with no trial; Voss says Zim gets the same punishment. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed before it.
-- **Voss's higher authority** (S22: Voss is captured and the white armor wrecked): Voss says he has only low-level Marines but is bringing in someone else; the white armor and the flying armors are already on the island. Update ([[Session 025 — Fire Storm|S25]]): Voss is taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist. Update (DM, 2026-12-24): the "someone else" was the white armor; closed.
+- **Voss's higher authority** (S22: Voss is captured and the white armor wrecked): Voss says he has only low-level Marines but is bringing in someone else; the white armor and the flying armors are already on the island. Update ([[Session 025 — Fire Storm|S25]]): Voss is taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist. Update: the "someone else" was the white armor; closed.
 - **Noosehold riot**: the Marines shot prisoners and civilians; the escaped criminals are loose.
 - **Linus Marrow**: reunited with Roma; [[Session 022 — The Missing Piece|S22]] explains: Nikolai's lab, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], and the Marines' device.
 - **Baptiste's dream** of his body being cut up: unexplained.

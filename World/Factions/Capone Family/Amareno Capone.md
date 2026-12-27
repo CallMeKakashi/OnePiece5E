@@ -36,7 +36,7 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 
 ## Episode 39
 
-- A man in a chef's uniform on a projection of the battle in West Town, waiting with a ladle (DM) ([[Session 038 — Ganymede Trials|Episode 39]]).
+- A man in a chef's uniform on a projection of the battle in West Town, waiting with a ladle ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
 
@@ -46,7 +46,16 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 
 ## Episode 41
 
-- Is not seen. [[The Ace|Ace]] tells [[Matthew -The Jack- Burgess|Jack]] that "the boss" (Amareno, DM) has to get out safely before anyone else ([[Session 040 — My Foe|Episode 41]]).
+- Is not seen. [[The Ace|Ace]] tells [[Matthew -The Jack- Burgess|Jack]] that "the boss" (Amareno) has to get out safely before anyone else ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Is held at gunpoint in the dance hall by [[Limonte Russo|Limonte]] and saved by [[Rum Guiseppi|Rum]] and [[Matthew -The Jack- Burgess|Jack]]. Came to kill Rum, who then saved him, and says that he has caused too much pain for too little gain. Gives up the war, takes Rum to safety and leaves [[West Town]] ([[Session 041 — Impossible Odds|Episode 42]]).
+- Gives [[Baptiste]], [[B.O.B]] and [[Roma]] gold coins of the family and invites Roma to his restaurant in the West Blue. Says not to count out Bege, who has more of a knack for the business ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Cooks with [[Roma]] in the galley, and the two serve the families a seafood boil soufflé ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

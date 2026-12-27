@@ -24,7 +24,7 @@ related_events:
 
 # Interlude — Queen Anne's Revenge and Frosthaven
 
-Downtime write-up the DM posted in #downtime-actions on 2025-10-15 ("Downtime actions from party 3"), between [[Timeline/Undated/[Event] Hallow's End|Episode 6]] and [[Timeline/Undated/[Event] The Lunarfold Tournament Part 1|Episode 8]]. The text is verbatim.
+Downtime between [[Timeline/Undated/[Event] Hallow's End|Episode 6]] and [[Timeline/Undated/[Event] The Lunarfold Tournament Part 1|Episode 8]]. The text is verbatim.
 
 ## **The Captain's Quarters — Queen Anne’s Revenge (North Blue)**
 

@@ -1,0 +1,1220 @@
+[17.2-24.2] T4 UNKNOWN: All right, what's up?
+[29.8-31.3] T2 UNKNOWN: Screamin' yeah, yeah
+[51.7-55.3] T4 UNKNOWN: All right, where were we?
+[57.7-58.4] T2 UNKNOWN: Bob's turn
+[58.4-72.2] T2 UNKNOWN: It was our surprise round
+[63.4-65.0] T4 UNKNOWN: Bobster? Oh, it should be...
+[65.0-69.3] T4 Kakashi: Oh, no, right after Baptiste, it should be all of these mafia goons.
+[72.8-73.4] T2 UNKNOWN: Yeah
+[73.4-82.5] T2 UNKNOWN: Was she stupid?
+[76.9-79.1] T4 UNKNOWN: Then what the fuck did I roll initiative now?
+[79.2-86.2] T4 UNKNOWN: I don't have to be that blunt about it.
+[86.9-89.1] T2 UNKNOWN: I was just top of the order now
+[89.1-94.5] T2 UNKNOWN: There you go
+[94.5-95.7] T2 UNKNOWN: Up, up
+[97.1-104.0] T4 UNKNOWN: uh nope never mind round two will be starting right okay uh all of these people are inside
+[104.0-113.5] T4 UNKNOWN: this room so i'm just gonna skip their turn this guy will look at this going on and he will run
+[113.5-140.2] T4 UNKNOWN: to give support and he's gonna shoot bobby boy why can i search can i search please
+[142.2-171.6] T4 UNKNOWN: gone pistol this there we go uh oh i also have to do this okay there we go i'm gonna shoot once
+[142.3-142.9] T2 Roma: Let's go
+[173.3-177.8] T4 Kakashi: shoot twice he's gonna miss and he's gonna accidentally shoot the other guy
+[177.8-185.5] T4 Kakashi: there we go yeah uh it's gonna be his turn
+[181.1-181.9] T2 Kakashi: Hey, Crit Fails?
+[186.8-189.7] T4 Kakashi: Next is this guy which is in the room.
+[190.0-190.7] T4 Kakashi: Roma, it's your turn.
+[192.3-192.8] T2 UNKNOWN: I'm...
+[192.8-196.8] T2 UNKNOWN: Nothing I can do. I'm holding the door.
+[197.2-198.2] T4 UNKNOWN: Okay, hold door.
+[198.6-199.1] T4 Roma: Jack.
+[201.8-205.3] T2 UNKNOWN: Uh, sneaking around somewhere?
+[208.8-209.8] T2 Roma: It's that gun!
+[211.1-213.0] T2 Roma: I wanna know what's at 13 first!
+[214.9-215.9] T4 UNKNOWN: All right.
+[216.1-216.6] T4 UNKNOWN: Bob.
+[222.1-224.4] T2 Roma: She's trying to get them back.
+[224.7-225.3] T2 UNKNOWN: You got any?
+[227.2-228.1] T4 UNKNOWN: Okay, hit the Mac.
+[240.5-241.1] T2 UNKNOWN: Bobby!
+[245.3-245.8] T4 UNKNOWN: Bobbert.
+[255.0-258.2] T2 UNKNOWN: Can we get an initiative for the hostages so they can move?
+[259.5-261.2] T4 Kakashi: The hostages are going to move.
+[262.6-264.8] T4 Kakashi: Let me roll for hostages.
+[265.0-265.5] T4 UNKNOWN: 1D20.
+[267.2-267.7] T4 UNKNOWN: 11.
+[268.1-270.3] T4 Kakashi: What's the thing right now?
+[270.6-272.4] T4 Kakashi: They will move right after you, Baptiste.
+[273.3-273.9] T2 UNKNOWN: Okay.
+[279.6-283.9] T2 Roma: You popped a great weapon fighting and flexible body at full.
+[293.7-294.1] T4 Roma: Mishis.
+[295.4-296.0] T4 Kakashi: Mishis again?
+[298.8-300.7] T2 UNKNOWN: this isn't the time to miss, Bob
+[305.6-306.6] T2 Roma: it's okay, Bob
+[349.6-350.3] T4 UNKNOWN: That it?
+[351.6-352.1] T4 UNKNOWN: Okay.
+[352.6-354.5] T4 Kakashi: Bob, you have to save and you end your turn.
+[354.9-356.6] T4 UNKNOWN: I see.
+[359.3-362.0] T2 Kakashi: skipped my turn in the initiative counter
+[362.2-363.3] T4 Kakashi: Yeah, but I'm not saving.
+[365.1-365.6] T2 Roma: okay
+[376.0-378.5] T4 Roma: Let me do an attack.
+[379.2-379.7] T4 Roma: Bob.
+[381.8-395.7] T2 UNKNOWN: what's that thing miss?
+[389.4-392.1] T4 UNKNOWN: Bob, do you have a reaction to a pistol?
+[396.0-396.8] T2 UNKNOWN: what's that miss?
+[398.1-398.9] T4 UNKNOWN: No, 15?
+[399.3-400.3] T4 Kakashi: There's a 15 here.
+[402.0-404.4] T4 Kakashi: Oh, it matches the AC, so it doesn't.
+[404.4-405.6] T2 Kakashi: change my AC
+[406.3-406.7] T4 Kakashi: Yeah.
+[408.4-409.1] T4 UNKNOWN: All right.
+[409.1-440.0] T4 UNKNOWN: no he has the gloom thing on yeah uh all right that's gonna be this guy's turn this guy is still
+[410.1-414.2] T2 UNKNOWN: I don't know why I thought your AC was a lot higher than that
+[415.0-415.9] T2 SPEAKER_04: it was
+[417.4-417.9] T2 UNKNOWN: then
+[417.9-419.7] T2 SPEAKER_04: my AC was a lot higher
+[419.7-421.5] T2 SPEAKER_04: but then I was tripped off my armor
+[422.4-423.9] T2 Roma: Oh, you don't have your army.
+[440.0-452.9] T4 UNKNOWN: in there uh next okay this guy is going to see at the look at the commotion he's gonna run
+[452.9-460.8] T4 UNKNOWN: and he's gonna shout to everyone that moved the hostages to the shore it's gonna be his turn
+[462.5-496.9] T4 UNKNOWN: uh no actually he's gonna take a shot at Baptiste at the very least 14 misses misses
+[497.4-507.1] T4 UNKNOWN: that's gonna be his turn this guy is again in the room this guy is also in the room Baptiste your
+[507.1-618.4] T4 Baptiste: what is this hold on uh you can select or i think it's just uh what do i have to do roll all roll npcs what am i doing no no no no just just the targeted ones again all of these people that you see here they're not really yeah so
+[559.6-562.9] T2 Baptiste: It's the Conqueror's Haki, the overwhelming presence.
+[563.6-565.3] T2 Kakashi: I don't know why I didn't say it.
+[581.0-589.5] T2 UNKNOWN: You have to let them say, yeah, or if they fail, they're unconscious for a minute.
+[597.1-600.7] T2 Roma: So is this everybody has to roll inside this circle?
+[600.8-609.1] T2 Baptiste: I think, yeah, and I'm just choosing all the grunts that I can at least see currently in this room.
+[609.2-610.6] T2 Baptiste: Because they're all within range.
+[614.8-624.4] T2 Baptiste: I know this over here I'm talking about like the other ones in the room because let's do this
+[620.1-632.5] T4 Kakashi: yeah, yeah, yeah, okay, okay, okay, this one, this one, this one, this one, and I think that's it,
+[624.4-639.3] T2 Kakashi: last you ran right into the range there was three over here two right and then two in the back
+[634.7-666.5] T4 UNKNOWN: right, yeah, yeah, yeah, they should be it, what am I supposed to roll, yep, they're all
+[639.3-655.8] T2 UNKNOWN: initially you can say if they fail they're knocked out
+[664.2-666.1] T2 Roma: A.C. was a 16.
+[666.5-680.6] T4 Kakashi: all unconscious so I'm gonna let me mark them
+[666.6-680.9] T2 Kakashi: That was the greatest turn ever.
+[680.6-696.1] T4 UNKNOWN: uh unconscious unconscious conscious conscious unconscious unconscious
+[698.4-704.4] T4 Kakashi: unconscious I think that's about covers it yeah okay
+[703.3-706.0] T2 Baptiste: This one was also in the room initially.
+[706.1-706.8] T2 Baptiste: This one right here.
+[708.6-736.0] T4 Baptiste: never roll a strength oh you have the key you can try the key uh the key does not work for this
+[710.8-712.0] T2 Baptiste: And then
+[712.0-715.0] T2 UNKNOWN: I am going to
+[715.0-717.2] T2 Baptiste: run over and lock this door
+[717.2-718.6] T2 Baptiste: or at least barricade it.
+[720.4-722.8] T2 Baptiste: So put something to barricade this door.
+[724.0-725.5] T2 Jack: Is Judah has the key?
+[725.6-726.3] T2 Jack: Does the key work?
+[728.2-729.2] T2 Kakashi: He does have that key, right?
+[729.3-729.9] T2 Kakashi: Oh, I said
+[731.2-732.3] T2 Baptiste: I'll use the key
+[732.3-734.0] T2 Baptiste: to see if it locks.
+[736.0-753.9] T4 UNKNOWN: one roll and roll a strength yeah you can use wisdom for your astral arms uh okay you should
+[736.8-738.8] T2 UNKNOWN: Well, then I'll just
+[745.0-778.7] T2 Kakashi: I am going to go over here
+[753.9-759.5] T4 Kakashi: be able to like grab that table that you see over there and just like block that door uh and you see
+[759.5-767.2] T4 Kakashi: um you hear on the other end you just hear two distinct bangs on the door uh so I'm gonna
+[771.9-788.1] T4 Baptiste: okay and it's gonna be your turn anything else okay uh right after your turn
+[778.7-780.7] T2 Baptiste: and help Roma reinforce
+[780.7-783.0] T2 Baptiste: this door and tell the hostages
+[783.0-783.8] T2 Baptiste: to move now.
+[787.1-787.9] T2 Kakashi: Don't touch!
+[788.9-805.5] T2 Kakashi: Can the hostages not dash?
+[789.4-798.5] T4 UNKNOWN: the hostages are gonna start moving 30 feet this way and they're off the map but they're not
+[798.5-802.8] T4 Kakashi: off the boat right they're going to take one more turn to move them off the boat
+[803.4-823.9] T4 Baptiste: and even then I think they have to drop down right uh okay now this guy this guy
+[806.8-807.8] T2 Baptiste: Yeah, they'll have to
+[807.8-808.2] T2 Baptiste: hop down.
+[808.2-814.3] T2 Baptiste: You know, I should have led the way for them, but I didn't have that much movement. It's fine.
+[825.3-833.6] T4 Kakashi: this guy this guy all right time for things to get serious
+[837.3-844.0] T2 UNKNOWN: No, I think we need to get to area 15.
+[842.7-854.0] T4 UNKNOWN: Okay, 16 will be able to break through the door.
+[854.5-856.1] T4 Roma: What's your AC right now, Roma?
+[864.5-865.2] T4 UNKNOWN: 15, okay.
+[865.3-867.4] T4 Kakashi: It will throw you off as well.
+[869.7-870.6] T4 UNKNOWN: Let me...
+[871.4-873.5] T4 UNKNOWN: He's gonna encode with Haki.
+[876.5-880.5] T4 Kakashi: So, can you make a con save, both of you, Baptiste and Roma?
+[881.9-884.3] T2 Baptiste: Roma doesn't get anything because I was helping him.
+[885.9-888.7] T4 UNKNOWN: You can get advantage on the con save.
+[890.6-891.6] T2 Roma: There you go, Roma.
+[899.4-900.4] T4 UNKNOWN: All right, Baptiste.
+[902.4-917.3] T4 UNKNOWN: you fly over and land around here and you're going to take around 1d10 plus 5 or 1d10 plus 5 plus
+[919.1-934.8] T4 Kakashi: 1d6 plus 8 impacts fist which is 48 48 divided by 2 plus 4 uh you're going to take 18 damage
+[934.8-943.8] T4 UNKNOWN: sorry 19 damage it's haki the first half is haki the second one was 48 which was force i'm
+[943.8-959.7] T4 Baptiste: i've already halved it so no it's just an area of attack the first hit
+[946.0-954.0] T2 Baptiste: I was just asking if I was the target of his attack because it doesn't hit me, but I'm just assuming it's like the area attack.
+[959.7-973.1] T4 Roma: hits Roma and after that the impact lands on everyone he's it is haki encoded it doesn't
+[966.1-966.9] T2 Roma: Question for you.
+[967.2-969.1] T2 Roma: What kind of attack is it?
+[972.5-973.0] T2 Kakashi: is it
+[973.0-976.0] T2 Kakashi: it does
+[973.1-999.9] T4 UNKNOWN: but as long as you're not in rage what oh for the suit okay yeah what save is it uh when hit by a
+[977.1-979.3] T2 Kakashi: is it, yeah, is it a melee
+[979.3-980.2] T2 Kakashi: if it is a melee
+[980.2-985.1] T2 UNKNOWN: if it's melee, you have to make a
+[985.1-986.2] T2 Roma: uh, save
+[986.8-988.6] T2 Roma: I gotta figure out what kind of save
+[988.6-990.8] T2 Roma: or else, yeah, for my
+[990.8-995.9] T2 Kakashi: noodles, uh, that's what I'm trying to
+[995.9-997.1] T2 Roma: find for you, uh
+[999.7-1000.8] T2 Kakashi: strength saving throw
+[999.9-1007.2] T4 Kakashi: melee attack the force is strength save or become restrained okay uh i'm gonna pop this out as well
+[1001.9-1002.7] T2 Kakashi: yeah, it's a
+[1007.2-1038.8] T4 Kakashi: Well, just so you guys know, uh, there's a, hello, Salvatore gains advantage on saving throws against being frightened, I mean, just, oh, never mind, it was just for that, uh, let's check, sorry, save, yeah, this, the save fails, so he's gonna be restrained right here, uh, the thing does land on you,
+[1011.8-1012.8] T2 Roma: thousand dollar recess
+[1014.9-1015.3] T2 UNKNOWN: oh
+[1021.2-1022.0] T2 UNKNOWN: oh
+[1022.0-1027.7] T2 UNKNOWN: that fails
+[1027.7-1028.2] T2 Kakashi: okay
+[1029.8-1031.0] T2 Kakashi: that fails
+[1032.7-1034.1] T2 Kakashi: so you are
+[1038.8-1048.1] T4 UNKNOWN: but you save so I guess you're still blocking the door yeah but the door is in shambles the door
+[1048.1-1060.5] T4 Kakashi: is gone so you're just standing there yeah yeah uh he walks he like punches through the door
+[1049.6-1050.7] T2 Kakashi: I'm just in the
+[1050.7-1052.2] T2 Kakashi: I'm just in the doorway
+[1052.2-1053.9] T2 Kakashi: just like posting up
+[1057.1-1130.6] T2 UNKNOWN: hey big dog
+[1060.5-1068.2] T4 Kakashi: as the shrapnels of the door fly out and uh Baptiste from the impact of his fist hitting
+[1068.2-1093.1] T4 Kakashi: Hitting the door you fly into the center table he is like constrained in the noodles essentially at this point and he's like trying to like pull himself off of it as he's trying to like uh push his way outwards uh he doesn't really say anything at this point he just looks really mad
+[1093.1-1111.5] T4 UNKNOWN: Uh, these two guys are going to try to break the door with advantage yeah okay this one uh these two
+[1111.5-1117.0] T4 Kakashi: guys are able to break this door but they can't make any action as of now it's gonna be their
+[1117.0-1128.7] T4 Kakashi: action uh these guys are still inside Roma it's your turn you're facing this guy head on right
+[1128.7-1160.5] T4 UNKNOWN: out of the way he's just like uh no that's fine you can just roll again
+[1130.6-1132.5] T2 Kakashi: I mean you no harm
+[1132.5-1134.3] T2 Roma: like no disrespect but
+[1134.3-1136.7] T2 Roma: I gotta do it
+[1136.7-1137.1] T2 Roma: I'm sorry
+[1137.1-1139.4] T2 Roma: I gotta get these people out of here
+[1139.4-1142.3] T2 UNKNOWN: for what reason
+[1142.3-1148.6] T2 UNKNOWN: remember to do advantage
+[1149.2-1152.0] T2 UNKNOWN: Why ban it?
+[1152.6-1154.5] T2 UNKNOWN: Because he's restrained.
+[1154.8-1155.5] T2 UNKNOWN: Yep, yep.
+[1156.2-1157.1] T2 UNKNOWN: So disregard.
+[1160.5-1185.5] T4 Roma: oh both 18 damn okay go ahead do the damage just just do critical damage yeah you don't need to do
+[1166.8-1167.7] T2 UNKNOWN: Ooh, critical.
+[1172.7-1173.1] T2 Roma: Okay.
+[1179.0-1182.6] T2 Roma: So is it still a normal or is it now critical hit damage?
+[1185.5-1200.2] T4 UNKNOWN: normal uh 44 uh as you like take your uh weapon and just like straight up hit him in the face
+[1191.6-1193.2] T2 UNKNOWN: 44 for the first one.
+[1200.2-1204.4] T4 Kakashi: you see his expression doesn't even change and he just stares back at you
+[1204.4-1229.9] T4 UNKNOWN: okay hits yeah again he doesn't doesn't seem like he's in a mood to talk to
+[1205.4-1207.2] T2 Roma: Bro, I don't want to do this.
+[1207.3-1208.6] T2 Roma: Just let us get the people out.
+[1209.5-1213.9] T2 UNKNOWN: But if you can't, I'm going to have to do it again.
+[1216.9-1217.3] T2 UNKNOWN: 17.
+[1222.5-1222.9] T2 UNKNOWN: 24.
+[1229.9-1276.2] T4 UNKNOWN: anyone all right what's happening
+[1234.2-1278.7] T2 UNKNOWN: I'm just gonna block his ass even more. I'm gonna stay in charge. Wow, hold on, hold on. Before I do that, just in case, I gotta do a strength saving throw. Let me make sure I'm doing this correctly. Alright, that's my turn. I had to pop a rage.
+[1278.7-1305.3] T2 UNKNOWN: He's raging. He's not gonna use it now, right?
+[1289.9-1305.8] T4 UNKNOWN: okay I'm just checking a little some of the things okay you end your turn okay
+[1305.3-1306.8] T2 SPEAKER_04: Yep. Yep.
+[1307.5-1323.2] T4 Kakashi: he's gonna pop his legendary action and yeah he can still attack even with this advantage but
+[1311.5-1316.7] T2 Kakashi: He can do that
+[1316.7-1336.2] T2 Kakashi: while we're strained? Nope.
+[1323.2-1338.5] T4 Kakashi: still he can attack uh one d20 advantage there we go 13 doesn't hit okay
+[1336.5-1366.8] T2 Kakashi: You said we could talk this one out, right?
+[1344.7-1352.0] T4 Kakashi: okay he's gonna pop another legendary action and you see like the similar type of tattoos
+[1352.7-1362.1] T4 UNKNOWN: are like drawn around his neck and you see like them burning off uh and he's gonna gain 10 hp back
+[1369.5-1370.6] T4 UNKNOWN: who's talking though
+[1372.2-1372.7] T2 Roma: So,
+[1376.6-1394.5] T4 UNKNOWN: so uh jack it's your turn uh okay from what you can see
+[1378.2-1379.7] T2 Roma: nothing, because you didn't hit.
+[1379.8-1381.3] T2 Roma: Just don't worry about it.
+[1383.8-1385.2] T2 Roma: Yep, you didn't hit.
+[1386.7-1387.6] T2 UNKNOWN: So, what's
+[1387.6-1388.2] T2 Jack: scenario 13?
+[1394.5-1403.0] T4 Kakashi: there's just like a bunch of barrels lined up along the wall and there seems to be uh gunpowder
+[1403.0-1410.0] T4 Kakashi: inside of them they're mostly being kept here as like backup ammunition to be transported back
+[1410.0-1432.7] T4 UNKNOWN: whenever needed kegs of gunpowder essentially lined up here yeah there's not a single keg
+[1413.3-1413.8] T2 UNKNOWN: Hmm.
+[1416.5-1416.9] T2 UNKNOWN: Yeah.
+[1417.5-1424.6] T2 UNKNOWN: You could put a hole in the ship.
+[1426.1-1429.3] T2 Jack: Well, but shooting that would make more than a whole
+[1431.1-1431.5] T2 Kakashi: Yeah
+[1432.7-1463.8] T4 UNKNOWN: there's like four or five kegs just lined up here they're not gonna be tied up too long
+[1440.7-1441.9] T2 UNKNOWN: The choices, y'all
+[1444.3-1445.1] T2 Roma: Don't say that
+[1445.1-1446.7] T2 UNKNOWN: You could set a fuse
+[1447.2-1450.5] T2 Roma: That would give us a little bit of time
+[1451.5-1455.6] T2 Baptiste: Y'all are gonna make me have to save everybody again
+[1456.6-1457.1] T2 UNKNOWN: What you
+[1457.1-1460.1] T2 Roma: You got this bitch tied up, what you mean?
+[1463.6-1465.6] T2 Baptiste: I'm sorry, but last time there was an explosion
+[1464.5-1485.5] T4 Baptiste: Uh, what's the, uh, noodle restraint? Is it for just one turn, or what is it?
+[1465.6-1465.9] T2 Baptiste: Explosion.
+[1469.9-1473.2] T2 Roma: Last time there was an explosion, wasn't it Roma with one beast mode?
+[1473.8-1475.6] T2 UNKNOWN: No, you weren't there. It was...
+[1476.7-1478.0] T2 Roma: Beast fell into a cave.
+[1485.9-1487.1] T2 UNKNOWN: I don't know.
+[1487.2-1492.2] T2 SPEAKER_04: You have to do the escape roll on your next turn.
+[1492.3-1493.1] T4 SPEAKER_04: I see, I see.
+[1492.8-1493.2] T2 Kakashi: Yeah.
+[1493.5-1494.8] T4 Kakashi: So again, there's strength, right?
+[1496.6-1498.0] T2 Roma: That's what I was going to try to...
+[1496.9-1498.4] T4 Roma: Strength check, or save?
+[1500.9-1504.4] T2 Roma: I think use your action for it.
+[1501.4-1502.4] T4 UNKNOWN: Restrained, get out.
+[1506.2-1514.1] T2 UNKNOWN: I wish you would give me...
+[1512.5-1517.2] T4 Kakashi: Yeah, you have to do athletics or acrobatics to escape grapple or restraint.
+[1517.4-1517.6] T4 UNKNOWN: Okay.
+[1520.6-1521.9] T4 UNKNOWN: Uh, Jack, what are you doing?
+[1523.2-1524.5] T2 Jack: What do I know about it?
+[1527.2-1528.8] T4 UNKNOWN: What else do you want to notice?
+[1534.1-1535.8] T4 Kakashi: About, uh, this guy?
+[1535.9-1537.2] T4 Kakashi: A roll of history for me?
+[1537.2-1555.2] T4 Kakashi: uh you have not heard a lot about uh Salvatore you only know a couple of things which is like he
+[1546.7-1574.0] T2 Kakashi: Okay, not a lot.
+[1555.2-1562.5] T4 Kakashi: is basically the one guy who leads all the mafia goons everyone reports to him that's that's all
+[1562.5-1570.3] T4 UNKNOWN: you know which is like the foot soldiers essentially they all report to him that's all
+[1570.3-1594.0] T4 UNKNOWN: all you know about him he does not see you as of now okay make an insight what are you looking for
+[1576.8-1577.4] T2 UNKNOWN: Yeah, yeah.
+[1577.6-1586.5] T2 UNKNOWN: Can I make an insight of him?
+[1594.0-1629.3] T4 UNKNOWN: with the insight okay he as of now he just looks annoyed at an inconvenience which is happening in
+[1600.8-1602.1] T2 Roma: Maybe it's like...
+[1602.7-1608.2] T2 UNKNOWN: Or is it determined to just get rid of us?
+[1608.3-1610.1] T2 UNKNOWN: Or maybe...
+[1610.1-1612.1] T2 UNKNOWN: If he wants to...
+[1612.1-1613.6] T2 Jack: If he maybe...
+[1615.8-1618.2] T2 Jack: There's a slight bit of him that wants these hostages to escape.
+[1619.8-1620.8] T2 UNKNOWN: Is that a big sense?
+[1629.3-1639.8] T4 Kakashi: front of him right now that's all you can tell he's annoyed with the situation going on the
+[1633.5-1634.5] T2 Kakashi: There's not really a reason.
+[1634.6-1635.6] T2 Kakashi: He's annoyed with Roma.
+[1636.6-1637.7] T2 Kakashi: Standing in a doorway.
+[1639.8-1642.1] T4 Kakashi: The Hostage is escaping and everything else.
+[1643.7-1644.0] T2 UNKNOWN: Yeah.
+[1653.9-1654.5] T2 UNKNOWN: Fuck it.
+[1658.5-1659.5] T2 UNKNOWN: I'm going to come out.
+[1667.5-1667.9] T2 UNKNOWN: Salvatore.
+[1671.2-1672.6] T2 Roma: You don't have to do this.
+[1673.2-1674.4] T2 UNKNOWN: It's going to be in a peaceful league.
+[1674.7-1678.1] T4 Kakashi: He looks around and he goes,
+[1681.2-1683.0] T4 Kakashi: That girl is insane.
+[1684.2-1687.8] T4 Kakashi: If she thinks she can just pull strings around in the back,
+[1690.9-1692.1] T4 UNKNOWN: then let me show her
+[1694.5-1696.7] T4 Kakashi: what I am capable of.
+[1696.9-1702.8] T4 UNKNOWN: And he's gonna start flexing his muscles
+[1697.7-1698.5] T2 Kakashi: No, there's a reason.
+[1702.8-1706.2] T4 Kakashi: and start trying to escape from the thing.
+[1706.2-1744.3] T4 Roma: yeah go ahead yeah and what is that he just ignores you at this point he doesn't really care
+[1707.9-1709.5] T2 Kakashi: You just pissed them off more.
+[1710.5-1711.9] T2 Jack: No, there's a reason that
+[1712.6-1713.8] T2 UNKNOWN: Mason goes to us, right?
+[1713.9-1714.6] T2 Roma: Because he knows.
+[1723.5-1725.5] T2 Roma: They are just a pawn in an offensive game.
+[1725.5-1752.0] T2 UNKNOWN: You want some money? For the hostages? I'll give it to you right now.
+[1744.3-1771.3] T4 Kakashi: what you're trying to say okay pissing him off more uh is that your turn Bob he's still behind
+[1755.7-1761.6] T2 Kakashi: Yeah, I guess so.
+[1771.3-1791.4] T4 UNKNOWN: Roma so you can't really hit him yes you know do whatever the fuck you want at this point you know
+[1776.8-1779.5] T2 SPEAKER_04: Still behind Roma as in on the other side of the door?
+[1781.4-1783.3] T2 SPEAKER_04: No instructions, but...
+[1783.8-1786.1] T2 SPEAKER_04: If I stand on top of Roma...
+[1787.0-1787.9] T2 UNKNOWN: What do you mean?
+[1788.5-1790.9] T2 Kakashi: And poke my halberd through the...
+[1790.9-1799.9] T2 UNKNOWN: Yeah, I'm gonna do it, okay, so...
+[1791.4-1793.2] T4 Kakashi: You know what? Do whatever. I don't care.
+[1799.9-1808.1] T2 SPEAKER_04: uh the hostages they have to get down to if i go to where the hostages are they need to get down
+[1808.1-1824.0] T2 Kakashi: to the uh boat right and i have ropes right do you okay how many are there
+[1810.8-1819.7] T4 UNKNOWN: Yes, you can go ahead of hostages. The hostages are still moving, right?
+[1820.5-1822.1] T4 Kakashi: It's not their turn yet to move.
+[1824.9-1826.7] T4 Kakashi: They're around six or seven.
+[1833.9-1838.6] T4 Kakashi: I said six or seven, so I don't know what you guys are talking about.
+[1839.9-1843.3] T4 Kakashi: No, I didn't say six, seven. I said six or seven.
+[1843.7-1847.1] T4 Roma: All right.
+[1849.3-1850.6] T4 Kakashi: Bob, what are you doing?
+[1850.0-1854.4] T2 SPEAKER_04: Okay, quick question, is there anything I can do to help the hostages?
+[1850.6-1862.1] T4 Kakashi: yeah you can probably like get the ropes or whatever the fuck get ready to like transport
+[1862.1-1914.8] T4 UNKNOWN: them down i don't know yeah target them it's not that hard click on the token right click
+[1864.4-1872.5] T2 UNKNOWN: Alright, so I think I can run there before them, so on my turn, I want to use my action to, where is it?
+[1875.3-1891.5] T2 SPEAKER_04: there it is uh oh why is it so low how long is oh that's a lot yeah I can come here and come a bit
+[1891.5-1905.2] T2 UNKNOWN: over here then I'm gonna use my action to bless these three you must target a token before rolling
+[1905.2-1906.8] T2 SPEAKER_04: I'm blessing these three, okay?
+[1910.4-1911.7] T2 Kakashi: I don't want to.
+[1912.5-1913.6] T2 Roma: I don't want to.
+[1914.8-1929.4] T4 UNKNOWN: toggle target state right click and there's like a pop-up toggles target
+[1922.2-1923.2] T2 Roma: Right click.
+[1924.5-1925.2] T2 Roma: Doesn't work.
+[1925.9-1926.8] T2 Kakashi: Uh, ship.
+[1929.4-1942.8] T4 UNKNOWN: i actually don't know what to do yeah you already targeted them yes thank fucking god
+[1936.9-1938.4] T2 Kakashi: Please work, please.
+[1942.8-1946.6] T4 Kakashi: Okay, yeah, it's this done. Do your thing.
+[1946.2-1947.8] T2 SPEAKER_04: Yeah, and I just run off.
+[1948.7-1949.8] T2 Kakashi: I get the bug off.
+[1952.6-1959.8] T4 Kakashi: You have limited movement. See, this is why. Think about what you're gonna do before doing it.
+[1960.0-1963.0] T4 Kakashi: Now I have 80 feet of movement, I don't know what you're doing.
+[1963.4-1964.4] T2 UNKNOWN: I was here.
+[1964.5-1965.3] T2 Kakashi: Okay, as you.
+[1965.3-1974.4] T2 Kakashi: Thank you. All right. That's my turn.
+[1966.9-1971.3] T4 Kakashi: I'll say you're right alongside the hostages.
+[1992.9-2010.9] T4 Baptiste: Baptiste is your turn yeah you see around six people inside behind him none of them are
+[1995.3-2002.9] T2 UNKNOWN: Yep, yep. I C-passed Roma into that room.
+[2009.6-2028.0] T2 UNKNOWN: All I needed to know was no more light.
+[2010.9-2038.8] T4 UNKNOWN: making a move because he is in front and that's the only reason they're not doing it okay this
+[2034.5-2036.5] T2 Roma: I'm casting darkness in that room.
+[2038.8-2054.8] T4 Baptiste: is a second level spell you already casted haste you okay okay okay darkness inside alongside with
+[2043.2-2047.4] T2 Baptiste: I still have three devil points left.
+[2047.5-2049.1] T2 Baptiste: That just took me down to one.
+[2057.2-2057.7] T2 UNKNOWN: Yeah.
+[2058.2-2183.4] T4 UNKNOWN: Okay, mm-hmm, yeah, okay, um, uh, right alongside you, the hostages will start to move to the edge of the ship where they can start getting off, uh, as, as soon as Bob and you get there to help them down, they will start getting off, so this, one more turn until they're, like, completely off the ship, yeah, okay, Salvatore's turn, he's gonna go multi-attack,
+[2058.9-2061.8] T2 Baptiste: Because, like, still technically I'm gonna Roma in that room, right?
+[2062.2-2062.7] T2 UNKNOWN: Yeah.
+[2065.5-2077.3] T2 Baptiste: action and then there's two over there I don't really care about them because I trust Roma to
+[2077.3-2084.7] T2 UNKNOWN: handle that for the time being and I'm just going to block the hostages from behind so nobody can
+[2084.7-2105.7] T2 UNKNOWN: take any shots at them that's a bonus action I could use I'm gonna pop this and I before you
+[2105.7-2167.3] T2 UNKNOWN: say anything I know the hockey stuff for other uses that's my turn bueno why don't I just throw
+[2167.3-2169.1] T2 UNKNOWN: Throw them off. Like, make it clay.
+[2170.7-2171.7] T2 Roma: Throw them in the water.
+[2172.2-2173.2] T2 Roma: And you go.
+[2183.8-2221.4] T4 Roma: uh oh yeah yeah let me do that 16 yeah uh 16 he like completely breaks free and he will multi-attack
+[2184.2-2185.9] T2 Roma: You gotta break free first.
+[2186.3-2187.2] T2 Roma: Just let it go.
+[2189.9-2190.7] T2 UNKNOWN: You don't have to.
+[2191.1-2192.1] T2 Roma: Like, it doesn't have to.
+[2195.4-2200.6] T2 UNKNOWN: Uh, what am I-
+[2201.7-2202.6] T2 Roma: What's your strength?
+[2203.6-2204.4] T2 SPEAKER_04: My strength?
+[2204.7-2205.2] T2 SPEAKER_04: 17.
+[2207.3-2208.7] T2 SPEAKER_04: Oh, so that's 3.
+[2208.8-2209.7] T2 UNKNOWN: So that's, uh,
+[2210.2-2212.0] T2 UNKNOWN: 8 plus strength plus proficiency.
+[2212.8-2213.8] T2 SPEAKER_04: So that's 14.
+[2214.6-2215.6] T2 SPEAKER_04: 14 is a DC, right?
+[2221.4-2227.4] T4 UNKNOWN: three times with the brass knuckles on the 21st night
+[2224.7-2225.9] T2 Kakashi: He's still in the darkness.
+[2227.4-2228.8] T2 UNKNOWN: Oh yeah, he's at banish.
+[2229.3-2247.7] T4 UNKNOWN: yeah let me do this advantage roll oh 15 and then 11 none of them hit and he's like
+[2237.1-2239.0] T2 UNKNOWN: Just know if you hit again, it's gonna...
+[2241.3-2248.8] T2 Kakashi: So, nope, nope, nope, nope, none, my DC's 15.
+[2248.7-2259.6] T4 Kakashi: trying to like um get out of those uh like noodle things and he's still trying to hit you
+[2259.6-2272.1] T4 Kakashi: but he can just cannot seem to uh and that's gonna be his turn fuck you
+[2268.0-2269.8] T2 SPEAKER_04: Well, he did try to hit Roma.
+[2271.2-2277.6] T2 Roma: It's only when it hit land, it's, it's only when it landed, it says when hit by, when
+[2273.9-2285.3] T4 Roma: the fuck you mean man uh okay these two gunmen will start running and try to free
+[2277.6-2278.7] T2 Roma: hit by a melee attack.
+[2289.4-2309.2] T4 UNKNOWN: him so they're just gonna shoot you do that uh one of them will use a pistol and the other one
+[2309.2-2330.2] T4 UNKNOWN: one will use the rifle so let me do that nope target him there we go yeah it misses uh and the
+[2321.2-2321.8] T2 UNKNOWN: Misses
+[2321.8-2325.0] T2 UNKNOWN: At least it says it misses
+[2325.0-2326.5] T2 Roma: It doesn't show me the rule
+[2326.5-2327.7] T2 UNKNOWN: Miss
+[2330.2-2350.9] T4 UNKNOWN: other one is going to hit you twice for the pistol uh no the second one hits right 16. no the second
+[2339.7-2340.4] T2 Kakashi: Miss
+[2342.3-2346.6] T2 Kakashi: No, it said
+[2346.6-2348.3] T2 UNKNOWN: It says miss
+[2348.3-2349.9] T2 Roma: Yeah, it said miss
+[2349.9-2351.0] T2 Kakashi: Yeah
+[2350.9-2366.2] T4 Roma: one does hit what are you looking at hey that's what I'm talking about oh it was probably the
+[2353.7-2355.8] T2 UNKNOWN: Yeah, that hits
+[2357.1-2358.5] T2 Roma: It popped up
+[2358.5-2360.9] T2 Roma: It showed two pistols
+[2360.9-2361.8] T2 Roma: And it said
+[2362.6-2363.6] T2 Roma: Two misses
+[2363.6-2383.1] T2 Kakashi: And then all of a sudden, the second miss changed to hit. Is that bludgeoning, or what kind of damage?
+[2366.2-2384.5] T4 UNKNOWN: uh all right that's one that's one i'm gonna move and you oh it's gonna be piercing
+[2383.9-2384.6] T2 Kakashi: Piercing, probably.
+[2385.8-2386.3] T2 Kakashi: Piercing?
+[2387.2-2399.3] T4 UNKNOWN: all the damage resistances already have halved no that's seven what what do you mean you only
+[2387.6-2388.6] T2 Kakashi: Still halved.
+[2389.2-2397.8] T2 UNKNOWN: Yeah. So that's fucking 14? Already halved?
+[2399.3-2416.9] T4 SPEAKER_04: got seven yeah it applies the damage it gets halved yeah uh okay that's gonna be his turn
+[2400.9-2404.2] T2 UNKNOWN: When it applies the damage to you, it gets halved.
+[2404.7-2406.4] T2 SPEAKER_04: Oh, oh, okay.
+[2406.7-2409.1] T2 SPEAKER_04: Oh, it shows in the damage log, I just noticed.
+[2418.0-2445.5] T4 SPEAKER_04: Roma's your turn again he's still in darkness and uh he is not resting anymore yeah it is the
+[2430.9-2432.2] T2 SPEAKER_04: you still have advantage
+[2433.2-2433.9] T2 UNKNOWN: I know
+[2437.6-2439.7] T2 SPEAKER_04: also DM uh does the bless
+[2439.7-2440.0] T2 SPEAKER_04: uh
+[2440.6-2442.6] T2 SPEAKER_04: is the bless added automatically
+[2445.5-2461.9] T4 UNKNOWN: effect right the effect is applied yeah let's see yeah bonus save multi-attack range attack
+[2461.9-2502.8] T4 UNKNOWN: that's all there no it's not critical it won't be 23 uh 23 is gonna hit yeah 20 doesn't hit
+[2464.9-2467.0] T2 UNKNOWN: 23 but I don't know what it rolled
+[2467.9-2468.7] T2 UNKNOWN: if it's
+[2468.7-2470.0] T2 UNKNOWN: critical or not
+[2471.0-2472.2] T2 UNKNOWN: 10 you rolled 10
+[2473.6-2474.4] T2 UNKNOWN: yeah it's 10
+[2484.6-2486.3] T2 UNKNOWN: okay so that's the first one
+[2488.2-2489.0] T2 UNKNOWN: 20 damage
+[2489.8-2490.7] T2 UNKNOWN: again bro
+[2490.7-2492.9] T2 Roma: I don't want to beat you up but I gotta save these people bro
+[2492.9-2493.8] T2 Roma: come on
+[2493.8-2533.3] T2 UNKNOWN: just let us go second 120 he doesn't hit and then what does this do okay okay that's it I don't
+[2502.8-2545.6] T4 UNKNOWN: nope okay right after your turn he's gonna use his legendary action to eight impacts
+[2548.2-2563.5] T4 UNKNOWN: uh 20 plus nine with disadvantage 14 doesn't hit but can you still make the concept
+[2569.8-2612.7] T2 Kakashi: Is that with or without advantage because you're in darkness okay 27 it ain't that serious just
+[2573.3-2574.4] T4 Roma: Oh, without advantage.
+[2575.8-2577.9] T4 Kakashi: No, no, it doesn't matter. It's applying on you.
+[2583.7-2586.0] T4 Kakashi: 27 saves, but you will take...
+[2587.5-2589.8] T4 Kakashi: Wait, no, you don't take any damage, I think.
+[2590.0-2591.1] T4 Kakashi: Yeah, no. Anyway.
+[2591.5-2593.9] T4 Kakashi: He tries to, like, punch through.
+[2594.6-2597.3] T4 Kakashi: And in the darkness, he swings right behind you.
+[2597.3-2602.3] T4 Kakashi: And you see, like, with his fist, the pressure from his fist just, like, blows off this whole table.
+[2603.4-2604.7] T4 Kakashi: Right in between.
+[2612.7-2641.5] T2 UNKNOWN: let us go yeah I'm gonna try to shoot the gun out of that one dude's hands yeah I'll target him but
+[2615.5-2617.4] T4 Kakashi: That's not going to happen.
+[2618.3-2666.5] T4 Jack: Bosco, he just screams Bosco's name, Jack, it's your turn, you will need a good hit though, oh, nice, yeah, yeah, yeah, you shoot off the, this guy had the rifle, so the rifle just falls off of his hand, the rifle is too damaged to even work anymore,
+[2641.5-2643.5] T2 Jack: I don't really want to do it much damage to him, right?
+[2652.6-2654.5] T2 Roma: 32. Is that good enough for you?
+[2657.0-2657.5] T2 Kakashi: Yeah.
+[2666.5-2671.0] T4 Kakashi: and he's gonna take out his pistols and look at you and try to shoot you next time
+[2672.1-2705.0] T4 UNKNOWN: uh anything else you want to do okay go ahead okay he's gonna take a better look at your face
+[2673.1-2674.1] T2 Kakashi: Also, move.
+[2674.6-2675.1] T2 UNKNOWN: Move.
+[2677.1-2678.2] T2 UNKNOWN: And bonus action.
+[2679.3-2680.1] T2 UNKNOWN: Move more.
+[2682.2-2684.5] T2 UNKNOWN: And I'll talk to
+[2684.5-2685.9] T2 Jack: Salvador again if I still can.
+[2690.0-2691.4] T2 Jack: Even you must have noticed
+[2691.9-2694.1] T2 UNKNOWN: the moment Lorenzo
+[2694.1-2694.9] T2 Jack: got in his accident
+[2694.9-2697.7] T2 Jack: that started to escalate way too fast.
+[2699.0-2700.7] T2 Jack: Just try to be together, maybe.
+[2705.0-2719.9] T4 UNKNOWN: this tree okay he immediately recognizes you as Jack and he looks at you and he goes
+[2719.9-2732.9] T4 UNKNOWN: you know people have a lot to answer jack i do not care what the bosses want
+[2728.1-2730.0] T2 Jack: Like I said, maybe you should listen.
+[2733.9-2758.6] T4 UNKNOWN: i do not care how we get there unlike you traitors we do our job and that's it am i really
+[2734.4-2736.2] T2 Kakashi: You just want to work on your own?
+[2739.1-2740.4] T2 Roma: What do you care about?
+[2747.2-2751.3] T2 Jack: You said you don't care, but then you're just doing stuff you want.
+[2753.0-2755.2] T2 Jack: And then you're just going to be the traitor at this point.
+[2758.6-2776.6] T4 UNKNOWN: and he's just gonna is that your turn okay he's gonna try another legendary right after yours
+[2759.9-2762.4] T2 Kakashi: Yeah, you're very condescending. I'm agreeing with him.
+[2762.5-2764.7] T2 Roma: Like, you make no sense there, big dog.
+[2768.7-2769.5] T2 Roma: Yeah, I guess so.
+[2777.8-2787.8] T4 UNKNOWN: yeah forget that I need to use all three I don't need to but I have them why the hell would I not
+[2782.6-2783.4] T2 UNKNOWN: You don't need to.
+[2785.5-2786.4] T2 Kakashi: Oh, three?
+[2787.0-2787.4] T2 Kakashi: Nothing.
+[2788.6-2789.5] T2 Kakashi: Swing and a miss you.
+[2789.7-2812.8] T4 UNKNOWN: uh this is all right next is Bob you can just do the help action just but not speed it up it's
+[2804.3-2806.7] T2 SPEAKER_04: So, are they getting down on their own?
+[2806.7-2809.5] T2 SPEAKER_04: Is there anything I can do to, like, speed it up?
+[2812.1-2813.4] T2 Kakashi: And what will that do?
+[2812.8-2818.8] T4 Kakashi: like you're you're just like getting them down there's no speeding it up process you want to
+[2818.8-2837.3] T4 UNKNOWN: throw them down as sure go ahead yeah regardless it doesn't matter wasn't the whole purpose of you
+[2818.9-2819.9] T2 Kakashi: Throwing them in the water.
+[2822.2-2823.5] T2 UNKNOWN: Throwing people in the water.
+[2823.6-2824.9] T2 SPEAKER_04: I don't help them.
+[2825.0-2826.5] T2 SPEAKER_04: They're going to go down in one turn.
+[2830.7-2833.4] T2 SPEAKER_04: So, what am I doing here?
+[2835.5-2836.3] T2 Kakashi: What that can do.
+[2837.3-2838.7] T4 Kakashi: You helping them down?
+[2839.1-2839.5] T2 UNKNOWN: Yeah.
+[2839.5-2843.2] T2 Kakashi: Yeah, you just need to protect them, Bob. Fulfill your purpose.
+[2843.7-2849.3] T2 SPEAKER_04: I'm here, so help action them and bonus action to Baptiste, Healing Word.
+[2846.6-2847.0] T4 SPEAKER_04: Okay.
+[2850.4-2850.8] T4 Roma: Hold on.
+[2852.7-2856.7] T2 UNKNOWN: Oh, right. Goddammit, that targeting thing again.
+[2859.0-2864.9] T2 UNKNOWN: Ah, no. This is torture.
+[2866.4-2867.1] T4 Kakashi: Uh-huh.
+[2867.0-2873.8] T2 UNKNOWN: All you gotta do is just right-click on Baptiste.
+[2867.2-2869.1] T4 Kakashi: Now that you have to work, this is torture.
+[2874.8-2877.1] T2 Roma: No, right. It's torturous.
+[2875.1-2876.3] T4 Roma: Jesus Christ.
+[2879.0-2881.8] T2 Roma: It's just doing what's supposed to happen.
+[2881.9-2891.0] T2 UNKNOWN: You're supposed to select who you're going to do it to.
+[2888.1-2889.0] T4 Roma: Alright, there we go.
+[2891.1-2892.1] T2 Roma: It's understandable.
+[2893.6-2907.3] T4 Kakashi: The gunman behind will try to maybe get out of the other door behind instead of this.
+[2908.0-2909.5] T2 Roma: So they're going to leave the darkness?
+[2910.7-2914.1] T4 Kakashi: yeah they're going to attempt to leave the darkness I'll see how that works
+[2915.4-2917.1] T2 Roma: No, I was just asking.
+[2928.1-2942.0] T4 UNKNOWN: fuck is playing oh I guess let's look at that playing uh one of them leaves the room
+[2931.3-2936.4] T2 Roma: I don't know, but I like, I like this. Yeah, let's kind of have a vibe to it. That's what I'm saying, like.
+[2944.5-2951.8] T4 UNKNOWN: the other one leaves the room and three of them make it out three of them is still struggling
+[2951.8-2970.9] T4 Kakashi: inside uh Baptiste your turn can you give me a perception Baptiste all right never mind uh
+[2953.8-2975.5] T2 UNKNOWN: Yeah. Jesus. Well, it's still my turn.
+[2970.9-2980.7] T4 UNKNOWN: Uh, uh, yeah, yeah, sorry, sorry, sorry. What are you doing?
+[2994.5-2995.8] T2 Kakashi: I'm a monster
+[2996.2-2999.3] T4 Kakashi: I'm gonna skip it because it's like fucking with my head.
+[3001.6-3006.2] T4 Kakashi: That's why I don't have like lyrics with music so I can't get distracted.
+[3007.3-3010.0] T2 Jack: Also, do you still need a phone for me?
+[3010.2-3015.5] T2 Jack: For some point, I'll have some ideas, but
+[3011.9-3017.2] T4 Jack: Oh, yeah, yeah, yeah. Yeah. Yeah, let me know.
+[3018.5-3019.8] T2 Kakashi: Oh, you're gonna become a traitor
+[3018.6-3020.2] T4 Kakashi: I don't need them right now, but.
+[3020.2-3059.2] T4 UNKNOWN: uh no no these two these two uh sorry these two are the ones that are still like targeting Roma
+[3021.5-3025.1] T2 Jack: Yeah, yeah, I've been talking about it for a bit now, and I think I have ideas
+[3027.2-3030.0] T2 Baptiste: I'm going to trust Roma to hold that door
+[3030.0-3031.6] T2 Baptiste: we locked this one
+[3031.6-3035.4] T2 UNKNOWN: we locked the other one
+[3035.4-3037.1] T2 Baptiste: that leads to nine
+[3037.1-3038.7] T2 Baptiste: so I trust that
+[3040.5-3043.1] T2 Roma: you're trusting Roma to hold
+[3043.1-3044.5] T2 Roma: one single door
+[3044.5-3045.9] T2 Roma: I like it in you
+[3047.1-3048.4] T2 Baptiste: is this
+[3048.4-3050.7] T2 Baptiste: is these three out right now
+[3050.7-3053.2] T2 Kakashi: out here
+[3053.2-3067.7] T2 Kakashi: at least nobody's right
+[3059.9-3063.1] T4 Kakashi: uh well one of them is going to target Jack
+[3065.0-3106.3] T4 UNKNOWN: and the other one will still target Roma okay doesn't hit the haste is out I think right
+[3067.7-3071.8] T2 UNKNOWN: I'm just telling Bob
+[3071.8-3075.8] T2 UNKNOWN: make sure the hostages get out safely and then i'm
+[3077.3-3089.3] T2 UNKNOWN: who you gonna call yo mama
+[3089.3-3165.1] T2 Kakashi: well that's only one i know two that's one oh that's three effects you're gonna look around
+[3106.3-3129.7] T4 UNKNOWN: it's gonna hit doesn't hit all right you fly over you hit him a couple of times
+[3129.7-3138.1] T4 Kakashi: uh one hit lands right like past him like right in uh in the shoulder he stumbles back a little
+[3138.1-3153.4] T4 UNKNOWN: bit is that it all right uh the other gunmans have already made it out and it's gonna be
+[3153.4-3172.8] T4 UNKNOWN: your boy's turn he's gonna look around and he's gonna try against bonus spiritual
+[3172.8-3179.9] T4 Kakashi: Ritual, Pies, Characters, Gains, plus 1 to his attack rolls, damage rolls, and spirit safety Cs.
+[3180.7-3217.8] T4 Kakashi: Okay, Flowing Mind, roll 1d20, plus 10, disadvantage, 3 times, 17, 16, 24, 1d6, 1d10, plus 5,
+[3190.5-3191.1] T2 Kakashi: Minus
+[3191.1-3192.1] T2 Kakashi: Yep
+[3199.0-3201.9] T2 UNKNOWN: It's 17
+[3201.9-3203.2] T2 Roma: They all three hit
+[3203.2-3210.0] T2 Kakashi: Of course it's as soon as I say I'm a trust
+[3210.0-3211.1] T2 UNKNOWN: Roma to hold the door
+[3212.6-3213.2] T2 UNKNOWN: So
+[3220.5-3222.9] T2 Roma: Those are melee, right?
+[3223.6-3224.4] T4 Kakashi: Are you raging?
+[3225.4-3226.0] T2 UNKNOWN: Yes
+[3226.3-3226.8] T4 Kakashi: Okay.
+[3227.4-3228.0] T4 Kakashi: Yes.
+[3229.3-3231.3] T2 Kakashi: So how does this work?
+[3229.4-3230.8] T4 Kakashi: 1, B, 6.
+[3232.4-3232.9] T2 UNKNOWN: So like
+[3232.9-3234.8] T2 Roma: Would hit
+[3236.1-3238.1] T2 Roma: It would trigger the noodles
+[3238.1-3239.4] T2 Roma: To snare you
+[3239.9-3241.2] T2 Roma: and then instantly
+[3241.2-3243.4] T2 Roma: like my suit would drop
+[3242.2-3243.1] T4 Roma: No, it...
+[3244.1-3245.6] T4 Kakashi: It is only...
+[3244.4-3245.3] T2 Kakashi: isn't it a reaction
+[3246.5-3247.1] T4 UNKNOWN: Yeah.
+[3246.8-3247.5] T2 Roma: it's whenever
+[3247.5-3248.9] T2 Roma: I'm hit with a melee attack
+[3250.7-3252.1] T4 Kakashi: Yeah, but that's one time.
+[3253.7-3254.2] T2 UNKNOWN: yeah
+[3254.3-3255.9] T4 Kakashi: And it's gonna go down
+[3255.3-3256.3] T2 Kakashi: so like that
+[3255.9-3257.8] T4 Kakashi: immediately as he hits you
+[3257.8-3261.2] T4 UNKNOWN: for the 18. Right?
+[3262.0-3264.4] T2 Roma: wouldn't you be ensnared for one
+[3264.4-3264.8] T2 Roma: turn
+[3266.0-3268.4] T2 Roma: then my noodles would just fall
+[3268.4-3270.3] T2 Roma: off of me but you would still be ensnared
+[3271.0-3272.4] T4 Kakashi: Well, it doesn't matter.
+[3272.6-3273.6] T4 Kakashi: He's still at disadvantage.
+[3273.1-3278.3] T2 UNKNOWN: but what I'm
+[3277.6-3280.0] T4 Kakashi: What does the...
+[3278.3-3279.7] T2 Kakashi: saying is you wouldn't be able to get
+[3279.7-3281.9] T2 Roma: you wouldn't be able to get the other two attacks
+[3280.6-3281.1] T4 Roma: No, no, no.
+[3281.1-3293.0] T4 UNKNOWN: the restrained is only imposing advantage it doesn't stop him from hitting you right does it make sense yeah
+[3288.0-3288.5] T2 UNKNOWN: yeah
+[3294.6-3295.1] T2 Roma: I guess, yeah
+[3296.0-3309.8] T4 Kakashi: uh so that's going to be half of seven and then uh half of seven plus five eleven eleven and six
+[3309.8-3322.3] T4 Kakashi: seven eight eight plus six the other one is four so it's going to be fourteen
+[3322.3-3336.8] T4 UNKNOWN: 13 and then I'm gonna roll another 1d10 plus 1d6 plus 5 17 so that's gonna be 13
+[3338.3-3356.8] T4 UNKNOWN: oh that's 5 yeah it's gonna be 13 um okay the noodles are down uh as soon as the noodles are
+[3356.8-3372.1] T4 UNKNOWN: gone is the restraint also gone probably right you know what it doesn't matter he's gonna hit
+[3363.1-3364.2] T2 Roma: That's what I don't know
+[3365.0-3366.0] T2 Roma: Like, does that?
+[3366.2-3367.9] T2 Roma: Or would it be one turn?
+[3369.4-3370.5] T2 Roma: Cause it doesn't say
+[3372.1-3392.6] T4 UNKNOWN: you anyways it doesn't fucking matter uh uh 1d 10 plus 1d 6 plus 5 again that's another 15 so that's
+[3378.9-3380.6] T2 Roma: That's just why I was just asking
+[3381.7-3382.1] T2 UNKNOWN: Like
+[3392.6-3414.7] T4 Roma: i'm gonna go two lower oh 11. fly and establish there we go oh sorry undo okay all three of these
+[3414.7-3426.6] T4 UNKNOWN: hit and he's going to be able to now maneuver around you and he's going to turn around and
+[3426.6-3446.9] T4 UNKNOWN: land on your back he's out of the darkness get out of my way uh the other three are going to pop
+[3434.1-3434.9] T2 Roma: Again, bro
+[3434.9-3436.4] T2 Roma: I don't mean no disrespect
+[3437.2-3438.8] T2 UNKNOWN: Like, I ain't trying to
+[3438.8-3440.4] T2 Roma: We just trying to get the people
+[3441.7-3442.1] T2 UNKNOWN: Why?
+[3444.3-3445.2] T2 Kakashi: Cause he wants me
+[3446.9-3457.2] T4 Kakashi: out on the other side uh the three uh mafia goons that try to maneuver around and they're gonna
+[3457.2-3470.3] T4 UNKNOWN: gonna pop up on this door uh that door was locked oh what was no Baptiste no no no this one
+[3462.9-3463.8] T2 UNKNOWN: Yeah, yeah
+[3467.8-3469.3] T2 UNKNOWN: Which door? This left one?
+[3469.3-3479.8] T2 Jack: we didn't come that way so no the door the side that we came from is where it was locked
+[3470.3-3497.0] T4 UNKNOWN: no but the door that you came through from this side the other side okay uh they're gonna try to
+[3479.8-3491.4] T2 UNKNOWN: so this side over here I barricaded it but they busted through it yeah he said he locked it
+[3491.4-3538.7] T2 UNKNOWN: yeah we locked the top door so since it's Baptiste's last turn
+[3497.0-3516.2] T4 UNKNOWN: break it open 14 it's not enough is it what was the last you see no it's enough uh they break
+[3516.2-3524.6] T4 Kakashi: through that door Bob you see three of the gunmen standing right there right alongside the hostages
+[3524.6-3552.4] T4 Roma: so you have to take care of them all right Roma it's your turn yeah no but this is not it's not
+[3539.8-3546.3] T2 Roma: were all the hostages down because you said it would take a turn oh yeah
+[3547.7-3549.6] T2 Roma: so all of the hostages are down
+[3549.6-3556.1] T2 Kakashi: no, it passed my turn since
+[3552.4-3553.4] T4 Kakashi: Not Baptiste's turn yet.
+[3556.1-3558.3] T2 Baptiste: you said that before my last turn
+[3558.3-3560.3] T2 Roma: yeah, yeah, you said that before his last turn
+[3559.3-3559.8] T4 Roma: Oh, yeah.
+[3561.2-3562.0] T2 Roma: so like
+[3562.0-3564.3] T2 Roma: all of the hostages should be down
+[3564.3-3564.7] T2 Roma: correct?
+[3564.5-3566.2] T4 Kakashi: Let me think.
+[3568.5-3572.4] T4 Kakashi: Bob went there, then I said, oh, it's going to be one more turn till they're on.
+[3570.7-3573.1] T2 Kakashi: yeah, then Baptiste came here and then you said
+[3572.6-3574.3] T4 UNKNOWN: Then Baptiste says, yeah, yeah, yeah.
+[3574.6-3579.2] T4 Kakashi: They should be almost all the way down, but they're still rowing away, right?
+[3575.0-3575.5] T2 Kakashi: so
+[3578.0-3581.8] T2 UNKNOWN: okay, and the
+[3581.8-3584.2] T2 SPEAKER_04: goons, they're on this floor
+[3584.2-3586.2] T2 SPEAKER_04: with me, not with the hostages, right?
+[3585.3-3585.7] T4 SPEAKER_04: Yes.
+[3586.8-3587.3] T2 UNKNOWN: nice
+[3587.3-3587.7] T4 UNKNOWN: What?
+[3588.0-3589.4] T4 Kakashi: How will they get on the ship?
+[3589.5-3591.0] T4 Kakashi: They just came there.
+[3591.3-3597.4] T2 UNKNOWN: so we just gotta get out of this
+[3591.4-3592.6] T4 Kakashi: Hostages are already down.
+[3595.6-3596.0] T4 UNKNOWN: Okay.
+[3597.1-3598.3] T4 Kakashi: Yeah, Roma, it's your turn.
+[3597.4-3597.8] T2 Kakashi: encounter
+[3598.3-3611.1] T4 UNKNOWN: so are they is the ship waiting for you guys like what's your plan to get out of this
+[3599.6-3600.0] T2 UNKNOWN: yep
+[3601.3-3601.8] T2 UNKNOWN: um
+[3611.1-3627.3] T4 UNKNOWN: um Tigor's orders as far as he knew was get the hostages to safety
+[3612.3-3613.2] T2 Roma: that's what I thought
+[3613.2-3615.8] T2 UNKNOWN: I thought the ship was just waiting so then we would have to go over there
+[3615.8-3617.0] T2 UNKNOWN: and either
+[3618.5-3619.5] T2 UNKNOWN: jump and fucking
+[3628.7-3656.3] T4 UNKNOWN: Baptiste so he's gonna leave correct okay it's your turn no he's turned around he can still turn
+[3630.2-3630.9] T2 Baptiste: hold him
+[3630.9-3631.5] T2 Baptiste: yes
+[3637.7-3639.0] T2 Roma: okay well then fuck it
+[3640.4-3640.8] T2 Roma: yes
+[3641.4-3641.8] T2 Kakashi: alright
+[3648.6-3650.8] T2 Roma: you said this dude pushed past me
+[3650.8-3652.3] T2 Roma: so he ain't even facing me
+[3652.3-3661.8] T2 UNKNOWN: we just
+[3663.7-3665.1] T2 UNKNOWN: what do I do
+[3665.1-3665.6] T2 Roma: what do I do
+[3673.0-3673.9] T2 Roma: let's do it
+[3675.4-3677.4] T2 SPEAKER_04: by the way, is Roma inside
+[3677.4-3677.9] T2 SPEAKER_04: darkness?
+[3678.7-3680.5] T2 Roma: no, I was in the doorway
+[3678.9-3702.7] T4 UNKNOWN: No. Let me see.
+[3680.5-3682.2] T2 Roma: it was cast right
+[3685.0-3688.7] T2 UNKNOWN: why isn't it letting
+[3688.7-3689.9] T2 UNKNOWN: come on
+[3694.7-3696.2] T2 UNKNOWN: I'm literally clicking this
+[3696.2-3697.6] T2 UNKNOWN: and nothing is happening
+[3698.2-3699.9] T2 Roma: I'm trying to go my hybrid form
+[3699.9-3701.0] T2 UNKNOWN: like
+[3704.4-3766.0] T2 UNKNOWN: like but that's just it it's yeah yeah all right okay uh 60 something i that it was
+[3712.2-3714.4] T4 Kakashi: Oh, it's saying NAN.
+[3714.8-3718.8] T4 Kakashi: Just don't select consume attribute and then usability.
+[3723.1-3725.9] T4 Kakashi: Okay, it's not working. Let me just do it manually.
+[3725.9-3727.1] T4 Kakashi: Give me one second.
+[3728.6-3729.7] T4 UNKNOWN: Hybrid, there we go.
+[3747.0-3749.8] T4 Roma: Wait, you don't go back to your full HP.
+[3750.0-3758.0] T4 UNKNOWN: You get four times your level, which is eight, which is 425.
+[3758.8-3776.3] T4 UNKNOWN: 64 uh what was your original hp at 64 64 yeah yeah I saw no no it was 53 there we go 53
+[3766.0-3804.3] T2 Roma: yeah so that takes an action to go there oh shit okay so i guess i'll just swing swing then
+[3777.5-3819.4] T4 UNKNOWN: yeah yeah I see the logs all right um I think that's a bonus yep it's crit let's roll the
+[3812.2-3812.7] T2 UNKNOWN: 33
+[3815.0-3815.5] T2 Roma: okay
+[3819.4-3829.5] T4 UNKNOWN: crit damage all right you actually like start to see some blood pouring out of his face at this
+[3823.9-3824.4] T2 Roma: 38
+[3829.5-3836.5] T4 UNKNOWN: as you smack him again uh 31 hits roll norman
+[3831.9-3832.4] T2 UNKNOWN: 31
+[3833.2-3834.2] T2 Roma: for the second one
+[3836.5-3860.7] T4 UNKNOWN: he looks back smiling at you and you start seeing like a shape uh like a shadow coming on top of
+[3841.8-3842.3] T2 UNKNOWN: 23
+[3843.8-3845.7] T2 Roma: again bro I don't want to hurt y'all
+[3845.7-3848.0] T2 UNKNOWN: but I will
+[3848.0-3849.1] T2 UNKNOWN: for the people
+[3860.7-3872.4] T4 UNKNOWN: that room and you see Bosco standing on top of the roof of this building no
+[3868.3-3877.4] T2 UNKNOWN: was that my perception check that I failed
+[3879.0-3879.1] T4 UNKNOWN: Nope.
+[3880.2-3880.7] T2 UNKNOWN: okay
+[3881.5-3882.1] T2 UNKNOWN: that's it
+[3882.9-3884.6] T4 Kakashi: Alright, that's gonna be your turn.
+[3883.5-3884.5] T2 Kakashi: that's all I can do
+[3884.5-3904.4] T2 Kakashi: He awoke? I thought we fucked him up
+[3884.9-3885.9] T4 Kakashi: Let me...
+[3890.0-3890.9] T4 Kakashi: Let's go back.
+[3891.8-3893.5] T4 Kakashi: Uh, he's gonna jump
+[3894.1-3896.0] T4 Kakashi: onto, like, to the middle of
+[3896.0-3896.9] T4 Kakashi: this area.
+[3898.6-3899.2] T4 UNKNOWN: And...
+[3899.2-3907.9] T4 Kakashi: here. Uh, people can come
+[3904.4-3914.0] T2 Kakashi: We restrained him
+[3907.9-3909.9] T4 Kakashi: back from unconsciousness, especially if
+[3909.9-3910.9] T4 Kakashi: there's a lot of food around.
+[3913.6-3914.2] T4 UNKNOWN: Uh...
+[3914.9-3917.1] T2 UNKNOWN: Yeah, I thought they stuffed him
+[3915.6-3917.3] T4 UNKNOWN: Yeah, but the other people
+[3917.1-3922.9] T2 UNKNOWN: What other people?
+[3918.1-3919.4] T4 UNKNOWN: were still there.
+[3921.8-3924.9] T4 Kakashi: you just left him there but other people could have still found him
+[3923.2-3936.1] T2 UNKNOWN: Didn't we take out everybody up to this point?
+[3925.8-3929.2] T4 Kakashi: after you fucking shot a bunch of bullets and started fighting
+[3929.7-3930.9] T4 Kakashi: that of the people
+[3930.9-3938.3] T4 UNKNOWN: you never went out
+[3938.3-3945.9] T4 UNKNOWN: went out to the other side, the door that was open
+[3942.0-3942.9] T2 UNKNOWN: We're not where?
+[3946.8-3947.3] T2 UNKNOWN: Five?
+[3948.5-3949.0] T4 UNKNOWN: yes
+[3949.9-3950.9] T2 Baptiste: They came in
+[3950.9-3962.7] T2 UNKNOWN: Survey said that there's only one to two guards that are usually there
+[3951.8-3955.0] T4 Kakashi: no, the two people came in, you don't know how many people were there
+[3964.3-3967.6] T4 Kakashi: the beach is still open, everyone is still there
+[3969.1-3971.4] T4 Kakashi: five, yeah, sure, there were only two people
+[3971.4-4007.5] T4 UNKNOWN: But the rest of the people on the other places are still there. There are more people here. They're supposed to be here. And now that I've forgot about them, they won't be here. Anyway, he's gonna get into the turn. And whose turn is it? Roma. You already made your moves, right? Yeah. Jack, you can see the three people that popped out there.
+[3994.3-3996.1] T2 Roma: Yeah, that was the end of my turn
+[3996.1-3997.4] T2 Roma: Yep, yep
+[4014.0-4014.6] T4 Kakashi: where
+[4014.6-4016.8] T4 Kakashi: Jack? we can't hear you
+[4016.8-4017.8] T4 UNKNOWN: yeah
+[4019.6-4020.2] T2 UNKNOWN: Yellow?
+[4022.0-4022.5] T2 UNKNOWN: Right
+[4023.2-4024.2] T2 Roma: I'm gonna continue
+[4024.7-4029.5] T2 UNKNOWN: Well, first, maybe I'll get rid of some more guns.
+[4033.0-4035.4] T2 UNKNOWN: So, that one has a gun still?
+[4037.1-4038.1] T4 UNKNOWN: that one what?
+[4039.4-4040.3] T2 UNKNOWN: Still has a gun?
+[4040.6-4048.4] T2 Kakashi: Alright, I'll try to get rid of that one first.
+[4041.2-4042.7] T4 Kakashi: that one doesn't have a gun
+[4042.7-4045.6] T4 Kakashi: the one Baptiste is fighting has the gun
+[4045.6-4051.1] T4 Jack: he still has a pistol
+[4051.1-4052.6] T4 Kakashi: if that's what you mean
+[4053.6-4054.9] T4 Kakashi: you knocked off the rifle
+[4054.9-4056.2] T4 Kakashi: it still has the pistol
+[4056.2-4057.3] T4 UNKNOWN: nope
+[4056.6-4058.4] T2 UNKNOWN: I'll try to get rid of some more guns first.
+[4060.6-4061.0] T2 UNKNOWN: Fine.
+[4061.2-4063.4] T2 UNKNOWN: We came out of there at 23.
+[4071.1-4077.5] T4 Kakashi: you shoot his hand but the pistol is still in his hand
+[4078.4-4079.7] T2 Jack: Is it 30 feet, Matthew?
+[4084.1-4084.5] T2 UNKNOWN: Jack?
+[4095.1-4096.4] T2 Roma: Oh, the hostage is clear.
+[4099.6-4100.6] T2 UNKNOWN: You already said yes.
+[4101.3-4104.3] T2 Roma: No, I can't see from my...
+[4104.3-4106.8] T2 Roma: This is Baptiste yelling back at Bob that.
+[4114.3-4115.4] T2 Roma: Uh, probably?
+[4115.0-4115.6] T4 Roma: probably
+[4116.8-4118.2] T2 Kakashi: What do you mean, probably?
+[4118.3-4119.8] T4 Kakashi: the pros are right there
+[4118.7-4128.0] T2 UNKNOWN: Yeah, I'll keep it at his end.
+[4119.8-4121.6] T4 Kakashi: do you pay attention Bob?
+[4129.6-4152.9] T4 Roma: all right that's it go ahead yeah that will definitely knock off the pistol oh
+[4130.6-4132.3] T2 Roma: Uh, well, not done.
+[4132.7-4133.1] T2 UNKNOWN: Okay.
+[4136.1-4136.8] T2 UNKNOWN: Hold on.
+[4138.2-4139.2] T2 Roma: I'll try again.
+[4148.0-4148.6] T2 Roma: Funny.
+[4149.3-4151.5] T2 UNKNOWN: Why is it a disadvantage?
+[4154.8-4165.5] T4 Kakashi: why is it the disadvantage I mean no all of the others are also rolling with disadvantage
+[4160.2-4161.7] T2 Jack: It would have been dirty otherwise.
+[4166.2-4167.2] T2 Kakashi: Why am I...
+[4168.0-4174.7] T4 Kakashi: let me check I did something for close combat but I think that's applying on you too now
+[4174.7-4180.1] T4 Kakashi: uh where is it where is it
+[4183.4-4194.0] T4 UNKNOWN: let's go zero save save uh anyway it's off it's off next time just like do it with it when
+[4194.0-4201.2] T4 Kakashi: do it normally as usual if it still happens uh wait why do I keep applying the paint
+[4201.2-4210.1] T4 UNKNOWN: why is it yeah the the pistol is off his hands though
+[4211.1-4260.4] T4 Jack: uh okay sure and i don't have the authority to stop it what i want is to not be here i want to go
+[4212.6-4216.1] T2 Kakashi: Can I talk to Salvatore some more?
+[4221.4-4223.5] T2 UNKNOWN: Also, just move a bit, just in case.
+[4225.9-4226.5] T2 UNKNOWN: Hey, Bob.
+[4228.8-4231.2] T2 UNKNOWN: You really think this is what a young boss would want?
+[4231.8-4234.5] T2 UNKNOWN: Just wants to go back and have his life in the restaurant.
+[4237.2-4238.9] T2 Jack: No reason for this war, you know.
+[4239.4-4249.2] T2 UNKNOWN: I think you don't want this to end.
+[4250.7-4251.9] T2 Jack: Just what you want.
+[4260.4-4267.9] T4 UNKNOWN: home but now that i've been dragged into this mess do you think i can just reject my responsibilities
+[4261.3-4263.0] T2 UNKNOWN: And go. No one's stopping you.
+[4267.9-4288.2] T4 Jack: the old man is gone as far as we are concerned the boss is a moreno
+[4271.4-4272.3] T2 Kakashi: Your responsibilities.
+[4273.2-4279.9] T2 Jack: to your people and to the onlord the boss and i don't and you and you know as well that we don't
+[4279.9-4324.7] T2 UNKNOWN: want here he doesn't want us here he's being played 29 only gonna see it because it's a
+[4288.2-4300.9] T4 UNKNOWN: No. Do you understand? And what he says goes. And we'll see about that.
+[4303.3-4307.0] T4 Kakashi: Uh, Jack, can you make a perception check for me?
+[4312.8-4317.2] T4 Kakashi: Uh, no, no, you have to actively look for it, that's why I'm asking. No, nevermind.
+[4324.5-4330.1] T4 UNKNOWN: Uh, Bob, it's your turn.
+[4324.7-4342.4] T2 UNKNOWN: fucking 11. yep uh the hostages here these guys are right in front of me okay oh by the way am i
+[4333.5-4334.0] T4 UNKNOWN: Yes.
+[4342.4-4342.9] T2 UNKNOWN: Am I outside?
+[4343.5-4344.2] T2 UNKNOWN: No.
+[4345.1-4345.9] T2 UNKNOWN: Okay.
+[4346.2-4347.9] T2 Roma: Everyone's outside technically.
+[4349.8-4350.4] T4 UNKNOWN: Outside where?
+[4355.5-4356.8] T2 Roma: I gotta select.
+[4357.3-4361.8] T2 UNKNOWN: And then click.
+[4364.5-4368.6] T4 Kakashi: You know, Bob, there are other people, too, that are doing the same thing.
+[4369.4-4370.6] T2 Kakashi: Yeah, yeah, yeah, yeah.
+[4370.6-4370.9] T2 Kakashi: I'm sorry.
+[4371.1-4371.8] T2 UNKNOWN: Sorry.
+[4375.1-4375.9] T2 UNKNOWN: Wait.
+[4386.0-4403.6] T4 Roma: Hits. Doesn't hit. Hits. What should it be?
+[4399.9-4401.5] T2 SPEAKER_04: That shouldn't be 21.
+[4402.5-4405.4] T2 SPEAKER_04: That's 1d10 plus 10 plus 15.
+[4407.2-4407.9] T2 SPEAKER_04: 1d10?
+[4408.2-4409.0] T2 SPEAKER_04: No, get...
+[4409.8-4411.4] T2 SPEAKER_04: It's not 1d10.
+[4411.5-4412.6] T2 SPEAKER_04: It's the bonus action.
+[4412.7-4414.3] T2 SPEAKER_04: It should be 1d4, but...
+[4414.2-4421.6] T4 UNKNOWN: Okay, so just roll a 1d4. I'll just apply that.
+[4414.3-4414.8] T2 Kakashi: Okay.
+[4414.8-4415.5] T2 Kakashi: Okay.
+[4425.9-4430.6] T4 UNKNOWN: Nice. There we go. Anything else?
+[4432.8-4464.7] T2 UNKNOWN: You know what? It doesn't exist.
+[4434.2-4438.9] T4 Kakashi: Alright, these three people are going to take their turns.
+[4439.2-4447.7] T4 UNKNOWN: One of them takes a blade, and they're going to attack you.
+[4447.7-4462.0] T4 UNKNOWN: Bro, where the fuck is short sword?
+[4462.3-4469.9] T4 Jack: Oh, they do.
+[4465.0-4466.8] T2 Jack: What do you mean, Sorcerer's Sword? Never heard of it.
+[4467.0-4468.3] T2 UNKNOWN: They don't have one.
+[4468.8-4469.3] T2 UNKNOWN: Yeah.
+[4470.1-4470.7] T4 Kakashi: There you go.
+[4470.9-4471.7] T2 Jack: No, they don't.
+[4472.0-4488.1] T2 UNKNOWN: I don't have anything.
+[4473.7-4475.9] T4 UNKNOWN: Uh, there you go.
+[4476.0-4476.7] T4 Roma: There we go.
+[4481.1-4481.6] T4 UNKNOWN: 23.
+[4489.0-4490.6] T2 Roma: How do I do the process?
+[4491.1-4496.9] T2 Roma: I think you're rolling privately, and that's why I just keep saying that it misses every time.
+[4498.2-4498.7] T4 SPEAKER_04: No.
+[4498.3-4500.2] T2 Roma: Yeah, that's the mechanic.
+[4505.0-4505.8] T4 UNKNOWN: That hits.
+[4506.0-4519.2] T4 Kakashi: And the other two are also going to just pile in.
+[4508.4-4508.9] T2 UNKNOWN: Yeah.
+[4510.3-4511.1] T2 UNKNOWN: That does.
+[4520.4-4521.3] T4 UNKNOWN: There we go.
+[4522.7-4524.5] T4 Kakashi: Oh, there we go.
+[4524.8-4525.5] T4 Roma: There we go.
+[4525.7-4539.7] T4 UNKNOWN: Why are none of these applying, huh?
+[4532.4-4533.7] T2 UNKNOWN: Yeah, that hits.
+[4540.0-4543.9] T4 UNKNOWN: What the hell is happening?
+[4543.4-4545.1] T2 Roma: Why is that?
+[4546.1-4546.7] T2 Roma: Oh, okay.
+[4548.0-4548.9] T4 Kakashi: Uh, okay.
+[4548.9-4582.3] T4 Kakashi: the first one there we go this one this one 16 6 13 13 10 all of them hit right no 13 yeah
+[4554.2-4556.4] T2 SPEAKER_04: Wow, this is super automatic.
+[4558.9-4560.1] T2 SPEAKER_04: This is super automatic.
+[4568.6-4572.7] T2 UNKNOWN: Oh, I just realized that I'm going down.
+[4574.2-4574.8] T2 UNKNOWN: Hey, what?
+[4576.4-4577.3] T2 UNKNOWN: Stop there?
+[4577.6-4577.9] T2 Roma: Oh.
+[4583.6-4592.8] T4 UNKNOWN: 10 that misses that misses okay uh okay all of them just like bunch up together and just like
+[4592.8-4597.7] T4 Kakashi: swing swords at you as you're like trying to deflect it off the shield but your armor
+[4597.7-4604.8] T4 Kakashi: and now it's not that great so it just like pierces through half of the time uh you're trying
+[4604.8-4612.5] T4 Kakashi: to keep them away uh jack you can also see all of this while this is happening right behind your
+[4611.1-4611.5] T2 Kakashi: Yeah.
+[4612.5-4676.9] T4 Baptiste: back uh it's gonna be these guys has turned baptist uh he he was listening to you uh for
+[4620.6-4628.5] T2 UNKNOWN: While I'm engaged with this guard, I heard Salvatore's and Jack's conversation, right?
+[4628.5-4635.7] T2 UNKNOWN: Alright, while I'm just like, holding this guy back, I'm just going to say this out loud to her.
+[4636.8-4643.9] T2 UNKNOWN: You say you want to go home. As we've progressed through this ship, we've left everyone unconscious.
+[4644.6-4650.3] T2 UNKNOWN: Because if anyone ends up dead, this war gets drawn out even longer.
+[4653.1-4657.1] T2 Baptiste: The longer you keep us here, the likelihood that someone does end up getting hurt.
+[4657.4-4658.9] T2 Baptiste: So just let us go.
+[4658.9-4666.9] T2 Baptiste: So, then we can end this war quicker than if someone were to die in his drug out.
+[4672.9-4703.3] T2 Kakashi: And both our perceptions are refilled.
+[4676.9-4687.4] T4 Kakashi: for some time but then you see his focus kind of shift and you start to see his like eyes kind of
+[4687.4-4697.4] T4 UNKNOWN: like look above and something floats down from up above in the sky and it lands right on the
+[4697.4-4702.4] T4 Kakashi: like broken table and he looks at everyone else
+[4704.2-4712.2] T4 UNKNOWN: and he looks at everyone else and just bows and goes well well my friends it's good to see you
+[4704.3-4712.0] T2 UNKNOWN: Oh, fuck off!
+[4712.2-4723.6] T4 Kakashi: again uh and he's gonna get into this and he's gonna do a surprise round uh right
+[4722.1-4724.4] T2 Kakashi: Hey, but that's the perception refilled.
+[4725.0-4753.2] T4 Kakashi: Right, right, right as he landed, you see on top of his head, he has like a leg that he's grabbing to, as soon as he lets go, the leg kind of disappears into the air, you start to see a figure starting to crawl up from the ground, and it shows itself to be like a little, I don't know how to describe this,
+[4725.9-4726.4] T2 Kakashi: I know.
+[4726.5-4757.9] T2 Kakashi: What's that?
+[4753.2-4754.5] T4 Kakashi: but it is something
+[4760.1-4763.2] T4 Kakashi: and as soon as this creature shows up
+[4763.2-4768.2] T4 Kakashi: the whole place just lights up in like bright light
+[4763.9-4764.9] T2 UNKNOWN: Is that Yoda?
+[4765.2-4858.4] T2 Kakashi: What the fuck is going on?
+[4768.2-4774.5] T4 Kakashi: and the light starts emanating from the small little lamp that he's holding in its hand
+[4774.5-4778.1] T4 Kakashi: and as soon as that happens you start to see more clearly
+[4778.1-4786.1] T4 Kakashi: a bunch of like monstrous looking things start to grow out of the floor
+[4786.1-4791.6] T4 Kakashi: basically like black particles like reconstructing themselves into these shapes
+[4792.7-4804.1] T4 UNKNOWN: and let me go there you go you see this one that's like a ghostly figure with a bunch of its eyes
+[4804.1-4815.0] T4 UNKNOWN: and like a drape flowing through its body uh you see a woman with like a hat and a bunch of eyes
+[4815.0-4824.6] T4 Kakashi: around its face with the garb none of these things feel human to you uh the thing uh that
+[4824.6-4832.0] T4 Kakashi: emerges from here has like a hat and a lot of like bindings all over its body and then another one
+[4832.0-4839.4] T4 Kakashi: like crawls up from beneath the floor just like twisting around its body starting to move and
+[4839.4-4847.7] T4 UNKNOWN: And he looks at everyone and he goes, looks like I made it right in time for the party, eh?
+[4848.0-4854.9] T4 UNKNOWN: And that's gonna be his turn.
+[4862.1-4864.7] T2 Roma: I'm still talking to Salvatore.
+[4865.0-4877.7] T2 UNKNOWN: As soon as you let them be from what I was initially saying, you want to go home, that's the one that we need to get rid of.
+[4865.0-4883.7] T4 UNKNOWN: Yeah, the girl wasn't crazy after all then.
+[4879.0-4981.0] T2 Kakashi: That's what I've been saying.
+[4885.6-4888.6] T4 UNKNOWN: Bosco, go ahead, take care of it.
+[4889.4-4894.4] T4 UNKNOWN: I'll take care of the rest of the business here.
+[4895.5-4903.2] T4 Kakashi: warrior uh he starts to like rub off uh all the like blood off his body he looks at Roma and he goes
+[4904.4-4912.7] T4 UNKNOWN: it seems that we have to postpone our battle warrior i will see you on the other side he
+[4912.7-4919.1] T4 Kakashi: turns around and he starts moving back you see he like takes off his tie and throws it away he like
+[4919.1-4926.6] T4 Kakashi: takes off like a couple of buttons off his shirt and then uh you see the the tattoo much more
+[4926.6-4933.5] T4 Kakashi: clearer and it starts to burn off all of the red ink starts to burn off and you see his body is
+[4933.5-4944.0] T4 Kakashi: starting to heal and his wounds are closing uh let me there we go uh
+[4944.0-4948.3] T4 Kakashi: Uh, I didn't mean to do that.
+[4948.5-4951.3] T4 Kakashi: Okay, and he starts to walk away from you, Roma.
+[4951.8-4955.2] T4 Kakashi: And he looks at all of his men and goes,
+[4955.8-4958.1] T4 Kakashi: All of you, drop your weapons.
+[4963.7-4967.3] T4 UNKNOWN: Make sure the hostages get away from here safely.
+[4968.2-4978.7] T4 UNKNOWN: It seems that we need to discuss our standing here in this fight.
+[4978.7-4989.9] T4 UNKNOWN: well this this guy landing here with all of these people is more convincing
+[4982.5-4983.5] T2 Baptiste: You were convincing.
+[4984.5-4985.3] T2 Roma: What the fuck?
+[4988.8-4989.8] T2 Kakashi: Rose has two words.
+[4989.9-4990.8] T2 Jack: Oh, yeah, you the man.
+[4991.2-4998.7] T4 Kakashi: no no he didn't listen to him he listened to the he saw what he listened to uh and both of
+[4998.7-5027.9] T4 UNKNOWN: them Bosco and uh Salvatore are just getting ready to fight uh Simon we don't need your help
+[5008.9-5020.1] T2 UNKNOWN: If I will join in with them, if we're going to take them down, we'll do so together.
+[5021.5-5023.2] T2 Baptiste: Everything else can come next.
+[5023.6-5042.3] T2 UNKNOWN: That man has done a lot to the people around me.
+[5027.9-5036.1] T4 UNKNOWN: it's better if you stay away from our business uh it's gonna be your turn it's up to you what
+[5036.1-5092.0] T4 UNKNOWN: what do you want to do okay uh as soon as you like look at it it's gonna disappear all right
+[5043.9-5045.5] T2 Baptiste: He is part of my business.
+[5047.2-5051.5] T2 UNKNOWN: I'm going to try taking one of the spirits he summoned.
+[5070.6-5070.9] T2 UNKNOWN: What?
+[5072.2-5073.3] T2 Roma: bonus action
+[5078.0-5078.9] T2 Roma: pop up my
+[5078.9-5079.3] T2 Roma: massage
+[5079.9-5092.6] T2 UNKNOWN: can I still not see it
+[5092.0-5100.8] T4 Kakashi: as soon as you uh pop up your visage you can clearly see like uh your vision like piercing
+[5092.6-5114.8] T2 Kakashi: would there also be anything coming
+[5100.8-5121.0] T4 UNKNOWN: through the veil that is hiding these creatures no nothing the the small the small uh creature
+[5114.8-5115.8] T2 Roma: from that light
+[5117.1-5118.1] T2 UNKNOWN: that old boy
+[5118.1-5128.1] T2 Kakashi: popped, I didn't know if it was like
+[5121.0-5137.6] T4 Roma: Right along him it's just like holding the light up that's it you don't know no no no Baptiste
+[5128.1-5129.4] T2 Roma: giving off anything special
+[5132.6-5133.6] T2 Roma: that's why I was
+[5133.6-5134.7] T2 Roma: asking, does he see anything
+[5137.6-5149.1] T4 UNKNOWN: doesn't notice anything different from that yeah yeah you can attack it with the no disadvantage
+[5140.1-5140.6] T2 Roma: keep
+[5140.6-5142.6] T2 Kakashi: watching the tape
+[5153.9-5177.3] T4 UNKNOWN: oh you can target it I see uh you try to like fight this thing but your fist just like passed
+[5177.3-5210.2] T4 UNKNOWN: through but you do feel some kind of feedback from it doesn't it it's gonna be your turn
+[5183.9-5189.5] T2 UNKNOWN: I just have to look at the tag.
+[5201.9-5206.0] T2 UNKNOWN: I can only be too offensive on this cause, so.
+[5209.5-5210.2] T2 Roma: It's my turn.
+[5211.8-5223.7] T4 Kakashi: uh the uh mafia guys are going to just like draw their weapon and uh get away because that's their
+[5223.7-5229.0] T4 Kakashi: orders to like get the hostages away so they're going to grab the other hostages that they have
+[5229.0-5239.8] T4 UNKNOWN: here and get them away from here well they didn't have all of them at the same place
+[5234.3-5235.3] T2 UNKNOWN: Other hostages.
+[5235.7-5257.6] T2 UNKNOWN: He wasn't in our report.
+[5242.1-5246.3] T4 Kakashi: if you went the other way you would have seen the other hostages
+[5246.3-5263.0] T4 UNKNOWN: uh all right well your report was like one day or two a days old at that point
+[5257.9-5313.7] T2 UNKNOWN: I'm going to yell out for him to watch out, but obviously he won't know what I'm talking about.
+[5264.4-5271.4] T4 UNKNOWN: uh it's Salvatore's turn and he's going to try to fight with this guy
+[5273.3-5278.7] T4 UNKNOWN: and starting off he's gonna go stunning strike
+[5278.7-5296.4] T4 UNKNOWN: strike 29 as soon as you see uh Salvatore like jump up to try to hit him uh Baptiste you notice
+[5296.4-5305.6] T4 Kakashi: another like thing just like a huge as as huge as Bosco just like take out a big giant sword and
+[5305.6-5340.2] T4 UNKNOWN: just like attack uh Salvatore away yeah anyone will hit him uh you don't know you can't see them
+[5313.7-5335.2] T2 UNKNOWN: So are they in the same plane, but different, like, they're just invisible?
+[5339.4-5341.5] T2 Kakashi: They're like spirits.
+[5340.2-5348.7] T4 Kakashi: uh you see the ones that you see the the ogre at the back and this one you don't see
+[5348.7-5368.8] T4 UNKNOWN: Roma and all the others only Baptiste can see all the rest uh I wish I had some kind of marker that
+[5349.7-5350.1] T2 Kakashi: Yep.
+[5359.4-5550.6] T2 UNKNOWN: I was telling Noah.
+[5368.8-5384.9] T4 UNKNOWN: I could say what can I say let's say uh this one and this one you guys can't see these two
+[5385.8-5389.7] T4 Kakashi: only Baptiste can see these two other than that you can see everyone else
+[5389.7-5405.9] T4 UNKNOWN: uh okay so 3d so there we go uh okay you see this like ogre thing like slam around this giant
+[5405.9-5415.6] T4 Kakashi: like arm made of other arms and just hit Salvatore right in his chest and Salvatore is gonna go
+[5415.6-5429.4] T4 UNKNOWN: so 20 feet back and he's gonna take 33 necrotic damage there we go uh and Baptiste you see as soon
+[5429.4-5436.5] T4 Kakashi: as the thing manifested and hit it just goes back down into the ground and as soon as that happens
+[5436.5-5446.6] T4 UNKNOWN: Simon goes well it seems like I'm the only one getting attention here come on guys I thought you
+[5446.6-5449.6] T4 Kakashi: You were having fun, weren't you?
+[5451.4-5453.7] T4 Kakashi: Why am I made out to be the bad guy here?
+[5455.7-5467.5] T4 UNKNOWN: And at this point, why can't I move?
+[5470.2-5470.7] T4 UNKNOWN: Stuck.
+[5475.3-5476.6] T4 Roma: Oh, okay.
+[5479.7-5483.2] T4 Kakashi: Okay, Bosco will try to essentially do the same thing.
+[5483.5-5488.4] T4 Kakashi: But they are going to just like go try to attack him
+[5488.4-5491.5] T4 Kakashi: as this thing shows up and just slaps them back again.
+[5491.5-5498.0] T4 Kakashi: again and this will go on until they can actually see what's happening uh i'm gonna just
+[5500.4-5515.4] T4 UNKNOWN: do the same thing here apply as damage there we go uh Roma it's your turn why can i hear you guys
+[5515.4-5533.5] T4 Kakashi: give me one second hello i can't hear you guys give me one second hello yeah now i can hear you
+[5533.5-5534.0] T4 Kakashi: what the fuck
+[5535.2-5537.3] T4 Kakashi: sorry, did you guys say something?
+[5556.5-5558.0] T4 Roma: oh, I see
+[5570.7-5571.3] T4 UNKNOWN: he's not
+[5571.3-5572.6] T4 Roma: the doctor
+[5583.2-5583.8] T4 Kakashi: Callisto
+[5583.8-5585.6] T4 Kakashi: you keep saying Calypso
+[5586.5-5587.4] T4 Kakashi: every time
+[5591.7-5618.9] T4 UNKNOWN: yeah, guys
+[5618.9-5620.4] T4 Kakashi: guys, let's not do this
+[5620.4-5622.9] T4 Kakashi: let's try to stay at the same place
+[5626.7-5629.1] T4 Kakashi: what hostages, the hostages problem
+[5629.1-5630.1] T4 Kakashi: is taken care of
+[5630.1-5640.4] T4 UNKNOWN: they're gonna get them away yeah and they said that they're gonna go and like
+[5641.5-5648.9] T4 UNKNOWN: release them or whatever right that was the plan yeah that is the plan
+[5650.3-5676.2] T4 UNKNOWN: no that was the plan the thing is all right uh okay my god he goes he looks at you and goes
+[5676.2-5685.8] T4 Kakashi: oh right he grabs one and like puts them on and he starts to move uh jack
+[5689.6-5713.4] T4 UNKNOWN: jack uh which one this gremlin yeah try to shoot uh as soon as you start to shoot
+[5713.4-5721.0] T4 Kakashi: uh you see like the bullet getting lodged into like a invisible type of wall around here
+[5721.0-5779.9] T4 UNKNOWN: uh yeah you can use observation hockey 23 observation how much does it give you 26 26 still
+[5779.9-5788.2] T4 UNKNOWN: there's like an invisible thing that is blocking the bullet in the way not not exactly here it's
+[5788.2-5836.2] T4 UNKNOWN: like around here somewhere and let me see yeah yeah yeah go ahead okay alt for advantage
+[5836.2-5849.7] T4 UNKNOWN: disadvantage why oh yeah I don't know I think it's something to do with distance I think you
+[5849.7-5867.0] T4 UNKNOWN: should be fine try just target this one instead no no you're still targeting the old guy yes
+[5874.4-5881.9] T4 Kakashi: see now you're no you're still on disadvantage uh 16 26
+[5881.9-5882.3] T4 UNKNOWN: 26
+[5884.2-5889.2] T4 Kakashi: Which is correct because as soon as you target any of them they just like
+[5889.8-5895.2] T4 Kakashi: Disappear and you can shoot but it's gonna be to a disadvantage. So 19 still hits
+[5896.4-5897.0] T4 Kakashi: and
+[5897.0-5898.8] T4 Kakashi: I'm gonna do the damage
+[5903.7-5912.3] T4 Roma: What's the total damage it's gonna be half of that I'm sorry sorry what yeah
+[5922.6-5924.2] T4 Roma: so 8 let me roll
+[5925.2-5925.8] T4 UNKNOWN: 8
+[5927.9-5951.5] T4 UNKNOWN: there we go uh all right no it hit it just didn't hit the other guy that's you uh Bob
+[5951.5-5979.8] T4 UNKNOWN: who is the who is the one they don't look hurt at all
+[6019.8-6099.4] T4 UNKNOWN: uh it asks you yeah just roll another d6 oh are you feeling yourself right I'm gonna remove that
+[6099.4-6119.9] T4 UNKNOWN: for the spell probably uh there we go and applies healing there we go all right uh Simon's turn and
+[6119.9-6151.3] T4 UNKNOWN: he's gonna uh everyone between 20 feet can you make a wisdom save please
+[6152.6-6185.5] T4 UNKNOWN: or be passed out i wanted to make it it's a conqueror's check yes all right uh what was your role
+[6186.9-6195.7] T4 UNKNOWN: what's your dc geniuses can you tell me the rules for
+[6197.7-6218.3] T4 UNKNOWN: Okay, so who are you saving? Everyone, I suppose?
+[6220.8-6240.9] T4 UNKNOWN: What exactly, if you do so, the radius of both your targets and get your force to make, introduce so, uh, get your force, introduce so
+[6242.5-6275.2] T4 UNKNOWN: Oh my Jesus fucking Christ, bro, get out of your Jujutsu Kaisen fucking brain rot, holy shit
+[6276.8-6289.9] T4 UNKNOWN: read something else in your life my god 22 oh I I see I see nothing else okay I thought there
+[6289.9-6296.4] T4 Kakashi: was like a check involved something okay as both of your conqueror's haki clash the weight of the
+[6296.4-6316.6] T4 Kakashi: year around everyone shifts and his focus is now solely on you uh that is from that distance you
+[6316.6-6324.0] T4 Kakashi: you see one of the like places where an arm should be is just like floppy in the air the
+[6324.0-6332.6] T4 Kakashi: the robe and he takes one of his arms out of the robe and you see like a black uh like coating all
+[6332.6-6339.6] T4 Kakashi: around his hand and he just like from that distance just straight up uh swings at you
+[6339.6-6354.8] T4 UNKNOWN: and this pressure of air just hits you uh i'm gonna go 1d 20 plus 12 14 misses as this like huge
+[6354.8-6362.0] T4 Kakashi: air pressure builds as uh it like whizzes past you and you see all of these tables get blown off
+[6362.0-6376.7] T4 UNKNOWN: and the the edges of the ship is just like completely gone that's gonna be his turn
+[6377.6-6465.4] T4 UNKNOWN: I've teased you have one oh yeah it doesn't need a choir okay I see what you're trying to
+[6465.4-6507.1] T4 UNKNOWN: let me see uh let me see first if he makes it out what wisdom save right
+[6508.7-6515.5] T4 Kakashi: seven it fails you see as soon as the flames start to engulf like this little thing right here
+[6515.5-6529.5] T4 UNKNOWN: uh it disappears and with that small creature all of these creatures disappear as well and you
+[6529.5-6540.8] T4 Kakashi: see the his robe yeah his robe gets uh like lit on fire uh but uh is that the end of your turn
+[6540.8-6558.5] T4 UNKNOWN: what do you want to do uh no no they don't disappear
+[6648.8-6649.9] T4 Kakashi: that's your turn
+[6649.9-6652.9] T4 Kakashi: right after your turn
+[6652.9-6655.1] T4 Kakashi: you see as his like
+[6656.3-6656.9] T4 Kakashi: garb
+[6656.9-6658.8] T4 Kakashi: starts to like get on flame
+[6658.8-6660.6] T4 Kakashi: he just like wafts it
+[6660.6-6663.1] T4 Kakashi: a little bit, he takes his fist
+[6663.1-6665.0] T4 Kakashi: and just like slams it right on
+[6665.0-6666.7] T4 Kakashi: the center of the ship
+[6670.0-6670.8] T4 Kakashi: it's gonna be
+[6670.8-6671.7] T4 Kakashi: his legendary action
+[6671.7-6675.9] T4 UNKNOWN: can everyone make a
+[6675.9-6696.7] T4 UNKNOWN: uh deck save yes let me check the range yeah uh it's gonna be just Baptiste and Bosco oh my he's
+[6696.7-6718.2] T4 UNKNOWN: too far off did good Bob for a role that didn't matter uh 28 no no no only the uh enemies 88
+[6723.7-6746.9] T4 UNKNOWN: 58 plus 48 is half and half oh well it's magical so that's not gonna be half so just half 22 okay
+[6752.8-6770.7] T4 UNKNOWN: that's great applies damage deck save fails there we go uh you see as these tremors
+[6770.7-6777.7] T4 Kakashi: of Haki just like blows past uh everything in the way the table at this point is like completely
+[6777.7-6783.8] T4 Kakashi: shattered he's just standing in the middle and he's just like smirking at you Baptiste and he
+[6783.8-6799.4] T4 UNKNOWN: goes I really didn't expect you to put up as much uh for fight yeah uh okay let me restore that
+[6799.4-6809.5] T4 UNKNOWN: uh as the like shrapnel of the impact just like lodges itself into
+[6809.5-6820.1] T4 UNKNOWN: Bosco and the shrapnel like whizzes past you um he is going to slowly start walking toward you
+[6820.1-6841.4] T4 UNKNOWN: well I must say you being here is quite problematic for me personally but no worries
+[6841.4-6851.5] T4 UNKNOWN: Um, I don't intend to kill you just today. Doesn't serve me anything. Just these two will do fine.
+[6853.8-6858.8] T4 Kakashi: Now, how about you run along and let me have this one.
+[6860.0-6862.6] T4 Kakashi: Speaking of which, how is Daniel doing?
+[6863.1-6876.1] T4 UNKNOWN: Oh, come now, he's my brother. I need to worry about him after all.
+[6879.6-6880.7] T4 UNKNOWN: That's my job.
+[6881.1-6889.8] T4 UNKNOWN: Oh my god, Jesus Christ.
+[6892.3-6901.0] T4 Kakashi: Baptiste right after you Salvatore like gets up from the ground he grabs your shoulder he lifts
+[6901.0-6910.7] T4 Kakashi: himself up and he goes this man has a problem with us and he can take it up with us you have
+[6910.7-6920.6] T4 UNKNOWN: have nothing to do with us so leave inform your leaders that your job is done get your hostages
+[6920.6-6956.6] T4 UNKNOWN: and get out you think me and him are not enough for this man we'll see about that uh as soon as
+[6956.6-6962.1] T4 Kakashi: he starts to like run up to him and starts to swing you see the same thing happen again
+[6962.1-6972.4] T4 Kakashi: the ogre again manifests itself from the ground just takes it's uh like uh the the blade
+[6972.4-6984.9] T4 UNKNOWN: and just like slaps him within again uh uh yeah let me make an acrobatics
+[6984.9-6994.1] T4 Kakashi: or athletics oh not 20 let's go uh as the ogre tries to slam him uh away he as soon as you
+[6994.1-7007.1] T4 Kakashi: Watch out, he uses his observation haki and just like notices the movement of the air as he jumps up and tries to attack him.
+[7009.3-7038.5] T4 UNKNOWN: There we go, 8 impact fists, 20 plus 10, 23, at this point you see Simon is looking back at him, and you can see he starts to move even before he lands a punch right in front of him.
+[7040.6-7045.3] T4 Kakashi: So whatever attack he's trying to do, he will half the incoming damage.
+[7047.6-7062.3] T4 Kakashi: from the eight plus from the six plus five plus 48 fours uh so half of whatever this is
+[7062.3-7071.8] T4 UNKNOWN: my uh half is damaged there we go uh you see like Simon doesn't even like care
+[7071.8-7079.8] T4 Kakashi: like what he's trying to do is just like side steps away he takes like some uh damage from his
+[7079.8-7091.0] T4 Kakashi: As Salvatore is trying to like slam more of his punches in him, but his focus is still mostly on you.
+[7094.3-7096.4] T4 Kakashi: Bosco is going to try to do the same thing.
+[7098.9-7099.7] T4 Kakashi: There we go.
+[7100.1-7104.1] T4 Kakashi: But the ogre is on the other side, so it can't do anything as of now.
+[7108.4-7110.9] T4 Kakashi: We can try doing a stunning strike.
+[7112.8-7113.3] T4 Kakashi: 1d20.
+[7117.1-7200.8] T4 UNKNOWN: he fails uh it's gonna be his turn Roma uh any of the attacks that you're doing won't won't be
+[7200.8-7217.1] T4 Kakashi: with advantage sorry let me let me no he's not he's not with you no no he's not with you man
+[7220.5-7224.1] T4 Kakashi: Okay, uh, let me, where was the thing?
+[7235.3-7237.9] T4 UNKNOWN: Okay, yeah, go ahead.
+[7238.0-7239.3] T4 Kakashi: Uh, we did manage.
+[7241.3-7242.9] T4 Kakashi: What's the damage?
+[7249.8-7255.5] T4 UNKNOWN: This one, it's gonna be half, no Haki, right?
+[7257.1-7257.8] T4 UNKNOWN: There we go.
+[7258.4-7259.8] T4 UNKNOWN: Sorry, wrong one.
+[7260.2-7261.5] T4 Roma: Why are you targeting yourself?
+[7262.1-7269.0] T4 UNKNOWN: I can't select it, there we go.
+[7269.3-7272.5] T4 Kakashi: Okay, uh, another one of your hits.
+[7273.5-7286.4] T4 UNKNOWN: he's gonna like uh coat his arm with haki as your blow gets cushioned uh and that's it
+[7287.5-7321.1] T4 UNKNOWN: do you have other attack do i need to use haki uh there we go that's not gonna hit
+[7324.0-7373.7] T4 UNKNOWN: no okay what was your last one 32 okay jack uh as soon as you start pointing your weapon at her
+[7376.6-7397.3] T4 UNKNOWN: she disappears uh okay do it again you can roll again i forgot to add these guys into that's why
+[7397.3-7405.1] T4 UNKNOWN: i was like what the fuck am i doing i can't really add them in the comment that's why
+[7407.0-7416.6] T4 UNKNOWN: uh on the other one uh okay no one's near so i'm not gonna say it's gonna do anything
+[7416.6-7427.9] T4 UNKNOWN: what no uh the crit fail
+[7432.3-7439.4] T4 Kakashi: i see no no it is going to be with disadvantage as soon as you shoot they're going to like
+[7439.4-7452.0] T4 UNKNOWN: try to disappear and then you shoot if you don't want to shoot oh okay okay that one will hit
+[7452.0-7465.9] T4 UNKNOWN: so you want to hit Simon with that okay 19 crit roll crit damage just crit just roll the crit
+[7465.9-7492.7] T4 Roma: damage is it not working just select Simon like no you can't there you go just roll critical damage
+[7492.7-7518.5] T4 Roma: damage did you not have 19 set as crit okay uh it's fine let me see just roll normally just
+[7518.5-7576.9] T4 UNKNOWN: roll the damage normally 28 half why would be 28 then what 33 33 half 16 i'm just gonna just roll
+[7582.7-7608.0] T4 UNKNOWN: as one of your bullet ricochets off of the one that you didn't hit and hit Simon he looks back at you and goes there are way more annoyances than I expected well I think I'm gonna he looks at you
+[7608.0-7618.2] T4 UNKNOWN: he goes he touches his nose and goes you win the prize uh and there uh you start to see a shape
+[7618.2-7624.6] T4 Kakashi: starting to form right above him as you see like a bunch of hands dropping down uh in like a blue
+[7624.6-7631.1] T4 Kakashi: mist as you see like eyes popping out of the sky and it's going to try to grab him
+[7632.5-7668.5] T4 UNKNOWN: uh anyone who's around him can try to make oh yeah yeah go ahead uh as soon as you try to attack
+[7668.5-7684.4] T4 Kakashi: him he's gonna try to redirect that back to you roll what's the what's the deflecting
+[7691.6-7749.8] T4 UNKNOWN: Missile, 1d10, plus level, what was the damage, no, for your attack, what was the damage, oh, then why do I have to deflect, okay, never mind, never mind, I thought it did, no, no, it doesn't, alright, Sentinel kicks in, and Salvatore will try to make a strike again,
+[7753.7-7781.3] T4 UNKNOWN: no he's leaving now 23 will mess with his haki on your 30 will hit uh Salvatore's will also hit
+[7781.3-7816.7] T4 UNKNOWN: roll 1d 10 plus 1d 6 plus 5 what's your damage there we go he saves uh and then apply as damage
+[7819.2-7835.2] T4 UNKNOWN: Sorry. What happened? Did I roll that? I didn't roll that.
+[7837.6-7852.7] T4 UNKNOWN: No. Uh, yeah. I rolled a 20. Why don't you guys see it?
+[7853.2-7861.6] T4 Kakashi: Um, I have changed a lot of things. I'm gonna take a screenshot just because.
+[7868.0-7871.0] T4 Kakashi: It's fine. We can, like, look at that anyway.
+[7871.8-7879.4] T4 Kakashi: uh okay as you guys are like trying everything in your power to like stop him he just like grabs
+[7879.4-7886.2] T4 Kakashi: one of its arms and it starts to like float away uh let me see if i can find the picture of the
+[7886.2-7894.6] T4 UNKNOWN: thing i didn't have the token done for that so i didn't uh and we're gonna end today's session
+[7894.6-7911.8] T4 UNKNOWN: here sorry Bob I kind of left you hanging there let me see if I can find the picture of the guy
+[7913.2-7937.9] T4 UNKNOWN: where is it uh spiderman yokai yeah his his fruit is based off of uh yokais he can control and
+[7937.9-7946.3] T4 Kakashi: summon yokais oh my god like god jesus christ there there are like other things other than
+[7946.3-7947.2] T4 Kakashi: and Jutsu Kaisen Bob.
+[7948.0-7948.7] T4 Kakashi: Oh my god.
+[7949.4-7951.5] T4 Kakashi: Haki clashes have existed.
+[7952.7-7958.5] T4 Kakashi: Haki clashes have existed since, I don't know, Jutsu Kaisen was not even like a thing yet.
+[7967.1-7971.8] T4 Kakashi: Yeah, yeah, for the yokais and everything, yes.
+[7981.9-7982.9] T4 Kakashi: Yeah, yeah, yeah.
+[7984.7-7991.3] T4 UNKNOWN: The lantern one is like Abu Rasen from Japanese folklore.
+[7991.3-7995.4] T4 Kakashi: The ghost one was Kagemengan, something like that.
+[7995.5-8002.2] T4 Kakashi: Kurohime, the girl here, and the weird, like, hat guy.
+[8002.8-8006.8] T4 Kakashi: All of them were based off of, like, Japanese yokais.
+[8008.5-8009.7] T4 UNKNOWN: Alright, um...
+[8011.4-8018.2] T4 UNKNOWN: Okay, you guys managed to save the two guys that you were supposed to save, so...
+[8020.5-8020.8] T4 UNKNOWN: Yay!
+[8028.1-8028.2] T4 UNKNOWN: Who?
+[8029.7-8030.6] T4 Roma: I didn't laugh.
+[8032.1-8033.1] T4 Roma: I didn't laugh.
+[8035.2-8037.0] T4 UNKNOWN: Yeah, Roma laughed.
+[8042.2-8043.6] T4 Roma: He did save them though.
+[8050.1-8057.4] T4 Kakashi: As soon as you see him float up in the air, just like, soon enough just disappears into the arms.
+[8059.6-8061.5] T4 Kakashi: No, no, these guys are just gone.
+[8076.7-8080.6] T4 Kakashi: We end the session here and then we continue for next time.
+[8089.1-8090.2] T4 Kakashi: Dutone is out of
+[8091.5-8092.1] T4 Kakashi: clock
+[8092.1-8092.8] T4 UNKNOWN: whatever
+[8092.8-8094.6] T4 Kakashi: he's clocked out
+[8098.4-8100.1] T4 Kakashi: he will have a beer
+[8100.1-8101.8] T4 Kakashi: on the clock as well
+[8101.8-8103.6] T4 Kakashi: I don't think he has any problem with that
+[8105.4-8107.4] T4 Kakashi: alright let me end the
+[8107.4-8108.1] T4 Kakashi: encounter
+[8108.1-8111.2] T4 Kakashi: and then you can have a good long
+[8111.2-8113.4] T4 Kakashi: discussion about this
+[8113.4-8114.6] T4 Kakashi: next session
+[8116.9-8118.1] T4 Kakashi: it's still night time
+[8118.7-8123.3] T4 Kakashi: Since you guys arrived here, it would have been around 2 or 3 hours only.
+[8124.0-8127.4] T4 Kakashi: So it's around 3am, close to that.
+[8128.3-8131.1] T4 Kakashi: And you're supposed to meet Mira in like 2 hours.
+[8134.4-8134.9] T4 UNKNOWN: Alright.
+[8144.8-8147.3] T4 Kakashi: So, y'all ready for next session?
+[8147.7-8149.9] T4 UNKNOWN: Cause that's gonna be cool.
+[8154.0-8155.7] T4 UNKNOWN: I literally can't.

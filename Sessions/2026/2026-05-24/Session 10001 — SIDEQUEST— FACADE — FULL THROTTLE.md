@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-24
 session_order: 10001
@@ -10,7 +11,7 @@ aliases:
 ---
 # SIDEQUEST: FACADE — FULL THROTTLE
 
-> Early prep for the Freefield arc, not a separate game (DM, 2026-12-25). What was played is in [[Session 020 — Price of Freedom Part 1]] and [[Session 020 — Price of Freedom Part 2]].
+> Early prep for the Freefield arc, not canon. What happened is in [[Session 020 — Price of Freedom Part 1]] and [[Session 020 — Price of Freedom Part 2]].
 
 ## Prep (before play)
 

@@ -14,7 +14,7 @@ Tall, slender woman wearing a dress made of stained glass and carrying a baton. 
 
 ## Role
 
-**Alive and at large**; probably has some Anthem troops with her (DM, 2026-12-25).
+**Alive and at large**; probably has some Anthem troops with her.
 
 One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
 
@@ -28,7 +28,7 @@ Twin sister of [[Sephra Anthem]]. Was jealous of [[Cadence]]'s childhood singing
 
 ## Episode 14
 
-- Tortures [[Cadence]] in the Royal Opera House; her sonic notes (shatter, vertigo, a 15-thunder shockwave) and charm hurt the crew, injuring Malphas's ear (temporary) dropping Roma to 2 HP, and a final blast drops [[Malphas]], [[B.O.B]] and Tigor to 0 HP. Charms Baptiste; the crew downs her and her twin, and the DM corrected that neither was killed ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Tortures [[Cadence]] in the Royal Opera House; her sonic notes (shatter, vertigo, a 15-thunder shockwave) and charm hurt the crew, injuring Malphas's ear (temporary) dropping Roma to 2 HP, and a final blast drops [[Malphas]], [[B.O.B]] and Tigor to 0 HP. Charms Baptiste; the crew downs her and her twin, and neither was killed ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 16
 

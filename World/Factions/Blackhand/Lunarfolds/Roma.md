@@ -358,7 +358,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 3
 
 - With the crew in the Spirit Cliff market, takes down the special-armor marines and stashes the bodies; the crew loots two sets of marine armor, two info-phone Den Den Mushi (one later crushed by [[Veyl Corven]], the other locked) and two radios ([[Session 003 — Cliffside Gambit|Episode 3]]).
-- Kills one of the marines with the pan (DM) ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Kills one of the marines with the pan ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
@@ -454,7 +454,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 26
 
 - Cooks for Crunch, gets a toy kaiju from Julie, and is compelled by her head-pat after failing the Wisdom save. Stunned and floored by Mira in the training fight, and brought back by Tray ([[Session 026 — Daliance of Hearts|Episode 26]]).
-- Gains three levels over a month-long time skip and takes Armament Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Armament Haki ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
@@ -467,7 +467,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 31
 
 - Meets Kara, remembers the Sulong rampage and starts training to control it ([[Session 031 — A walk through the town|Episode 31]]).
-- Mira tells Baptiste to keep Roma aboard until Roma has control (DM, 2026-12-25) ([[Session 031 — A walk through the town|Episode 31]]).
+- Mira tells Baptiste to keep Roma aboard until Roma has control ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Episode 32
 
@@ -504,6 +504,55 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 - Has lost his pan and his spice jar and fights with a metal "Kura 3" rolling pin, which soaks up his cold in hybrid form. Throws a suit that is about to explode across the bar ([[Session 040 — My Foe|Episode 41]]).
 - Refuses to help [[The Ace|Ace]] until [[Baptiste]] talks him round, and wants full back tattoos for it. Recognises [[Heinz]] and [[Vinegar]] from [[Blackhand]]'s kitchens and is angrier than ever before ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Falls under [[Ju Lee Caneheart|Julie]]'s power and attacks [[Nerolo Donatelli|Nerolo]] until [[B.O.B]]'s blood brings him back. Charges at [[Crunch]] and is slapped into a wall ([[Session 041 — Impossible Odds|Episode 42]]).
+- Fails to transform in front of [[Goro]], then takes full Sulong form under the full moon, with lightning and snow in his fur, and knocks Goro out. Stays in control and keeps the form for the night ([[Session 041 — Impossible Odds|Episode 42]]).
+- Is invited to [[Amareno Capone|Amareno]]'s restaurant in the West Blue. Drags [[Baptiste]] and [[Mira the Unbreakable|Mira]] away from [[Obsidian]] ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Feels empty and says that he owes [[Matthew -The Jack- Burgess|Jack]]. Shakes [[Thompson Caneheart|Thompson]] out of his despair and cooks for everybody on board ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Sees a third eye on Jack's forehead, does not realise that it is real and blames it on tiredness ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Breaks open the door that [[Linus Marrow|Linus]] keeps locked, is terrified by [[Cline The Plague|Cline]]'s slit eyes and runs ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Cooks for the crew and the mafia families together with one of the bosses: "cook with the heart". Serves a seafood boil soufflé ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Raises the alarm on his pan when a sea monster comes, and hits its bunched tentacles with ice ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Blocks the toilet of the Seaking Tooth, calls the moose mink [[Tyrell]] "Moose" and accepts a fight against him, without being told that it is to the death. Means to throw it until [[Baptiste]] tells him the truth ([[Session 044 — Odds on Roma|Episode 45]]).
+- Eats a morph ball and turns into a bloodhound for a while: taller and much faster, and in control of himself ([[Session 044 — Odds on Roma|Episode 45]]).
+- Buys a chalice and scales that kill, and a drinking horn that fills with any liquid he thinks of, from Tony the tiger for 140,000 bellies ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Hears from [[Kyle Sollen|Kyle]] that his fight is no longer to the death, and smashes the den den mushi. Is to fight [[Tyrell]] in Crowe's mansion the next morning ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Cooks a roast for the crew and for 30 or 40 shipwrights. Keeps a guard busy while the others get to [[Bessy Jr|Bessie]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Breaks both of [[Jay and May|Jay]]'s legs and his banjo for what he did to [[Thompson Caneheart|Thompson]] and [[Tray]]. Thanks [[Baptiste]] for stopping him before he killed him; his training with [[Kara (Mink)|Kara]] shows ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Has a bounty of 100 million bellies as "Iron Beast" ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Knocks out one of [[Hawthorne]]'s teeth for the plan. Gets lost on the way to [[Crowe's Manor]], and offers [[Matty and Chile|Matty]] and [[Matty and Chile|Chile]] a place on the ship ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Is the "sacrifice" in [[Andrew Crowe]]'s arena. Knocks out four lions; a fifth is killed by another lion ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Catches [[Tyrell]] by the antlers. The fight between them goes on ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Catches [[Tyrell]] in his ramen noodles. The fight between them is never decided: a dragon breaks in, and Roma slaps Tyrell awake to help ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Wants the 100 million bellies from the bet. Asks for Tyrell or [[Kyle Sollen|Kyle]]'s bar as collateral, until [[Thompson Caneheart|Thompson]] calms him down ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Is to bake a cake for [[Cade Tigor Cooper|Cade]] ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Bakes [[Cade Tigor Cooper|Cade]]'s birthday cake and gives him a cup, which he fills with ale from his dragon horn. Dances with [[Zim]] ([[Session 049 — Beware the Cross|Episode 49]]).
+- Makes sure that [[Kyle Sollen|Kyle]] gives the crew half of the haul ([[Session 049 — Beware the Cross|Episode 49]]).
+- Is knocked out by [[Baptiste]]'s Conqueror's Haki on the Marine warship and woken by a blow from [[B.O.B]]. In his rage, the lieutenant's song does not reach him ([[Session 049 — Beware the Cross|Episode 49]]).
+- Carries the 50 chests from the vault to the cargo crane with the others ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Live sheet (Foundry)
 

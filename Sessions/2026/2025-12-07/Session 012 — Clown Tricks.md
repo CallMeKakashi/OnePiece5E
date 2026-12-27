@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-12-07
 session_order: 12
@@ -49,7 +50,7 @@ aliases:
 
 ## Actual play outcomes
 
-> The transcript is badly degraded (looped lines, no DM audio for long stretches); this recap combines it with the DM's account at the grill.
+> Detail is thin. The prep below is not canon.
 
 - **Opening**: [[Malphas]] is already aboard the clowns' ship. [[Veyl Corven|Veyl]], who rammed the speedboat, catches up fast with his speed-boosting fruit and is back at Bessie. The crew knocks clowns out as they wake.
 - **Bessie Jr**: the ship is carried by a crab Sea King. She reaches up at the crew and grapples one of them; Veyl distracts her while [[B.O.B|Bob]] levitates [[Roma]] above the water to hit her. They try to stop the ship without killing the crab.
@@ -69,9 +70,9 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - **The slave-trade contact**: unnamed, believes the clowns are bringing slaves and the ship to South Blue. What happens when nobody shows, or if the crew goes?
-- **Bessie Jr and Bubbles**: now travelling with the crew. Resolved in [[Session 013 — The Reaper|S13]]: they leave with [[Graff Bolt]] and [[Melina Celeste]] (DM, 2026-12-25).
+- **Bessie Jr and Bubbles**: now travelling with the crew. Resolved in [[Session 013 — The Reaper|S13]]: they leave with [[Graff Bolt]] and [[Melina Celeste]].
 - **The Spider's Nest left W.G.A.R.** without the crew: where, and did they report to [[Simon The One Armed Tyrant|Simon]]? ([[Session 013 — The Reaper|S13]]: they fought off [[Kyle Bloodfin]] and [[Esper Grimrose]] and left before Graff arrived.)
-- **Clowns' ship and loot**: the den den mushi and ship's fate are not recorded.
+- **Clowns' ship and loot**: the den den mushi and ship's fate are unknown.
 - **The reporter**: Zim is to find a trusted reporter to expose Mugen.
 
 ## Loot & changes

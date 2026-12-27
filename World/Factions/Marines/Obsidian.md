@@ -19,7 +19,7 @@ Rogue marine-designated threat **"Obsidian"** — 600,000,000฿ bounty per [[Di
 
 ## Role
 
-Antagonist; who is behind the visor is unknown. Dropped on [[West Town]] from [[Io]].
+Antagonist. Behind the visor is [[Blackhand Cane]] ([[Session 041 — Impossible Odds|Episode 42]]). Dropped on [[West Town]] from [[Io]].
 
 ## Personal Quests
 
@@ -35,4 +35,9 @@ Nothing established in play.
 
 ## Episode 41
 
-- Is still in the storm with [[Mira the Unbreakable|Mira]]. [[Baptiste]] realises that this is what she is trapped with (DM) ([[Session 040 — My Foe|Episode 41]]).
+- Is still in the storm with [[Mira the Unbreakable|Mira]]. [[Baptiste]] realises that this is what she is trapped with ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Runs [[Mira the Unbreakable|Mira]] through, brings down [[Tray]] and knocks out [[King]], [[Queen]] and [[The Joker|Joker]]. [[Baptiste]] recognises his powers: he is [[Blackhand Cane]] ([[Session 041 — Impossible Odds|Episode 42]]).
+- [[Dr Nikolai Tesla|Nikolai]] claims control over him: made to be deadly to whoever is strongest, and not yet perfect. He resists when a beam pulls him up to [[Io]], clashes with [[Heathcliff|Cole Heathcliff]] and is lifted away, still fighting ([[Session 041 — Impossible Odds|Episode 42]]).

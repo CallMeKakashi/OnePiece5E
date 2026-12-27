@@ -56,3 +56,8 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 
 - [[White G-45 Armor|Armour suits]] drop on the town in pods. The upper floor of the bar falls in, and [[The Ace|Ace]] makes the bar the meeting point for everyone lost in the storm ([[Session 040 — My Foe|Episode 41]]).
 - In a broken building nearby the crew helps [[Arancia Marlon|Arancia]] stop [[Ribes Donatelli|Ribes]], and finds [[Queen]] and [[Thompson Caneheart|Thompson]] with a controlled [[Zenzara]] ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- The crew finds [[Ju Lee Caneheart|Julie]] at a farm, [[Rhum Guiseppi|Rhum]] and [[Gin Guiseppi|Gin]] in a storage house, and [[Amareno Capone|Amareno]] and [[Limonte Russo|Limonte]] in the dance hall, where Limonte dies ([[Session 041 — Impossible Odds|Episode 42]]).
+- [[Mira the Unbreakable|Mira]]'s storm ends when [[Obsidian]] runs her through. The armour suits blow up, [[Heathcliff|Cole Heathcliff]] and Obsidian fight in the middle of the town, and the crew escapes into the forest by ship ([[Session 041 — Impossible Odds|Episode 42]]).

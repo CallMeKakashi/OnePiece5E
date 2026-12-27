@@ -32,7 +32,7 @@ One of the Blackhand pirates, loyal and dependable in the heat of the mission.
 
 Devil Fruit: [[Foji Foji no Mi]].
 
-**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Cade Tigor Cooper]] (transcript pending).
+**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Cade Tigor Cooper]].
 
 **Prior:** Faced the [[Hydra Goose]] on the West Town farm with [[Matthew -The Jack- Burgess|Jack]], who killed it, and [[Midori]].
 
@@ -57,7 +57,7 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 ## Episode 27
 
 - Wakes from alcohol poisoning and goes with Bob and Roma to Westtown, picks "Moriarty" for the Holmes and Watson game, and leads them in circles for hours because he did not want to go where Thompson sent him. Stunned by the creatures' screech, then hides behind Roma. Asks Bob to tell Thompson he helped; Roma tells him to fight ([[Session 027 — Testing Tempers|Episode 27]]).
-- Eighteen years old ("gonna be 19 this year"). Heals Bob after the fight, clothes included. Thompson has known Tray since they were kids (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
+- Eighteen years old ("gonna be 19 this year"). Heals Bob after the fight, clothes included. Thompson has known Tray since they were kids ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 28
 
@@ -102,6 +102,36 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 ## Episode 41
 
 - Holds off six suits of armour in the [[West Town]] bar while arguing with [[The Ace|Ace]]. Was told to watch [[Thompson Caneheart|Thompson]] and has lost him. Heals Ace and the whole crew, and stays behind with her ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Sees [[Mira the Unbreakable|Mira]] fall, sets the ground on fire under his feet and leaps at [[Obsidian]]. A volley of black blades knocks him out of the sky. He gets up, attacks once more and is thrown aside. Escapes on the crew's ship ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Begins to heal by himself, says [[Linus Marrow|Linus]]; his body started as soon as he was impaled ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is healed, but quiet and not himself. [[Baptiste]] tells him that what happened to [[Mira the Unbreakable|Mira]] is not his fault, and later leaves [[Ju Lee Caneheart|Julie]] in his care ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 46
+
+- Is found unconscious in cuffs of [[Seastone and Seastone Items|seaprism stone]] at the dojo on [[Meridian Island]], beaten by his brother and sister, [[Jay and May]]. Heals as soon as [[Matthew -The Jack- Burgess|Jack]] has taken the cuffs off, and punches [[Thompson Caneheart|Thompson]] back to health ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Is to let [[Akira]] know that the crew has [[Goro]]. Has a bounty of 74 million bellies as "the Viper" ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Goes into [[Crowe's Manor]] as a prisoner and meets his father [[Shin]] again. Stays behind with [[Thompson Caneheart|Thompson]], and together they **kill and behead Shin, [[Jay and May|Jay]] and [[Jay and May|May]]** ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Cuts his way into the arena with [[Thompson Caneheart|Thompson]] after the fight, and heals everybody with fists of orange flame ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Offers [[Jin Arashida|Jin]] free passage to the Grand Line ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Has been training with [[Thompson Caneheart|Thompson]] and wants to come on the heist. [[Baptiste]] sends him to find a present for [[Cade Tigor Cooper|Cade]] instead, because he has forgotten his ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Build template (Foundry)
 

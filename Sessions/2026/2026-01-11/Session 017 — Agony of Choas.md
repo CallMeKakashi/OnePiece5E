@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-01-11
 session_order: 17
@@ -35,7 +36,7 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 17 - Agony of Choas]]), grilled with the DM on 2026-10-02. The recording is partly looped; the prep below is not canon. 2026-05-24 — Howling Thunder (DM prep) is DM prep for the tower fights, not this recording.
+> Source: [[Episode 17 - Agony of Choas]]. The prep below is not canon.
 
 1. **Baptiste vs Aegir (the inner dominion).** When a burst of power surged through Baptiste, [[Aegir]] took over his physical body while Baptiste fought him inside a domain Aegir holds: a void-bodied foe who reconstructs, wields a shadow blade, casts Fireball (a purple and green copy of Baptiste's flames) and says "you've given me the gift of freedom". Baptiste, wingless, trades blows (Haste, element/domain form, flurries) and finally tears him apart. Aegir fades promising to return: "You think you have control? We'll see for how long."
 2. **The fight outside.** With Aegir in Baptiste's body, Roma is hit by a black-void blast, dropped to 0 and out of hybrid form. [[Dravos]] seals the thing in a 100 ft PVC pipe wall, then runs to fetch reinforcements. [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] stabilise Roma (medkit) and fly or climb to the top; Malphas flies up to about 110 ft; the body grapples him and punches with astral fists, and Malphas shoves it off the wall to the ground. Roma rages back in, Riff gives combat inspiration, and the group floors the body. Then Aegir uses Earthquake and Heat Metal on Roma's skillet. Malphas's electric flurry (Thunderbird form) lands three punches; the body shocks, collapses and Baptiste is back. Crystals form, the black spreads across his face and returns into the rings.
@@ -50,7 +51,7 @@ aliases:
 11. **Decision.** The crew heads for the North Blue, where Zim, Droven and (by sighting) [[Alice]] are all expected to be. Fenris's Gentle Giants keep hunting Cline D. Davis; this is where the two units split. Mira has never appeared in person.
 12. **Downtime.** A banquet is planned for next session, then a week of training or proficiency work. Bob hands the [[Puzzle Box|puzzle box]] to [[Malphas]], who is smarter; the Intelligence check makes it more likely to be solved but does not solve it. Roma is training with a skillet attunement under Kalla. Kalla is making the crew's flag, which is not finished by the end of the session (about one more day for the flag and the weapon).
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - A noble named Soprano and a couple of other noble leaders are missing; the rest are imprisoned, with few casualties.
 - [[Riff Sin]] killed the transformed [[Synth]]: "I couldn't let him live like that".
@@ -60,17 +61,17 @@ aliases:
 
 Cross-session ledger: [[Open Threads]].
 
-- **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control. Update ([[Session 038 — Ganymede Trials|S38]]): the three rings come off Baptiste, with Aegir still in them (DM).
+- **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control. Update ([[Session 038 — Ganymede Trials|S38]]): the three rings come off Baptiste, with Aegir still in them.
 - **Zim at G-45**: Zim split from the party to find the device that disables all devil fruit nearby, infiltrated G-45 at Spirit Cliff and was caught; [[Calder Voss]] says a North Blue hearing then execution, and wants Baptiste to watch. In [[Session 021 — House of Justice|S21]] her hearing is tomorrow on [[Lex Imperia]] before [[Judge Valehart]]. **Resolved** ([[Session 022 — The Missing Piece|S22]]): Roma and Linus free her.
 - **Droven**: captured by the Marines while rescuing [[Alice]]; Fenris wants him back (Mira told him). See [[Droven Calligos]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
 - **North Blue convergence**: Zim, Droven and an Alice sighting all point north; the [[Lunarfolds]] go there. **Resolved** ([[Session 025 — Fire Storm|S25]]): Zim and Droven are freed and Alice is found.
-- **Cline D. Davis**: Fenris's Gentle Giants keep hunting him; this is where the two units split. Mira has only ever been a den den mushi voice.
+- **Cline D. Davis**: Fenris's Gentle Giants keep hunting him; this is where the two units split. Mira has only ever been a den den mushi voice. Update ([[Session 042 — A Somber Retreat|S42]]): he is hiding on the crew's ship.
 - **Bob's memory fragments**: a mechanical spider at his core, an ash cloud, a huge hand removing his arm and leg. Unexplained.
 - **Puzzle box**: with [[Malphas]] now; the Int check raised the chance of solving it; it is not solved.
 - **Roma's Sulong**: still uncontrolled, full-moon only (wisdom save). Update ([[Session 024 — The Friendly Baron|S24]]): still uncontrolled. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **[[Alice]] escaped**: Riff's message slip says so, and Malphas confirms to Baptiste it is their sister.
 - **Riff's Decibella**: rebuilding; jaw locks off; Sloan and the council busy; Riff promises the kingdom's help. Update ([[Session 019 — The Walking Dead|S19]]): Riff runs the kingdom and stays behind. Soprano, a noble, is missing.
-- **Baptiste's mermaid dream** ("a happy memory"): the Babylon thread, still secret from the party.
+%%secret%%- **Baptiste's mermaid dream** ("a happy memory"): the Babylon thread, still secret from the party.%%/secret%%
 - **Gentle Giant Pirates / Mira's fleet**: Mira refuses to unify the units for now; Baptiste asked for permission to form a fleet and was told fleets mean nothing, to just form his own crew.
 
 ## Loot & changes

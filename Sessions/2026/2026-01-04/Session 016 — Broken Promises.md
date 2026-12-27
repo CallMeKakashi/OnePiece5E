@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-01-04
 session_order: 16
@@ -46,13 +47,13 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 16 - Broken Promises]]), grilled with the DM on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 16 - Broken Promises]]. The prep below is not canon.
 
 ### Opening: the healer
 
 1. The crew bargains with [[Lady Soefra Anthem]] for healing. Riff puts his shotgun to her head and she heals everyone with a high note (a full recovery). Her twin [[Sephra Anthem]] cannot speak (Riff crushed her throat). The guards back down at her word.
 2. [[Roma]] kills [[Sephra Anthem]] with their skillet. [[Lady Soefra Anthem|Soefra]] escapes and the guards follow her; Tigor fails to grapple her. Riff lets them go, sends [[Cadence]] to the hideout and joins the crew.
-3. Baptiste takes a call on a den den mushi near the tower gate and pockets it. The content is not in the transcript.
+3. Baptiste takes a call on a den den mushi near the tower gate and pockets it. The content is not known.
 4. Riff takes the first floor; Cade stays behind to help him. The rest climb. B.O.B prepares new spells (Chromatic Orb, Hold Person).
 
 ### Floor 2: B.O.B vs Rhythm
@@ -94,17 +95,13 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 2. As Riff walks up, before he touches any cable, the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "[[Lunarfolds|Lunarfold]] till we die".
 3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come. Baptiste resists, feigns obedience, walks up and kills him with a swing that snaps his head; everyone can move again. (Before that, Rias recognises Baptiste's rings, "They're back for me now", and orders them brought to him.) Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
 
-### Table notes (not canon)
-
-Foundry caused many token and music problems, and the DM ran the fights in separate voice channels. The party is level 5 after this session.
-
 ## Open threads
 
 - **The Emperor is dead**: Rias woke as Riff approached, knew Aegir's rings and wanted them, and Baptiste killed him; the broadcast never ran. See [[Rias Decibel]], [[Voice Voice Fruit]].
 - **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening. Update ([[Session 038 — Ganymede Trials|S38]]): all three come off Baptiste.
 - **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
-- **Anthem twins**: [[Sephra Anthem]] is dead (killed by [[Roma]] this session). [[Lady Soefra Anthem]] is alive and at large (DM, 2026-12-25; reverses the 2026-12-24 ruling), probably with some Anthem troops.
-- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update (DM, 2026-12-24): closed.
+- **Anthem twins**: [[Sephra Anthem]] is dead (killed by [[Roma]] this session). [[Lady Soefra Anthem]] is alive and at large, probably with some Anthem troops.
+- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update: closed.
 - **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
 - **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
 - **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the [[Davy Back Fight]].

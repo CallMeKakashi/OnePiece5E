@@ -67,9 +67,9 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 ## Episodes 21–25 (Lex Imperia)
 
-- **Commodore** rank on judiciary islands; G-45 armored Marine under his command ([[Episode 21 - House of Justice]]). (unverified: not from a grilled session): the S21/S22 grills give no rank.
-- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified: not from a grilled session)) ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- **Escapes** during [[Episode 25 - Fire Storm]] mist attack. (unverified: not from a grilled session).
+- **Commodore** rank on judiciary islands; G-45 armored Marine under his command ([[Episode 21 - House of Justice]]). (rank unverified).
+- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified)) ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
+- **Escapes** during [[Episode 25 - Fire Storm]] mist attack (unverified).
 
 ## Episode 22
 
@@ -87,7 +87,7 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 ## Episode 25
 
 - Baptiste threatens the Commodore over the den den mushi about Voss. During the mist raid the hull section by his cell is torn away and Voss is taken ([[Session 025 — Fire Storm|Episode 25]]).
-- Is mutilated during the den den mushi call: cut, cauterized and gagged (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
+- Is mutilated during the den den mushi call: cut, cauterized and gagged ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Related
 

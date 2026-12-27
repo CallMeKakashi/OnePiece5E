@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-03-22
 session_order: 24.5
@@ -17,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- Canon interstitial scenes after [[Session 024 — The Friendly Baron|Session 24]], played outside the recorded episode (DM, 2026-10-02): [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
+- Scenes straight after [[Session 024 — The Friendly Baron|Session 24]]: [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
 
 ## Cast
 
@@ -29,7 +30,7 @@ Aboard the crew's ship and the Valehart mansion, straight after [[Session 024 �
 
 ## Actual play outcomes
 
-> **Not a broadcast episode.** Supplemental table/RP (Ace call, ship scenes) during [[Episode 24 - The Friendly Baron]] arc. See also [[Session 024 — The Friendly Baron]].
+> **Not a broadcast episode.** The Ace's call and scenes on the ship during [[Episode 24 - The Friendly Baron]]. See also [[Session 024 — The Friendly Baron]].
 
 ---
 
@@ -170,7 +171,7 @@ Click.
 
 ---
 
-### CONTINUE THE SESSION
+### Aboard the ship
 
 Linus moves through the ship quietly, seeking out Roma first.
 

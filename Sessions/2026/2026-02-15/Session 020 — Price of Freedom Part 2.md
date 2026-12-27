@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-02-15
 session_order: 20
@@ -23,7 +24,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[B.O.B]], [[Malphas]] ([[Roma]] and [[Cade Tigor Cooper|Cade]] waited at the ship (DM, 2026-12-25))
+- PCs: [[Baptiste]], [[B.O.B]], [[Malphas]] ([[Roma]] and [[Cade Tigor Cooper|Cade]] waited at the ship)
 - Sharkfin Pirates: [[Joe -Mitchblade- Mitch]] (captain), a teleporting fighter, a pistol user, [[Eric]]
 - Sand Rats: [[Khael Dhamar]]
 - Freefield: [[Rashid al-Saffar]] (killed by the Sharkfins)
@@ -34,11 +35,11 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 20 - Price of Freedom Part 2]]), which is mostly dice and rules chatter, so this is grilled with the DM on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 20 - Price of Freedom Part 2]]. The prep below is not canon.
 
 1. **The Sharkfins arrive.** Once the crew and [[Khael Dhamar]]'s raiders stop fighting, Captain [[Joe -Mitchblade- Mitch|Joe Mitch]] and the Sharkfin Pirates show up, kill [[Rashid al-Saffar]].
 2. **The fight.** The crew and Khael fight the Sharkfins.
-   - [[Baptiste]] uses void arms and punches Captain Mitch onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with the void arms, killing him (DM). Baptiste then follows the teleporting fighter through the void and hits the back of his head.
+   - [[Baptiste]] uses void arms and punches Captain Mitch onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with the void arms, killing him. Baptiste then follows the teleporting fighter through the void and hits the back of his head.
    - [[B.O.B|Bob]] lands Divine Smites with his halberd.
    - [[B.O.B]] knocks one out with smoke and cuts off the teleporter's escape.
    - Captain Mitch and the teleporter die; the pistol user is knocked out.
@@ -52,7 +53,7 @@ Cross-session ledger: [[Open Threads]].
 - **Sand Rats**: [[Khael Dhamar]] leaves with the freed captives; where they go is unrevealed.
 - **Sharkfin Pirates**: the captain is dead; the rest of the crew is scattered. [[Eric]] left with a second man.
 - **Bramble's credit**: the crew's half of Mitch's bounty; upgrades to choose later.
-- **A second death** in the fight has no audible killer.
+- **A second death** in the fight has no known killer.
 
 ## Loot & changes
 

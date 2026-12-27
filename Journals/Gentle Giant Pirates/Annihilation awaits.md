@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 An unnamed island south of Drum Island
 
 "Stop! Leave them. Take me instead," as the man vomits blood with every breath.

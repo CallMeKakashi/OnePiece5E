@@ -35,7 +35,7 @@ Nothing established in play.
 
 ## Episode 34
 
-- Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Would have faced worse than execution as a traitor for refusing the war ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Episode 37
 
@@ -53,6 +53,18 @@ Nothing established in play.
 ## Episode 41
 
 - Fights suits of armour in the air above [[West Town]]. Has told [[The Ace|Ace]] that whoever is in the storm with [[Mira the Unbreakable|Mira]] is bad news ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Fights suits of armour, then [[Obsidian]], who shatters his cards and knocks him out with Conqueror's Haki. Comes round and moves everyone onto the crew's ship with his cards. Is on board when it escapes ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Leaves the crew's ship by boat with [[Queen]] and [[The Joker|Joker]] to look for [[Amareno Capone|Amareno]]. [[The Ace|Ace]] cannot reach them ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is back with the [[Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

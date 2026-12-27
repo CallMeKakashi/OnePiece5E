@@ -42,7 +42,7 @@ Campaign devil fruit registry — image, power, and current owner. Template: [[D
 - [[Bari Bari no Mi]] — Liz
 - [[Kami Kami no Mi]] — Liz
 
-Inventions (non-fruits): [[Rules/Inventions|Inventions folder]].
+Inventions (non-fruits): Inventions folder.
 
 ```dataview
 TABLE owner, status

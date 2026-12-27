@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-08-22
 session_order: 40
@@ -49,16 +50,16 @@ aliases:
 8. **Downstairs.** Baptiste drops to the ground floor. [[Tray]] is fighting six more suits and arguing with a limping [[The Ace|Ace]] about who saved whom. The black cylinder with [[Daniel]] in it is gone. Tray was told to watch [[Thompson Caneheart|Thompson]] and has lost him.
 9. **Ace's eyes.** Baptiste asks Ace to do for him what she does for Jack. Her red eyes turn blue, with letters running through them, and she tells him where to put his foot and where to hit. The first try fails because Tray's cracks in the floor trip him. The second bursts a suit's shoulder plate. On her advice Baptiste throws two suits up into the chandeliers, which come down on two more. She throws a dagger into the hand blaster of one that aims at Tray.
 10. **The upper floor.** B.O.B sets off another suit with an axe blow and a Divine Smite. Roma shoves the last one over the edge and goes down the stairs. When B.O.B's suit implodes, the upper floor falls in.
-11. **The bar is cleared.** Ace asks for help to thin them out; Roma asks her where his pan is. His hit makes one suit beep. Ace throws Baptiste an impact dial, but his throw lands at Tray's feet. Roma lifts the beeping suit and throws it across the bar, where it goes off and takes another with it. Then Jack shoots the dial over to two more suits. One explodes at once and takes the other with it. Both blasts kill both wearers, so Roma and Jack have two kills each (DM).
+11. **The bar is cleared.** Ace asks for help to thin them out; Roma asks her where his pan is. His hit makes one suit beep. Ace throws Baptiste an impact dial, but his throw lands at Tray's feet. Roma lifts the beeping suit and throws it across the bar, where it goes off and takes another with it. Then Jack shoots the dial over to two more suits. One explodes at once and takes the other with it. Both blasts kill both wearers, so Roma and Jack have two kills each.
 12. **Do not kill it.** Ace sits down and tells them to take the rest alive. Roma holds one down and B.O.B pulls its helmet off. Whoever is inside does not answer, and only keeps trying to break free.
 13. **Ace explains.** Tray heals Ace's leg. She gives Jack a new ear snail, but the others can only call her, not the other way round. She calls the crew "lunar lunatics", apologises for all the misunderstandings and says that she tried to speak up for them. She fears that their own allies have been turned against them, and mentions serum 22, "the black one".
-14. **The deal.** She has arranged a way out through the hole that [[Crunch]] dug. If the crew brings everyone in, the whole Royal Flush Gang will help get Mira out. King says that whoever is in there with her is bad news. Tray stays with Ace, who says he would die out there. Baptiste makes it clear that his own people come first. To Jack she says that "the boss", [[Amareno Capone|Amareno]] (DM), has to get out safely and that nobody else is a priority.
+14. **The deal.** She has arranged a way out through the hole that [[Crunch]] dug. If the crew brings everyone in, the whole Royal Flush Gang will help get Mira out. King says that whoever is in there with her is bad news. Tray stays with Ace, who says he would die out there. Baptiste makes it clear that his own people come first. To Jack she says that "the boss", [[Amareno Capone|Amareno]], has to get out safely and that nobody else is a priority.
 15. **Family matters.** Ace opens a chest full of shells for Jack's shotgun, and Tray heals everybody. Roma has had enough of helping people who took his pan and turned him to stone. Baptiste reminds him that [[Zim]], [[Cade Tigor Cooper|Cade]], Daniel, [[Salvatore]] and Bosco are still out there. Roma gives in, but wants full back tattoos for it, and will beat Jack up afterwards for threatening to put Tray in a chest again.
-16. **Under the helmets.** Ace finds out how the suits are powered and shuts the last ones down. The people inside go limp, their faces burnt and melted. They are alive but do not respond (DM). They have the [[Blackhand]] tattoo.
+16. **Under the helmets.** Ace finds out how the suits are powered and shuts the last ones down. The people inside go limp, their faces burnt and melted. They are alive but do not respond. They have the [[Blackhand]] tattoo.
     - [[Heinz]] was a cook in [[Renzo]]'s crew. Baptiste and Roma know him; one of his dishes was so bad that they scrubbed pots for days.
     - [[Vinegar]] worked in the kitchen with Roma.
     - [[John (Blackhand)|John]] was one of the first people B.O.B met when Mira hired B.O.B to decipher artifacts for Blackhand.
-17. **Baptiste understands.** A sinking feeling comes over him: he realises what Mira is trapped with in the storm. It is [[Obsidian]] (DM). "We have to move fast." Roma is angrier than he has ever been.
+17. **Baptiste understands.** A sinking feeling comes over him: he realises what Mira is trapped with in the storm. It is [[Obsidian]]. "We have to move fast." Roma is angrier than he has ever been.
 18. **Thompson's sword.** Outside, the storm covers a smaller area and is much stronger. A suit crashes and explodes in front of them, and [[The Joker|Joker]] walks out of the sand. King is fighting more suits in the air. Joker throws Baptiste [[Thompson Caneheart|Thompson]]'s sword, which he got from [[Queen]]: do not draw it, just give it back. He adds a small vial of red ink that he lifted from [[Zenzara]], to throw on Thompson's wounds, and points the way. Then he hooks his chains onto a flying suit and is gone.
 19. **Arancia and Ribes.** In a broken building [[Arancia Marlon|Arancia]] fights two suits and [[Ribes Donatelli|Ribes]], who has black veins. "Once I make you snap out of this, I'm gonna kill ya." His "Two Sword Style: Piranha Bite" cuts one of the people in armour in two. [[Brandy Guiseppi|Brandy]] lies unconscious by the wall, and two more pods land outside.
 20. **Brandy.** B.O.B heals her. "How dare you touch me", she says, shoves him away and stumbles off into the storm in the direction Jack points out.
@@ -70,16 +71,16 @@ aliases:
 
 ## Open threads
 
-- **[[Zenzara]]**: has the black veins and fights everyone. The fight has only just begun.
-- **[[Thompson Caneheart|Thompson]]**: unconscious beside that fight. Baptiste has his sword and the red ink for his wounds.
-- **[[Mira the Unbreakable|Mira]] and [[Obsidian]]**: still in the storm. The [[Royal Flush Gang]] will help free her once the crew has brought everyone in.
-- **The people in the suits**: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others from [[Blackhand]] have been turned into husks. Who did it, how, and whether they can be saved is unknown.
-- **Who else is under the black serum**: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Salvatore]] and [[Bosco]] have not been found yet.
-- **[[Daniel]]**: his cocoon is gone from the bar.
-- **[[Amareno Capone|Amareno]]**: [[The Ace|Ace]] wants him out safely before anyone else. Where he is is unknown.
+- **[[Zenzara]]**: has the black veins and fights everyone. The fight has only just begun. *[[Session 041 — Impossible Odds|S41]]: settled: beaten and free of the serum.*
+- **[[Thompson Caneheart|Thompson]]**: unconscious beside that fight. Baptiste has his sword and the red ink for his wounds. *[[Session 041 — Impossible Odds|S41]]: settled: he wakes and has his sword back.*
+- **[[Mira the Unbreakable|Mira]] and [[Obsidian]]**: still in the storm. The [[Royal Flush Gang]] will help free her once the crew has brought everyone in. *[[Session 041 — Impossible Odds|S41]]: the storm is over. Obsidian has run her through; her fate is open.*
+- **The people in the suits**: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others from [[Blackhand]] have been turned into husks. Who did it, how, and whether they can be saved is unknown. *[[Session 041 — Impossible Odds|S41]]: Nikolai has the suits in the town blown up. Whether these three were still inside was not said.*
+- **Who else is under the black serum**: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Salvatore]] and [[Bosco]] have not been found yet. *[[Session 041 — Impossible Odds|S41]]: Rhum and Gin are. Cade, Salvatore and Bosco are not, and Zim is carried to safety unconscious.*
+- **[[Daniel]]**: his cocoon is gone from the bar. *[[Session 041 — Impossible Odds|S41]]: still missing.* *[[Session 043 — Dinner with the Families|S43]]: still missing.*
+- **[[Amareno Capone|Amareno]]**: [[The Ace|Ace]] wants him out safely before anyone else. Where he is is unknown. *[[Session 041 — Impossible Odds|S41]]: settled: saved from Limonte, and on his way out of the town.*
 - **[[Brandy Guiseppi|Brandy]]**: on her way to the bar alone, through the storm.
-- **[[Arancia Marlon|Arancia]]**: owes Baptiste a favour in the West Blue.
-- **The lost gear**: Roma's pan and spice jar, B.O.B's armour, weapons and goggles, and Jack's rifle and second revolver.
+- **[[Arancia Marlon|Arancia]]**: owes Baptiste a favour in the West Blue. *[[Session 043 — Dinner with the Families|S43]]: he is on the *Omerta* with the families; the favour is still open.*
+- **The lost gear**: Roma's pan and spice jar, B.O.B's armour, weapons and goggles, and Jack's rifle and second revolver. *[[Session 041 — Impossible Odds|S41]]: Amareno says that the spice jar was stowed somewhere in the bar.*
 - **The papers for Linus**: the Lunafang and Aegir pages have been taken, and Baptiste does not have them back.
 
 ## Loot & changes
@@ -88,7 +89,7 @@ aliases:
 - **B.O.B:** the Armor of Sorrow and two hand axes.
 - **Roma:** a metal "Kura 3" rolling pin that takes on his cold, and flour.
 - **Jack:** a sawed-off shotgun with a blade, plenty of shells, one revolver and a new ear snail.
-- **Lost:** the vials of serum 22 and 33 and the black injections are broken, the Lunafang and Aegir papers are taken (DM), and the crew's old weapons and armour are gone.
+- **Lost:** the vials of serum 22 and 33 and the black injections are broken, the Lunafang and Aegir papers are taken, and the crew's old weapons and armour are gone.
 - **All four PCs:** healed to full by Tray before they leave the bar.
 
 ## Links

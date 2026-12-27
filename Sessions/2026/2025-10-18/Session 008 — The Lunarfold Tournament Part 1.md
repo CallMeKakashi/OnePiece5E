@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-10-18
 session_order: 8
@@ -72,7 +73,7 @@ Cross-session ledger: [[Open Threads]].
 - **[[The Black Ledger of Director Delroth Halward|Halward's ledger]]**: [[The Black Ledger of Director Delroth Halward]] was aboard the first ship and is lost with it. "When we find our ship, we'll get our first clue."
 - **Rokushiki**: Veyl owes Bob an explanation of the technique he used.
 - **Puzzle box**: Bob's long-term project (at least 100 days). Update ([[Session 017 — Agony of Choas|S17]]): still unsolved.
-- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain.
+- **Second Fleet**: Bob's mission to learn what happened to Goro's fleet. Update ([[Session 025 — Fire Storm|S25]]): [[Droven Calligos|Droven]] says the same mist took the old man and his captain. Update ([[Session 041 — Impossible Odds|S41]]): Goro is found, turned into the beast called [[Chained Wolf-Beast|Greyhound]].
 - **Finals**: **Resolved** in [[Session 009 — The Lunarfold Tournament Part 2|Part 2]]: Malphas beat Veyl, Roma beat Bob, and Baptiste beat Malphas.
 
 ## Loot & changes

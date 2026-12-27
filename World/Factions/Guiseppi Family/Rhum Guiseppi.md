@@ -49,6 +49,10 @@ Nothing established in play.
 
 - A recording shows that he shot [[Lorenzo Capone]], with black veins spreading up his neck. [[Amareno Capone|Amareno]] wants him dead for it, controlled or not. Is held in the [[West Town]] bar and then released with the family ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 42
+
+- Attacks [[Bosco]] with ink blades, black veins all over his face, and is beaten unconscious. [[Matthew -The Jack- Burgess|Jack]] wants to shoot him; [[Baptiste]] and [[Salvatore]] stop it. Salvatore takes him to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

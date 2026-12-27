@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-10-12
 session_order: 6
@@ -68,13 +69,12 @@ aliases:
   - RyeNera heals and raises zombies from the graves. Roma grabs the remote (02:02) and swipes at a healing tendril but **misses**, and **Ben kills the amalgam** (02:23).
 - **Aftermath (02:26–02:52)**:
   - Veyl got the workers, many of them children, off the island on merchant ships.
-  - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). The DM confirms it has a **Klabautermann** that went looking for its old crew.
+  - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). It has a **Klabautermann** that went looking for its old crew.
   - They search Hallow's body and his office. Daniel and Ben burn the bodies.
   - The other buildings are sealed and need ID cards, and breaking the doors fails.
 - **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
 - **Level 4 (03:02–03:35)**: Roma takes Berserker. Malphas takes the Mobile feat. B.O.B. takes Fey Touched (Misty Step, Silvery Barbs).
 - **Island destroyed (03:36)**: once they're safely at sea, Roma presses the red button. The core collapses inward and Callisto sinks completely.
-- **Post-session OOC**: they plan the crew ranking bracket, which is played in [[Session 008 — The Lunarfold Tournament Part 1]]. From about 03:38 to 03:55 the audio is unusable.
 - **Sixfold and the Spiders**: [[Vireth]] had sent the [[Sixfold]] after the eight original Spiders.
 - **[[Hallow]]** was a survivor of Borealis.
 - **Frame-up**: Hallow tells the crew "this gets blamed on you".
@@ -83,14 +83,14 @@ aliases:
 
 ## Open threads
 
-- **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island (DM, 2026-10-02). "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *[[The First Ship|Haruki's Moon]]*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update (DM, 2026-12-24): the crew got the ship back before leaving W.G.A.R.
+- **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island. "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *[[The First Ship|Haruki's Moon]]*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update: the crew got the ship back before leaving W.G.A.R.
 - **[[Alice]] at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
 - **Kylas**: Daniel's contact, to be told about the Doctor. Who is Kylas?
 - **Zephia**: "what's happening with Zephia"; unidentified.
-- **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded; DM, 2026-10-02).
+- **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded).
 - **Ring flare**: what set off the rings, and how is that tied to the earlier island's destruction? **Update**: the box holds two [[Rings of Aegir]] (Kirro's and the North Blue ring); in [[Session 010 — Sea of Nightmares|Episode 10]] they feed shared nightmares, and Baptiste now wears them.
 - **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]].
-- **Bank journal**: **Confirmed** — it is [[The Black Ledger of Director Delroth Halward|Halward's ledger]], lost aboard the first ship ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]; DM, 2026-10-01).
+- **Bank journal**: **Confirmed** — it is [[The Black Ledger of Director Delroth Halward|Halward's ledger]], lost aboard the first ship ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Loot & changes
 

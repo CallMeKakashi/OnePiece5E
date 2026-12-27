@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 type: event
 status: draft
 in_world_label: "Past midnight of 1478-26moon"

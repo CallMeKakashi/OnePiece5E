@@ -21,7 +21,7 @@ foundry_live_slug: "guard"
 
 ## Appearances
 
-- **Random encounters** — add `[[Sessions/…]]` when a specific fight uses this stat block.
+- **Random encounters** — add `…` when a specific fight uses this stat block.
 
 ## Related
 

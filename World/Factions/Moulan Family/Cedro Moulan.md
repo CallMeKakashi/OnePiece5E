@@ -35,6 +35,14 @@ Nothing established in play.
 
 - Is in the [[West Town]] bar with the Capones and the other families while the crew is held there ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 42
+
+- Tries to calm [[Ju Lee Caneheart|Julie]] at a farm in [[West Town]] and carries [[Zim]] to safety. Tells [[Baptiste]] that he remembers him, and asks him to come and find him later ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Asks [[Baptiste]] a favour ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Moulan Family]]

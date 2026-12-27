@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-02-15
 session_order: 20
@@ -34,7 +35,7 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 20 - Price of Freedom Part 1]]), which is mostly garbled, so this is grilled with the DM on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 20 - Price of Freedom Part 1]]. The prep below is not canon.
 
 1. **Departure.** The crew raises its own flag at last and leaves a spare flag with [[Riff Sin]].
 2. **Freefield.** They stop for ship repairs and supplies, including materials to reinforce the cage for their pets (the sabre-toothed tiger and the other animals from Decibella).
@@ -48,7 +49,7 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 Cross-session ledger: [[Open Threads]].
 
 - **Bramble's quote**: 20 million bargained to 10 million; superseded by Mitch's bounty in Part 2.
-- **The crew's flag**: design not recorded.
+- **The crew's flag**: design unknown.
 - **Riff's spare flag**: left with Riff on Decibella.
 
 ## Loot & changes

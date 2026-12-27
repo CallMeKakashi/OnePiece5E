@@ -51,6 +51,10 @@ At some point, Cane was captured by Germa and turned into a living weapon — a 
 
 - Reported missing; [[Serica Corven|Serica]] had a run-in with him a couple of years back ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
+## Episode 42
+
+- Is [[Obsidian]]. [[Baptiste]] recognises him by the black blades that only he can conjure. [[Dr Nikolai Tesla|Nikolai]] calls him his creation and claims control over him. For a moment he seems to want to go with Baptiste's void, then shoves Baptiste away ([[Session 041 — Impossible Odds|Episode 42]]).
+
 ## Related
 
 - [[Blackhand (Cyber)]] — weaponized cyborg form

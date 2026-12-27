@@ -170,7 +170,7 @@ Engineer and armorer of [[Blackhand Cane]]'s crew.
 ### After Spirit Cliff
 
 - **Interlude** ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]): her condition is stabilizing at the Armada, though she is still frail. "Linn" ([[Linus Marrow]]) reveals he once knew her father and has the contacts to take her back to her home island for answers.
-- **[[Episode 06 - Hallow's End]]**: [[Roma]] harvests two tendrils and the fibre layer of the amalgam [[RyeNera]], whose regenerative properties are meant to help heal her or reinforce the Dreadnaught frame (DM, 2026-09-26; transcript "Sathlia").
+- **[[Episode 06 - Hallow's End]]**: [[Roma]] harvests two tendrils and the fibre layer of the amalgam [[RyeNera]], whose regenerative properties are meant to help heal her or reinforce the Dreadnaught frame.
 
 ### 🪶 Saplea’s Logbook — Entry #375 (Setting Sail for Ambercrest)
 
@@ -206,7 +206,7 @@ Engineer and armorer of [[Blackhand Cane]]'s crew.
 
 ## Episode 2
 
-- Integrates looted chain mail into the Dreadnaught suit (AC increase per table ruling). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[Spirit Cliff]]. Makes progress on the puzzle box (6 of 100) ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Integrates looted chain mail into the Dreadnaught suit (AC increase). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[Spirit Cliff]]. Makes progress on the puzzle box (6 of 100) ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 - [[Sora]] leaves and gives her the map and navigation supplies. Sells the scale mail for 75,000 berries ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3

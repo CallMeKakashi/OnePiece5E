@@ -10,6 +10,7 @@ Bestiary entries only. Named NPCs live under [[World/World|World → Factions]].
 ## Creatures
 
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] — `yrjFsMStzWJiKXHF`
+- [[Monster Manual/Arena Lion|Arena Lion]] — stats TBD
 - [[Monster Manual/Ashscale Basilisk|Ashscale Basilisk]] — `NqTof1VIUi3bJVst`
 - [[Monster Manual/Bandit|Bandit]] — `diBH6dpz61G1xwp1`
 - [[Monster Manual/Berserker|Berserker]] — `xDMuyLj9J452tlmS`
@@ -18,13 +19,19 @@ Bestiary entries only. Named NPCs live under [[World/World|World → Factions]].
 - [[Monster Manual/Cave Crawler|Cave Crawler]] — stats TBD
 - [[Monster Manual/Cave Render|Cave Render]] — `NQiGWCArGHEH7Lux`
 - [[Monster Manual/Chained Wolf-Beast|Chained Wolf-Beast]] — stats TBD
+- [[Monster Manual/Core Chimera|Core Chimera]] — stats TBD
+- [[Monster Manual/Crystal Dragon|Crystal Dragon]] — stats TBD
 - [[Monster Manual/Crystalback Scorpion|Crystalback Scorpion]] — `Utpk8zEWkpHT7uGT`
 - [[Monster Manual/Dust Scorpion|Dust Scorpion]] — stats TBD
+- [[Monster Manual/Empty Mugen Armour|Empty Mugen Armour]] — stats TBD
 - [[Monster Manual/FarmBull|FarmBull]] — `bzBYmX7vWYudV17N`
 - [[Monster Manual/FarmPig|FarmPig]] — `e5oRsFiw5cfVq8Nv`
+- [[Monster Manual/Flying Armour Suit|Flying Armour Suit]] — stats TBD
+- [[Monster Manual/Ganymede Risen Corpse|Ganymede Risen Corpse]] — stats TBD
 - [[Monster Manual/Giant Boar|Giant Boar]] — `E10F2cpzhllbb5zm`
 - [[Monster Manual/Giant Crab|Giant Crab]] — `GnSbCLwJw8Bxd1Ag`
 - [[Monster Manual/Giant Crocodile|Giant Crocodile]] — `E2L8BhFVecDOvaSB`
+- [[Monster Manual/Giant Tentacled Sea Monster|Giant Tentacled Sea Monster]] — stats TBD
 - [[Monster Manual/Grave Zombie|Grave Zombie]] — stats TBD
 - [[Monster Manual/Grinner|Grinner]] — `dxxlqQu3zsnOlp9E`
 - [[Monster Manual/Guard|Guard]] — `ASlnccsDE7c1MDdg`, `wtu91Hso7gbLR3ai`, `dN9eH9SgnDWeNOI5` (Tenor Guard)
@@ -35,6 +42,7 @@ Bestiary entries only. Named NPCs live under [[World/World|World → Factions]].
 - [[Monster Manual/Lumafang-Dosed Fighter|Lumafang-Dosed Fighter]] — homebrew, no Foundry actor
 - [[Monster Manual/Mafia Grunt|Mafia Grunt]] — `qMhQXYWwtS6QlUq2`
 - [[Monster Manual/Mechanical Copy|Mechanical Copy]] — stats TBD
+- [[Monster Manual/Mechanical Factory Arm|Mechanical Factory Arm]] — stats TBD
 - [[Monster Manual/Palm-Covered Creature|Palm-Covered Creature]] — stats TBD
 - [[Monster Manual/Panther|Panther]] — `iPHfCPpyeUGmR1VG`
 - [[Monster Manual/Pump-Up Pirate|Pump-Up Pirate]] — `sy744KahQl2eSAPq`
@@ -54,3 +62,5 @@ Bestiary entries only. Named NPCs live under [[World/World|World → Factions]].
 - [[Monster Manual/Westtown Burrower|Westtown Burrower]] — stats TBD
 - [[Monster Manual/White G-45 Armor|White G-45 Armor]] — stats TBD
 - [[Monster Manual/Wolf|Wolf]] — `jE3p3AQZv2MXf1G3`
+- [[Monster Manual/Yokai Bound Figure|Yokai Bound Figure]] — stats TBD
+- [[Monster Manual/Yokai Ogre|Yokai Ogre]] — stats TBD

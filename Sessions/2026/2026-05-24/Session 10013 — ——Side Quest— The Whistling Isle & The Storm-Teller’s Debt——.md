@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-24
 session_order: 10013
@@ -26,7 +27,7 @@ aliases:
 
 ## Actual play outcomes
 
-> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+> No transcript exists. The prep below is not canon.
 
 1. The Wind Oracle is found.
 2. [[Gale-Bite Roci]] is beaten and lives.

@@ -21,7 +21,7 @@ foundry_live_slug: "giant-crocodile"
 
 ## Appearances
 
-- **Unused** — add `[[Sessions/…]]` when first deployed.
+- **Unused** — add `…` when first deployed.
 
 ## Related
 

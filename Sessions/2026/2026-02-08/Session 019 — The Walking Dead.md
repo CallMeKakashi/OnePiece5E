@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-02-08
 session_order: 19
@@ -34,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 19 - The Walking Dead]]), grilled with the DM on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 19 - The Walking Dead]]. The prep below is not canon.
 
 1. **The Davy Back Fight finishes (the crew wins 3-0; three games, starting in [[Session 018 — Gentle Giant Pirates|S18]] with Bob over Facade, the first bout of Game 1).** Devil fruit powers were banned in the first game only.
    - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the [[Cursed Bloodstone]] (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
@@ -52,7 +53,7 @@ aliases:
 5. **The twin hunt.** Roma and Bob (Malphas does not join) follow her blood trail with Detect Magic. Bob jumps off a cliff and Roma follows. The trail runs out to sea, with days of ocean that way, so they turn back. The rest of the night is spent getting high with the island's panthers.
 6. **The helm.** Malphas touches the ship's helm and tells the spirit of the ship they will let it go eventually, but for now it should stay.
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - The crew's "dog" and "wolf" are both [[Luu]], who stays with [[Baptiste]].
 - [[Roma]] gains a cooking ability: anyone who eats the food regains an extra 1d8.
@@ -64,10 +65,10 @@ Cross-session ledger: [[Open Threads]].
 
 - **Dravos**: works with the crew for now, to reach Droven in the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed.
 - **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on [[Noosehold]] and [[Calder Voss|Voss]] says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): [[Linus Marrow|Linus]] and Dravos free him.
-- **[[Lady Soefra Anthem|Soefra]]**: escaped; the trail ended at sea, so she is still loose and probably has some Anthem troops (DM, 2026-12-25).
+- **[[Lady Soefra Anthem|Soefra]]**: escaped; the trail ended at sea, so she is still loose and probably has some Anthem troops.
 - **Riff**: stays on Decibella; Roma's attempt to take him is closed unless the twin is found.
 - **Facade's creator**: Facade cannot recall the name of whoever mended him after the blowup.
-- **Cline**: Baptiste warned Fenris that anything to do with the Sixfold is going to be difficult.
+- **Cline**: Baptiste warned Fenris that anything to do with the Sixfold is going to be difficult. Update ([[Session 042 — A Somber Retreat|S42]]): Cline is hiding on the crew's ship.
 
 ## Loot & changes
 

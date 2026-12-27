@@ -37,7 +37,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 30
 
-- Was with Simon when the Jackson parents were killed (DM) ([[Session 030 — Something Are A Miss|Episode 30]]).
+- Was with Simon when the Jackson parents were killed ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Episode 31
 
@@ -53,12 +53,16 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 39
 
-- Waits for the crew before large gates in [[Ganymede]] to stall them. Knocks [[Matthew -The Jack- Burgess|Jack]] down, is stunned by [[Baptiste]], then merges with a tiger of smoke, [[Byakkōmaru]] (DM): spectral claws, a longer reach and Haki. The fight is unfinished ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Waits for the crew before large gates in [[Ganymede]] to stall them. Knocks [[Matthew -The Jack- Burgess|Jack]] down, is stunned by [[Baptiste]], then merges with a tiger of smoke, [[Byakkōmaru]]: spectral claws, a longer reach and Haki. The fight is unfinished ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
 
 - Two of her four arms turn out to be mechanical; [[B.O.B]] and [[Roma]] knock them off. She beats B.O.B, [[Baptiste]] and Roma down, but [[Matthew -The Jack- Burgess|Jack]] presses the button she was crawling to. She smiles and faints ([[Session 039 — Paint it Black|Episode 40]]).
 - [[The Joker]] wants to kill her and cuts her hand. The crew takes her along until small blue arms pull her into the ground. Alive ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 44
+
+- Is on board the ship that takes [[Simon The One Armed Tyrant|Simon]] away ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

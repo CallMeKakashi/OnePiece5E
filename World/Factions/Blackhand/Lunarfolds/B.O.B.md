@@ -31,9 +31,9 @@ foundry_live_slug: "b-o-b-old"
 
 [[Lunarfolds]] PC — scholar.
 
-**Latest session:** Pack fight vs **[[Ashscale Basilisk|Ashscale Basilisks]]** (Brook Town ravine) with [[Matthew -The Jack- Burgess|Jack]] and [[Daniel]] — transcript pending.
+**Latest session:** Pack fight vs **[[Ashscale Basilisk|Ashscale Basilisks]]** (Brook Town ravine) with [[Matthew -The Jack- Burgess|Jack]] and [[Daniel]].
 
-**Prior:** Airship crash — slew **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** and **[[Carrion Stalker|Carrion Stalkers]]** with [[Roma]] and [[Tray]] (transcript pending).
+**Prior:** Airship crash — slew **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** and **[[Carrion Stalker|Carrion Stalkers]]** with [[Roma]] and [[Tray]].
 
 **Ravine collapse:** Buried when the ravine collapsed; unconscious for nearly three weeks at [[Linus Marrow|Linus]]'s clinic ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
 
@@ -128,12 +128,12 @@ Nothing established in play.
 ## Episode 26
 
 - Holds out longest against Mira (1 HP after a throw) and breathes toxic fumes on her as a hex. Goes unconscious to Mira, is healed by Tray, and avoids Julie ([[Session 026 — Daliance of Hearts|Episode 26]]).
-- Gains three levels over a month-long time skip and takes Armament Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Armament Haki ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
 - Takes Thompson's orders to Westtown with Roma and Tray (his bong does nothing to Tray). Remembers Mira's lesson and uses Armament Haki on his halberd on purpose for the first time, which stops the creatures regenerating (7 Haki points left). Kills 3, feeds Roma his blood and casts protection from evil and good on him to break the fear, and is saved by Roma from the amalgamation. Meets Zim disguised as "Sato" and reports to Thompson ([[Session 027 — Testing Tempers|Episode 27]]).
-- Is healed by Tray, clothes and all, and hears Thompson's warning about Jack (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
+- Is healed by Tray, clothes and all, and hears Thompson's warning about Jack ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 29
 
@@ -175,12 +175,60 @@ Nothing established in play.
 ## Episode 40
 
 - Hacks off one of [[Zara Tideborn|Zara]]'s mechanical arms and heals [[Roma]] with Lay on Hands before he is knocked out. Helps throw Zara at [[Baptiste]] ([[Session 039 — Paint it Black|Episode 40]]).
-- Tells [[The Joker]] that he will need an hour or so to remember how many people he has killed. Gets out of [[Ganymede]] with Baptiste's help and is healed by [[Zenzara]]'s tattoos (DM) ([[Session 039 — Paint it Black|Episode 40]]).
+- Tells [[The Joker]] that he will need an hour or so to remember how many people he has killed. Gets out of [[Ganymede]] with Baptiste's help and is healed by [[Zenzara]]'s tattoos ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 41
 
 - Has lost his armour, weapons and [[Hallow]]'s goggles. Takes the Armor of Sorrow and two hand axes, and is the first to see that there are people inside the suits ([[Session 040 — My Foe|Episode 41]]).
 - Recognises [[John (Blackhand)|John]], whom he met when [[Mira the Unbreakable|Mira]] hired him to decipher artifacts for [[Blackhand]]. Heals [[Brandy Guiseppi|Brandy]], who shoves him away ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Wins over [[Zenzara]]'s snakes with a potion and heals her. Brings [[Roma]] out of Julie's control with a drop of his blood. His cure does not work on [[Gin Guiseppi|Gin]]'s black veins ([[Session 041 — Impossible Odds|Episode 42]]).
+- Finds the commander he was sent to look for: [[Goro]]. Cuts Goro's tendons so that Roma can finish the fight ([[Session 041 — Impossible Odds|Episode 42]]).
+- Spends the last of his healing on [[Baptiste]] and goes to stand beside [[Thompson Caneheart|Thompson]] against [[Obsidian]], sure that it is the end ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Lets [[Roma]] throw him overboard to catch fish, sinks when the rope snaps, and is lifted out in a net by [[Bessy Jr|Bessie]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Works out who [[Obsidian]] is from his blade and his powers. Steps too close to [[Cline The Plague|Cline]], and his toes begin to boil ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Tries to hold [[Baptiste]] when the rings pull him down. Fetches ingredients from the *Omerta* for [[Roma]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Gets a polearm handle and a glove from [[Nerolo Donatelli|Nerolo]], to mount his two hand axes on one weapon. Is hooked on the News Coo's bounty cards and hides a rare Roma in his armour ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Fights the sea monster with his axes when it goes for [[Bessy Jr|Bessie]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Recognises Kanto of the [[Shadow Guild]] at the docks of [[Meridian Island]], and warns [[Baptiste]] that his dragon can sniff out the [[Rings of Aegir|rings]] ([[Session 044 — Odds on Roma|Episode 45]]).
+- Apologises to [[Tyrell]] for [[Roma]], then plans with Roma to bet on Tyrell and throw the fight. Asks to be put into other fights as well ([[Session 044 — Odds on Roma|Episode 45]]).
+- Spars with Roma in his bloodhound form and offers him his gauntlet. Is to take part in a drinking contest with Tyrell ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Haggles over a shield at [[Bramble & Brothers|Bramble]]'s armoury and leaves with a toy one that works as a frisbee ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Plays a blind man in front of Crowe's Elite Guards so that [[Baptiste]] can save [[Bessy Jr|Bessie]]. Gets a crossbow bolt through the leg ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Carries the medical supplies for [[Zim]], gets the cuffs of [[Seastone and Seastone Items|seaprism stone]] that [[Tray]] was wearing, and slaps him awake ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Has a bounty of 101 million bellies as "Death Knight" ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Gets a cutlass over the head as a prisoner at [[Crowe's Manor]]. Hides the crew with his mist, is found by a guard in the garden, asks for the bathroom and lures the guard to the others ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Takes a guard's cutlass and knocks out one of the men next to [[Andrew Crowe]]'s box ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Jumps through the window of the arena with his cutlass, which shatters, and lands on his face ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Recognises [[Kanto]] in the chest of the dragon and lands three heavy hits on it. Finds his charred body and throws the ashes into the air ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Asks [[Kyle Sollen|Kyle]] for a cheap shield, without success. Wants to look for pets in the forest for [[Cade Tigor Cooper|Cade]]'s birthday ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] a floor full of animals, together with [[Baptiste]]. Invites [[Tray]] to the heist by accident ([[Session 049 — Beware the Cross|Episode 49]]).
+- Breaks into the armourer's shop and takes a shield. The money that he leaves for it falls into a drain ([[Session 049 — Beware the Cross|Episode 49]]).
+- Fetches [[Bessy Jr|Bessie]] from the [[Calm Belt]] and tells nobody. Hides the crew in his mist as they board the Marine warship ([[Session 049 — Beware the Cross|Episode 49]]).
+- Is hit hard by the lieutenant's scream. Her song makes him hear his mother, who wants wood chopped, and he gives [[Thompson Caneheart|Thompson]] two heavy blows. A Marine's bullet brings him back to himself ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

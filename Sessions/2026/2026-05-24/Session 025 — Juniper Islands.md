@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-24
 session_order: 25

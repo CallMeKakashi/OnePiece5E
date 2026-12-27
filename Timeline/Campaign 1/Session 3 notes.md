@@ -16,7 +16,7 @@ sources:
 - The ringing **Den Den Mushi** is found behind a set of barrels, tucked away in the shadows of the lower deck.
     
 - The snail has a twisted expression — **wide eyes and a sinister smirk**, reflecting the unsettling personality of its owner.
-- ![[DALL·E 2025-03-26 08.45.27 - A One Piece-style character named Dr. Nikolai Vasiliev, a tall, thin man with a gaunt face, sharp cheekbones, and slicked-back white hair. He has pale.webp]]
+- 
     
 
 ---
@@ -253,4 +253,3 @@ He attempts to manipulate Pasha, warning him that **Judge Vinsmoke** is displeas
 
 
 ## References
-![[DALL·E 2025-03-26 08.38.49 - A One Piece-style character named Grinjaw, a tall and rugged pirate captain with a wild grin, gold-rimmed teeth, and a rough, patchwork coat. He has a.webp]]![[DALL·E 2025-03-25 21.16.58 - A One Piece-style generic pirate crew member from Grinjaw's crew, dressed in mismatched pirate attire with a bandana, torn vest, and patched pants. He.webp]]

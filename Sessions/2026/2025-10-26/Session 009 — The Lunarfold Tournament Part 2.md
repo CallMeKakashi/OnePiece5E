@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-10-26
 session_order: 9
@@ -91,14 +92,14 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - **The device**: a Marine-held device that permanently removes a devil fruit's power; Zim is asking her Loguetown contact where it is. Update ([[Session 017 — Agony of Choas|S17]]): Zim infiltrated [[G-45]] (Spirit Cliff) for it and was caught; [[Calder Voss|Voss]] plans a hearing then execution. Update ([[Session 022 — The Missing Piece|S22]]): Zim is freed; Linus says the Marines are building the device.
-- **Vireth heading south**, probably after Cline. Update ([[Session 013 — The Reaper|S13]]): Vireth strikes [[Marine Base G-5-5]] in the South Blue.
+- **Vireth heading south**, probably after Cline. Update ([[Session 013 — The Reaper|S13]]): Vireth strikes [[Marine Base G-5-5]] in the South Blue. Update ([[Session 042 — A Somber Retreat|S42]]): Cline is on the crew's ship; there is no trace of Vireth. *[[Session 045 — Shatter the Dome|S45]]: [[Cline The Plague|Cline]] has a [[Vivre Card|vivre card]] for him; it points north.*
 - **[[Alice]] lead**: the white-haired, red-eyed flyer seen at the North Blue Marine post Droven attacked. Update ([[Session 017 — Agony of Choas|S17]]): Droven was captured while rescuing [[Alice]]; sightings point to the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice is found.
 - **Serica vs Zim**: did Zim know what the fruit was when she sent "him" there? Accusation only.
 - **Zim's price** to Malphas is still unnamed.
 - ~~**Get in contact with Lin** ([[Roma]] to do it at some point).~~ Closed by [[Session 022 — The Missing Piece|Session 22]].
 - **Daniel's favour**: Baptiste owes him a job (not against the Sixfold or Blackhand).
-- **Veyl–Baptiste rift** over how Zim was treated: partly healed by S13. They are on good terms, but Veyl still thinks Baptiste is unnecessarily cruel (DM, 2026-10-02).
-- **Blackhand Cane missing.** Update ([[Session 025 — Fire Storm|S25]]): Droven says the mist took the old man.
+- **Veyl–Baptiste rift** over how Zim was treated: partly healed by S13. They are on good terms, but Veyl still thinks Baptiste is unnecessarily cruel.
+- **Blackhand Cane missing.** Update ([[Session 025 — Fire Storm|S25]]): Droven says the mist took the old man. Update ([[Session 041 — Impossible Odds|S41]]): he is [[Obsidian]].
 - **Bob and Ronan**: Bob's Ronan is half of Vireth, and Bob hasn't made the connection.
 
 ## Loot & changes
@@ -120,7 +121,7 @@ Cross-session ledger: [[Open Threads]].
 
 ## Session ↔ episode note
 
-Completes the ranking tournament from [[Session 008 — The Lunarfold Tournament Part 1]]. At the end the DM says Zim wasn't meant to appear yet, and that [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Saplea are now NPCs with their own side stories: Saplea is unconscious and "Linn" ([[Linus Marrow]]) is trying something. News now comes from the worldwide **World Economy News**, not the East Blue Herald.
+Completes the ranking tournament from [[Session 008 — The Lunarfold Tournament Part 1]]. At the end Saplea is unconscious and "Linn" ([[Linus Marrow]]) is trying something. News now comes from the worldwide **World Economy News**, not the East Blue Herald.
 
 ## Prep (before play)
 

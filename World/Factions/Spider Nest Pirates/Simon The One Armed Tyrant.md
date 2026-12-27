@@ -19,7 +19,7 @@ foundry_live_slug: "simon-tideborn"
 
 ## Description
 
-**Simon Tideborn**, the current **Tyrant** of the Spider's Nest. He took the title ("The One Armed Tyrant") after killing the previous Tyrant, **Silas** (DM, 2026-09-26). Older vault notes called Simon "formerly known as Silas"; that was wrong. Wears round glasses and carries prayer beads; his left arm is a stump.
+**Simon Tideborn**, the current **Tyrant** of the Spider's Nest. He took the title ("The One Armed Tyrant") after killing the previous Tyrant, **Silas**. Older vault notes called Simon "formerly known as Silas"; that was wrong. Wears round glasses and carries prayer beads; his left arm is a stump.
 
 ## Role
 
@@ -47,19 +47,19 @@ Nothing established in play.
 
 ## Episode 31
 
-- Arrives at the Jacksons' farm and kills the children (DM) ([[Session 031 — A walk through the town|Episode 31]]).
+- Arrives at the Jacksons' farm and kills the children ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Episode 32
 
-- Comes down into the warehouse with Zara and blows it up; had sealed Daniel in the crate and taken Daniel's legs (DM) ([[Session 032 — Spider's Head|Episode 32]]).
+- Comes down into the warehouse with Zara and blows it up; had sealed Daniel in the crate and taken Daniel's legs ([[Session 032 — Spider's Head|Episode 32]]).
 
 ## Episode 33
 
-- Came for Daniel because Daniel turned Simon's people against him (DM) ([[Session 033 — In the wild|Episode 33]]).
+- Came for Daniel because Daniel turned Simon's people against him ([[Session 033 — In the wild|Episode 33]]).
 
 ## Episode 35
 
-- Comes to the West Town docks for Salvatore and Bosco (DM), conjures yokai and fights them and the crew ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Comes to the West Town docks for Salvatore and Bosco, conjures yokai and fights them and the crew ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 - Clashes Conqueror's Haki with Baptiste, says he will not kill Baptiste today and asks after his brother Daniel ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 - Withdraws, lifted away by hands in a blue mist ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
@@ -82,6 +82,14 @@ Nothing established in play.
 
 - Finishes [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spiders' tale]] over the speakers: the eldest comes back too late, the others are maimed, and he promises that no one will tear the family apart again ([[Session 039 — Paint it Black|Episode 40]]).
 - Leaves the crew a recording of [[Rhum Guiseppi|Rhum]] shooting [[Lorenzo Capone]] as a "present", then blows up [[Ganymede]]. [[Amareno Capone|Amareno]] vows to make him pay ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 43
+
+- Appears in person on the deck of the crew's ship, in white, with a rosary in his hand: "Pirates from the moon, you have a guest on board" ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Gives the crew four months to gather its allies, and one month to reach [[Krake's Maw]] for [[🎶 Red — “The Songbird of the Black Comet”|Red]], whose bounty poster he leaves on the sail. His Haki makes [[Vodka Guiseppi|Vodka]] collapse. Leaves on a ship that disappears, with [[Zara Tideborn|Zara]] and [[Chloe]] on board ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Live sheet (Foundry)
 

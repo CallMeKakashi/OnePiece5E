@@ -53,3 +53,19 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 ## Episode 41
 
 - [[Baptiste]] still has his three rings after the storm. The old text about them has been taken (DM) ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 44
+
+- Pull [[Baptiste]] down while [[Simon The One Armed Tyrant|Simon]] stands on the crew's deck. He closes his astral arms round them. The crew decides to keep them apart from each other ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- [[B.O.B]] warns [[Baptiste]] that the dragon of Kanto ([[Shadow Guild]]) can sniff the rings out, even when they are hidden ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- **The vessel is [[Cline The Plague|Cline]].** The rings shake and glow purple in [[Baptiste]]'s pocket when he comes near him, and calm down when he steps back. [[Linus Marrow|Linus]] wants them kept away from him ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 48
+
+- [[Kanto]]'s dragon wants them and tells [[Baptiste]] that he does not hold the power necessary for them. They tear loose from his chest and fly towards it; he drags them back with a black hole. After the fight they glow for a moment ([[Session 047 — Unleash the Beast|Episode 48]]).

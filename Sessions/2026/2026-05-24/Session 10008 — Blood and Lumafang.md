@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-24
 session_order: 10008
@@ -21,11 +22,11 @@ aliases:
 
 ## Where/When
 
-The Underdocks of Port Tenebra, a few years before the campaign.
+The Underdocks of Port Tenebra, a few years before the main story.
 
 ## Actual play outcomes
 
-> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+> No transcript exists. The prep below is not canon.
 
 1. [[Captain Reddan Korr]] dies.
 2. The serum shipment inside the ship is taken and destroyed.

@@ -47,7 +47,7 @@ Devil Fruit: [[Kaze Kaze no Mi]].
 
 ## Backstory
 
-### Mira's Journey (player-posted stories)
+### Mira's Journey
 
 - **Part 1** — As a starving five-year-old in war-torn [[Vruvia]] during the Unity War, Mira stabs a Marine named Eulisis ([[Blackhand Cane]]); he feeds her and resolves to take her with him against orders, over his comrade [[Horus]]'s objections. Full text: [[[Backstory] Mira — Journey Part 1]].
 - **Part 2** — As a young woman, Mira descends on a raider ship, frees the boy Shu, his cousin [[Tray]] and a rescued baby (named Ju Lee), takes them as her first crew and flies them home to Blackwater. Full text: [[[Backstory] Mira — Journey Part 2]].
@@ -105,7 +105,7 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 - Lands from the sky in the waterfall cave, hugs Baptiste ("one of us") and takes the crew to Yorktown. A Blackhand fleet commander with a wind Logia, fishman kung fu with Haki, and the Black Hand flag on her ship. Her spy unit has gone silent and she sent Akira to North Blue without word back.
 - Introduces the crew to the Giuseppes and trains the party at the training grounds, beating Baptiste, Bob, Roma, Jack and Cade in turn. Her Conqueror's Haki drops all but Baptiste, and she says he may have potential in it. Orders them to train without Devil Fruit powers. Learns from Baptiste that Linus is on the island and vows to pound him once she gets her hands on him ([[Session 026 — Daliance of Hearts|Episode 26]]).
-- Baptiste once belonged to her spy unit, mostly operating alone (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Baptiste once belonged to her spy unit, mostly operating alone ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 28
 
@@ -118,7 +118,7 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 ## Episode 31
 
 - Confronts Baptiste over the newspaper and sends the crew to Brooktown ([[Session 031 — A walk through the town|Episode 31]]).
-- Tells Baptiste to keep Roma aboard until Roma can control the power (DM, 2026-12-25) ([[Session 031 — A walk through the town|Episode 31]]).
+- Tells Baptiste to keep Roma aboard until Roma can control the power ([[Session 031 — A walk through the town|Episode 31]]).
 
 ## Episode 34
 
@@ -141,7 +141,20 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 ## Episode 41
 
-- Is still shut in her storm with [[Obsidian]] (DM). The storm has shrunk and grown stronger. The [[Royal Flush Gang]] promises to help get her out ([[Session 040 — My Foe|Episode 41]]).
+- Is still shut in her storm with [[Obsidian]]. The storm has shrunk and grown stronger. The [[Royal Flush Gang]] promises to help get her out ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Is seen for a moment through a gap in the storm, bruised and bleeding, holding off [[Chained Wolf-Beast|Greyhound]]. [[Baptiste]] thinks that she may be holding back because she knows who she is fighting. She forces the storm shut again ([[Session 041 — Impossible Odds|Episode 42]]).
+- When the storm falls, [[Obsidian]] has run her through the chest. He throws her down, and [[Thompson Caneheart|Thompson]] catches her. [[Linus Marrow|Linus]] tries to stabilise her on the crew's ship; whether she lives is open ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Lies unconscious on the crew's ship. [[Linus Marrow|Linus]] has used serums from [[The Joker|Joker]], but after four hours her organs are still failing. "It's just up to her" ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is put into a deathlike sleep by the child who travels with [[Cline The Plague|Cline]]: no breath and no pulse, but alive ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Build template (Foundry)
 

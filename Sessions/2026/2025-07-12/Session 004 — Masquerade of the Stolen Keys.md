@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-07-12
 session_order: 4
@@ -62,7 +63,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **Black Hand** is reported missing; [[Serica Corven|Serica]] had a run-in with him a couple of years back.
 - A gambler called "Hooks" plays dice with Baptiste.
 - **Sixfold vs Linus**: Veyl and Linus disagree on whether the crew can be trusted with the ring business.
-- Linus asks Saplea to hold the ring for a while (it later passes to Veyl; DM).
+- Linus asks Saplea to hold the ring for a while (it later passes to Veyl).
 - The crew gets a private radio frequency and a den den mushi that is still locked.
 
 ## Open threads
@@ -71,7 +72,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 - **What’s in [[Bramble]]’s chest**: **Resolved** — the chest contained the **deed for Bramble’s shop** on Spirit Cliff; Halward was increasing the interest on it, so Bramble wanted it gone.
 - **Rings of Aegir / scriptures**: **Ongoing** — who made the rings, what the “entities” are, and what happened to Kirro’s ship/crew. Update ([[Session 025 — Fire Storm|S25]]): [[Aegir]] is in the rings and three are on Baptiste (S17); Kirro's ship and crew are still unknown.
 - **Sixfold entanglement**: **Updated** — the crew is on **good terms** with [[Sixfold]] at this point. Sixfold are familiar with the ring from a prior encounter in the **[[Virellis Kingdom|Virellis kingdom]]** (New World).
-- **Ship purchase math**: **Resolved** — at this point the take is ~9.1M toward a ~20M ship quote (per table talk), but in the end the **chest job paid for the ship**: [[Bramble]] gave the crew a new ship for completing it (DM, 2026-10-02).
+- **Ship purchase math**: **Resolved** — at this point the take is ~9.1M toward a ~20M ship quote, but in the end the **chest job paid for the ship**: [[Bramble]] gave the crew a new ship for completing it.
 - **Saplea's hybrid body**: it has been trying to kill them for 19 years.
 
 ## Loot & changes

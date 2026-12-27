@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-07-06
 session_order: 3
@@ -39,7 +40,7 @@ sources: [
 - [[Bramble]] (shipwright; job-giver)
 - [[Veyl Corven]] ([[Sixfold]] operative; “Whale/Wyll” in transcript)
 - [[Serica Corven]] ([[Sixfold]] operative; “Sarika” in transcript)
-- Branch director **[[Delroth Halward|Halward]]** ([[Delroth Halward|Director Delroth Halward]]) (target of the key-theft plan; not met on-table this session)
+- Branch director **[[Delroth Halward|Halward]]** ([[Delroth Halward|Director Delroth Halward]]) (target of the key-theft plan; not met this session)
 
 ## Where/When
 
@@ -56,7 +57,7 @@ sources: [
 - **Mystery advanced**: [[Linus Marrow]] studies the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout and invites Saplea to the [[Armada|Armada]] to talk it through.
 - **Next-step set**: return to [[Linus Marrow|Linus]]’s place and proceed with the heist setup next session.
 - **Saplea in the flesh**: the crew sees [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] outside the Dreadnaught suit for the first time: a short girl with cat ears.
-- **Marines**: [[Roma]] kills one marine with the pan (DM); [[Baptiste]] takes on the other.
+- **Marines**: [[Roma]] kills one marine with the pan; [[Baptiste]] takes on the other.
 - **[[Sixfold]] treaty**: the Sixfold mention a treaty ("we can't kill him"); its terms are unknown.
 - [[Bramble]] says [[Mira the Unbreakable|Mira]] warned them about [[Linus Marrow|Linus]].
 - **The ship**: salvaged near [[Reverse Mountain]], offered for ฿20,000,000 or for the job, with three weeks of supplies.
@@ -77,7 +78,7 @@ sources: [
 
 - **Recovered from marines (market fight)**:
   - 2 sets of special marine armor: one full set ([[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]); head, chest and legs of the second, with its boots going to [[🎶 Red — “The Songbird of the Black Comet”|Red]]
-  - Weapons tied to the armor (two blades + a gun powered by the suit, per table discussion)
+  - Weapons tied to the armor (two blades + a gun powered by the suit)
   - 2 Den Den Mushi **phones** (face-ID “top bounties / local reports / connect to commander”) + 2 Den Den Mushi **radios**; one phone was destroyed by [[Veyl Corven]] the same session, the other still works but is locked
 - **Operational changes**:
   - Saplea considers swapping arcane armor infusion onto captured marine armor for the heist.

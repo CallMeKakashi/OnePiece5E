@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-03-08
 session_order: 22
@@ -35,7 +36,7 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 22 - The Missing Piece]]), which is mostly dice and Foundry glitches, so this is grilled with the DM on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 22 - The Missing Piece]]. The prep below is not canon.
 
 1. **Lou returns.** Lou comes back to the ship scratched, without Baptiste. Tigor reads that the captain is in trouble. Tigor stays to watch the helm, and Bob goes ashore to find out what happened. Bob is arrested in the Valehart mansion after posing as a doctor and is driven off in a Marine wagon, cuffed.
 2. **Roma and Linus.** Roma falls into a cell and meets Linus, who has just walked through a wall. Linus tells him that he found [[Dr Nikolai Tesla]]'s lab and research. [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], one of Nikolai's subjects, is being kept alive and was sent to [[Zou]] in the care of **[[Pasha]]**, a former [[Sixfold]] friend. Roma and Linus wait five minutes, then sneak to the warship at the dock.
@@ -48,7 +49,7 @@ aliases:
 9. **Downtime.** The crew has a short rest. Roma cooks, and anyone who eats gains a hit die. Baptiste ties Voss up in his room and pours candle wax on him; Voss asks if this is payback, and Baptiste says it is training, that Voss belongs to him now and will learn his place. Linus knocks, and Baptiste punches Voss out before letting him in. Baptiste hands Linus the serums. Linus recognises the serums: they are like ones the crew has met before and turn people into new beings, made from the blood of a friend of his who was experimented on; he suspects Nikolai was also working with the Marines. Linus takes Voss with a surgeon's kit and starts an interrogation that continues next session. Roma walks in on it while offering food.
 10. **After.** Malphas, shaken after the fight, tells Baptiste that he may stay in the North. Baptiste says he'll back whatever Malphas chooses. Zim, bandaged and with a broken hand, says she's a spy, that she's useless and that the only people she cared for are gone. Baptiste tells her the crew came for her and that she can make use of the life they saved.
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - [[Baptiste]] strikes Voss's side with black lightning (a Conqueror's Haki coating).
 - Voss learns [[Malphas]] is also a Lunarian, and Malphas breaks through with Armament Haki.
@@ -58,10 +59,10 @@ aliases:
 
 Cross-session ledger: [[Open Threads]].
 
-- **Voss's interrogation**: Linus starts it; the answers come next session. Update ([[Session 025 — Fire Storm|S25]]): no answers are recorded; Voss is taken by the mist.
+- **Voss's interrogation**: Linus starts it; the answers come next session. Update ([[Session 025 — Fire Storm|S25]]): no answers are known; Voss is taken by the mist.
 - **Droven**: his ship docks on Noosehold in three days with two other captains, Leon (G-9) and Drez Crown (G-45). **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
-- **Mugen sites**: Io (south), Europa (west), Ganymede (marked New World) and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]] in the South Blue, not in the New World (DM). Update ([[Session 038 — Ganymede Trials|S38]]): Simon is waiting for Io to be "in position". Update ([[Session 039 — Paint it Black|S39]]): Ganymede is destroyed, and Io arrives over [[West Town]].
-- **The four serums** (033 white, 11 green, 44 red, 99 black): Linus takes them to study; Linus says they were made from a friend's blood and wants to learn what each does. Update ([[Session 025 — Fire Storm|S25]]): Linus reports green closes wounds, white reverts, blue speeds, red frenzies; black is spent. Update ([[Session 039 — Paint it Black|S39]]): serum 11 is the drug that has been going round for about two years. Update ([[Session 040 — My Foe|S40]]): the vials of serum 22 and 33 found in Ganymede are broken (DM).
+- **Mugen sites**: Io (south), Europa (west), Ganymede (marked New World) and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]] in the South Blue, not in the New World. Update ([[Session 038 — Ganymede Trials|S38]]): Simon is waiting for Io to be "in position". Update ([[Session 039 — Paint it Black|S39]]): Ganymede is destroyed, and Io arrives over [[West Town]].
+- **The four serums** (033 white, 11 green, 44 red, 99 black): Linus takes them to study; Linus says they were made from a friend's blood and wants to learn what each does. Update ([[Session 025 — Fire Storm|S25]]): Linus reports green closes wounds, white reverts, blue speeds, red frenzies; black is spent. Update ([[Session 039 — Paint it Black|S39]]): serum 11 is the drug that has been going round for about two years. Update ([[Session 040 — My Foe|S40]]): the vials of serum 22 and 33 found in Ganymede are broken.
 - **Saplea**: Nikolai's subject, kept alive by Linus; [[Pasha]] at Zou looks after her. Linus's lead is the New World.
 - **Zim's lost friend**: unrevealed; she is injured and despairing.
 - **Malphas**: unsure whether to stay in the North to search for [[Alice]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Malphas finds Alice and both are taken by the mist.

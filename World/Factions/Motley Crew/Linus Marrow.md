@@ -92,7 +92,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 - Reunites with [[Roma]] in prison; phases into cells ([[Episode 21 - House of Justice]]).
 - Leads **Zim** rescue (confirmed S22: with Roma); sea-king bait (unverified); serum intel ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified: Ep 25 is not yet grilled) ([[Episode 25 - Fire Storm]]).
+- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified) ([[Episode 25 - Fire Storm]]).
 
 ## Episode 22
 
@@ -126,6 +126,32 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Episode 34
 
 - Treats the crew, shares what his old journal says about the mist and Black Hand, makes six candies from the drug and stays at base. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
+## Episode 42
+
+- Arrives on the crew's ship with [[Cade Tigor Cooper|Cade]]. Lays his hands on [[Mira the Unbreakable|Mira]] to stabilise her, and helps [[Vodka Guiseppi|Vodka]] to let a slash pass through ship and crab ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Operates for hours. Stops [[Matthew -The Jack- Burgess|Jack]]'s bleeding and gives him an arm from a flying suit, keeps [[Mira the Unbreakable|Mira]] alive and sedates [[Goro]] and [[Ju Lee Caneheart|Julie]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Has hidden [[Cline The Plague|Cline]], whom he once asked Blackhand to find, and a child in his room on the ship. Cannot seal Cline's radiation without [[Liz]]'s paper, and has no trace of the others. Asks [[Baptiste]] to let Cline stay ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Finds out that [[Mira the Unbreakable|Mira]] and [[Goro]] are alive in their deathlike sleep. Treats [[Vodka Guiseppi|Vodka]], who has collapsed from [[Simon The One Armed Tyrant|Simon]]'s Haki ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Stays with the ship off [[Meridian Island]] and asks for medical supplies, which [[Baptiste]] promises him ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Puts cuffs of [[Seastone and Seastone Items|seaprism stone]] on [[Cline The Plague|Cline]]. Hears from [[Baptiste]] that Cline is the vessel, and tells him about [[Cecil Cindross]] and the one ring on [[Virellis Kingdom|Virellis]]. Will look into [[Kaen Solaris]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Finds Sea King venom in the fluid from [[Ju Lee Caneheart|Julie]]'s wound. Is to protect the ship with [[Cade Tigor Cooper|Cade]] and watch for a flame in the sky ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] mixtures of herbs for his birthday ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

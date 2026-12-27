@@ -31,3 +31,5 @@ Nothing established in play.
 - [[Session 036 — Lost in the Mist|Session 36]]
 - [[Session 038 — Ganymede Trials|Session 38]]
 - [[Session 039 — Paint it Black|Session 39]] — tied down with cables in the [[West Town]] bar, curled up around [[Ju Lee Caneheart|Julie]] and rumbling "must protect". Once free, digs away underground with her.
+- [[Session 041 — Impossible Odds|Session 41]] — grows and sprouts spikes when Julie screams, slaps [[Roma]] into a wall, then shields her. Carries Julie and [[Goro]] away underground.
+- [[Session 042 — A Somber Retreat|Session 42]] — has carried [[Goro]] to the crew's ship and swims below it.

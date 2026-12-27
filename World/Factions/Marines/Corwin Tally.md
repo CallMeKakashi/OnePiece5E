@@ -1,4 +1,5 @@
 ---
+publish: true
 tags: [actor, marines]
 type: actor
 faction: "[[Marines]]"
@@ -26,3 +27,7 @@ Not yet played.
 ## Foundry build
 
 Human Rogue 3 (Inquisitive), Merchant, Role: Scholar, no additional power, CR 1. Built 2026-12-20; details in `op5e/docs/NPC-BUILDS.md`. Live actor: `OP5E/Marines/Corwin Tally`.
+
+## Episode 49
+
+- Confesses to the crew that he owed [[Captain Grinjaw|Jagged Grinjaw]] a lot of money ([[Session 049 — Beware the Cross|Episode 49]]).

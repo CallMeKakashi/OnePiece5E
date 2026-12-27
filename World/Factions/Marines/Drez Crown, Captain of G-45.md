@@ -15,7 +15,7 @@ Marine Captain in the G-45 unit at [[Spirit Cliff]].
 
 ## Role
 
-**Marine Captain** in the **G-45** unit (the Marine base at [[Spirit Cliff]]) under [[Commodore Briggs]], alongside Captain [[Calder Voss]] (DM, 2026-09-26). The Tribune credits "Captain Drez Crown of G-4.5" with saving numerous Marine lives during the Lunarfold ambush ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
+**Marine Captain** in the **G-45** unit (the Marine base at [[Spirit Cliff]]) under [[Commodore Briggs]], alongside Captain [[Calder Voss]]. The Tribune credits "Captain Drez Crown of G-4.5" with saving numerous Marine lives during the Lunarfold ambush ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 
 ## Personal Quests
 

@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-11-02
 session_order: 10
@@ -50,7 +51,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Most of this session is a **nightmare**. Only the section headed *Real* happened in the waking world (DM, 2026-10-01).
+> Most of this session is a **nightmare**. Only the section headed *Real* happened in the waking world.
 
 ### Nightmare 1 — Malphas's memory
 
@@ -68,7 +69,7 @@ aliases:
 ### Real — midnight aboard ship
 
 - Everyone wakes exhausted (1 level; Bob 2). The Spider's Nest crew and Veyl and Serica are still asleep, sweating and clawing at their necks; nothing wakes them.
-- Bob's Detect Magic traces purple energy threads from each sleeper to **Veyl's blue box**, where the two rings are joined end to end like an infinity symbol and glowing purple. They are **[[Kirro King|Kirro's]] black ring** and **the ring Malphas and Bob brought from the North Blue** (DM, 2026-10-01).
+- Bob's Detect Magic traces purple energy threads from each sleeper to **Veyl's blue box**, where the two rings are joined end to end like an infinity symbol and glowing purple. They are **[[Kirro King|Kirro's]] black ring** and **the ring Malphas and Bob brought from the North Blue**.
 - After a skill challenge, **Baptiste puts both rings on** (ring finger and pinky). They latch onto him, can't be pulled off, and separate onto the two fingers. A Charisma check lets him sense flashes of the others' nightmares.
 - Bob casts Identify (paid for with about 100,000 berries' worth of stolen valuables): the familiar darkness and voices whisper "**connect the strings**", and a voice says "come and get me, free your friends" (speaker unnamed). Bob's theory: the rings feed on emotions, objects or memories, here by feeding nightmares; a dreamer wakes only by willingly dying in the dream or by someone breaking the cycle; touching the ring connects you to a shared nightmare.
 
@@ -78,7 +79,7 @@ aliases:
 - Baptiste reaches for the **bell fragment**, and the patron's head turns towards him.
 - Bob talks Serica back into fighting; Malphas shocks Veyl out of his despair ("I won't let yours be taken the same as mine"). The figure fights as a Hexblade warlock: Finger of Death kills Bob; later Circle of Death kills Veyl and Serica, leaves Baptiste unconscious and knocks Malphas out of bird form. Roma stays standing and talks to it.
 - The figure realises it is caught in one of its own conjured nightmares. It pulls Baptiste close: "**I am your patron.** Child, I became your patron as soon as you put those rings on." It wants Baptiste to **find its vessel and revive it** so it can conquer the world, and to find the rest of the rings. Baptiste's deception fails and he refuses; the patron vows to haunt him "every waking moment" until he gives in. "We will have our meeting next time."
-- *DM note*: the patron is **[[Aegir]]**; the party learns the name later. In the past it possessed **[[Cecil Cindross]]**, the usurping youngest son of [[Virellis Kingdom|Virellis]], through a single ring; the nightmare version wore all five.
+- The patron is **[[Aegir]]**; the party learns the name later. In the past it possessed **[[Cecil Cindross]]**, the usurping youngest son of [[Virellis Kingdom|Virellis]], through a single ring; the nightmare version wore all five.
 
 ### Waking
 
@@ -90,10 +91,10 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - ~~**Spider's Nest still trapped** in their own shared nightmare.~~ Resolved in [[Session 011 — Welcome to the Jungle|Session 11]] (the crew won the nightmare).
-- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and the rings come off him; Aegir is still in them (DM).
-- **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update (DM, 2026-10-02): the nightmares did not return; Aegir takes things from Baptiste by mood instead.
+- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and the rings come off him; Aegir is still in them. *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*
+- **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update: the nightmares did not return; Aegir takes things from Baptiste by mood instead.
 - **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): [[The Ace|Ace]]'s file places Bob at [[Basilisk Point]], raised by a woman called [[Elara]].
-- **Vireth "killed"** in the throne-room memory: resolved (DM, 2026-10-02). It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.
+- **Vireth "killed"** in the throne-room memory: resolved. It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.
 
 ## Loot & changes
 

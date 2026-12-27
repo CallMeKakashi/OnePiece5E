@@ -41,6 +41,10 @@ Nothing established in play.
 - Fights two suits of armour and his friend [[Ribes Donatelli|Ribes]], who is under the black serum. His "Two Sword Style: Piranha Bite" cuts one of the people in armour in two ([[Session 040 — My Foe|Episode 41]]).
 - Knocks Ribes out and takes him to safety. Tells [[Baptiste]] to find him in the West Blue: a Marlon pays his debts ([[Session 040 — My Foe|Episode 41]]).
 
+## Episode 44
+
+- Is on the *Omerta* with [[Ribes Donatelli|Ribes]]. [[Baptiste]] asks him to come along for a while; he does not join the crew. The two friends fight over bounty cards ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Marlon Family]]

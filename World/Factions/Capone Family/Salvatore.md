@@ -53,6 +53,14 @@ Nothing established in play.
 
 - Vouches for the crew and says [[Amareno Capone|Amareno]] never wanted this war. [[Limonte Russo|Limonte]] threatens him with a gun. Knocks [[Roma]] out for biting him, then unties [[Baptiste]] and lets Roma cook for [[Bosco]] ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 42
+
+- Crashes through a wall with [[Gin Guiseppi|Gin]] and knocks him out with eight blows. Says that the boss has forgiven the [[Guiseppi Family|Giuseppes]]. Is bitten by [[Goro]], then carries [[Bosco]], Rhum and Gin to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Has dinner with [[Matthew -The Jack- Burgess|Jack]] on the *Omerta*. Is going home ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Capone Family]]

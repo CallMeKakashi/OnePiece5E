@@ -28,9 +28,9 @@ A grounded, observant and suspicious gunman of the [[Royal Flush Gang]].
 
 ## Role
 
-Player character of the [[Royal Flush Gang]]. Grounded, observant, and suspicious — often the investigation and underworld angle when the main crew splits up.
+Member of the [[Royal Flush Gang]]. Grounded, observant, and suspicious — often the investigation and underworld angle when the main crew splits up.
 
-**Latest session:** Fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** in the Brook Town ravine with [[B.O.B]] and [[Daniel]] (transcript pending).
+**Latest session:** Fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** in the Brook Town ravine with [[B.O.B]] and [[Daniel]].
 
 **Prior:** Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Thompson Caneheart]]; killed the **[[Hydra Goose]]** on the West Town farm alongside [[Tray]] and [[Midori]].
 
@@ -50,13 +50,13 @@ Nothing established in play.
 
 ## Episode 25
 
-- Boards with Goru as his escort and fires from range all fight under the table rule that natural 1s hit allies; a stray shot hits Roma for 9, and a critical (33) lodges a bullet in [[Commander Leon|Leon]]'s leg. Refuses Linus's healing and guards Goru afterwards ([[Session 025 — Fire Storm|Episode 25]]).
-- Shoots two Marines with revolvers and shoots another dead through the head (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
+- Boards with Goru as his escort and fires from range all fight, and his natural 1s hit allies; a stray shot hits Roma for 9, and a critical (33) lodges a bullet in [[Commander Leon|Leon]]'s leg. Refuses Linus's healing and guards Goru afterwards ([[Session 025 — Fire Storm|Episode 25]]).
+- Shoots two Marines with revolvers and shoots another dead through the head ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
 - Meets [[King]] and [[Queen]] on Mira's ship and tells Queen that Linus drank the money away and is on the island. Arno asks who called backup. Thompson warns him and he answers that he keeps his deals, then threatens him with a very bad day if he goes around, and walks off. Follows Baptiste and Mira to the Giuseppes, bows to Rum. At training he lands the first hits on Mira (9 each from two shots) and is knocked out ([[Session 026 — Daliance of Hearts|Episode 26]]).
-- Gains three levels over a month-long time skip and takes Observation Haki (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Gains three levels over a month-long time skip and takes Observation Haki ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 27
 
@@ -77,7 +77,7 @@ Nothing established in play.
 ## Episode 32
 
 - Falls into the caves and fights beside B.O.B and Daniel ([[Session 032 — Spider's Head|Episode 32]]).
-- Shoots a lamprey dead (DM) ([[Session 032 — Spider's Head|Episode 32]]).
+- Shoots a lamprey dead ([[Session 032 — Spider's Head|Episode 32]]).
 
 ## Episode 33
 
@@ -86,7 +86,7 @@ Nothing established in play.
 ## Episode 34
 
 - Gets word of the crew to Mira, trains secretly with Queen, takes the Ace's call, poses as a guard at the docks, and helps fight Bosco. ([[Session 034 — Linus' Hunch|Episode 34]]).
-- Takes about 3,000–4,000 berries off Sal (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Takes about 3,000–4,000 berries off Sal ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Episode 35
 
@@ -98,7 +98,7 @@ Nothing established in play.
 
 ## Episode 38
 
-- Shoots a rifle out of a man's hands, kills two of Nikolai's creatures and shoots his own copy through the head. Twice senses something nearby in [[Ganymede]] that nobody else notices; the second time it is [[The Joker]] (DM), unknown to the crew. Finds the blueprints that show the mist scanned the crew ([[Session 037 — A Spider's Tale|Episode 38]]).
+- Shoots a rifle out of a man's hands, kills two of Nikolai's creatures and shoots his own copy through the head. Twice senses something nearby in [[Ganymede]] that nobody else notices; the second time it is [[The Joker]], unknown to the crew. Finds the blueprints that show the mist scanned the crew ([[Session 037 — A Spider's Tale|Episode 38]]).
 
 ## Episode 39
 
@@ -114,7 +114,60 @@ Nothing established in play.
 ## Episode 41
 
 - Has one revolver left and finds a sawed-off shotgun with a blade. On [[The Ace|Ace]]'s call he shoots an impact dial into two suits of armour, which ends the fight in the bar ([[Session 040 — My Foe|Episode 41]]).
-- Is told by Ace that [[Amareno Capone|Amareno]] (DM) has to get out safely before anyone else. Gets a new ear snail and a supply of shells ([[Session 040 — My Foe|Episode 41]]).
+- Is told by Ace that [[Amareno Capone|Amareno]] has to get out safely before anyone else. Gets a new ear snail and a supply of shells ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Is given [[Limonte Russo|Limonte]]'s silver revolver, J.U.D.G.E., by [[Nerolo Donatelli|Nerolo]] and kills Limonte with its one black bullet. Keeps it and its counterpart J.U.R.Y., and the black dart that [[Baptiste]] caught. Has to be held back from shooting [[Rhum Guiseppi|Rhum]] ([[Session 041 — Impossible Odds|Episode 42]]).
+- His eye throbs and shows him the crew piled up dead, and later the next six seconds. This is an advanced form of Observation Haki, awakened by the heritage of the Third Eye clan ([[Session 041 — Impossible Odds|Episode 42]]).
+- Steps in front of a slash from [[Heathcliff|Cole Heathcliff]] that would have killed [[Thompson Caneheart|Thompson]] and [[Roma]], and loses an arm at the shoulder ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Dreams of a hooded woman in black who points at his eye: "Do you see your future?" Wakes with a new right arm of [[Seastone and Seastone Items|seaprism stone]], black with silver lines, which [[Linus Marrow|Linus]] took from a flying suit ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Pats [[The Ace|Ace]]'s head with it, which switches her fruit off. Pretends to be asleep when [[Roma]] comes in. Roma sees a third eye on his forehead and takes it for tiredness ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Is to travel with the [[Lunarfolds]]: Ace arranges it with [[Baptiste]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Gets up to see [[Simon The One Armed Tyrant|Simon]] on deck, then goes back to bed. Opens a case with Graf's cloak in it and sews the cloak to fit him ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Tells [[Baptiste]] that he will follow him but will not call him captain. Asks [[Nerolo Donatelli|Nerolo]] what he got out of all this, and has dinner with [[Salvatore]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Shoots a tentacle off the sea monster over [[B.O.B]]'s head ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Talks business with [[Kyle Sollen|Kyle]] and plays poker at the casino with [[Baptiste]], both of them masked ([[Session 044 — Odds on Roma|Episode 45]]).
+- Is told by a masked figure that the crew has to leave before the lights go out, or die ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Listens in on [[Baptiste]] and [[Delroth Halward]]. Swims to the dome of [[Meridian Island]] and scratches it with the blade of his arm: it is not [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Pushes [[B.O.B]] in front of Crowe's Elite Guards as a distraction, then shoots two of them dead and wounds four other men ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Sees [[Kyle Sollen|Kyle]] smirk and does not trust him. Picks the lock of [[Tray]]'s cuffs ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Has a bounty of 94 million bellies as "Diamond Jack". Asks [[Hawthorne]] about [[Andrew Crowe]]'s private meeting, and does not want [[Kyle Sollen|Kyle]] in on the plan ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Picks his own cuffs and [[Baptiste]]'s in the warehouse at [[Crowe's Manor]], and tears a piece out of a pirate's side with the beam from his arm ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Shoots a guard dead in the garden. Hits [[Judith]] once; her shield stops the next shot ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Shoots holes into [[Judith]]'s armour and opens the door to [[Andrew Crowe]]'s box ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Shatters the crystals of [[Kanto]]'s dragon with his plasma shot, and shoots off both of Kanto's arms so that [[Baptiste]] can pull him out ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Shoots the floor away under a boulder and finds Crowe dead beneath it ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Session 48 (not recorded)
+
+- Follows a Marine who has been stranded on [[Meridian Island]] for a while, and finds out that he has a picture of the crew ([[Session 048 — Not Recorded|Session 48]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] gloves made from real animal paws. Cade later tells him about the tiger that he had to look after, and takes the receipt ([[Session 049 — Beware the Cross|Episode 49]]).
+- Gives [[Baptiste]] the old poster of the crew that a stranded Marine on the island carried around ([[Session 049 — Beware the Cross|Episode 49]]).
+- Gets a call from [[The Ace|Ace]] at two in the morning: "Marine", and then the line is dead ([[Session 049 — Beware the Cross|Episode 49]]).
+- Resists the song of the lieutenant on the Marine warship and stabs her with the blade of his arm. Keeps the ship's log ([[Session 049 — Beware the Cross|Episode 49]]).
+- Finds [[Corwin Tally]] alone on the top deck, who confesses that he owed [[Captain Grinjaw|Jagged Grinjaw]] ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

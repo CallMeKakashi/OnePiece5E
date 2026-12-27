@@ -24,6 +24,20 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 
 - Campaign year in play (see top)
 
+## Approximate session dates
+
+Taken only from the newspaper posted right after each session, so read them as approximate. Labels are as written; Moon and Sun labels do not run in one sequence. Other sessions are undated.
+
+| Session | Approximate label |
+|---------|-------------------|
+| [[Session 002 — Stormwings of Ambercrest]] | ~3rd Moon, 1478 |
+| [[Session 005 — Midnight Chainbreak]] | ~1st–3rd Moon (three papers), 1478 |
+| [[Session 012 — Clown Tricks]] | ~12th Moon, 1478 |
+| [[Session 019 — The Walking Dead]] | ~3rd Sun, 1478 |
+| [[Session 022 — The Missing Piece]] | ~9th Sun, 1478 |
+| [[Session 030 — Something Are A Miss]] | ~16th Sun, 1478 |
+| [[Session 049 — Beware the Cross]] | ~22nd Moon, 1478 |
+
 ## Session ↔ Episode (Campaign 2 play order)
 
 **Episode is source of truth** for what was played. Session file numbers often match episode numbers when titles align; exceptions below.
@@ -71,5 +85,14 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 | 37 | [[Episode 39 - Ganymede Trials]] | [[Session 038 — Ganymede Trials]] | high | |
 | 38 | [[Episode 40 - Paint it Black]] | [[Session 039 — Paint it Black]] | high | |
 | 39 | [[Episode 41 - My Foe]] | [[Session 040 — My Foe]] | high | |
+| 40 | [[Episode 42 - Impossible Odds]] | [[Session 041 — Impossible Odds]] | high | |
+| 41 | [[Episode 43 - A Somber Retreat]] | [[Session 042 — A Somber Retreat]] | high | |
+| 42 | [[Episode 44 - Dinner with the Families]] | [[Session 043 — Dinner with the Families]] | high | |
+| 43 | [[Episode 45 - Odds on Roma]] | [[Session 044 — Odds on Roma]] | high | |
+| 44 | [[Episode 46 - Shatter the Dome]] | [[Session 045 — Shatter the Dome]] | high | |
+| 45 | [[Episode 47 - Into the Lion's Den]] | [[Session 046 — Into the Lion's Den]] | high | |
+| 46 | [[Episode 48 - Unleash the Beast]] | [[Session 047 — Unleash the Beast]] | high | |
+| 46b | — (unrecorded) | [[Session 048 — Not Recorded]] | medium | Date unknown; recaps only |
+| 47 | [[Episode 49 - Beware the Cross]] | [[Session 049 — Beware the Cross]] | high | |
 
 **Unmapped / future:** [[Session 025 — Juniper Islands]] (family notes, no episode); 2026-05-24 — Session Structure; [[Session Prep - The Light Beyond the Horizon|2026-05-24 — Session Outline – “The Light Beyond the Horizon”]].

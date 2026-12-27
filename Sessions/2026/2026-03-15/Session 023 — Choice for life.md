@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-03-15
 session_order: 23
@@ -23,7 +24,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (Bob has to leave sessions early for the next few weeks; with [[Luu|Lou]], the dog)
+- PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
 - [[Marines]]: [[Commodore Briggs]] (on the den den mushi), [[Calder Voss]] (prisoner), Lex Imperia warship crews
@@ -34,7 +35,7 @@ At sea off [[Noosehold]] and [[Lex Imperia]], straight after [[Session 022 — T
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 23 - Choice for life]]) and the DM's answers at the grill on 2026-10-02. The prep below is not canon.
+> Source: [[Episode 23 - Choice for life]]. The prep below is not canon.
 
 1. **Briggs's call.** A den den mushi rings on the top deck. [[Commodore Briggs]] speaks in an altered voice, says taking the vehicle was a mistake, and demands the crew hand over Voss. His aide reports they have arrived at Decibella, where the new king is waiting. Baptiste refuses, and Briggs vows to collect Voss's corpse. Linus finds a device on the car's wheel and throws it overboard. Linus doubts the choice, and Baptiste says it was never theirs to decide for Decibella. The call tells Briggs that the crew holds Voss and has ties to [[Riff Sin|Riff]], so Riff's fate and his "choice" are left for next session.
 2. **The naval battle.** Warships from Lex Imperia close in. The ship is at 560/600 HP with one swivel gun. A first volley costs it 32 HP, and a huge cannon hit takes 213, leaving it at about 300 with irreparable damage. The horses panic and a sabre-toothed tiger breaks its cage. Roma's air elemental whirlwinds Marines off the enemy bow. Baptiste jumps aboard the enemy ship and dodges their volleys. Malphas's call lightning explodes the big cannon; Baptiste is caught in the blast and badly hurt. Later, trying to cut a rope and swing, he falls into the sea and drowns, and Roma pulls him out. Bob drowns too (his armor is heavy) and is hauled up with Roma and Linus. A cannonball then knocks Baptiste out, and Linus brings him back up. Tigor handles the helm and Malphas uses gust of wind to gain distance.
@@ -44,7 +45,7 @@ At sea off [[Noosehold]] and [[Lex Imperia]], straight after [[Session 022 — T
 6. **The plan.** Baptiste weighs two ideas: retake the [[Cassian Valehart|Valehart]] mansion as a base, or ambush the new Baron Lazarus's ship before he reaches Lex Imperia. [[Zim]] points to the channel nobles use between islands. Malphas flies her up above the clouds to look, and finds it unguarded. Dravos is awake but his powers are out for about a week and he can only teleport within 120 ft, and warships are seastone-guarded. The crew anchors near the channel at a safe distance and waits for a noble ship.
 7. **After.** The crew decides not to tell [[Mira the Unbreakable|Mira]] about the captive for now. The next newspaper is due in four or five days. A local repair costs millions the crew does not have.
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - Deck fight: [[Malphas]] kills three boarders and the three crew of the big cannon.
 - [[Roma]]'s whirlwind kills four.
@@ -60,11 +61,10 @@ Cross-session ledger: [[Open Threads]].
 - **Zim's hearing and book**: her hearing was due that afternoon; her magic book is still missing. Update ([[Session 024 — The Friendly Baron|S24]]): [[Cassian Valehart|Cassian]] refuses the case; the book is still missing.
 - **Voss**: held aboard, branded and mutilated; Briggs wants him back. **Resolved** ([[Session 025 — Fire Storm|S25]]): taken off the ship by the mist.
 - **Roma's human form**: in [[Session 024 — The Friendly Baron|S24]] the full moon forces Sulong anyway; whether his mink form returns is still unresolved. The white serum is spent; Roma holds the green 11 vial. Update ([[Session 025 — Fire Storm|S25]]): Roma goes hybrid and rages again, and his fur returns after the fight.
-- **Linus**: out of sea king lure; making more needs sea king organs. Update (DM, 2026-12-24): closed; no longer a problem.
+- **Linus**: out of sea king lure; making more needs sea king organs. Update: closed; no longer a problem.
 - **Dravos**: "about a week" is unclear (his brother's timeline or his own recovery). **Resolved** ([[Session 025 — Fire Storm|S25]]): Dravos is using his pipes again and [[Droven Calligos|Droven]] is freed.
-- **Ship**: about 300/600 HP, irreparable; needs real money (the 10-million Reinforced Keel would raise max HP but not repair the damage).
+- **Ship**: about 300/600 HP, irreparable; needs real money (the 10-million Reinforced Keel would raise max HP but not repair the damage). *[[Session 044 — Odds on Roma|S44]]: a Bramble on [[Meridian Island]] takes it on for a full refit.*
 - **Mira**: not told about the captive by the crew, but she learns of it from the other family; in [[Session 024 — The Friendly Baron|S24]] she orders Baptiste to kill or release Voss. The next newspaper is due in four or five days. Update ([[Session 025 — Fire Storm|S25]]): the mist takes Voss, ending the matter of the captive.
-- **Bob**: has to leave sessions early for a few weeks. **Resolved** ([[Session 024 — The Friendly Baron|S24]]): Bob is back.
 
 ## Loot & changes
 

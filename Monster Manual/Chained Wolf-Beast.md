@@ -20,9 +20,11 @@ A chained, red-eyed, black-and-white beast that says "RED… ON…". One arm rev
 
 - [[Session 025 — Fire Storm|Session 25]]
 - [[Session 039 — Paint it Black|Session 39]] — now called **Greyhound** (DM). Drops from [[Io]] beside [[Obsidian]], chained to its capsule, and goes for [[Mira the Unbreakable|Mira]].
+- [[Session 041 — Impossible Odds|Session 41]] — is [[Goro]], commander of [[Blackhand]]'s Second Fleet. [[Roma]] knocks him out, he does not change back, and [[Ju Lee Caneheart|Julie]] takes him away.
 
 ## Related
 
+- [[Goro]]
 - [[Monster Manual|Monster Manual]]
 
 ## Stat block

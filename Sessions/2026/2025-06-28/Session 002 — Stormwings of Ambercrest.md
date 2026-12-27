@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-06-28
 session_order: 2
@@ -73,7 +74,7 @@ sources: [
 ## Loot & changes
 
 - **Loot recovered (tent at the hideout)**:
-  - Chain mail (integrated into Saplea’s Dreadnaught suit; AC increase per table ruling)
+  - Chain mail (integrated into Saplea’s Dreadnaught suit; AC increase)
   - 17 pellets (ammo)
   - 8 sets of leather armor (sold/traded)
   - 4 scimitars (sold)

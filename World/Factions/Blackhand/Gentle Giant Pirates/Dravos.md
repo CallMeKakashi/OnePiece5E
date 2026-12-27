@@ -75,7 +75,7 @@ Brother of [[Droven Calligos]].
 
 ## Episode 25
 
-- Cannot reach the middle warship, so opens the pipe to one within range and, off-session, drills into the flooding lower deck and frees his brother [[Droven Calligos|Droven]], calling himself "Ser Dravos the Mole, the great knight of Driftroot". Brings Linus and Droven out through another pipe and later calms Droven when he punches Baptiste ([[Session 025 — Fire Storm|Episode 25]]).
+- Cannot reach the middle warship, so opens the pipe to one within range and drills into the flooding lower deck and frees his brother [[Droven Calligos|Droven]], calling himself "Ser Dravos the Mole, the great knight of Driftroot". Brings Linus and Droven out through another pipe and later calms Droven when he punches Baptiste ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Related
 

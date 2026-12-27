@@ -51,7 +51,7 @@ Knocked out and dangled over the sea by [[Roma]] until [[Veyl Corven]] stopped i
 
 ### Episodes 21–25 — Rescue and Escape
 
-Trial island target during Episode 21; party splits ops to free Zim alongside **Droven** (the Marines' prisoner; his brother is [[Dravos]]). Rescued from **[[Calder Voss]]**'s seastone brig in Episode 22; admits spy role. Broken arm at time of rescue (S22 grill: broken hand, broken nose and cut wrists; the rest of this block is unverified). Aboard **SSR Caravelle** during the naval chase and **Fire Storm** escort battle (Episodes 23–25).
+Trial island target during Episode 21; party splits ops to free Zim alongside **Droven** (the Marines' prisoner; his brother is [[Dravos]]). Rescued from **[[Calder Voss]]**'s seastone brig in Episode 22; admits spy role. Broken arm at time of rescue (also a broken hand, broken nose and cut wrists; the rest of this block is unverified). Aboard **SSR Caravelle** during the naval chase and **Fire Storm** escort battle (Episodes 23–25).
 
 ### Time skip — "Sato"
 
@@ -109,12 +109,12 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 ## Episode 29
 
 - As "Sato", refuses to brief Jack, takes Baptiste to the docks and on to Linus ([[Session 029 — Realizing your Power|Episode 29]]).
-- A star-shaped locket lies by the pillow in her room; Jack sees it and leaves it (DM, 2026-12-25) ([[Session 029 — Realizing your Power|Episode 29]]).
+- A star-shaped locket lies by the pillow in her room; Jack sees it and leaves it ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Episode 30
 
 - Refuses Jack's demand for Lunarfold's numbers, and says Rum is not supplying these drugs ([[Session 030 — Something Are A Miss|Episode 30]]).
-- Says Jack's side is being blamed for the drug trouble, and that Jack has a month before Rum's inquiry lands (DM, 2026-12-25) ([[Session 030 — Something Are A Miss|Episode 30]]).
+- Says Jack's side is being blamed for the drug trouble, and that Jack has a month before Rum's inquiry lands ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Episode 31
 
@@ -132,6 +132,39 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - Is tied up in the [[West Town]] bar with the [[Guiseppi Family|Giuseppes]], after the Capones noticed that they had a mole. Tells [[Baptiste]] that [[Mira the Unbreakable|Mira]] saved the hostages and that the ports have been taken back ([[Session 039 — Paint it Black|Episode 40]]).
 - [[Amareno Capone|Amareno]] cuts her loose and has her take the Giuseppes to safety ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 42
+
+- Is carried unconscious out of a farm in [[West Town]] by [[Cedro Moulan|Cedro]], who takes her to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Arrives on the *Omerta* with the mafia families. Hears from [[Baptiste]] about [[Simon The One Armed Tyrant|Simon]]'s deadline and about [[Goro]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Gets the crew onto [[Meridian Island]] through a contact of hers, as the escort of a noble lady. [[Kyle Sollen|Kyle]] owes her a favour; what it was for is not said ([[Session 044 — Odds on Roma|Episode 45]]).
+- Watches [[Roma]] try out the morph ball from a balcony. Gets 700,000 bellies for the shopping ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Helps people out of the ruins after the dome of [[Meridian Island]] has come down. Hears that [[Kyle Sollen|Kyle]] considers his favour to her used up. Finds a shack in the slums for the crew to hide in ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Takes [[Cline The Plague|Cline]]'s [[Vivre Card|vivre card]] to work out a course. Is with [[Baptiste]] against Crowe, as long as Kyle does not get killed, and goes to get answers from him ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Cannot find [[Kyle Sollen|Kyle]], says that he has sold the crew out, and learns that he is in [[Crowe's Manor]]. Goes in with the others as a prisoner ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Strikes at a guard in the garden with her blade. Rushes at [[Judith]], misses, and is slashed across the shoulder ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Knocks out [[Judith]] ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Saves [[Kyle Sollen|Kyle]]'s life with a medkit during the fight with the dragon, and brings him to safety with [[Tyrell]] ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] tools for fishing and the outdoors. Asks the shipwrights about the Marines, and dances with [[Roma]] ([[Session 049 — Beware the Cross|Episode 49]]).
+- [[Baptiste]] wants her to look into a stranded Marine on the island who carried an old poster of the crew ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

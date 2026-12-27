@@ -152,8 +152,8 @@ SORT file.name ASC
 
 **Homebrew systems, rulings, and campaign-specific mechanics**
 
-- [[Inspiration|Inspiration]]
-- [[Rules/Inventions|Inventions]] (see [[Sourcebook/Sourcebook|Sourcebook]] Ch. 4–6)
+- Inspiration
+- Inventions (see [[Sourcebook/Sourcebook|Sourcebook]] Ch. 4–6)
 
 ---
 

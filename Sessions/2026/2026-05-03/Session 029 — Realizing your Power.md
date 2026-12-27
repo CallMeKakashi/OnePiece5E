@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-03
 session_order: 29
@@ -25,7 +26,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]]
-- Temporary ally: [[Midori]] (played by [[Shako]]'s player; not crew)
+- Temporary ally: [[Midori]] (not crew)
 - [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Thompson Caneheart]], [[Tray]]
 - Crew and allies: [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Zim]] (as "Sato")
 - [[Guiseppi Family|Giuseppe family]]: [[Tequila Guiseppi]], [[Gin Guiseppi]]
@@ -45,7 +46,7 @@ aliases:
 6. **Midori and the beast.** Boats of armed townsfolk surround an injured sea beast while Midori, hands raised, pleads with them not to shoot. Baptiste forces a frightened rower to take them closer. The beast has lost its shell and carries stab marks and an old wound; Midori has a bleeding bandage round his abdomen. Baptiste reaches out, the beast lays a claw on his palm, and Midori alone hears it say "friend". It is the size of Bessie and seems to know Baptiste, but he does not recognise it.
 7. **Midori's story.** Zim tells the boatmen Midori is with the newcomers, and the beast is led to the crew's ship, since it cannot come ashore without causing panic. Midori says a collapse fell on the beast, and that they have been friends since he came across it on a job. He keeps the rest to himself: two weeks ago, while clearing a collapsed building for the [[Marines]] where an ex-admiral was killed, the beast knocked him onto a metal beam. He has hidden it so the Marines would not kill it, and means to earn food money and take it to Kraghammer ([[CraggHammer Island]]), his home in the Grand Line. It hums "soon" as he leaves. Walking through town, Midori describes himself as an old traveller with no children or ties.
 8. **The clinic.** Zim leads them to Linus, who says it is safe to be there because people like Mira do not come to such places. He turns a hand transparent, pulls rusty shrapnel from Midori and pumps Midori's heart to restore him. He warns of tetanus, gives an injection and tablets, tells him not to fight, and agrees to see the beast once his other patients are done. Outside, Baptiste offers to fix up the crew's car and give it to Zim, to drive disguised as a rich noblewoman; Zim puts it off and leaves. Midori stays with Baptiste.
-9. **Jack's training.** Jack reads Thompson's lips: Thompson has asked Mira to train Jack separately because he seems suited to Observation Haki. Jack says he could have left Thompson to die; Thompson says he distrusts Jack only because he is from the other side. Thompson then admits he broke the pin holding the cave to see whether Jack would leave him. They take turns blindfolded and attacking, and Jack's dodging improves round by round. Shooting blindfolded, Jack hits; Thompson stops the bullet with a hardened fist, but his hand still bleeds. In a last pace-and-turn draw, Jack's shot, lifted to a hit by a cheating die, grazes Thompson's chin. Thompson says he owes Jack and offers a truce. Thompson also asks whom Jack would save, "Queen, King, Ace": Thompson knows about [[The Ace|Ace]] (DM, 2026-12-25).
+9. **Jack's training.** Jack reads Thompson's lips: Thompson has asked Mira to train Jack separately because he seems suited to Observation Haki. Jack says he could have left Thompson to die; Thompson says he distrusts Jack only because he is from the other side. Thompson then admits he broke the pin holding the cave to see whether Jack would leave him. They take turns blindfolded and attacking, and Jack's dodging improves round by round. Shooting blindfolded, Jack hits; Thompson stops the bullet with a hardened fist, but his hand still bleeds. In a last pace-and-turn draw, Jack's shot, lifted to a hit by a cheating die, grazes Thompson's chin. Thompson says he owes Jack and offers a truce. Thompson also asks whom Jack would save, "Queen, King, Ace": Thompson knows about [[The Ace|Ace]].
 10. **Mira against Roma and Bob.** Mira fights in her Logia wind form. Tray means to hang back and heal, but Bob goads him; he charges and punches Mira in the face, which only amuses her, then whiffs, soaks her blows and is kicked aside. Roma lands a natural 20, more than anyone has done to her. Bob uses Armament Haki and makes her bleed. Mira flies Bob up and hurls him down at Roma. Roma's freezing rain knocks Bob prone, and Roma batters Mira with a frying pan until it bends. Mira stuns Roma, admits she "kind of lost it", and leaves both Roma and Bob knocked out. She says their progress in two days is striking, and tells Thompson to have Tray heal them and take them to the Risky Choice.
 11. **The ambush.** In the street, men in black suits with bats, pistols, rifles and daggers attack Baptiste for beating their boss. Midori tries to talk them down, then joins in. Baptiste somersaults over their leader and slams him into the ground; Midori punches through a plank floor to drag out a gunman. Gin arrives, grabs a gunman's arm, asks "Did I tell you to fight my battles for me?" and sends them off carrying their unconscious. Gin apologises, says he regrets his own earlier actions too, promises each man will apologise in person, invites Baptiste to their ship and welcomes Midori as well.
 12. **After training.** Baptiste arrives to find the others knocked out. Mira says a captain should see the crew's progress, that an upcoming fight makes it worthwhile and that more missions are coming, and has Midori show her the sea beast.
@@ -57,8 +58,8 @@ aliases:
 
 - **The Gambino children**: still alive, per Tequila.
 - **The egg**: meant for Cade, now headed to the ship. *Settled: [[Ju Lee Caneheart|Julie]] gets it ([[Session 031 — A walk through the town|Episode 31]]).*
-- **Royal Flush war plans**: Joker may be called in; Ace wants Jack's answer within a few days and will call back tomorrow. *[[Session 036 — Lost in the Mist|S36]]: Joker is in West Town (DM).*
-- **Crunch**: Jack is told to kill it. *[[Session 039 — Paint it Black|S39]]: still alive; digs away underground with Julie.*
+- **Royal Flush war plans**: Joker may be called in; Ace wants Jack's answer within a few days and will call back tomorrow. *[[Session 036 — Lost in the Mist|S36]]: Joker is in West Town.*
+- **Crunch**: Jack is told to kill it. *[[Session 039 — Paint it Black|S39]]: still alive; digs away underground with Julie.* *[[Session 041 — Impossible Odds|S41]]: still alive; carries Julie and [[Goro]] away underground.* *[[Session 042 — A Somber Retreat|S42]]: still alive; swims under the crew's ship.*
 - **Linus's notes and hands**: coded notes (Jack has a copy), burned palms and unexplained money.
 - **Linus and Mira**: she says he stole a lot of money from them; what it went on is unknown.
 - **Midori's beast**: not yet recognised as Bessie. Midori means to take it to Kraghammer. *Settled: it is Bessie, safe with the ships ([[Session 034 — Linus' Hunch|S34]]).*

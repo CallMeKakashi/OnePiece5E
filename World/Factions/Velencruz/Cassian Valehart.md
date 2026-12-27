@@ -15,7 +15,7 @@ foundry_live_slug: "cassian-valehart"
 
 ## Description
 
-Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fighter whose flute turns into a long baton, *Requiem of Clause* (the Valehart crest). Black spiked hair, blue eyes, three-piece suit; his dingy office has a permanent line of petitioners. Called "the only lawyer useful for our kind" by locals. He is related to the [[Velencruz]] family (how is not yet revealed; the DM will reveal it in later sessions).
+Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fighter whose flute turns into a long baton, *Requiem of Clause* (the Valehart crest). Black spiked hair, blue eyes, three-piece suit; his dingy office has a permanent line of petitioners. Called "the only lawyer useful for our kind" by locals. He is related to the [[Velencruz]] family (how is not known).
 
 ## Role
 
@@ -39,7 +39,7 @@ Nothing established in play.
 
 ## Episode 24
 
-- Goru's cousin. Goru calls him with Zim's story; he refuses to take the case, but agrees to harbour the crew for a week. Waits alone at the bottom of the back-channel stairs, sends his guards and staff away, and shakes Goru's hand. Does not recognise Roma (DM, 2026-12-25). Tells the crew the mansion damage was hard to explain to his father, and offers a week and no more, or he will tell the Marines. Sits in on the rescue planning and explains the checkpoints and the three-warship escort. Follows Goru's ship out afterwards ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
+- Goru's cousin. Goru calls him with Zim's story; he refuses to take the case, but agrees to harbour the crew for a week. Waits alone at the bottom of the back-channel stairs, sends his guards and staff away, and shakes Goru's hand. Does not recognise Roma. Tells the crew the mansion damage was hard to explain to his father, and offers a week and no more, or he will tell the Marines. Sits in on the rescue planning and explains the checkpoints and the three-warship escort. Follows Goru's ship out afterwards ([[Session 024 — The Friendly Baron|Episode 24]], [[Session 024.5 — Interstitial RP|24.5]]).
 
 ## Episode 25
 

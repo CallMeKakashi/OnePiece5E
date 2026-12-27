@@ -15,7 +15,7 @@ Twin sister of [[Lady Soefra Anthem]]; tall and glass-dressed, like her.
 
 ## Role
 
-**Dead.** Killed by [[Roma]] in Episode 16 (DM, 2026-12-25).
+**Dead.** Killed by [[Roma]] in Episode 16.
 
 House Anthem, the Emperor's elite. Guards the Opera House with her sister.
 

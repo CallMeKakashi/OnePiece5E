@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-12-14
 session_order: 13
@@ -49,7 +50,7 @@ aliases:
 
 ## Actual play outcomes
 
-> The recording has **no DM audio** and the later transcript is looped garbage, so detail is thin. Outcomes 1–9 come from the DM's account at the grill (2026-10-02), with the Marine standoff partly visible in the transcript; 10–11 come from the transcript and the recap in [[Episode 14 - The Decibel Decree]].
+> Sources: the Episode 13 transcript and [[Episode 14 - The Decibel Decree]]. Detail is thin. The prep below is not canon.
 
 1. **Sixfold leave**: the crew sleeps with [[Esper Grimrose]] tied up (the Scorpion Unit fight is in [[Session 012 — Clown Tricks|Session 12]]). Next morning, while they travel back toward the island, Veyl and Serica read the news of [[Vireth]] ("Vireth Strikes [[Marine Base G-5-5|G-5-5]]", [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Tribune 1478-12moon]]) hitting a South Blue Marine base and taking down a group of Vice Admirals. Veyl reads it as a beacon: *I'm here, come to me.* They take the Scorpion Unit's ship, take Esper, and leave through the Calm Belt for the South Blue.
 2. **W.G.A.R. standoff**: approaching the smoking island, the crew sees an old man fishing; Roma goes to startle him. The crew arrives at the island, which is wrecked. They meet [[Graff Bolt]] and [[Melina Celeste]], who ask them to stand down and hand over the clown and the crab while tracking slave-trader rumours. The [[Marines]] want Bessie so they can cross the Calm Belt uninterrupted. The party refuses, calling it slavery (and objecting to cuffs on the clown), offers to cooperate and tag along as a middle ground, and demands verification of any promise; things escalate and Graff knocks out the crew with Conqueror's Haki.
@@ -63,10 +64,10 @@ aliases:
 10. **The silent island**: on the way to their next island the crew stops at [[Decibella Kingdom]], partly to find animals for [[Bugor]]. The villagers are eerily quiet and shy away from [[Roma]]'s shouting. [[B.O.B|Bob]] scouts with his owl and spots an underground cave. A woman calling herself "Kira" talks with the crew about the nobles and [[House Sin]], then vanishes. Roma throws a guard into a lake, and the crew takes the guards' horses; another rider blows a whistle and flees.
 11. **The gate**: [[Baptiste]] rides to the capital posing as a noble, is rebuffed, charges back and punches the gate down with a burst of Haki, taking the guards with it (see [[Session 014 — The Decibel Decree|S14]]).
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - **[[Baptiste]] loses their wings** to the nightmare. There is talk of banishing the rings, and the patron wants a body.
-- [[Bessy Jr|Bessie Jr]] and [[Bubbles D. Clown|Bubbles]] leave with [[Graff Bolt]] and [[Melina Celeste]]; they do not stay with the crew. Bessie later rejoins the crew (DM, 2026-12-25); Bubbles does not.
+- [[Bessy Jr|Bessie Jr]] and [[Bubbles D. Clown|Bubbles]] leave with [[Graff Bolt]] and [[Melina Celeste]]; they do not stay with the crew. Bessie later rejoins the crew; Bubbles does not.
 - [[Mira the Unbreakable|Mira]] calls: the fleet may be in danger, go north, [[Droven Calligos|Droven]] is captured.
 - Loot: a stolen log pose, a stolen wine barrel and a bird mask for [[B.O.B|Bob]].
 - The ship sails itself at night, even with the anchor down.

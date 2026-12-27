@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-Right-hand man of the Russo Family.
+Right-hand man of the Russo Family. Dead ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Role
 
@@ -36,11 +36,15 @@ Nothing established in play.
 
 ## Episode 39
 
-- The man in black with a cane on a roof, seen on a projection of the battle in West Town (DM) ([[Session 038 — Ganymede Trials|Episode 39]]).
+- The man in black with a cane on a roof, seen on a projection of the battle in West Town ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
 
-- Has shot [[Bosco]] in the leg with Haki. Points a gun at [[Salvatore]] and calls him "servant", until the man in the blue coat, likely [[Nerolo Donatelli|Nerolo]] (DM), calms him down. Forbids [[Baptiste]] to leave the bar ([[Session 039 — Paint it Black|Episode 40]]).
+- Has shot [[Bosco]] in the leg with Haki. Points a gun at [[Salvatore]] and calls him "servant", until the man in the blue coat, likely [[Nerolo Donatelli|Nerolo]], calms him down. Forbids [[Baptiste]] to leave the bar ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 42
+
+- Holds [[Amareno Capone|Amareno]] at gunpoint in the dance hall: with his head, Limonte's father would make him boss of the Russos. Knows nothing about [[Simon The One Armed Tyrant|Simon]] or the serum. [[Rum Guiseppi|Rum]] shoots the gun out of his hand, and [[Matthew -The Jack- Burgess|Jack]] kills him with his own revolver, J.U.D.G.E. ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Related
 

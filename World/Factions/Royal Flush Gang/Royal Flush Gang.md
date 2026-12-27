@@ -14,7 +14,7 @@ Organized crew tied to the Capone conflict on the Juniper Islands arc. Operates 
 
 ## Members
 
-- [[Matthew -The Jack- Burgess]] — player character; investigation / underworld focus
+- [[Matthew -The Jack- Burgess]] — investigation / underworld focus
 - [[King]] — leader; mythical zoan
 - [[Queen]] — financier and spy
 - [[The Ace]] — "Brain of the Royal Flush Gang"; intel handler

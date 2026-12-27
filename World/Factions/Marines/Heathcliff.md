@@ -38,6 +38,10 @@ Nothing established in play.
 
 Lay in a long-term coma from the end of the **Unity War** (see [[Vruvia]]) until 1478, when he regained consciousness and returned to active duty almost at once ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]).
 
+## Episode 42
+
+- Appears on a roof in [[West Town]] "to collect some bounties" that his senior wants. His slash takes [[Matthew -The Jack- Burgess|Jack]]'s arm. Recognises [[Obsidian]] and clashes with him, and sends one more slash after the fleeing crew ([[Session 041 — Impossible Odds|Episode 42]]).
+
 ## Related
 
 - [[Marines]] · [[Mugen Industries]]

@@ -40,6 +40,10 @@ Nothing established in play.
 
 - Has black veins and attacks his friend [[Arancia Marlon|Arancia]]. Fights with a spinning cross and with a written sheet of paper that works as a trap. Lands on it himself and is webbed to the ceiling; Arancia knocks him out and takes him to safety ([[Session 040 — My Foe|Episode 41]]).
 
+## Episode 44
+
+- Is on the *Omerta* with [[Arancia Marlon|Arancia]], and fights with him over bounty cards ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Donatelli Family]]

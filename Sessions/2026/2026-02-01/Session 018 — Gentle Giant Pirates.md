@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-02-01
 session_order: 18
@@ -23,7 +24,7 @@ aliases:
 
 ## Cast
 
-- PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]] (asked for contest ideas). [[Malphas]]: the recording does not show him.
+- PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]] (asked for contest ideas). [[Malphas]].
 - Gentle Giant Pirates: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Kalla of Shandia|Kalla]], [[Facade]], [[Dravos]] (the stake), [[Vex]] (Fenris's monkey)
 - Decibella: [[Riff Sin]] (runs the kingdom, gave the animals)
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
@@ -34,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> What happened comes from the transcript ([[Episode 18 - Gentle Giant Pirates]]), grilled with the DM on 2026-10-02. The recording is heavily looped: about the last 55 minutes are mostly unreadable, so the contest is known mainly from the DM and from [[Session 019 — The Walking Dead|Episode 19]], which continues it. The prep below is not canon.
+> Source: [[Episode 18 - Gentle Giant Pirates]]. The prep below is not canon.
 
 1. **Downtime.**
    - [[B.O.B]], now a Necrotic Savant (his whole kit was rebuilt), is "severely depressed, but that's not new". He trains martial combat with [[Roma]] and trains with [[Baptiste]] and [[Malphas]], and spends more time outside his room.
@@ -47,7 +48,7 @@ aliases:
 6. **Game 1.** One-on-ones, and all three of a side must be beaten to win it (Bob first, Roma second, Malphas or Baptiste third). [[B.O.B]] fights [[Facade]] and wins.
 7. **End of session.** The rest of Game 1, then Game 2 (the Battle of Beasts) and the captains, are in [[Session 019 — The Walking Dead|S19]].
 
-### Added at the re-grill (DM, 2026-12-25)
+### Further details
 
 - [[Malphas]] is there for the downtime and is third in the line-up.
 - [[B.O.B|Bob]] builds his [[Pegasus]] mount during the week.
@@ -62,7 +63,7 @@ Cross-session ledger: [[Open Threads]].
 - **W.G.A.R. reserve**: the tiger and horses from Riff are for Tigor's home reserve. Update ([[Session 025 — Fire Storm|S25]]): two horses (S23) and the sabre-tooth (S25) have died.
 - **Zim, Droven, the Sixfold**: unchanged; the crew still intends to head north. Update ([[Session 025 — Fire Storm|S25]]): Zim (S22) and Droven (S25) are freed; the Sixfold are still unfinished.
 - **Mira**: Baptiste asked for help; nothing offered beyond Malak.
-- **Unconfirmed**: what the crew wagered on the Davy Back Fight beyond Dravos (DM: nothing, he is the only stake).
+- **The stake**: the crew wagered nothing on the Davy Back Fight beyond Dravos; he is the only stake.
 
 ## Loot & changes
 

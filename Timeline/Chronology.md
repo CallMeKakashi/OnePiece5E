@@ -67,6 +67,7 @@ Backstory. Apart from the dated or numbered entries, the order among these is no
 | | 📰 | [[Timeline/1478/1478-09sun [Newspaper] Grand Line Tribune — Morning\|9th Sun: Grand Line Tribune, morning]] |
 | 23 | [[Session 023 — Choice for life]] | [[Timeline/Undated/[Event] Choice for life\|Choice for life]] |
 | 24 | [[Session 024 — The Friendly Baron]] | [[Timeline/Undated/[Event] The Friendly Baron\|The Friendly Baron]] |
+| | ▫️ | [[Session 024.5 — Interstitial RP]] |
 | 25 | [[Session 025 — Fire Storm]] | [[Timeline/Undated/[Event] Fire Storm\|Fire Storm]] |
 | 26 | [[Session 026 — Daliance of Hearts]] | [[Timeline/Undated/[Event] Daliance of Hearts\|Daliance of Hearts]] |
 | 27 | [[Session 027 — Testing Tempers]] | [[Timeline/Undated/[Event] Testing Tempers\|Testing Tempers]] |
@@ -86,8 +87,28 @@ Backstory. Apart from the dated or numbered entries, the order among these is no
 | 38 | [[Session 038 — Ganymede Trials]] | [[Timeline/Undated/[Event] Ganymede Trials\|Ganymede Trials]] |
 | 39 | [[Session 039 — Paint it Black]] | [[Timeline/Undated/[Event] Paint it Black\|Paint it Black]] |
 | 40 | [[Session 040 — My Foe]] | [[Timeline/Undated/[Event] My Foe\|My Foe]] |
+| 41 | [[Session 041 — Impossible Odds]] | [[Timeline/Undated/[Event] Impossible Odds\|Impossible Odds]] |
+| 42 | [[Session 042 — A Somber Retreat]] | [[Timeline/Undated/[Event] A Somber Retreat\|A Somber Retreat]] |
+| 43 | [[Session 043 — Dinner with the Families]] | [[Timeline/Undated/[Event] Dinner with the Families\|Dinner with the Families]] |
+| 44 | [[Session 044 — Odds on Roma]] | [[Timeline/Undated/[Event] Odds on Roma\|Odds on Roma]] |
+| | 📜 | [[Timeline/1478/1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited\|26th Moon: Seaking Tooth Casino (lore drop, posted after S49; happens before the Domed City arc)]] |
+| 45 | [[Session 045 — Shatter the Dome]] | [[Timeline/Undated/[Event] Shatter the Dome\|Shatter the Dome]] |
+| 46 | [[Session 046 — Into the Lion's Den]] | [[Timeline/Undated/[Event] Into the Lion's Den\|Into the Lion's Den]] |
+| 47 | [[Session 047 — Unleash the Beast]] | [[Timeline/Undated/[Event] Unleash the Beast\|Unleash the Beast]] |
+| 48 | [[Session 048 — Not Recorded]] | Not recorded, known from recaps only: [[Jin Arashida\|Jin]] leaves, the crew shops for presents, and [[Kyle Sollen\|Kyle]] proposes a heist |
+| 49 | [[Session 049 — Beware the Cross]] | [[Timeline/Undated/[Event] Beware the Cross\|Beware the Cross]] |
 | | 📰 | [[Timeline/1478/1478-22moon [Newspaper] Grand Line Tribune — Evening\|22nd Moon: Grand Line Tribune, evening]] |
-| | 📜 | [[Timeline/1478/1478-26moon [Lore] Seaking Tooth Casino — An Ember Ignited\|26th Moon: Seaking Tooth Casino (lore drop)]] |
+
+## Side stories
+
+Side quests; their place in the play order is not established.
+
+- [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
+- [[Session 10008 — Blood and Lumafang]]
+- [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]
+- [[Session 10010 — Rival Crew - Circus]]
+- [[Session 10013 — ——Side Quest— The Whistling Isle & The Storm-Teller’s Debt——]]
+- 10001 and 10010 are early prep, not canon.
 
 ## Not yet placed
 

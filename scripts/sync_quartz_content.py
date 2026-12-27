@@ -16,6 +16,8 @@ from pathlib import Path
 
 SYNC_DIRS = (
     "Attachments",
+    "Devil Fruits",
+    "Homebrew Items",
     "Journals",
     "Monster Manual",
     "Rules",
@@ -50,6 +52,13 @@ DISCORD_EDITOR_LINE_RE = re.compile(
     re.MULTILINE | re.IGNORECASE,
 )
 PUBLIC_SECTIONS_DROP = frozenset({"discord", "maintenance"})
+# DM plan: dropped up to the next record section (some notes have Open threads after it).
+PREP_RE = re.compile(
+    r"^## Prep \(before play\).*?(?=^## (?:Open threads|Loot & changes|Links)\b|\Z)",
+    re.MULTILINE | re.DOTALL,
+)
+# Party-unaware text is wrapped in %%secret%% ... %%/secret%% in the vault.
+SECRET_RE = re.compile(r"%%secret%%.*?%%/secret%%", re.DOTALL)
 
 
 @dataclass(frozen=True)
@@ -356,6 +365,8 @@ def sanitize_frontmatter_block(fm: str) -> str:
 
 def sanitize_for_publish(text: str) -> str:
     """Strip editor-only paths and Discord provenance from staged markdown."""
+    text = SECRET_RE.sub("", text)
+    text = PREP_RE.sub("", text)
     text = AGENTS_LINE_RE.sub("", text)
     text = drop_public_sections(text)
     text = WIKILINK_DISCORD_RE.sub("", text)

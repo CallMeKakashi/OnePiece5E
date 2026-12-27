@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-05-24
 session_order: 10009
@@ -25,7 +26,7 @@ An underground auction.
 
 ## Actual play outcomes
 
-> No transcript exists. What happened comes from the DM at the grill (2026-12-25). The prep below is not canon.
+> No transcript exists. The prep below is not canon.
 
 1. [[Malphas]] is rescued.
 2. [[Baptiste]] kills [[Karesh]] "The Whisper" and [[Mura]] "The Grin".

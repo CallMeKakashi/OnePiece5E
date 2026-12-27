@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-07-19
 session_order: 5
@@ -48,7 +49,7 @@ sources: [
 ## Actual play outcomes
 
 - **Bank infiltration succeeded**: Red got in using **Halward’s keys** (from [[Session 004 — Masquerade of the Stolen Keys]]); Saplea stayed outside as lookout.
-- **Objective secured (unopened)**: Red recovered **Bramble’s chest** from the director’s cabin; contents were **not** opened on-table.
+- **Objective secured (unopened)**: Red recovered **Bramble’s chest** from the director’s cabin; contents were **not** opened.
 - **Heat exploded**: an exterior scuffle and comms mishaps snowballed into a multi-party confrontation (marines + Sixfold + crew).
 - **Motives surfaced**: the conflict was not “just marines” — a debt/deed leverage scheme was in play, and Sixfold were being directed at the crew.
 - **New ally posture**: Linus forcibly intervenes by burning the deed cache, changing what everyone is fighting for.
@@ -66,10 +67,10 @@ sources: [
 
 - **What’s in the chest?**: **Resolved** — the chest contained the **deed to Bramble’s shipwright company** on [[Spirit Cliff]].
 - **Why Sixfold were sicced on the crew**: **Resolved** — [[Delroth Halward|Delroth]] directed them to intercept the crew, but they turned and **joined the [[Blackhand]] unit**, driving back [[Calder Voss|Vorro]]'s forces; their pardon is void and full bounties were restored ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). They travel with the crew afterwards ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
-- **Marine escalation**: **Resolved → ongoing** — the newspaper (not the recording) says the crew escaped into the mist and Baptiste's Devil Fruit wrecked the [[Mugen Industries|Mugen]] **[[G-45]] Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist.
-- **Halward’s leverage**: **Clarified** — Halward held the town's debt deeds at the bank; there were no hostages (DM).
+- **Marine escalation**: **Resolved → ongoing** — the newspaper says the crew escaped into the mist and Baptiste's Devil Fruit wrecked the [[Mugen Industries|Mugen]] **[[G-45]] Enforcer Armors**, so the Marines dropped Mugen contracts; [[Calder Voss|Vorro]] vowed to hunt Blackhand and Sixfold down ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]). Update ([[Session 025 — Fire Storm|S25]]): Voss was captured (S22) and taken off the ship by [[Dr Nikolai Tesla|Nikolai]]'s mist.
+- **Halward’s leverage**: **Clarified** — Halward held the town's debt deeds at the bank; there were no hostages.
 - **Deeds burned**: **Resolved** — [[Delroth Halward|Halward]] was detained for debt-based coercion ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
-- **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered [[Bramble]]'s chest (DM, 2026-10-01).
+- **The dropped chest (cliffhanger)**: **Resolved** — the crew recovered [[Bramble]]'s chest.
 - **Baptiste's flight (cliffhanger)**: **Resolved** — the crew regrouped the next morning at an abandoned warehouse ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
 
 ## Loot & changes

@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2026-04-26
 session_order: 27
@@ -19,7 +20,7 @@ aliases:
 
 - The party splits on [[Mira the Unbreakable|Mira]]'s orders: [[Matthew -The Jack- Burgess|Jack]] goes with [[Thompson Caneheart]] to a cave off [[Brooktown]] and shoots his way through blind crawlers; [[Roma]], [[B.O.B]] and [[Tray]] go to a crash site in [[West Town|Westtown]].
 - At Westtown a crashed airship has released regenerating, stitched-together creatures. Nothing kills them until Bob remembers Mira's lesson and imbues his halberd with Armament Haki; Roma copies him.
-- Back at the [[Risky Choice]], [[Zim]] turns up in disguise as "Sato", secretary to [[Rum Guiseppi]]. [[Baptiste]] is absent: Mira took him away, and his scene is not in this recording.
+- Back at the [[Risky Choice]], [[Zim]] turns up in disguise as "Sato", secretary to [[Rum Guiseppi]]. [[Baptiste]] is absent: Mira took him away.
 
 ## Cast
 
@@ -42,10 +43,10 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 6. **Westtown.** An airship has crash-landed in the middle of the village. Creatures gnaw on the bodies of the crushed. A screech makes everyone roll a Wisdom save, and Bob's aura of protection adds to the rolls automatically. Tray is stunned.
 7. **Regenerating creatures.** Owl-like stalkers, a pig-bat brute and a burrower all regrow heads and limbs after every hit, even Roma's hailstorm spell (everyone in the area saves, and Roma, Bob and the creatures take about 6 to 13) and his 35-damage skillet hits. Bob's Intelligence check fails to place them.
 8. **Armament Haki.** Bob's Investigation roll (18) makes him recall Mira's Haki lesson. He imbues his halberd with Armament Haki (Color of Armament, Novice, Enhance) and a creature stops regenerating and dies. Roma copies him. Bob has 7 Haki points left and uses them sparingly. It is the first time either of them used it on purpose. Bob kills 3 creatures, Roma 4.
-9. **The amalgamation.** A huge creature of fused bodies with a long tongue bursts out of the airship, and its dread aura frightens everyone but Bob. Against it Bob uses his aura of cruelty and Divine Smite, and the DM rules it cannot regenerate while he keeps hitting it with his blood-marked halberd. Bob feeds Roma his blood and casts protection from evil and good on him; Roma shakes off the fear, frees Bob from the creature's grip and tears it apart. Inside are human bodies, as if someone fed it people.
+9. **The amalgamation.** A huge creature of fused bodies with a long tongue bursts out of the airship, and its dread aura frightens everyone but Bob. Against it Bob uses his aura of cruelty and Divine Smite, and it cannot regenerate while he keeps hitting it with his blood-marked halberd. Bob feeds Roma his blood and casts protection from evil and good on him; Roma shakes off the fear, frees Bob from the creature's grip and tears it apart. Inside are human bodies, as if someone fed it people.
 10. **The wreck.** The airship was crashed on purpose: its creature cylinders were broken before the crash, burned notes litter the deck, and there are no humans aboard. The last creature broke out of a big tube because of the noise. Bob concludes the creatures share one maker and have the same make as the mutations from [[Callisto]].
-11. **Tray's request.** Tray asks Bob to tell Thompson he helped. Bob negotiates, and Roma lectures Tray about not fighting. Tray says Mira will protect him, and Roma warns that someone stronger than Mira may come, such as Baptiste in his demon form. After the last creature dies, Tray heals Bob, closing the wounds and restoring Bob's clothes; Tray is 18, "gonna be 19 this year" (DM, 2026-12-25).
-12. **Back at the inn.** Jack and Thompson, covered in blood, meet Bob's group at the docks. Whisky hands over the 600,000 berries, Jack downs a whiskey, and Roma takes a job cooking in Whisky's kitchen (Whisky pays him when he leaves; he is to keep an ingredient list). Thompson, upstairs, hears Bob's report. He says Tray has no clue, "even the old man is gone and [[Goro]]'s gone", and waits for Mira and Baptiste to come back. He says Jack did come through in the end, and that the creatures had been there a long time: he doubts the recent discovery was accidental, and "they did send you to fight these things". Bob tells him Tray is useful as a healer. He also warns Bob about Jack: "I wouldn't count on trusting him just yet." He says he has known [[Tray]] since they were kids (DM, 2026-12-25).
+11. **Tray's request.** Tray asks Bob to tell Thompson he helped. Bob negotiates, and Roma lectures Tray about not fighting. Tray says Mira will protect him, and Roma warns that someone stronger than Mira may come, such as Baptiste in his demon form. After the last creature dies, Tray heals Bob, closing the wounds and restoring Bob's clothes; Tray is 18, "gonna be 19 this year".
+12. **Back at the inn.** Jack and Thompson, covered in blood, meet Bob's group at the docks. Whisky hands over the 600,000 berries, Jack downs a whiskey, and Roma takes a job cooking in Whisky's kitchen (Whisky pays him when he leaves; he is to keep an ingredient list). Thompson, upstairs, hears Bob's report. He says Tray has no clue, "even the old man is gone and [[Goro]]'s gone", and waits for Mira and Baptiste to come back. He says Jack did come through in the end, and that the creatures had been there a long time: he doubts the recent discovery was accidental, and "they did send you to fight these things". Bob tells him Tray is useful as a healer. He also warns Bob about Jack: "I wouldn't count on trusting him just yet." He says he has known [[Tray]] since they were kids.
 13. **Zim as "Sato".** On the stairs Bob bumps into a hunched woman with black braids and glasses and clocks her as Zim. She holds a blade to his neck, tells him to call her "Sato" and to tell the crew to ignore her. She says she dressed up and took the secretary job of Rum Guiseppi, head of the Giuseppe family, and "this fool believed me". Bob does not tell the others.
 
 ## Open threads
@@ -54,7 +55,7 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 - **The Westtown airship**: crashed on purpose, with its creatures freed beforehand; the maker is unknown, and the creatures resemble Callisto's mutations. Update ([[Session 037 — A Spider's Tale|S37]]): Simon says the creatures are [[Dr Nikolai Tesla|Nikolai]]'s and the airship was stranded by "a slight miscalculation on our part".
 - **The Brooktown cave**: a palm-grafted creature took Thompson there; Thompson broke out through the rock, and they plan to return with more people to search it.
 - **Mira and Baptiste**: Mira took him away and the scene is in [[Session 028 — A Conqueror's Will|Session 28]].
-- **Thompson's grief**: "the old man" ([[Blackhand Cane]]) and [[Goro]] are gone.
+- **Thompson's grief**: "the old man" ([[Blackhand Cane]]) and [[Goro]] are gone. Update ([[Session 041 — Impossible Odds|S41]]): both turn up in [[West Town]], as [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]].
 
 ## Loot & changes
 

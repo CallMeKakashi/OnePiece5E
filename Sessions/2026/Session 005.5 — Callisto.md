@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: TBD
 session_order: 5.5
@@ -15,7 +16,7 @@ aliases:
 ---
 # Session 005.5 — Callisto
 
-> **Unrecorded.** There is no transcript. Everything below comes from the DM's after-the-fact account (grill, 2026-09-26) plus the recap at the start of [[Episode 06 - Hallow's End]]. This may have been more than one table session.
+> **Unrecorded.** There is no transcript. [[Episode 06 - Hallow's End]] picks up where this ends.
 
 ## TL;DR
 
@@ -56,7 +57,7 @@ aliases:
 - **Garbage chute**: the rest of the party falls down a garbage chute and fights Daniel and Chloe. Meanwhile Hallow, in the control room, tries to crush them with the trash compactors.
 - **Prisoners**: Chloe and Daniel are beaten and tied up.
 - **Pursuit**: the party chases Hallow through the facility, fighting empty Mugen-made armours and mechanical factory arms.
-- **Core**: Hallow unleashes chimeras in the Core. Once those are dealt with, Veyl and Serica crash down from above with a defeated Ben. The Episode 6 recap picks up here (Daniel turns on the party to escape with Chloe; Ben lands on the platform).
+- **Core**: Hallow unleashes chimeras in the Core. Once those are dealt with, Veyl and Serica crash down from above with a defeated Ben. [[Session 006 — Hallow's End]] picks up here (Daniel turns on the party to escape with Chloe; Ben lands on the platform).
 
 ## Open threads
 

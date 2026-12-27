@@ -1,4 +1,5 @@
 ---
+publish: true
 type: session
 date_played: 2025-11-09
 session_order: 11

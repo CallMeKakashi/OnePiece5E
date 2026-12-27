@@ -12,7 +12,7 @@ foundry_live_slug: "cecilia-moore"
 
 ## Description
 
-Foundry actor export — no campaign biography note yet. Link from [[Rules/Stat blocks]] or faction hub when placed in-world.
+Foundry actor export — no campaign biography note yet. Link from Stat blocks or faction hub when placed in-world.
 
 ## Role
 
