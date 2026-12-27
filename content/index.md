@@ -402,6 +402,8 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **Table-play session notes**
 
+- [[Open Threads]]
+- [[Sesison Prep 16-08-26]]
 - [[Session 002 — Stormwings of Ambercrest]]
 - [[Session 003 — Cliffside Gambit]]
 - [[Session 004 — Masquerade of the Stolen Keys]]
@@ -420,6 +422,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Session 017 — Agony of Choas]]
 - [[Session 018 — Gentle Giant Pirates]]
 - [[Session 019 — The Walking Dead]]
+- [[Session 02-08-26]]
 - [[Session 020 — Price of Freedom Part 1]]
 - [[Session 020 — Price of Freedom Part 2]]
 - [[Session 021 — House of Justice]]
@@ -453,11 +456,22 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Session 047 — Unleash the Beast]]
 - [[Session 048 — Not Recorded]]
 - [[Session 049 — Beware the Cross]]
+- [[Session 06-09-26]]
 - [[Session 10001 — SIDEQUEST— FACADE — FULL THROTTLE]]
 - [[Session 10008 — Blood and Lumafang]]
 - [[Session 10009 — ——SIDEQUEST— “THE SHADOWS’ PRICE”——]]
 - [[Session 10010 — Rival Crew - Circus]]
 - [[Session 10013 — ——Side Quest— The Whistling Isle & The Storm-Teller’s Debt——]]
+- [[Session 19-09-26]]
+- [[Session 22-08-26]]
+- [[Session 31-08-26]]
+- [[Session Prep - 20-12-26]]
+- [[Session Prep - 25-10-26]]
+- [[Session Prep - 6-12-26]]
+- [[Session Prep - The Light Beyond the Horizon]]
+- [[Session Prep 04-10-26]]
+- [[Session Prep 11-10-26]]
+- [[Session Prep 27-09-26]]
 - [[Sessions]]
 
 
