@@ -433,12 +433,6 @@ FROM "Sessions"
 
 ---
 
-## Transcripts
-
-**Episode transcripts** (broadcast/recording unit). Index: [[Transcripts|Transcripts]].
-
----
-
 ## Journals
 
 **In-character or between-session journal entries.** Index: [[Journals|Journals]].

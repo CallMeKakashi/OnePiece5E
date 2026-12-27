@@ -24,7 +24,6 @@ SYNC_DIRS = (
     "Sessions",
     "Sourcebook",
     "Timeline",
-    "Transcripts",
     "World",
 )
 SYNC_FILES = ("Home.md", "World-Map.png")
@@ -54,6 +53,8 @@ DISCORD_EDITOR_LINE_RE = re.compile(
 PUBLIC_SECTIONS_DROP = frozenset({"discord", "maintenance"})
 # DM plan: dropped up to the next record section (some notes have Open threads after it).
 HIDDEN_GROUP = "Hook-Line-Sinker Group"
+# Transcripts stay in the vault; links to them become plain text.
+TRANSCRIPT_LINK_RE = re.compile(r"\[\[(?:Transcripts/[^\]|]*?)?((?:Episode \d+|Transcripts)[^\]|\\]*)(?:\\?\|([^\]]*))?\]\]")
 PREP_RE = re.compile(
     r"^## Prep \(before play\).*?(?=^## (?:Open threads|Loot & changes|Links)\b|\Z)",
     re.MULTILINE | re.DOTALL,
@@ -407,6 +408,7 @@ def sanitize_for_publish(text: str) -> str:
     # Membership of a hidden group must not show in published paths.
     text = text.replace(f"World/Factions/{HIDDEN_GROUP}/", "World/Factions/")
     text = PREP_RE.sub("", text)
+    text = TRANSCRIPT_LINK_RE.sub(lambda m: m.group(2) or m.group(1), text)
     text = AGENTS_LINE_RE.sub("", text)
     text = drop_public_sections(text)
     text = WIKILINK_DISCORD_RE.sub("", text)
