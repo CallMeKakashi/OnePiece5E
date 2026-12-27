@@ -57,4 +57,4 @@ traits:
 - **Human Rogue 8 (Fencer)**, Navigator, **CR 4**. Str 10, Dex 18, Con 15, Int 13, Wis 13, Cha 10. HP 123 (kept override).
 - **Dabu Dabu no Mi** (compendium) with the Test Subject Clone summon as his Double. Mirror Image, Misty Step and Bait and Switch each spend a Devil Fruit Use (max 5, long rest).
 - Live folder: OP5E/Sharkfin Pirates.
-- Art status: new art (irik-new), picked by the user. Credit details in `docs/art-credits.md`. Rebuild steps: [op5e/docs/NPC-BUILDS.md](../../../../op5e/docs/NPC-BUILDS.md).
+- Art status: new art (irik-new), picked by the user. Credit details in `docs/art-credits.md`. Rebuild steps: `op5e/docs/NPC-BUILDS.md`.
