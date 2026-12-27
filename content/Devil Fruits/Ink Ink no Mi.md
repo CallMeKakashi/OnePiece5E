@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Ink Ink no Mi
@@ -40,6 +40,6 @@ Campaign-registered **Logia** devil fruit (**Ink-Ink**). Current eater: [[Rhum G
 
 ## See also
 
-- [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Rhum Guiseppi]]
 - [[Rhum Guiseppi]]

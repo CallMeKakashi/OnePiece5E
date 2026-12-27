@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Kaze Kaze no Mi
@@ -44,6 +44,6 @@ Campaign-registered **Logia** devil fruit. Current eater: [[Mira the Unbreakable
 
 ## See also
 
-- [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Mira the Unbreakable]]
 - [[Mira the Unbreakable]]

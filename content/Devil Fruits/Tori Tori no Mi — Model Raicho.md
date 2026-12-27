@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Tori Tori no Mi — Model: Raichō
@@ -51,7 +51,7 @@ Unlocked in play during the Soundless Five arc ([[Session 017 — Agony of Choas
 
 ## See also
 
-- [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - [[Sourcebook/Chapter 6 Devil Fruits/Zoan Type/index|Zoan Type]]
 - Owner: [[Malphas]]
 - [[Malphas]]

@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Shire Shire no Mi
@@ -42,7 +42,7 @@ Campaign-registered **special Paramecia** devil fruit (**Command-Command**)—un
 
 ## See also
 
-- [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Cadence]]
 - [[Cadence]]
 - Former eater: [[Rias Decibel]]

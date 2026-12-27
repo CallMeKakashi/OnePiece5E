@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Kobu Kobu no Mi
@@ -40,6 +40,6 @@ Campaign-registered **Paramecia** devil fruit (**Pump-Pump**). Current eater: [[
 
 ## See also
 
-- [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Gin Guiseppi]]
 - [[Gin Guiseppi]]

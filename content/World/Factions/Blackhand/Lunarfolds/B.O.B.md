@@ -87,7 +87,7 @@ Nothing established in play.
 
 - Fights [[Rhythm Echo]] one on one on floor 2. Chromatic orb (acid, poison), levitate and Misty Step barely hurt him; Rhythm's axis-shifting room throws him around. Levels to 5 and swaps in a spare core.
 - Rhythm injects a 6/6 serum and becomes a beast; Bob fails three death saves. [[Facade]] stabilises his core with a spider homunculus and kills Rhythm, then carries him to the ship (repair takes 8 to 10 hours).
-- Returns as a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]] with the [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]] subclass), treated as a resurrection ([[Session 016 — Broken Promises|Episode 16]]).
+- Returns as a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/index|Ardent Soul]] with the [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]] subclass), treated as a resurrection ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 17
 

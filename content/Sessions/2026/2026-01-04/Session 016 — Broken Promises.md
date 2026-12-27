@@ -61,7 +61,7 @@ aliases:
 1. [[Rhythm Echo]] shifts the room's axis around one target (gravity flips, walls become floors) and uses sonic hammer blades, Shatter and a humming that slows thought. B.O.B's chromatic orbs (acid, poison) barely register; levitate flips the room on him.
 2. B.O.B swaps in a spare core and reaches level 5, but Rhythm injects himself with a [[6-6 Serum|6/6 serum]] and becomes a hybrid beast. B.O.B fails three death saves.
 3. [[Facade]] arrives with a spider homunculus welded to B.O.B's core to stabilise him, and kills Rhythm. Repair will take 8 to 10 hours, so Facade carries B.O.B to the ship. The floor key goes to the crew.
-4. Bob later returns as a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]] with the [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]] subclass), treated as a resurrection.
+4. Bob later returns as a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/index|Ardent Soul]] with the [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]] subclass), treated as a resurrection.
 
 ### Floor 3: Roma vs Treble
 
@@ -109,7 +109,7 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 
 ## Loot & changes
 
-- Party level 5. Baptiste swaps Fireball for Mote of Hell; Malphas unlocks Thunderbird form 2; Bob is replaced by a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/Ardent Soul|Ardent Soul]], [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]]).
+- Party level 5. Baptiste swaps Fireball for Mote of Hell; Malphas unlocks Thunderbird form 2; Bob is replaced by a Necrotic Savant ([[Sourcebook/Chapter 2 Classes/Ardent Soul/index|Ardent Soul]], [[Sourcebook/Chapter 2 Classes/Ardent Soul/Necrotic Mania|Necrotic Mania]]).
 - Malphas: a Brave Heart transponder.
 - Baptiste: three rings of Aegir, the den den mushi. He still has no wings (lost earlier, at [[W.G.A.R.]]).
 - All five tower keys collected; Treble's key came from Roma's hat.
