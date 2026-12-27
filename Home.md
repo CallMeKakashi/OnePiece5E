@@ -113,6 +113,146 @@ LIST
 FROM "World/Factions/Guiseppi Family"
 ```
 
+### Aegir
+
+```dataview
+LIST
+FROM "World/Factions/Aegir"
+```
+
+### Bramble & Brothers
+
+```dataview
+LIST
+FROM "World/Factions/Bramble & Brothers"
+```
+
+### Capone Family
+
+```dataview
+LIST
+FROM "World/Factions/Capone Family"
+```
+
+### Circle of Clowns
+
+```dataview
+LIST
+FROM "World/Factions/Circle of Clowns"
+```
+
+### Decibella Houses
+
+```dataview
+LIST
+FROM "World/Factions/Decibella Houses"
+```
+
+### Donatelli Family
+
+```dataview
+LIST
+FROM "World/Factions/Donatelli Family"
+```
+
+### Gambino Family
+
+```dataview
+LIST
+FROM "World/Factions/Gambino Family"
+```
+
+### Guardians of Sol
+
+```dataview
+LIST
+FROM "World/Factions/Guardians of Sol"
+```
+
+### Marlon Family
+
+```dataview
+LIST
+FROM "World/Factions/Marlon Family"
+```
+
+### Moulan Family
+
+```dataview
+LIST
+FROM "World/Factions/Moulan Family"
+```
+
+### Royal Flush Gang
+
+```dataview
+LIST
+FROM "World/Factions/Royal Flush Gang"
+```
+
+### Russo Family
+
+```dataview
+LIST
+FROM "World/Factions/Russo Family"
+```
+
+### Sand Rats
+
+```dataview
+LIST
+FROM "World/Factions/Sand Rats"
+```
+
+### Shadow Guild
+
+```dataview
+LIST
+FROM "World/Factions/Shadow Guild"
+```
+
+### Sharkfin Pirates
+
+```dataview
+LIST
+FROM "World/Factions/Sharkfin Pirates"
+```
+
+### Tremor
+
+```dataview
+LIST
+FROM "World/Factions/Tremor"
+```
+
+### Underground Fighting Champions
+
+```dataview
+LIST
+FROM "World/Factions/Underground Fighting Champions"
+```
+
+### Unknown
+
+```dataview
+LIST
+FROM "World/Factions/Unknown"
+```
+
+### Velencruz
+
+```dataview
+LIST
+FROM "World/Factions/Velencruz"
+```
+
+### Wind-Takers
+
+```dataview
+LIST
+FROM "World/Factions/Wind-Takers"
+```
+
 ### Unaffiliated
 
 ```dataview
@@ -165,6 +305,46 @@ SORT file.name ASC
 LIST
 FROM "World"
 WHERE file.folder = "World"
+```
+
+### World Map
+
+```dataview
+LIST
+FROM "World/World Map"
+WHERE file.folder = "World/World Map"
+```
+
+### East Blue
+
+```dataview
+LIST
+FROM "World/World Map/East Blue"
+SORT file.name ASC
+```
+
+### Grand Line
+
+```dataview
+LIST
+FROM "World/World Map/Grand Line"
+SORT file.name ASC
+```
+
+### North Blue
+
+```dataview
+LIST
+FROM "World/World Map/North Blue"
+SORT file.name ASC
+```
+
+### South Blue
+
+```dataview
+LIST
+FROM "World/World Map/South Blue"
+SORT file.name ASC
 ```
 
 ---
