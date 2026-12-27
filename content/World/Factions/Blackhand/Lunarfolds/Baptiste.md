@@ -125,6 +125,7 @@ Baptiste felt the question like a hand on his chest. He thought of the girl with
 
 He looked up at the man whose smile had not faltered even in the teeth of battle. The word rose from somewhere small and stubborn inside him: "Freedom."
 
+[REDACTED]
 
 ## Episode 2
 
@@ -172,7 +173,7 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 ## Episode 11
 
-- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
+- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
 - At [[W.G.A.R.]] he frees a staffer ("I relieve you from your duties… return to the world") who runs off, and is the target of the bowling pin that starts the fight with the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Knocks out [[Giggles D. Cloud]] after [[B.O.B|Bob]] warps him back ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
@@ -189,7 +190,7 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 ## Episode 14
 
 - Rebuffed at Decibella's capital gate while posing as a noble, he blasts through it on horseback with his **first, unconscious Conqueror's Haki**: three guards collapse without a touch, the world "turns gray," and he gets a splitting headache. He later learns control from [[Mira the Unbreakable|Mira]] (later session).
-- Knocks out two Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards, killing one with a punch. [[Lady Soefra Anthem|Soefra]]'s voice charms him, and he knocks [[Riff Sin]] unconscious before snapping out of it on a 20. Helps down Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Knocks out two Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards, killing one with a punch. [[Lady Soefra Anthem|Soefra]]'s voice charms him[REDACTED], and he knocks [[Riff Sin]] unconscious before snapping out of it on a 20. Helps down Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 15
 
@@ -203,7 +204,7 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 ## Episode 17
 
-- A burst of power lets [[World/Factions/Aegir/index|Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable. Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
+- A burst of power lets [[World/Factions/Aegir/index|Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable.[REDACTED] Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 
@@ -356,7 +357,7 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 - Gives [[Cade Tigor Cooper|Cade]] a floor full of animals for his birthday, together with [[B.O.B]]. Brings [[Thompson Caneheart|Thompson]] along on the heist and sends [[Tray]] off to find a present ([[Session 049 — Beware the Cross|Episode 49]]).
 - Asks the world who the biggest threat is: "Beware the man who wears a cross on his chest." Tells the others only to look out for such a man ([[Session 049 — Beware the Cross|Episode 49]]).
-- His bell fragment wakes a Marine on the warship. The song of the lieutenant in command brings back the lullaby. He takes the crew for [[World/Factions/Gambino Family/index|Gambinos]], knocks out [[Roma]] and Thompson with his Conqueror's Haki and wounds Thompson, until Thompson knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
+- His bell fragment wakes a Marine on the warship. The song of the lieutenant in command brings back the lullaby[REDACTED]. He takes the crew for [[World/Factions/Gambino Family/index|Gambinos]], knocks out [[Roma]] and Thompson with his Conqueror's Haki and wounds Thompson, until Thompson knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
 - Takes her badge, medkit, papers and the two keys to the vault ([[Session 049 — Beware the Cross|Episode 49]]).
 - Flies the lieutenant through cannon fire to [[Captain Grinjaw|Jagged Grinjaw]], the man with the cross, and shakes off her second song. Clashes with Grinjaw in mid-air, Conqueror's Haki against Armament Haki, and throws him back. The fight goes on ([[Session 049 — Beware the Cross|Episode 49]]).
 

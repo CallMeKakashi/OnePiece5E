@@ -39,7 +39,7 @@ Nothing established in play.
 ## Backstory
 
 - **Royal Flush Casino** — Sat in on the West Blue family heads' poker-table meeting; brought [[Graff Bolt]] and [[Melina Celeste]] up to [[King]] and later sparred Melina, spotting her potential. Has faced [[The Joker]]'s "wave of blades" ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
-- **Time skip** — Survived his fall into the ocean after the ravine collapse and raised the alarm with the [[World/Factions/Guiseppi Family/index|Guiseppi Family]], reporting the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]' involvement ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+- **Time skip** — Survived his fall into the ocean after the ravine collapse and raised the alarm with the [[World/Factions/Guiseppi Family/index|Guiseppi Family]], reporting the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]' involvement ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Episode 24
 

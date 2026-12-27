@@ -11,6 +11,13 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **All named characters live under their faction in `World/Factions/`.**
 
+### Parent groups
+
+- [[World/Factions/World Government/index|World Government]]
+- [[World/Factions/Five Families/index|Five Families]]
+- [[World/Factions/Pirates/index|Pirates]]
+- [[Hook-Line-Sinker Group]]
+
 ### Lunarfolds (Player Party)
 
 **The player crew — a unit of the Blackhand pirates.**
@@ -90,7 +97,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Horus]]
 - [[Ligeia Marsh]]
 - [[Marine Ensign (Armor Mk III)]]
-- [[World/Factions/Marines/index|Marines]]
+- [[World/Factions/World Government/Marines/index|Marines]]
 - [[Melina Celeste]]
 - [[Obsidian]]
 - [[Petty Officer Marine]]
@@ -104,7 +111,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Aralia]]
 - [[Astor]]
 - [[Linus Marrow]]
-- [[World/Factions/Motley Crew/index|Motley Crew]]
+- [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]
 - [[Pasha]]
 - [[Rias Decibel]]
 - [[Ronan]]
@@ -136,8 +143,8 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Senju Gaki]]
 - [[Shirō Hone-Oni]]
 - [[Simon The One Armed Tyrant]]
-- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
-- [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]]
+- [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|Yokai]]
 - [[Zara Tideborn]]
 
 
@@ -172,9 +179,8 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ### High Roost Pirates
 
-- [[World/Factions/High Roost Pirates/index|High Roost Pirates]]
+- [[World/Factions/Pirates/High Roost Pirates/index|High Roost Pirates]]
 - [[Jack S. Parrow]]
-- [[Tusk]]
 
 
 ### Braveheart Pirates
@@ -217,7 +223,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Amareno Capone]]
 - [[Bosco]]
-- [[World/Factions/Capone Family/index|Capone Family]]
+- [[World/Factions/Five Families/Capone Family/index|Capone Family]]
 - [[Lorenzo Capone]]
 - [[Sal]]
 - [[Salvatore]]
@@ -240,7 +246,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ### Donatelli Family
 
-- [[World/Factions/Donatelli Family/index|Donatelli Family]]
+- [[World/Factions/Five Families/Donatelli Family/index|Donatelli Family]]
 - [[Nerolo Donatelli]]
 - [[Ribes Donatelli]]
 
@@ -259,13 +265,13 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Marlon Family
 
 - [[Arancia Marlon]]
-- [[World/Factions/Marlon Family/index|Marlon Family]]
+- [[World/Factions/Five Families/Marlon Family/index|Marlon Family]]
 
 
 ### Moulan Family
 
 - [[Cedro Moulan]]
-- [[World/Factions/Moulan Family/index|Moulan Family]]
+- [[World/Factions/Five Families/Moulan Family/index|Moulan Family]]
 
 
 ### Royal Flush Gang
@@ -282,7 +288,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Russo Family
 
 - [[Limonte Russo]]
-- [[World/Factions/Russo Family/index|Russo Family]]
+- [[World/Factions/Five Families/Russo Family/index|Russo Family]]
 
 
 ### Sand Rats
@@ -313,7 +319,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Rolan -Redwake- Marris]]
 - [[Saeva -Longcast- Virell]]
 - [[Sharkfin Pirate]]
-- [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]
+- [[World/Factions/Pirates/Sharkfin Pirates/index|Sharkfin Pirates]]
 
 
 ### Tremor
@@ -351,15 +357,42 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[World/Factions/Wind-Takers/index|Wind-Takers]]
 
 
-### Unaffiliated
+### W.G. Animal Reserve
+
+- [[Bugor]]
+- [[World/Factions/World Government/W.G. Animal Reserve/index|W.G. Animal Reserve]]
+
+
+### Freefield Merchants
+
+- [[World/Factions/Freefield Merchants/index|Freefield Merchants]]
+- [[Rashid al-Saffar]]
+
+
+### Crowe Industries
 
 - [[Andrew Crowe]]
-- [[Angelica]]
-- [[Bugor]]
+- [[World/Factions/Crowe Industries/index|Crowe Industries]]
+- [[Hawthorne]]
+
+
+### Tusk Pirates
+
+- [[Tusk]]
+- [[World/Factions/Tusk Pirates/index|Tusk Pirates]]
+
+
+### Grinjaw Pirates
+
 - [[Captain Grinjaw]]
+- [[World/Factions/Grinjaw Pirates/index|Grinjaw Pirates]]
+
+
+### Unaffiliated
+
+- [[Angelica]]
 - [[Chiru]]
 - [[Elara]]
-- [[Hawthorne]]
 - [[Jackson Family]]
 - [[Jamie]]
 - [[Jay and May]]
@@ -379,7 +412,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Matty and Chile]]
 - [[Mura]]
 - [[Omen Sisters]]
-- [[Rashid al-Saffar]]
 - [[Shin]]
 - [[Silas]]
 - [[Sora]]

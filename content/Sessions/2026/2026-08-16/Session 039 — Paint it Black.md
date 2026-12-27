@@ -19,14 +19,14 @@ aliases:
 - The crew beats [[Zara Tideborn|Zara]], but the button she dropped opens the shutters on a horde of monsters. [[The Joker|Joker]] cuts them all down in the dark, then nearly turns on the crew.
 - In [[Ganymede]]'s last room the crew saves two papers and a recording: [[Rhum Guiseppi|Rhum]], with black veins up his neck, is the one who shot [[Lorenzo Capone]].
 - [[Simon The One Armed Tyrant|Simon]] blows the facility up. The crew gets out, and the shockwave throws them into [[Mira the Unbreakable|Mira]]'s sandstorm.
-- They wake in a bar in [[West Town]] as prisoners of the [[World/Factions/Capone Family/index|Capone Family]]. [[Amareno Capone|Amareno]] wants Rhum's head, hears them out, and in the end lets the [[World/Factions/Guiseppi Family/index|Giuseppes]] go.
+- They wake in a bar in [[West Town]] as prisoners of the [[World/Factions/Five Families/Capone Family/index|Capone Family]]. [[Amareno Capone|Amareno]] wants Rhum's head, hears them out, and in the end lets the [[World/Factions/Guiseppi Family/index|Giuseppes]] go.
 - [[Io]] appears over the town. An unknown voice speaks of a "perfect being" and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]. Mira closes the storm around them and flings everyone else away.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
 - In Ganymede: [[Zara Tideborn|Zara]] with [[Byakkōmaru]], [[The Joker|Joker]], [[Simon The One Armed Tyrant|Simon]] (voice only), [[Aburasen]], [[The Ace|Ace]] (by earpiece)
-- [[World/Factions/Capone Family/index|Capone Family]]: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Zenzara]]
+- [[World/Factions/Five Families/Capone Family/index|Capone Family]]: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Zenzara]]
 - The other West Blue families: [[Limonte Russo|Limonte]], [[Nerolo Donatelli|Nerolo]], [[Ribes Donatelli|Ribes]], [[Cedro Moulan|Cedro]], [[Arancia Marlon|Arancia]]
 - [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
 - Prisoners: [[Zim]], [[Rhum Guiseppi|Rhum]] and the other [[World/Factions/Guiseppi Family/index|Giuseppes]], [[Tray]], [[Thompson Caneheart|Thompson]], [[Crunch]], [[Ju Lee Caneheart|Julie]]; [[Daniel]], sealed in a black cocoon

@@ -22,7 +22,7 @@ aliases:
 
 - After the [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|Reverse Mountain interlude]], both parties and [[Veyl Corven]] and [[Serica Corven]] meet up on [[World/World Map/Grand Line/Callisto/index|Callisto]] in the Grand Line.
 - They see workers (children among them) labouring day and night in terrible conditions.
-- [[Hallow]] sends them to a large building, claiming it holds a clue about **[[Vireth]]**, the man [[World/Factions/Sixfold/index|Sixfold]] is hunting. It is a trap: the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]] are on the island and hold a grudge against Veyl and Serica.
+- [[Hallow]] sends them to a large building, claiming it holds a clue about **[[Vireth]]**, the man [[World/Factions/Sixfold/index|Sixfold]] is hunting. It is a trap: the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]] are on the island and hold a grudge against Veyl and Serica.
 - The group is split up. The party fights [[Daniel]] and [[Chloe]], then follows Hallow through the facility to the Core, where he sets his chimeras on them. Veyl and Serica crash in from above with a beaten [[Ben]].
 
 ## Cast
@@ -42,7 +42,7 @@ aliases:
 ### Antagonists
 
 - [[Hallow]] ([[World/Factions/Mugen Industries/index|Mugen Industries]])
-- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
+- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ## Where/When
 

@@ -45,7 +45,7 @@ Nothing established in play.
 ## Related
 
 - [[Dr Nikolai Tesla]] · [[RyeNera]]
-- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]
 - [[World/World Map/Grand Line/Callisto/index|Callisto]]
 - [[Timeline/Undated/[Event] Hallow's End]]
 - [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Callisto collapse press]]

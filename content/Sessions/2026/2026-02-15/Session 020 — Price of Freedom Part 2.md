@@ -18,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] arrive at [[World/World Map/Grand Line/Freefield/index|Freefield]], and kill Mayor [[Rashid al-Saffar]].
+- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[World/Factions/Pirates/Sharkfin Pirates/index|Sharkfin Pirates]] arrive at [[World/World Map/Grand Line/Freefield/index|Freefield]], and kill Mayor [[Rashid al-Saffar]].
 - The crew fights the Sharkfins alongside [[Khael Dhamar]]: Mitch and the teleporting fighter die, the pistol user is knocked out, and [[Eric]] leaves with a second man.
 - [[Bramble]] turns in [[Joe -Mitchblade- Mitch|Mitch]]'s 100 million bounty: 50 million each, the crew's half taken as repairs and upgrades. [[Khael Dhamar|Khael]]'s [[World/Factions/Sand Rats/index|Sand Rats]] take the captives away. No level-up.
 

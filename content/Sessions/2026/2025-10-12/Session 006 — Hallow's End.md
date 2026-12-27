@@ -38,7 +38,7 @@ aliases:
 
 ### Other actors
 
-- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
+- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ### Antagonists
 

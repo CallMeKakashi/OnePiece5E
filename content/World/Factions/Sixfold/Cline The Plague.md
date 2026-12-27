@@ -20,7 +20,7 @@ sources:
 **Race:** Human
 **Alignment:** Chaotic Neutral
 
-Also a founding member of the [[World/Factions/Motley Crew/index|Motley Crew]].
+Also a founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]].
 
 ## Role
 
@@ -34,7 +34,7 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Backstory chapter involving [[Malphas]] lives on Malphas's page — see [[Malphas]].
+Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]. Backstory chapter involving [[Malphas]] lives on Malphas's page — see [[Malphas]].
 
 ## Episode 43
 

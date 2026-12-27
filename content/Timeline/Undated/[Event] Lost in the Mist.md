@@ -16,7 +16,7 @@ related_world:
   - "[[Limonte Russo]]"
   - "[[Mira the Unbreakable]]"
   - "[[Dr Nikolai Tesla]]"
-  - "[[World/Factions/Capone Family/index|Capone Family]]"
+  - "[[World/Factions/Five Families/Capone Family/index|Capone Family]]"
   - "[[West Town]]"
   - "[[West Town Factory]]"
 related_events:

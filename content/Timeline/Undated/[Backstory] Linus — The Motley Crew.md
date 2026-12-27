@@ -8,7 +8,7 @@ sources:
 related_world:
   - "[[Linus Marrow]]"
   - "[[Liz]]"
-  - "[[World/Factions/Motley Crew/index|Motley Crew]]"
+  - "[[World/Factions/Pirates/Motley Crew/index|Motley Crew]]"
   - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "[[Blackhand Cane]]"
   - "[[Mira the Unbreakable]]"
@@ -454,6 +454,6 @@ He looks around the room.
 
 ## See also
 
-- [[Linus Marrow]] · [[Liz]] · [[World/Factions/Motley Crew/index|Motley Crew]] · [[World/Factions/Sixfold/index|Sixfold]]
+- [[Linus Marrow]] · [[Liz]] · [[World/Factions/Pirates/Motley Crew/index|Motley Crew]] · [[World/Factions/Sixfold/index|Sixfold]]
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]

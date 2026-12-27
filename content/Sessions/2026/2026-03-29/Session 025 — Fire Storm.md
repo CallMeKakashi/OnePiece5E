@@ -29,7 +29,7 @@ aliases:
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]]
 - Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]], left behind), [[Luu]] the wolf cub
 - Hosts: [[Cassian Valehart]], [[Jefferson Talley]]
-- [[World/Factions/Marines/index|Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
+- [[World/Factions/World Government/Marines/index|Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
 - New or returning: [[Alice]], [[Droven Calligos]], [[Dr Nikolai Tesla]] (heard as "Anton"), an unknown [[Chained Wolf-Beast|wolf-beast]]
 - Voices: the Commodore ([[Commodore Briggs]]) on the den den mushi, [[Aegir (Control)|Aegir]] in the rings
 

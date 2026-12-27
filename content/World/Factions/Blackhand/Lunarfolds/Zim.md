@@ -51,7 +51,7 @@ Trial island target during Episode 21; party splits ops to free Zim alongside **
 
 ### Time skip — "Sato"
 
-After several others failed, she infiltrated [[World/Factions/Capone Family/index|Capone Family]]-occupied territory disguised as Sato, a woman supposedly fleeing Guiseppi enslavement, and gathered intel. Dropped the act on hearing of the crew's near death, waited at [[Linus Marrow|Linus]]'s clinic, and resolved to infiltrate the Capone stronghold in West Town. [[Rum Guiseppi|Rum]] distrusts her but tolerates her: she has [[Mira the Unbreakable|Mira]]'s protection ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+After several others failed, she infiltrated [[World/Factions/Five Families/Capone Family/index|Capone Family]]-occupied territory disguised as Sato, a woman supposedly fleeing Guiseppi enslavement, and gathered intel. Dropped the act on hearing of the crew's near death, waited at [[Linus Marrow|Linus]]'s clinic, and resolved to infiltrate the Capone stronghold in West Town. [[Rum Guiseppi|Rum]] distrusts her but tolerates her: she has [[Mira the Unbreakable|Mira]]'s protection ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Open Questions
 

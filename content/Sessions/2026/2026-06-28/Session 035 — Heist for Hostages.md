@@ -23,7 +23,7 @@ aliases:
 ## TL;DR
 
 - The crew gets the guarded hostages, [[Kenny]] among them, off the West Town docks without killing anyone.
-- [[Salvatore]] smashes through [[Roma]]'s door and [[Bosco]] gets back up, until [[Simon The One Armed Tyrant|Simon]] drops from the sky with his [[World/Factions/Spider Nest Pirates/Yokai/index|yokai]].
+- [[Salvatore]] smashes through [[Roma]]'s door and [[Bosco]] gets back up, until [[Simon The One Armed Tyrant|Simon]] drops from the sky with his [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|yokai]].
 - Salvatore calls a truce, has his own men take the remaining hostages to safety, and Simon withdraws with both enforcers alive.
 
 ## Cast
@@ -35,7 +35,7 @@ aliases:
 
 ## Where/When
 
-The [[World/Factions/Capone Family/index|Capones]]' ship at the [[West Town]] docks, the same night as [[Session 034 — Linus' Hunch|Session 34]]. It ends at about 3 a.m., about two hours before the meeting with [[Mira the Unbreakable|Mira]]. Played 2026-06-28.
+The [[World/Factions/Five Families/Capone Family/index|Capones]]' ship at the [[West Town]] docks, the same night as [[Session 034 — Linus' Hunch|Session 34]]. It ends at about 3 a.m., about two hours before the meeting with [[Mira the Unbreakable|Mira]]. Played 2026-06-28.
 
 ## Actual play outcomes
 
@@ -52,7 +52,7 @@ The [[World/Factions/Capone Family/index|Capones]]' ship at the [[West Town]] do
 11. **The hostages get off.** Three gunmen break through a door beside B.O.B, who holds them off. The hostages are already down and being rowed away.
 12. **Bosco is back.** Bosco, found by other Capone men, appears on the roof and drops into the fight.
 13. **The argument.** Jack says the young boss would not want this and is being played. Salvatore says he wants to go home but cannot reject his responsibilities: the old man is gone as far as they are concerned, the boss is [[Amareno Capone|Amareno]], and what he says goes. Baptiste points out that the crew has left everyone unconscious, because a death would only draw the war out.
-14. **[[Simon The One Armed Tyrant|Simon]] arrives.** He floats down from the sky, bows and greets "my friends". He came for Salvatore and Bosco. A small lantern creature, [[Aburasen]], lights the place up and more [[World/Factions/Spider Nest Pirates/Yokai/index|yokai]] rise from the floor: the ghostly [[Kagemegan]], the many-eyed woman [[Kurohime]], a bound figure in a hat, and an ogre with an arm made of arms. Two of them, the ogre included, are visible only to Baptiste.
+14. **[[Simon The One Armed Tyrant|Simon]] arrives.** He floats down from the sky, bows and greets "my friends". He came for Salvatore and Bosco. A small lantern creature, [[Aburasen]], lights the place up and more [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|yokai]] rise from the floor: the ghostly [[Kagemegan]], the many-eyed woman [[Kurohime]], a bound figure in a hat, and an ogre with an arm made of arms. Two of them, the ogre included, are visible only to Baptiste.
 15. **Truce.** "The girl wasn't crazy after all," says Salvatore. He sends Bosco at Simon, postpones his fight with Roma, burns more tattoos to heal and orders his men to drop their weapons and get the hostages away safely. They also move hostages held elsewhere on the site, whom the crew's report had missed. All the hostages are safe.
 16. **Against Simon.** Salvatore says they need no help; Baptiste joins in anyway. The ogre swats Salvatore and Bosco away whenever they close in, and an invisible wall stops Jack's shot at the lantern creature. Baptiste's and Simon's Conqueror's Haki clash. Simon swings a Haki-black fist from range; it misses Baptiste and takes off the edge of the ship.
 17. **Fire.** Baptiste's flames engulf Aburasen. It vanishes and the yokai it lit vanish with it, but the ogre stays. Simon's robe catches fire. He wafts at the flames and slams the centre of the ship, and the tremor hits Baptiste and Bosco.
@@ -61,7 +61,7 @@ The [[World/Factions/Capone Family/index|Capones]]' ship at the [[West Town]] do
 
 ## Open threads
 
-- **Salvatore and Bosco**: under truce with the crew; where the [[World/Factions/Capone Family/index|Capones]] stand is still to be discussed. *[[Session 036 — Lost in the Mist|S36]]: Salvatore releases the last hostages and believes the Ace for now; [[Limonte Russo]] arrives, and gunshots follow.* *[[Session 039 — Paint it Black|S39]]: Salvatore vouches for the crew; Bosco has been shot by Limonte.* *[[Session 041 — Impossible Odds|S41]]: both are alive, and Salvatore helps the crew against Gin and Goro.*
+- **Salvatore and Bosco**: under truce with the crew; where the [[World/Factions/Five Families/Capone Family/index|Capones]] stand is still to be discussed. *[[Session 036 — Lost in the Mist|S36]]: Salvatore releases the last hostages and believes the Ace for now; [[Limonte Russo]] arrives, and gunshots follow.* *[[Session 039 — Paint it Black|S39]]: Salvatore vouches for the crew; Bosco has been shot by Limonte.* *[[Session 041 — Impossible Odds|S41]]: both are alive, and Salvatore helps the crew against Gin and Goro.*
 - **Simon**: came for the two enforcers and withdrew; asks after Daniel. *[[Session 036 — Lost in the Mist|S36]]: the Ace has no proof against him.* *[[Session 037 — A Spider's Tale|S37]]: Simon and Zara are at [[Ganymede]], under the [[West Town Factory]].* *[[Session 038 — Ganymede Trials|S38]]: he wants the blood of strong-willed people.* *[[Session 039 — Paint it Black|S39]]: he blows up Ganymede.* *[[Session 042 — A Somber Retreat|S42]]: he appears on the deck of the crew's ship.*
 - **Mira**: the crew is due to meet Mira in about two hours. *Settled: they meet at sunrise ([[Session 036 — Lost in the Mist|S36]]).*
 - **Bosco's papers**: found on him but not read. *Still unread in [[Session 036 — Lost in the Mist|S36]].*

@@ -487,7 +487,7 @@ And fate shifted.
 
 ## Episode 20
 
-- Fights the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Fights the [[World/Factions/Pirates/Sharkfin Pirates/index|Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 

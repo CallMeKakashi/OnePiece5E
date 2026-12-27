@@ -19,7 +19,7 @@ aliases:
 ## TL;DR
 
 - The [[Davy Back Fight]] for [[Dravos]] ends with the crew winning all three games. Game 1, the three-on-three, began in S18 with Bob beating Facade and ends with [[B.O.B]] beating [[Shako]] and [[Roma]] beating [[Malak Samum]]; [[Luu]] wins the Battle of Beasts, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
-- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[World/Factions/Marines/index|Marines]], and Dravos agrees to work with the crew for now.
+- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[World/Factions/World Government/Marines/index|Marines]], and Dravos agrees to work with the crew for now.
 - Roma tries to take [[Riff Sin]] along in a barrel; Baptiste makes it conditional on finding the surviving twin. Roma and Bob chase her trail to the sea and lose it. The crew leaves at sunrise.
 
 ## Cast

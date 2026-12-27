@@ -27,7 +27,7 @@ aliases:
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
-- [[World/Factions/Marines/index|Marines]]: [[Commodore Briggs]] (on the den den mushi), [[Calder Voss]] (prisoner), Lex Imperia warship crews
+- [[World/Factions/World Government/Marines/index|Marines]]: [[Commodore Briggs]] (on the den den mushi), [[Calder Voss]] (prisoner), Lex Imperia warship crews
 
 ## Where/When
 

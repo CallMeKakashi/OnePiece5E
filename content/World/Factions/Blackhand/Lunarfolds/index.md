@@ -29,7 +29,7 @@ The **Lunarfolds** are a field unit of the [[World/Factions/Blackhand/index|Blac
 
 ## Ships
 
-- **First ship (unnamed)**: it has a **Klabautermann**, which is why the sails filled at Reverse Mountain. On [[World/World Map/Grand Line/Callisto/index|Callisto]] it raised its anchor and sailed off with no one aboard, searching for its **old crew**. The bank journal was probably aboard. The crew then rode the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]' ship north.
+- **First ship (unnamed)**: it has a **Klabautermann**, which is why the sails filled at Reverse Mountain. On [[World/World Map/Grand Line/Callisto/index|Callisto]] it raised its anchor and sailed off with no one aboard, searching for its **old crew**. The bank journal was probably aboard. The crew then rode the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]' ship north.
 - **[[The First Ship|Haruki's Moon]]**: the same ship, back with the crew and named at last. A [[World/Factions/Bramble & Brothers/index|Bramble]] on [[Meridian Island]] refits it on credit ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Open threads

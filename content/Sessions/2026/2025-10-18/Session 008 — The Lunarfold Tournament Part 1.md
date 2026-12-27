@@ -39,7 +39,7 @@ aliases:
 
 ### Spider's Nest (aboard their own ship)
 
-- [[Chloe]] · [[Daniel]] · [[Ben]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
+- [[Chloe]] · [[Daniel]] · [[Ben]] ([[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ## Where/When
 

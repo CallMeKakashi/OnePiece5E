@@ -52,7 +52,7 @@ sources: [
 - **Gear & capability changed**: Saplea upgrades the Dreadnaught suit by integrating chain mail; the party acquires/tries out multiple dials and marine surplus.
 - **Route & priorities set**: Proceed to [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] with caution (Marine base); plan pivots toward finding [[Bramble]] for a ship capable of reaching the Grand Line (possibly via reverse mountain / [[Calm Belt]] constraints).
 - **Conflict resolved**: Sea King defeated in storm; ship survives but is blood-soaked (later “cleaned” via Linus phasing the remains/blood out into the sea).
-- **Info revealed**: Mira warns about Spirit Cliff’s [[World/Factions/Marines/index|Marines]], secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[World/Factions/Sixfold/index|Sixfold]]; Red is warned about “[[Tusk]]’s men” operating near Spirit Cliff.
+- **Info revealed**: Mira warns about Spirit Cliff’s [[World/Factions/World Government/Marines/index|Marines]], secrecy around Baptiste’s wings, and [[Linus Marrow|Linus]]’ ties to [[World/Factions/Sixfold/index|Sixfold]]; Red is warned about “[[Tusk]]’s men” operating near Spirit Cliff.
 - **Ambercrest context**: [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] is an East Blue lumber island east of [[World/World Map/East Blue/Blackwater Isle/index|Blackwater Isle]]. Before departure, the crew had an encounter with [[Kirro King|Kirro]] near his forest stronghold, backed by hired bandits.
 - **Kirro**: [[Roma]] killed [[Kirro King]] in Episode 1; only Roma and [[🎶 Red — “The Songbird of the Black Comet”|Red]] ate the body.
 - **Sora leaves**: [[Sora]] leaves the crew, leaving [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] the map and navigation supplies.

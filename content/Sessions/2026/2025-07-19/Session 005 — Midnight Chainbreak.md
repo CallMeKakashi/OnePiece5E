@@ -38,7 +38,7 @@ sources: [
 ### Major NPCs / factions in play
 
 - [[Serica Corven]] · [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
-- [[Calder Voss]] ([[World/Factions/Marines/index|Marines]])
+- [[Calder Voss]] ([[World/Factions/World Government/Marines/index|Marines]])
 - [[Delroth Halward]] (pulling strings behind the response)
 
 ## Where/When

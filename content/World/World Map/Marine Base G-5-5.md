@@ -20,4 +20,4 @@ Marine base in the **South Blue**.
 
 ## Related
 
-- [[World/Factions/Sixfold/index|Sixfold]] · [[Vireth]] · [[World/Factions/Marines/index|Marines]]
+- [[World/Factions/Sixfold/index|Sixfold]] · [[Vireth]] · [[World/Factions/World Government/Marines/index|Marines]]

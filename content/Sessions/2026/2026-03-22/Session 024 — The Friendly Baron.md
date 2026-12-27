@@ -20,7 +20,7 @@ aliases:
 ## TL;DR
 
 - [[Baptiste]] dreams of [[World/Factions/Aegir/index|Aegir]]'s defeat. The crew boards the noble ship at night and meets [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru Yamashita]], Baron of [[World/World Map/East Blue/Driftroot Isle/index|Driftroot]], who knows [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]. Goru agrees to land them on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]] and hide them at his cousin [[Cassian Valehart]]'s mansion.
-- [[Mira the Unbreakable|Mira]] orders Baptiste to kill or release [[Calder Voss|Voss]] and keep clear of the [[World/Factions/Sixfold/index|Sixfold]]. [[Roma]], now human from the white serum, kills two robbers and a [[World/Factions/Marines/index|Marine]] on a night walk, then goes Sulong under the full moon in a [[World/World Map/Grand Line/Noosehold/index|Noosehold]] brothel and slaughters 10 to 20 Marines.
+- [[Mira the Unbreakable|Mira]] orders Baptiste to kill or release [[Calder Voss|Voss]] and keep clear of the [[World/Factions/Sixfold/index|Sixfold]]. [[Roma]], now human from the white serum, kills two robbers and a [[World/Factions/World Government/Marines/index|Marine]] on a night walk, then goes Sulong under the full moon in a [[World/World Map/Grand Line/Noosehold/index|Noosehold]] brothel and slaughters 10 to 20 Marines.
 - [[Malphas]] lures Roma into the sea to drop the form, and Roma nearly drowns before Malphas and [[B.O.B|Bob]] drag him out. Baptiste takes Goru's ship back to the crew's ship.
 
 ## Cast

@@ -56,7 +56,7 @@ It is said she once withstood **two weeks of torture at the hands of CP0**, yet 
 
 To them — and to many others — Mira is nothing short of a god, the one who showed them a better life, far away from the slums of an unnamed island deep within the New World.
 
-During the [[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone invasion]] of the Juniper Islands, Mira alone keeps the [[World/Factions/Capone Family/index|Capones]] out of York Town, and [[Zim]] is under her protection.
+During the [[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone invasion]] of the Juniper Islands, Mira alone keeps the [[World/Factions/Five Families/Capone Family/index|Capones]] out of York Town, and [[Zim]] is under her protection.
 
 ## Abilities
 

@@ -22,7 +22,7 @@ Sixfold operative at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff
 
 ## Role
 
-[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Ranked **4th** on crew ladder after tournament.
+[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]. Ranked **4th** on crew ladder after tournament.
 
 Devil Fruit: [[Buki Buki no Mi]].
 
@@ -32,7 +32,7 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative alongside sibling [[Veyl Corven]].
+Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative alongside sibling [[Veyl Corven]].
 
 ## Episode 3
 
@@ -72,7 +72,7 @@ Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now ser
 
 ## Episode 11
 
-- Joins the crew in the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare, a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Joins the crew in the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] nightmare, a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Blows off the nightmare lion-mink's arm as it rushes [[Roma]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 13
@@ -86,7 +86,7 @@ Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now ser
 ## Related
 
 - [[World/Factions/Sixfold/index|Sixfold]]
-- [[World/Factions/Motley Crew/index|Motley Crew]]
+- [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]
 - [[Veyl Corven]]
 ## Foundry build (bb-rehearsal)
 

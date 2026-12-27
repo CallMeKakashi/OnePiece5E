@@ -27,7 +27,7 @@ aliases:
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]] (with [[Luu|Lou]], the dog)
 - Ship: [[Cade Tigor Cooper|Tigor]], [[Dravos]] (still recovering)
 - Allies: [[Linus Marrow]], [[Zim]]
-- [[World/Factions/Marines/index|Marines]]: [[Calder Voss]] (prisoner), the white G-45 armor and its faceless pilot, Valehart guards
+- [[World/Factions/World Government/Marines/index|Marines]]: [[Calder Voss]] (prisoner), the white G-45 armor and its faceless pilot, Valehart guards
 - Valehart household: [[Cassian Valehart]], the judge's son, fighting with a flute-baton (about 91 HP)
 
 ## Where/When

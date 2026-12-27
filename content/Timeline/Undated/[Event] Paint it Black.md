@@ -35,7 +35,7 @@ related_events:
 
 # Paint it Black
 
-[[Ganymede]] is destroyed, the crew ends up in the hands of the [[World/Factions/Capone Family/index|Capone Family]], and [[Io]] arrives over [[West Town]] (Episode 40).
+[[Ganymede]] is destroyed, the crew ends up in the hands of the [[World/Factions/Five Families/Capone Family/index|Capone Family]], and [[Io]] arrives over [[West Town]] (Episode 40).
 
 ## Beats
 

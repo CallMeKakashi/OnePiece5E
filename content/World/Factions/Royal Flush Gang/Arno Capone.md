@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[World/Factions/Capone Family/index|Capone Family]]"
+faction: "[[World/Factions/Five Families/Capone Family/index|Capone Family]]"
 status: draft
 publish: true
 sources:
@@ -21,7 +21,7 @@ Negotiator of the Capone Family.
 
 ## Role
 
-Negotiator of the [[World/Factions/Capone Family/index|Capone Family]]; part of the West Blue assault party. Sat at the Juniper Island negotiating table with [[Queen]] and [[Mira the Unbreakable|Mira]], where he insisted the [[World/Factions/Guiseppi Family/index|Guiseppi Family]] denied involvement in the hit on [[Lorenzo Capone]] until Queen sent him out (world-lore, 2026-04-12).
+Negotiator of the [[World/Factions/Five Families/Capone Family/index|Capone Family]]; part of the West Blue assault party. Sat at the Juniper Island negotiating table with [[Queen]] and [[Mira the Unbreakable|Mira]], where he insisted the [[World/Factions/Guiseppi Family/index|Guiseppi Family]] denied involvement in the hit on [[Lorenzo Capone]] until Queen sent him out (world-lore, 2026-04-12).
 
 ## Personal Quests
 
@@ -37,7 +37,7 @@ Nothing established in play.
 
 ## Related
 
-- [[World/Factions/Capone Family/index|Capone Family]]
+- [[World/Factions/Five Families/Capone Family/index|Capone Family]]
 - [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]
 

@@ -19,7 +19,7 @@ aliases:
 ## TL;DR
 
 - [[Dravos]] opens a Thousand-Mile Tunnel and the crew crashes out of it onto **[[World/World Map/Grand Line/Noosehold/index|Noosehold]]**, the island of judges and gallows, instead of arriving quietly near **[[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]]**. The ship is hidden in a cave dock.
-- [[Roma]] talks his way into [[Judge Valehart]]'s household as a chef, learns [[Zim]]'s hearing is tomorrow and [[Droven Calligos|Droven]]'s execution is within weeks, then gets fired by the judge's son. A radio call from [[Calder Voss]] makes clear the [[World/Factions/Marines/index|Marines]] expect them.
+- [[Roma]] talks his way into [[Judge Valehart]]'s household as a chef, learns [[Zim]]'s hearing is tomorrow and [[Droven Calligos|Droven]]'s execution is within weeks, then gets fired by the judge's son. A radio call from [[Calder Voss]] makes clear the [[World/Factions/World Government/Marines/index|Marines]] expect them.
 - In the afternoon [[Baptiste]] burns two Marines in the cathedral, Roma opens every cell in the basement and sets off a prison riot, and the Marines shoot into the crowd.
 - Armored Marines fall on the island. The session ends mid-fight: Baptiste against a new white [[G-45]] armor, [[Malphas]] against Voss, and Roma pulled through the floor by [[Linus Marrow]].
 

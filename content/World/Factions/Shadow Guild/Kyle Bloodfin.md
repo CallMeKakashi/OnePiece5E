@@ -25,7 +25,7 @@ Nothing established in play.
 ## Episode 12
 
 - Attacks the crew with [[Esper Grimrose|Esper]]. Gets [[Roma]]'s neck in his jaws; [[Baptiste]] and [[Malphas]] punch him in the head together and kill him ([[Session 012 — Clown Tricks|Episode 12]]).
-- Before the crew arrived, he and Esper had wrecked W.G.A.R. looking for the Lunarfolds, until the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] drove them off.
+- Before the crew arrived, he and Esper had wrecked W.G.A.R. looking for the Lunarfolds, until the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] drove them off.
 
 ## Related
 

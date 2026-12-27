@@ -20,7 +20,7 @@ aliases:
 ## TL;DR
 
 - The ranking tournament ends: [[Roma]] beats [[B.O.B|Bob]], [[Malphas]] beats [[Veyl Corven|Veyl]], and captain [[Baptiste]] beats Malphas in two rounds. Final order: **Baptiste · Malphas · Veyl · [[Serica Corven|Serica]] · Roma · Bob**.
-- The crew fishes **[[Zim]]**, an informant who works with [[World/Factions/Marines/index|Marines]], off a log at sea. A rough night in the brig ends in an information trade.
+- The crew fishes **[[Zim]]**, an informant who works with [[World/Factions/World Government/Marines/index|Marines]], off a log at sea. A rough night in the brig ends in an information trade.
 - Bob reads Zim's mind, Zim admits she is after a Marine device that could save [[Astor]], and [[Veyl Corven|Veyl]] then makes the big reveal: **[[Vireth]] is Astor and [[Ronan]] fused** by a devil fruit. Zim leaves for [[Loguetown]] with Veyl's radio.
 
 ## Cast
@@ -47,7 +47,7 @@ aliases:
 
 ## Where/When
 
-- **Location**: at sea in the Grand Line aboard the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] ship, the day after [[Session 008 — The Lunarfold Tournament Part 1|Part 1]] and the following night and morning.
+- **Location**: at sea in the Grand Line aboard the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] ship, the day after [[Session 008 — The Lunarfold Tournament Part 1|Part 1]] and the following night and morning.
 - **In-world date**: 1478, roughly **five to six days after** [[Timeline/Undated/[Event] Hallow's End]] ([[World/World Map/Grand Line/Callisto/index|Callisto]] collapse, reported in [[1478-12moon [Newspaper] Grand Line Tribune — Morning]]): three days of downtime, tournament day 1 ([[Session 008 — The Lunarfold Tournament Part 1|S8]]), then this session's day, night and morning. Inferred; no exact date.
 
 ## Actual play outcomes

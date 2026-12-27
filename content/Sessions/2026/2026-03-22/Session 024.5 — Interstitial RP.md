@@ -77,7 +77,7 @@ _A few minutes later._
 
 “He likes food and cooking. He was a wandering chef for a while, and apparently [[World/Factions/Blackhand/index|Blackhand]] picked him because he liked his food.”
 
-“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[World/Factions/Marines/index|Marines]] a lot, even before he joined the Blackhand Pirates.”
+“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[World/Factions/World Government/Marines/index|Marines]] a lot, even before he joined the Blackhand Pirates.”
 
 “Overall… a wildcard.”
 

@@ -20,7 +20,7 @@ Twin brother of [[Rum Guiseppi]].
 
 Twin brother of [[Rum Guiseppi]]. Devil Fruit: [[Ink Ink no Mi]].
 
-As a Guiseppi, among those whose heads the [[World/Factions/Capone Family/index|Capone Family]] demanded during the invasion ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+As a Guiseppi, among those whose heads the [[World/Factions/Five Families/Capone Family/index|Capone Family]] demanded during the invasion ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Personal Quests
 

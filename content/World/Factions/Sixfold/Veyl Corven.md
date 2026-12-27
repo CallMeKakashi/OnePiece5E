@@ -22,7 +22,7 @@ Sixfold operative at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff
 
 ## Role
 
-[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Ranked **3rd** on crew ladder after tournament.
+[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]. Ranked **3rd** on crew ladder after tournament.
 
 Devil Fruit: [[Soku Soku no Mi]].
 
@@ -32,7 +32,7 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative. Sent by [[Linus Marrow]] to observe the crew at Spirit Cliff.
+Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative. Sent by [[Linus Marrow]] to observe the crew at Spirit Cliff.
 
 ## Episode 3
 
@@ -92,7 +92,7 @@ Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now ser
 ## Related
 
 - [[World/Factions/Sixfold/index|Sixfold]]
-- [[World/Factions/Motley Crew/index|Motley Crew]]
+- [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]
 - [[Serica Corven]]
 - [[Linus Marrow]]
 ## Foundry build (bb-rehearsal)

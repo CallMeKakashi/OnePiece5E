@@ -17,7 +17,7 @@ Leader of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] and a C
 
 ## Role
 
-Leader of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. Conqueror's Haki user; can build a house of cards strong enough to absorb a cursed blade's eruptions. Tried to warn the [[World/Factions/Capone Family/index|Capone Family]] against hasty decisions ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
+Leader of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. Conqueror's Haki user; can build a house of cards strong enough to absorb a cursed blade's eruptions. Tried to warn the [[World/Factions/Five Families/Capone Family/index|Capone Family]] against hasty decisions ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
 
 ## Personal Quests
 

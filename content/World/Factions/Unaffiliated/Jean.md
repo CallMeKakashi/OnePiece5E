@@ -11,11 +11,11 @@ sources:
 
 ## Description
 
-Kitchen hand in [[Judge Valehart]]'s household, formerly the dishwasher. [[Roma]] puts him on dessert and he guides Roma to [[Cassian Valehart]]'s office.
+Kitchen hand in Valehart Manor, [[Judge Valehart]]'s household, formerly the dishwasher. [[Roma]] puts him on dessert and he guides Roma to [[Cassian Valehart]]'s office.
 
 ## Role
 
-Kitchen hand in [[Judge Valehart]]'s household.
+Kitchen hand in Valehart Manor, [[Judge Valehart]]'s household.
 
 ## Personal Quests
 

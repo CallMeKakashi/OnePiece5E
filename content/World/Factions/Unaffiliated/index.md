@@ -7,13 +7,9 @@ type: faction
 
 Characters who belong to no faction.
 
-- [[Andrew Crowe]]
 - [[Angelica]]
-- [[Bugor]]
-- [[Captain Grinjaw]]
 - [[Chiru]]
 - [[Elara]]
-- [[Hawthorne]]
 - [[Jackson Family]]
 - [[Jamie]]
 - [[Jay and May]]
@@ -33,7 +29,6 @@ Characters who belong to no faction.
 - [[Matty and Chile]]
 - [[Mura]]
 - [[Omen Sisters]]
-- [[Rashid al-Saffar]]
 - [[Shin]]
 - [[Silas]]
 - [[Sora]]

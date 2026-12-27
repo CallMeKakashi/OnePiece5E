@@ -9,7 +9,7 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 
 ## Description
 
-The old Tyrant, killed by the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]]'s boss, [[Simon The One Armed Tyrant|Simon]].
+The old Tyrant, killed by the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]]'s boss, [[Simon The One Armed Tyrant|Simon]].
 
 ## Role
 

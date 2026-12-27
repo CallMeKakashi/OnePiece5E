@@ -32,5 +32,5 @@ Grand Line industrial island run by **[[World/Factions/Mugen Industries/index|Mu
 ## Related
 
 - [[World/Factions/Mugen Industries/index|Mugen Industries]] · [[Hallow]] · [[RyeNera]] · [[Dr Nikolai Tesla]] · [[Commodore Briggs]]
-- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]
 - [[Islands]]

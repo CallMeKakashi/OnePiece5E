@@ -20,7 +20,7 @@ A fusion of two people: Elizabeth Marrow, [[Linus Marrow|Linus]]'s older sister,
 
 ## Role
 
-Current leader of the [[World/Factions/Sixfold/index|Sixfold]]. Headquarters at **Magnolia** aboard the **Armada**. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]].
+Current leader of the [[World/Factions/Sixfold/index|Sixfold]]. Headquarters at **Magnolia** aboard the **Armada**. Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]].
 
 ## Personal Quests
 
@@ -28,7 +28,7 @@ Nothing established in play.
 
 ## Backstory
 
-Origin tied to [[[Backstory] Elizabeth Marrow — mortuary escape]]. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]] who went on to lead the [[World/Factions/Sixfold/index|Sixfold]]. Referenced in Informant's episode 9 intel (flying North Blue → South Blue with Vireth).
+Origin tied to [[[Backstory] Elizabeth Marrow — mortuary escape]]. Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]] who went on to lead the [[World/Factions/Sixfold/index|Sixfold]]. Referenced in Informant's episode 9 intel (flying North Blue → South Blue with Vireth).
 
 ## Episode 9
 
@@ -43,7 +43,7 @@ Origin tied to [[[Backstory] Elizabeth Marrow — mortuary escape]]. Founding me
 ## Related
 
 - [[World/Factions/Sixfold/index|Sixfold]]
-- [[World/Factions/Motley Crew/index|Motley Crew]]
+- [[World/Factions/Pirates/Motley Crew/index|Motley Crew]]
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]
 ## Build template (Foundry)
 

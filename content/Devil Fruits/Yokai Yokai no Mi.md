@@ -32,7 +32,7 @@ Per Simon's live Foundry sheet:
 
 - **Conjure yokai** — invisible yokai entities inspired by Japanese mythology; unseen by creatures without Observation Haki.
 - **Command** — up to three yokai at once; they can attack, restrain, frighten, or manipulate the battlefield. Yokai attacks count as magical and haki-infused.
-- **Named yokai** — see [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]] (Kurohime, Aburasen, Senju Gaki, Kagemegan, Shirō Hone-Oni, Kyōkan, Byakkōmaru).
+- **Named yokai** — see [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|Yokai]] (Kurohime, Aburasen, Senju Gaki, Kagemegan, Shirō Hone-Oni, Kyōkan, Byakkōmaru).
 - **Yokai Dominion** — full release: yokai flood the battlefield for a minute.
 - **Enhancement** — a Yokai-enhanced [[Zara Tideborn]] form has been shown.
 
@@ -44,4 +44,4 @@ Per Simon's live Foundry sheet:
 
 - [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Simon The One Armed Tyrant]]
-- [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]]
+- [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|Yokai]]

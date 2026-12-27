@@ -17,7 +17,7 @@ related_world:
   - "[[RyeNera]]"
   - "[[Dr Nikolai Tesla]]"
   - "[[World/Factions/Mugen Industries/index|Mugen Industries]]"
-  - "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
+  - "[[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]"
   - "[[Daniel]]"
   - "[[Ben]]"
   - "[[Chloe]]"

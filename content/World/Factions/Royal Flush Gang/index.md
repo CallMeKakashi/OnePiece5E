@@ -20,8 +20,8 @@ Organized crew tied to the Capone conflict on the Juniper Islands arc. Operates 
 
 ## Related
 
-- [[World/Factions/Capone Family/index|Capone Family]] · [[Arno Capone]] — the Capones used the hit on [[Lorenzo Capone]] to force the gang into war
-- West Blue families: [[World/Factions/Donatelli Family/index|Donatelli Family]] · [[World/Factions/Moulan Family/index|Moulan Family]] · [[World/Factions/Marlon Family/index|Marlon Family]] · [[World/Factions/Russo Family/index|Russo Family]]
+- [[World/Factions/Five Families/Capone Family/index|Capone Family]] · [[Arno Capone]] — the Capones used the hit on [[Lorenzo Capone]] to force the gang into war
+- West Blue families: [[World/Factions/Five Families/Donatelli Family/index|Donatelli Family]] · [[World/Factions/Five Families/Moulan Family/index|Moulan Family]] · [[World/Factions/Five Families/Marlon Family/index|Marlon Family]] · [[World/Factions/Five Families/Russo Family/index|Russo Family]]
 - [[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]
 - [[World/Factions/Guiseppi Family/index|Guiseppi Family]] — opposing syndicate in the Juniper conflict

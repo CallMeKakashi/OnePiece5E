@@ -27,7 +27,7 @@ Western-style town on the Juniper island, a couple of hours from [[Yorktown]] by
 
 ## Episode 34
 
-- Taken by the [[World/Factions/Capone Family/index|Capones]], who hold the townspeople hostage. The crew infiltrates its docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Taken by the [[World/Factions/Five Families/Capone Family/index|Capones]], who hold the townspeople hostage. The crew infiltrates its docks. ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Episode 35
 
