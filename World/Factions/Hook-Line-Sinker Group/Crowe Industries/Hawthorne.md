@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Crowe Industries]]"
 status: draft
 publish: true
 aliases:

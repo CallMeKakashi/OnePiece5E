@@ -11,6 +11,13 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **All named characters live under their faction in `World/Factions/`.**
 
+### Parent groups
+
+- [[World Government]]
+- [[Five Families]]
+- [[Pirates]]
+- [[Hook-Line-Sinker Group]]
+
 ### Lunarfolds (Player Party)
 
 **The player crew — a unit of the Blackhand pirates.**
@@ -50,7 +57,7 @@ FROM "World/Factions/Sixfold"
 
 ```dataview
 LIST
-FROM "World/Factions/Marines"
+FROM "World/Factions/World Government/Marines"
 ```
 
 ### Motley Crew
@@ -59,7 +66,7 @@ FROM "World/Factions/Marines"
 
 ```dataview
 LIST
-FROM "World/Factions/Motley Crew"
+FROM "World/Factions/Pirates/Motley Crew"
 ```
 
 ### Decibella Revolutionary
@@ -73,7 +80,7 @@ FROM "World/Factions/Decibella Revolutionary"
 
 ```dataview
 LIST
-FROM "World/Factions/Spider Nest Pirates"
+FROM "World/Factions/Pirates/Spider Nest Pirates"
 ```
 
 ### Soundless 5
@@ -96,7 +103,7 @@ FROM "World/Factions/Mugen Industries"
 
 ```dataview
 LIST
-FROM "World/Factions/High Roost Pirates"
+FROM "World/Factions/Pirates/High Roost Pirates"
 ```
 
 ### Braveheart Pirates
@@ -131,14 +138,14 @@ FROM "World/Factions/Bramble & Brothers"
 
 ```dataview
 LIST
-FROM "World/Factions/Capone Family"
+FROM "World/Factions/Five Families/Capone Family"
 ```
 
 ### Circle of Clowns
 
 ```dataview
 LIST
-FROM "World/Factions/Circle of Clowns"
+FROM "World/Factions/Hook-Line-Sinker Group/Circle of Clowns"
 ```
 
 ### Decibella Houses
@@ -152,7 +159,7 @@ FROM "World/Factions/Decibella Houses"
 
 ```dataview
 LIST
-FROM "World/Factions/Donatelli Family"
+FROM "World/Factions/Five Families/Donatelli Family"
 ```
 
 ### Gambino Family
@@ -173,14 +180,14 @@ FROM "World/Factions/Guardians of Sol"
 
 ```dataview
 LIST
-FROM "World/Factions/Marlon Family"
+FROM "World/Factions/Five Families/Marlon Family"
 ```
 
 ### Moulan Family
 
 ```dataview
 LIST
-FROM "World/Factions/Moulan Family"
+FROM "World/Factions/Five Families/Moulan Family"
 ```
 
 ### Royal Flush Gang
@@ -194,7 +201,7 @@ FROM "World/Factions/Royal Flush Gang"
 
 ```dataview
 LIST
-FROM "World/Factions/Russo Family"
+FROM "World/Factions/Five Families/Russo Family"
 ```
 
 ### Sand Rats
@@ -215,7 +222,7 @@ FROM "World/Factions/Shadow Guild"
 
 ```dataview
 LIST
-FROM "World/Factions/Sharkfin Pirates"
+FROM "World/Factions/Pirates/Sharkfin Pirates"
 ```
 
 ### Tremor
@@ -251,6 +258,41 @@ FROM "World/Factions/Velencruz"
 ```dataview
 LIST
 FROM "World/Factions/Wind-Takers"
+```
+
+### W.G. Animal Reserve
+
+```dataview
+LIST
+FROM "World/Factions/World Government/W.G. Animal Reserve"
+```
+
+### Freefield Merchants
+
+```dataview
+LIST
+FROM "World/Factions/Hook-Line-Sinker Group/Freefield Merchants"
+```
+
+### Crowe Industries
+
+```dataview
+LIST
+FROM "World/Factions/Hook-Line-Sinker Group/Crowe Industries"
+```
+
+### Tusk Pirates
+
+```dataview
+LIST
+FROM "World/Factions/Hook-Line-Sinker Group/Tusk Pirates"
+```
+
+### Grinjaw Pirates
+
+```dataview
+LIST
+FROM "World/Factions/Hook-Line-Sinker Group/Grinjaw Pirates"
 ```
 
 ### Unaffiliated

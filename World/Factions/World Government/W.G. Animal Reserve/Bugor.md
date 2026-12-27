@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[W.G.A.R.]]"
 aliases:
   - Bore
 ---

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Freefield Merchants]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/rashid-alsafar.json"

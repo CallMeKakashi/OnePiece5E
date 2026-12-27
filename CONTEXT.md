@@ -77,35 +77,44 @@ All named characters live under their faction in `World/Factions/`. Current fact
 | [[Lunarfolds]] | `World/Factions/Blackhand/Lunarfolds/` | Player party crew; Blackhand unit |
 | [[Gentle Giant Pirates]] | `World/Factions/Blackhand/Gentle Giant Pirates/` | Blackhand unit |
 | [[Sixfold]] | `World/Factions/Sixfold/` | Mercenary organization |
-| [[Marines]] | `World/Factions/Marines/` | Naval military |
-| [[Motley Crew]] | `World/Factions/Motley Crew/` | Historical founding crew |
+| [[Marines]] | `World/Factions/World Government/Marines/` | Naval military |
+| [[Motley Crew]] | `World/Factions/Pirates/Motley Crew/` | Historical founding crew |
 | [[Decibella Revolutionary]] | `World/Factions/Decibella Revolutionary/` | Rebellion group |
-| [[Spider Nest Pirates]] | `World/Factions/Spider Nest Pirates/` | Pirate crew |
+| [[Spider Nest Pirates]] | `World/Factions/Pirates/Spider Nest Pirates/` | Pirate crew |
 | [[Soundless 5]] | `World/Factions/Soundless 5/` | Decibella Kingdom enforcers |
 | [[Mugen Industries]] | `World/Factions/Mugen Industries/` | Industrial faction |
-| [[High Roost Pirates]] | `World/Factions/High Roost Pirates/` | Pirate crew (Jack S. Parrow) |
+| [[High Roost Pirates]] | `World/Factions/Pirates/High Roost Pirates/` | Pirate crew (Jack S. Parrow) |
 | [[Braveheart Pirates]] | `World/Factions/Blackhand/Braveheart Pirates/` | Blackhand 4th Fleet sub-crew (Mira) |
 | [[Guiseppi Family]] | `World/Factions/Guiseppi Family/` | Crime family / syndicate |
 | [[Aegir]] | `World/Factions/Aegir/` | |
 | [[Bramble & Brothers]] | `World/Factions/Bramble & Brothers/` | |
-| [[Capone Family]] | `World/Factions/Capone Family/` | |
-| [[Circle of Clowns]] | `World/Factions/Circle of Clowns/` | |
+| [[Capone Family]] | `World/Factions/Five Families/Capone Family/` | |
+| [[Circle of Clowns]] | `World/Factions/Hook-Line-Sinker Group/Circle of Clowns/` | |
 | [[Decibella Houses]] | `World/Factions/Decibella Houses/` | |
-| [[Donatelli Family]] | `World/Factions/Donatelli Family/` | |
+| [[Donatelli Family]] | `World/Factions/Five Families/Donatelli Family/` | |
 | [[Gambino Family]] | `World/Factions/Gambino Family/` | |
 | [[Guardians of Sol]] | `World/Factions/Guardians of Sol/` | |
-| [[Marlon Family]] | `World/Factions/Marlon Family/` | |
-| [[Moulan Family]] | `World/Factions/Moulan Family/` | |
+| [[Marlon Family]] | `World/Factions/Five Families/Marlon Family/` | |
+| [[Moulan Family]] | `World/Factions/Five Families/Moulan Family/` | |
 | [[Royal Flush Gang]] | `World/Factions/Royal Flush Gang/` | |
-| [[Russo Family]] | `World/Factions/Russo Family/` | |
+| [[Russo Family]] | `World/Factions/Five Families/Russo Family/` | |
 | [[Sand Rats]] | `World/Factions/Sand Rats/` | |
 | [[Shadow Guild]] | `World/Factions/Shadow Guild/` | |
-| [[Sharkfin Pirates]] | `World/Factions/Sharkfin Pirates/` | |
+| [[Sharkfin Pirates]] | `World/Factions/Pirates/Sharkfin Pirates/` | |
 | [[Tremor]] | `World/Factions/Tremor/` | |
 | [[Underground Fighting Champions]] | `World/Factions/Underground Fighting Champions/` | |
 | [[Unknown]] | `World/Factions/Unknown/` | |
 | [[Velencruz]] | `World/Factions/Velencruz/` | |
 | [[Wind-Takers]] | `World/Factions/Wind-Takers/` | |
+| [[World Government]] | `World/Factions/World Government/` | |
+| [[Five Families]] | `World/Factions/Five Families/` | |
+| [[Pirates]] | `World/Factions/Pirates/` | |
+| [[Hook-Line-Sinker Group]] | `World/Factions/Hook-Line-Sinker Group/` | |
+| [[W.G. Animal Reserve]] | `World/Factions/World Government/W.G. Animal Reserve/` | |
+| [[Freefield Merchants]] | `World/Factions/Hook-Line-Sinker Group/Freefield Merchants/` | |
+| [[Crowe Industries]] | `World/Factions/Hook-Line-Sinker Group/Crowe Industries/` | |
+| [[Tusk Pirates]] | `World/Factions/Hook-Line-Sinker Group/Tusk Pirates/` | |
+| [[Grinjaw Pirates]] | `World/Factions/Hook-Line-Sinker Group/Grinjaw Pirates/` | |
 | Unaffiliated | `World/Factions/Unaffiliated/` | Former PCs and unknown-affiliation actors |
 
 **Folder policy (2026-05-31):** Actors live under `World/Factions/` only — do not populate legacy `Characters/`, `Party NPC's/`, or `Crew/` folders.

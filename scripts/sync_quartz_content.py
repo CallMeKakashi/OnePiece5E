@@ -53,11 +53,12 @@ DISCORD_EDITOR_LINE_RE = re.compile(
 )
 PUBLIC_SECTIONS_DROP = frozenset({"discord", "maintenance"})
 # DM plan: dropped up to the next record section (some notes have Open threads after it).
+HIDDEN_GROUP = "Hook-Line-Sinker Group"
 PREP_RE = re.compile(
     r"^## Prep \(before play\).*?(?=^## (?:Open threads|Loot & changes|Links)\b|\Z)",
     re.MULTILINE | re.DOTALL,
 )
-# Party-unaware text is wrapped in %%secret%% ... %%/secret%% in the vault.
+# Party-unaware text is wrapped in %%secret%% ... %%/secret%% in the vault; the site shows [REDACTED].
 SECRET_RE = re.compile(r"%%secret%%.*?%%/secret%%", re.DOTALL)
 
 
@@ -322,6 +323,10 @@ def quartz_publish_relpath(relative: Path, sync_folder: str | None = None, sourc
         and relative.suffix.lower() == ".md"
     ):
         return Path(QUARTZ_INDEX_BASENAME)
+    if HIDDEN_GROUP in relative.parts[:-1]:
+        relative = Path(*[part for part in relative.parts[:-1] if part != HIDDEN_GROUP], relative.name)
+        if relative.stem == HIDDEN_GROUP:
+            return relative
     # A note beside a folder of the same name is that folder's page.
     if source and relative.suffix.lower() == ".md" and source.with_suffix("").is_dir():
         return relative.with_suffix("") / QUARTZ_INDEX_BASENAME
@@ -398,7 +403,9 @@ def sanitize_frontmatter_block(fm: str) -> str:
 
 def sanitize_for_publish(text: str) -> str:
     """Strip editor-only paths and Discord provenance from staged markdown."""
-    text = SECRET_RE.sub("", text)
+    text = SECRET_RE.sub("[REDACTED]", text)
+    # Membership of a hidden group must not show in published paths.
+    text = text.replace(f"World/Factions/{HIDDEN_GROUP}/", "World/Factions/")
     text = PREP_RE.sub("", text)
     text = AGENTS_LINE_RE.sub("", text)
     text = drop_public_sections(text)

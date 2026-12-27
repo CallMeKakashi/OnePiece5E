@@ -11,7 +11,7 @@ Run after sessions (or when prep needs current HP/items):
 
 Single note (reads `foundry_actor_id` from frontmatter):
 
-    python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/Marines/Commander Leon.md"
+    python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/World Government/Marines/Commander Leon.md"
 """
 
 from __future__ import annotations

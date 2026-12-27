@@ -35,7 +35,7 @@ Requires plugin enabled + Foundry world DB reachable on this PC.
 ### Manual commands
 
 ```bash
-python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/Marines/Commander Leon.md"
+python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/World Government/Marines/Commander Leon.md"
 python scripts/sync_foundry_live_markdown.py
 python scripts/sync_foundry_actor_registry.py
 python scripts/sync_foundry_statblocks.py   # workshop kits only

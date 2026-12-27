@@ -34,7 +34,7 @@ Hub: [[Foundry/_index|Foundry bridge]]
 
 ```bash
 # Per note (what the plugin runs on open)
-python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/Marines/Commander Leon.md"
+python scripts/sync_foundry_live_markdown.py --note-only "World/Factions/World Government/Marines/Commander Leon.md"
 
 # All linked notes (~117)
 python scripts/sync_foundry_live_markdown.py
