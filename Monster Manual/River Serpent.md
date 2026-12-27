@@ -24,7 +24,7 @@ Usually hibernating and laying low in deeper wall-burrows until the cycle turns 
 ## Appearances
 
 - [[Session 033 — In the wild|Session 33]] — giant many-eyed serpents hunt the tunnels; [[Session 034 — Linus' Hunch|Session 34]] — [[Tray]] kills two snakes.
-- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session Prep - The Light Beyond the Horizon|Session 28]]**). Add `…` if a serpent wakes during a return delve.
+- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session 028 — A Conqueror's Will|Session 28]]**). Add `…` if a serpent wakes during a return delve.
 - **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
 
 ## Related
@@ -33,7 +33,7 @@ Usually hibernating and laying low in deeper wall-burrows until the cycle turns 
 - [[Titan Ape]] — humongous bear-monster in the largest chamber (met in Session 33)
 - [[Ashscale Basilisk]] · [[Crystalback Scorpion]] · [[Lamprey Horror]] · [[Carrion Vulture]] — same ravine ecology (less intelligent prey/competition)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
-- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session 028 — A Conqueror's Will|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 

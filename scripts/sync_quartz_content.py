@@ -312,7 +312,7 @@ def drop_public_sections(text: str) -> str:
     return "\n".join(out)
 
 
-def quartz_publish_relpath(relative: Path, sync_folder: str | None = None) -> Path:
+def quartz_publish_relpath(relative: Path, sync_folder: str | None = None, source: Path | None = None) -> Path:
     """Map vault folder MOCs to Quartz `index.md` folder pages."""
     if relative.name in (INDEX_BASENAME, HOME_BASENAME):
         return relative.with_name(QUARTZ_INDEX_BASENAME)
@@ -322,6 +322,9 @@ def quartz_publish_relpath(relative: Path, sync_folder: str | None = None) -> Pa
         and relative.suffix.lower() == ".md"
     ):
         return Path(QUARTZ_INDEX_BASENAME)
+    # A note beside a folder of the same name is that folder's page.
+    if source and relative.suffix.lower() == ".md" and source.with_suffix("").is_dir():
+        return relative.with_suffix("") / QUARTZ_INDEX_BASENAME
     parent = relative.parent
     if parent.parts and relative.stem == parent.name and relative.suffix.lower() == ".md":
         return parent / QUARTZ_INDEX_BASENAME
@@ -360,7 +363,7 @@ def folder_page_slugs(planning_root: Path) -> dict[str, str]:
         for source in (planning_root / directory).rglob("*.md"):
             if not has_publish_true(source):
                 continue
-            published = quartz_publish_relpath(source.relative_to(planning_root / directory), directory)
+            published = quartz_publish_relpath(source.relative_to(planning_root / directory), directory, source)
             if published.name == QUARTZ_INDEX_BASENAME and source.name != INDEX_BASENAME:
                 slug = f"{directory}/{published.with_suffix('').as_posix()}"
                 full = source.relative_to(planning_root).with_suffix("").as_posix()
@@ -457,7 +460,7 @@ def stage_content(planning_root: Path, staging_root: Path) -> None:
             vault_path = f"{directory}/{relative.as_posix()}"
             if any(vault_path == p or vault_path.startswith(p + "/") for p in EXCLUDED_PATHS):
                 continue
-            destination = content_dir / directory / quartz_publish_relpath(relative, directory)
+            destination = content_dir / directory / quartz_publish_relpath(relative, directory, source)
             write_staged(source, destination)
 
 

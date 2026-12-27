@@ -36,7 +36,7 @@ aliases:
 
 ### Cross-arc notes
 
-- Dialogue references **G-45**, bank **journal**, and [[Bramble]]'s ship — may follow [[Timeline/Undated/[Event] Shackles Broken]] in-world while **episode numbers diverge** (see [[CONTEXT]]).
+- Dialogue references **G-45**, bank **journal**, and [[Bramble]]'s ship — may follow [[Timeline/Undated/[Event] Shackles Broken]] in-world while **episode numbers diverge**.
 - No [[🦾 Saplea D. Isla — “Dreadnaught”]] on mic; DM references Saplea gear/journal elsewhere.
 
 ### Open questions

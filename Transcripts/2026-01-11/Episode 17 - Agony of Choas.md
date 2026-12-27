@@ -15,7 +15,7 @@ aliases:
 
 ## Extracted
 
-> Title STT: Chaos; **≠** [[2026-05-24 — Howling Thunder (DM prep)]] (prep for earlier tower fights).
+> Title STT: Chaos; **≠** the Howling Thunder prep (prep for earlier tower fights).
 
 ### Summary
 

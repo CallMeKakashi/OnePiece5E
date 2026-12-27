@@ -27,7 +27,7 @@ foundry_live_slug: "carrion-vulture"
 
 - [[Session 032 — Spider's Head|Session 32]]
 - **Latest session (transcript pending)** — **Slain** by [[Baptiste]], [[Cade Tigor Cooper]], and [[Tray]] in the dark-water cave wing (same run as **[[Crystalback Scorpion|Crystalback Scorpions]]**).
-- **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — Juniper / Brook Town split-focus arc (outline).
+- **[[Session 028 — A Conqueror's Will|Session 28]]** — Juniper / Brook Town split-focus arc (outline).
 
 ## Related
 

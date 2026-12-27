@@ -60,7 +60,7 @@ Rebuilt from scratch through the op5e pipeline; the legacy sheet is not a rules 
 - Mods: Extended Barrel, Heavy Artillery, Enhanced Defenses. Additional Power: Ricochet Rounds (no Devil Fruit). Haki: Armament Novice and Apprentice.
 - Balance: HP overridden to the CR 8 band, a bespoke Reinforced Cyborg Shell for AC, and OHM Targeting Suite (+2d6 on ranged weapon damage).
 - **No homunculus on the sheet.** The Homunculus Servant came from the old D&D artificer infusion; the Gadgeteer has no equivalent, so the drone stays narrative.
-- Details and rebuild steps: [op5e/docs/NPC-BUILDS.md](../../../../../op5e/docs/NPC-BUILDS.md). Portrait credit status: `docs/art-credits.md`.
+- Details and rebuild steps: `op5e/docs/NPC-BUILDS.md`. Portrait credit status: `docs/art-credits.md`.
 
 ## Live sheet (Foundry)
 

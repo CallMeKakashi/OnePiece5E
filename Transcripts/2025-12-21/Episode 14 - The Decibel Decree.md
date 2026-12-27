@@ -19,7 +19,7 @@ aliases:
 
 ### Summary
 
-- After [[Graff Newt]], party reaches silent capital **Decibella**; sound illegal; tentacle lake incident.
+- After Graff Newt, party reaches silent capital **Decibella**; sound illegal; tentacle lake incident.
 - [[Baptiste]] Haki-like burst; hideout **The Discord**; meet [[Riff Sin]]; [[Cadence]] captured.
 - [[B.O.B]] rings Liberty Bell; **Soundless Five** offer tower key trials — session ends entering broadcast tower.
 

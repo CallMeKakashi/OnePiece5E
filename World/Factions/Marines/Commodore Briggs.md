@@ -9,7 +9,7 @@ sources:
   - "[[1478-12moon [Newspaper] Grand Line Tribune — Morning]]"
   - "[[1478-16sun [Newspaper] Grand Line Tribune — Evening]]"
   - "[[1478-22moon [Newspaper] Grand Line Tribune — Evening]]"
-  - "[[Linus — Notes]]"
+  - "Linus's notes"
   - "[[Timeline/Undated/[Backstory] Linus — The Motley Crew]]"
 ---
 # Commodore Briggs
@@ -33,7 +33,7 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spiri
 ## Backstory
 
 - A "rookie named Briggs" killed [[Morley]] in a clash with the Marines ([[Timeline/Undated/[Backstory] Linus — The Motley Crew]]). The Morley note says Marine Captain Briggs shot him and Lieutenant Voss finished him.
-- [[Linus Marrow]]'s notes: Briggs "came out of nowhere and his first official rank was Captain". He owns Mugen and is connected to Calder Voss ([[Linus — Notes]]).
+- [[Linus Marrow]]'s notes: Briggs "came out of nowhere and his first official rank was Captain". He owns Mugen and is connected to Calder Voss (Linus's notes).
 
 ## Episode 23
 

@@ -11,7 +11,7 @@ sources:
   - "[[Episode 22 - The Missing Piece]]"
   - "[[Episode 23 - Choice for life]]"
   - "[[Episode 25 - Fire Storm]]"
-  - "[[Linus — Notes]]"
+  - "Linus's notes"
   - "Discord/exports/bounty-posters"
   - "Discord/exports/character-art"
   - "Discord/exports/devil-fruit-dex"

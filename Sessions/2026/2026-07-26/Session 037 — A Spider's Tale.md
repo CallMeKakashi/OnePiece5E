@@ -79,5 +79,5 @@ The same morning as [[Session 036 — Lost in the Mist|Session 36]], within the 
 |------|------|
 | Transcript | [[Episode 38 - A Spider's Tale Part 1]] |
 | Prior | [[Session 036 — Lost in the Mist]] |
-| Planned (DM prep, not what happened) | [[Sessions/Ganimede\|Ganimede]] |
+| Planned (DM prep, not what happened) | [[Ganymede\|Ganimede]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

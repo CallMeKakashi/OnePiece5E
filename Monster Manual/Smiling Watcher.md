@@ -33,7 +33,7 @@ Part of the **York Town abandoned mine** distraction (Juniper Islands) alongside
 - [[Dr Nikolai Tesla]] — breeder; York Town mine + airship distraction ops
 - [[Thompson Caneheart]] · [[Matthew -The Jack- Burgess]] — slayers (both tiers)
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] · [[Carrion Stalker]] — parallel Nikolai distractions
-- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session 028 — A Conqueror's Will|Session 28]]
 - [[Monster Manual|Monster Manual]]
 ## Live sheet (Foundry)
 
