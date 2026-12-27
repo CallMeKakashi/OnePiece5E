@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 19 - The Walking Dead]]"
+  - "Episode 19 - The Walking Dead"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -28,5 +28,5 @@ Davy Back Fight continuation from Episode 18; night hunt for the escaped twin [[
 
 ## Evidence
 
-- [[Episode 19 - The Walking Dead]]
+- Episode 19 - The Walking Dead
 - [[Session 019 — The Walking Dead]]

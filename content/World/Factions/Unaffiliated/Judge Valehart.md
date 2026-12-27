@@ -4,7 +4,7 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 21 - House of Justice]]"
+  - "Episode 21 - House of Justice"
 ---
 
 # Judge Valehart

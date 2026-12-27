@@ -4,9 +4,9 @@ type: session
 date_played: 2026-10-18
 session_order: 47
 sidestory: false
-episode: "[[Episode 48 - Unleash the Beast]]"
+episode: "Episode 48 - Unleash the Beast"
 sources: [
-   "[[Episode 48 - Unleash the Beast]]",
+   "Episode 48 - Unleash the Beast",
    "[[Session 046 — Into the Lion's Den]]"
 ]
 aliases:
@@ -110,7 +110,7 @@ On [[Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 48 - Unleash the Beast]] |
+| Transcript | Episode 48 - Unleash the Beast |
 | Prior | [[Session 046 — Into the Lion's Den]] |
 | Next | [[Session 048 — Not Recorded]] |
 | Planned (DM prep, not what happened) | [[Session Prep - 25-10-26]] |

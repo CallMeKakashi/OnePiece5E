@@ -5,10 +5,10 @@ date_played: 2026-04-26
 session_order: 28
 sidestory: false
 episode: [
-   "[[Episode 28 - A Conqueror's Will]]"
+   "Episode 28 - A Conqueror's Will"
 ]
 sources: [
-   "[[Episode 28 - A Conqueror's Will]]",
+   "Episode 28 - A Conqueror's Will",
    "[[Session 027 — Testing Tempers]]"
 ]
 aliases:
@@ -59,7 +59,7 @@ Mira's training ground by the sea, then the [[Risky Choice]] and the streets of 
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 28 - A Conqueror's Will]] |
+| Transcript | Episode 28 - A Conqueror's Will |
 | Prior | [[Session 027 — Testing Tempers]] |
 | PC | [[Baptiste]] |
 | Braveheart Pirates | [[Mira the Unbreakable\|Mira]], [[Tray]] |

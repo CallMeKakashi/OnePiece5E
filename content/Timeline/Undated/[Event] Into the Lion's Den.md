@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 47 - Into the Lion's Den]]"
+  - "Episode 47 - Into the Lion's Den"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -42,5 +42,5 @@ The crew lets itself be captured to get at [[Andrew Crowe]] in his manor on [[Me
 
 ## Evidence
 
-- [[Episode 47 - Into the Lion's Den]]
+- Episode 47 - Into the Lion's Den
 - [[Session 046 — Into the Lion's Den]]

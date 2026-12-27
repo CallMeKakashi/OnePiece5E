@@ -92,7 +92,7 @@ Nothing established in play.
 - [[Midori]] · [[Graff Bolt]]
 - [[Giant Crab]] — smaller crab stat token
 - [[World/Factions/Soundless 5/index|Soundless 5]] — **Circle of Clowns** ([[Chuckles]] · [[Giggles]] · [[Snickers]] · [[Wheeze]])
-- [[Episode 11 - Welcome to the Jungle]] · [[Episode 12 - Clown Tricks]] · [[Episode 13 - The Reaper (No DM Audio)]]
+- Episode 11 - Welcome to the Jungle · Episode 12 - Clown Tricks · Episode 13 - The Reaper (No DM Audio)
 -  — Bessy Sr. / Bessy portraits
 
 ## Foundry build

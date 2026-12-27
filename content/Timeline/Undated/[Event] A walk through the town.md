@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 31 - A walk through the town]]"
+  - "Episode 31 - A walk through the town"
 related_world:
   - "[[Baptiste]]"
   - "[[Roma]]"
@@ -33,5 +33,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 31 - A walk through the town]]
+- Episode 31 - A walk through the town
 - [[Session 031 — A walk through the town]]

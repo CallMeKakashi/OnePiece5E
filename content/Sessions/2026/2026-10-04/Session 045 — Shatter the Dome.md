@@ -4,9 +4,9 @@ type: session
 date_played: 2026-10-04
 session_order: 45
 sidestory: false
-episode: "[[Episode 46 - Shatter the Dome]]"
+episode: "Episode 46 - Shatter the Dome"
 sources: [
-   "[[Episode 46 - Shatter the Dome]]",
+   "Episode 46 - Shatter the Dome",
    "[[Session 044 — Odds on Roma]]"
 ]
 aliases:
@@ -106,7 +106,7 @@ On [[Meridian Island]]: the market, Bramble's yard, the ship, the edge of the do
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 46 - Shatter the Dome]] |
+| Transcript | Episode 46 - Shatter the Dome |
 | Prior | [[Session 044 — Odds on Roma]] |
 | Planned (DM prep, not what happened) | [[Session Prep 04-10-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

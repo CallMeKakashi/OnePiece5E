@@ -3,8 +3,8 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 26 - Daliance of Hearts]]"
-  - "[[Episode 27 - Testing Tempers]]"
+  - "Episode 26 - Daliance of Hearts"
+  - "Episode 27 - Testing Tempers"
 ---
 
 # Risky Choice

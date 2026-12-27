@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 34 - Linus' Hunch]]"
+  - "Episode 34 - Linus' Hunch"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -34,5 +34,5 @@ A month later, with the [[World/Factions/Five Families/Capone Family/index|Capon
 
 ## Evidence
 
-- [[Episode 34 - Linus' Hunch]]
+- Episode 34 - Linus' Hunch
 - [[Session 034 — Linus' Hunch]]

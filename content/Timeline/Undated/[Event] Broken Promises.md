@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 16 - Broken Promises]]"
+  - "Episode 16 - Broken Promises"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -29,5 +29,5 @@ Multi-floor **Soundless Five** assault; the Emperor wakes; a **third ring** fuse
 
 ## Evidence
 
-- [[Episode 16 - Broken Promises]]
+- Episode 16 - Broken Promises
 - [[Session 016 — Broken Promises]]

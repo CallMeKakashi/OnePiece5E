@@ -3,7 +3,7 @@ type: location
 publish: true
 status: draft
 sources:
-  - "[[Episode 06 - Hallow's End]]"
+  - "Episode 06 - Hallow's End"
   - "[[Session 005.5 — Callisto]]"
   - "[[1478-12moon [Newspaper] Grand Line Tribune — Morning]]"
   - "World/World Map/Islands.md"
@@ -13,7 +13,7 @@ sources:
 
 Grand Line industrial island run by **[[World/Factions/Mugen Industries/index|Mugen Industries]]**. [[Hallow]] was station master, and it housed [[Dr Nikolai Tesla]]'s ("the Doctor") fusion and chimera program. Its workers, many of them children, laboured day and night in poor conditions. Transcript speech-to-text: "Calisto" / "Colisto".
 
-**Status: destroyed.** It sank after [[Roma]] triggered Hallow's red-button failsafe in [[Episode 06 - Hallow's End]].
+**Status: destroyed.** It sank after [[Roma]] triggered Hallow's red-button failsafe in Episode 06 - Hallow's End.
 
 ## Places
 

@@ -4,9 +4,9 @@ type: session
 date_played: 2026-09-27
 session_order: 44
 sidestory: false
-episode: "[[Episode 45 - Odds on Roma]]"
+episode: "Episode 45 - Odds on Roma"
 sources: [
-   "[[Episode 45 - Odds on Roma]]",
+   "Episode 45 - Odds on Roma",
    "[[Session 043 — Dinner with the Families]]"
 ]
 aliases:
@@ -98,7 +98,7 @@ At sea after the [[Calm Belt]], then on [[Meridian Island]]: the docks, the open
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 45 - Odds on Roma]] |
+| Transcript | Episode 45 - Odds on Roma |
 | Prior | [[Session 043 — Dinner with the Families]] |
 | Planned (DM prep, not what happened) | [[Session Prep 27-09-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

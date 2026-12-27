@@ -4,8 +4,8 @@ faction: "[[World/Factions/World Government/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 25 - Fire Storm]]"
-  - "[[Episode 23 - Choice for life]]"
+  - "Episode 25 - Fire Storm"
+  - "Episode 23 - Choice for life"
 foundry_template_json: "Foundry/actors-json/leon.json"
 foundry_actor_id: "CRzQHL4mLXxZFybo"
 foundry_live_slug: "commander-leon"

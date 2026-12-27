@@ -5,10 +5,10 @@ date_played: 2025-11-09
 session_order: 11
 sidestory: false
 episode: [
-   "[[Episode 11 - Welcome to the Jungle]]"
+   "Episode 11 - Welcome to the Jungle"
 ]
 sources: [
-   "[[Episode 11 - Welcome to the Jungle]]",
+   "Episode 11 - Welcome to the Jungle",
    "[[Session 010 — Sea of Nightmares]]"
 ]
 aliases:
@@ -102,7 +102,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 11 - Welcome to the Jungle]] |
+| Transcript | Episode 11 - Welcome to the Jungle |
 | Timeline | [[Timeline/Undated/[Event] Welcome to the Jungle]] |
 | Prior | [[Session 010 — Sea of Nightmares]] |
 | Raw | `Transcripts/2025-11-09/Episode 11 - Welcome to the Jungle.txt` |

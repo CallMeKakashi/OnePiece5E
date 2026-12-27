@@ -8,10 +8,10 @@ aliases:
   - "2025-07-12 — Masquerade of the Stolen Keys"
   - "2025-07-12 — 004 — Masquerade of the Stolen Keys"
 episode: [
-   "[[Episode 04 - Masquerade of the Stolen Keys]]"
+   "Episode 04 - Masquerade of the Stolen Keys"
 ]
 sources: [
-   "[[Episode 04 - Masquerade of the Stolen Keys]]",
+   "Episode 04 - Masquerade of the Stolen Keys",
    "[[Session 003 — Cliffside Gambit]]",
    "[[Session 005 — Midnight Chainbreak]]"
 ]
@@ -88,7 +88,7 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 04 - Masquerade of the Stolen Keys]] |
+| Transcript | Episode 04 - Masquerade of the Stolen Keys |
 | Timeline | [[Timeline/Undated/[Event] Masquerade]] |
 | Prior | [[Session 003 — Cliffside Gambit]] |
 | Next | [[Session 005 — Midnight Chainbreak]] |

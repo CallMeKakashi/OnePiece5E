@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 39 - Ganymede Trials]]"
+  - "Episode 39 - Ganymede Trials"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -39,5 +39,5 @@ The same morning, the crew is split up in the depths of [[Ganymede]] and turned 
 
 ## Evidence
 
-- [[Episode 39 - Ganymede Trials]]
+- Episode 39 - Ganymede Trials
 - [[Session 038 — Ganymede Trials]]

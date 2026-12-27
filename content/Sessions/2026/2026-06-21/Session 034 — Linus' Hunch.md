@@ -5,10 +5,10 @@ date_played: 2026-06-21
 session_order: 34
 sidestory: false
 episode: [
-   "[[Episode 34 - Linus' Hunch]]"
+   "Episode 34 - Linus' Hunch"
 ]
 sources: [
-   "[[Episode 34 - Linus' Hunch]]",
+   "Episode 34 - Linus' Hunch",
    "[[Session 033 — In the wild]]"
 ]
 aliases:
@@ -82,6 +82,6 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 34 - Linus' Hunch]] |
+| Transcript | Episode 34 - Linus' Hunch |
 | Prior | [[Session 033 — In the wild]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

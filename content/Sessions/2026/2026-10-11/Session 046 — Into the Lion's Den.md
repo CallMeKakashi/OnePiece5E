@@ -4,9 +4,9 @@ type: session
 date_played: 2026-10-11
 session_order: 46
 sidestory: false
-episode: "[[Episode 47 - Into the Lion's Den]]"
+episode: "Episode 47 - Into the Lion's Den"
 sources: [
-   "[[Episode 47 - Into the Lion's Den]]",
+   "Episode 47 - Into the Lion's Den",
    "[[Session 045 — Shatter the Dome]]"
 ]
 aliases:
@@ -114,7 +114,7 @@ On [[Meridian Island]]: the shack in the slums, a burnt-out house in the south-w
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 47 - Into the Lion's Den]] |
+| Transcript | Episode 47 - Into the Lion's Den |
 | Prior | [[Session 045 — Shatter the Dome]] |
 | Planned (DM prep, not what happened) | [[Session Prep 11-10-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

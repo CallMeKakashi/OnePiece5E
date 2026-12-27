@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 37 - Lost in the Mist]]"
+  - "Episode 37 - Lost in the Mist"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -38,5 +38,5 @@ The same night and the following dawn, the crew leaves the docks under truce, is
 
 ## Evidence
 
-- [[Episode 37 - Lost in the Mist]]
+- Episode 37 - Lost in the Mist
 - [[Session 036 — Lost in the Mist]]

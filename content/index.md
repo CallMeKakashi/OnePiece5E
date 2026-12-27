@@ -731,12 +731,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ---
 
-## Transcripts
-
-**Episode transcripts** (broadcast/recording unit). Index: [[Transcripts/index|Transcripts]].
-
----
-
 ## Journals
 
 **In-character or between-session journal entries.** Index: [[Journals/index|Journals]].

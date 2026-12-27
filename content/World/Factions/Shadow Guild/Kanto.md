@@ -4,7 +4,7 @@ faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 48 - Unleash the Beast]]"
+  - "Episode 48 - Unleash the Beast"
 ---
 
 # Kanto

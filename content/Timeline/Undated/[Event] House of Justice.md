@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 21 - House of Justice]]"
+  - "Episode 21 - House of Justice"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -33,5 +33,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 21 - House of Justice]]
+- Episode 21 - House of Justice
 - [[Session 021 — House of Justice]]

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 13 - The Reaper (No DM Audio)]]"
+  - "Episode 13 - The Reaper (No DM Audio)"
 related_world:
   - "[[Malphas]]"
   - "[[Baptiste]]"
@@ -27,5 +27,5 @@ Scorpion Unit attack, Sixfold leave, Marine standoff at [[W.G.A.R.]] (Episode 13
 
 ## Evidence
 
-- [[Episode 13 - The Reaper (No DM Audio)]]
+- Episode 13 - The Reaper (No DM Audio)
 - [[Session 013 — The Reaper]]

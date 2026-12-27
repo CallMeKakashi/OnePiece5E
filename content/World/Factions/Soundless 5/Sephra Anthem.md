@@ -4,7 +4,7 @@ faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
 ---
 
 # Sephra Anthem

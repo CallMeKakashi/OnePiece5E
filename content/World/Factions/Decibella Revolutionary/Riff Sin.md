@@ -4,12 +4,12 @@ faction: "[[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary
 status: draft
 publish: true
 sources:
-  - "[[Episode 14 - The Decibel Decree]]"
-  - "[[Episode 15 - Animal Within]]"
-  - "[[Episode 16 - Broken Promises]]"
-  - "[[Episode 17 - Agony of Choas]]"
-  - "[[Episode 18 - Gentle Giant Pirates]]"
-  - "[[Episode 19 - The Walking Dead]]"
+  - "Episode 14 - The Decibel Decree"
+  - "Episode 15 - Animal Within"
+  - "Episode 16 - Broken Promises"
+  - "Episode 17 - Agony of Choas"
+  - "Episode 18 - Gentle Giant Pirates"
+  - "Episode 19 - The Walking Dead"
 foundry_actor_id: "VhK9G3kV5azn24M9"
 foundry_live_slug: "riff-sin"
 ---
@@ -24,7 +24,7 @@ Rebel fighter in the [[World/Factions/Decibella Revolutionary/index|Decibella Re
 
 ## Personal Quests
 
-Roma pitches recruiting Riff for the ship ([[Episode 19 - The Walking Dead]]).
+Roma pitches recruiting Riff for the ship (Episode 19 - The Walking Dead).
 
 ## Backstory
 
@@ -54,10 +54,10 @@ The sound of her footsteps leaving stayed with him longer than any song.
 
 ## Episodes 14–19 (Malphas arc)
 
-- **Decibella rebellion** — leads [[Cadence]] cell; Soundless Five tower trials ([[Episode 14 - The Decibel Decree]]–[[Episode 16 - Broken Promises]]).
-- **Synth** — cousin; floor-1 duel; Wildsaid transform ([[Episode 15 - Animal Within]]).
-- Post-tower recovery and kingdom downtime ([[Episode 17 - Agony of Choas]]–[[Episode 18 - Gentle Giant Pirates]]).
-- Roma pitches recruiting Riff for the ship ([[Episode 19 - The Walking Dead]]).
+- **Decibella rebellion** — leads [[Cadence]] cell; Soundless Five tower trials (Episode 14 - The Decibel Decree–Episode 16 - Broken Promises).
+- **Synth** — cousin; floor-1 duel; Wildsaid transform (Episode 15 - Animal Within).
+- Post-tower recovery and kingdom downtime (Episode 17 - Agony of Choas–Episode 18 - Gentle Giant Pirates).
+- Roma pitches recruiting Riff for the ship (Episode 19 - The Walking Dead).
 
 ![[Riff Sin - CharacterSheetComplete.pdf]]
 

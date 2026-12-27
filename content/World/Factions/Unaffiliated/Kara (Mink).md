@@ -3,7 +3,7 @@ type: actor
 status: draft
 publish: true
 sources:
-  - "[[Episode 31 - A walk through the town]]"
+  - "Episode 31 - A walk through the town"
 faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 ---
 

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 11 - Welcome to the Jungle]]"
+  - "Episode 11 - Welcome to the Jungle"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -29,5 +29,5 @@ Resolves the Episode 10 nightmares; the crew reaches [[W.G.A.R.]] and exposes th
 
 ## Evidence
 
-- [[Episode 11 - Welcome to the Jungle]]
+- Episode 11 - Welcome to the Jungle
 - [[Session 011 — Welcome to the Jungle]]

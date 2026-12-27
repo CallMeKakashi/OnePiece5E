@@ -4,9 +4,9 @@ type: session
 date_played: 2026-08-22
 session_order: 40
 sidestory: false
-episode: "[[Episode 41 - My Foe]]"
+episode: "Episode 41 - My Foe"
 sources: [
-   "[[Episode 41 - My Foe]]",
+   "Episode 41 - My Foe",
    "[[Session 039 — Paint it Black]]"
 ]
 aliases:
@@ -96,7 +96,7 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 41 - My Foe]] |
+| Transcript | Episode 41 - My Foe |
 | Prior | [[Session 039 — Paint it Black]] |
 | Planned (DM prep, not what happened) | [[Session 22-08-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

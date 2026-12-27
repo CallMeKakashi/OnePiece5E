@@ -5,10 +5,10 @@ date_played: 2025-12-28
 session_order: 15
 sidestory: false
 episode: [
-   "[[Episode 15 - Animal Within]]"
+   "Episode 15 - Animal Within"
 ]
 sources: [
-   "[[Episode 15 - Animal Within]]",
+   "Episode 15 - Animal Within",
    "[[Session 014 — The Decibel Decree]]",
    "[[Session 016 — Broken Promises]]"
 ]
@@ -49,7 +49,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 15 - Animal Within]]. The prep below is not canon. The tower trials are 1v1 fights, with the PCs in separate rooms.
+> Source: Episode 15 - Animal Within. The prep below is not canon. The tower trials are 1v1 fights, with the PCs in separate rooms.
 
 ### Cade and Riff vs Synth
 
@@ -98,7 +98,7 @@ Cade and Riff's fight ends with Dravos's help. The rescues of Malphas and Baptis
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 15 - Animal Within]] |
+| Transcript | Episode 15 - Animal Within |
 | Timeline | [[Timeline/Undated/[Event] Animal Within]] |
 | Prior | [[Session 014 — The Decibel Decree]] |
 | Next | [[Session 016 — Broken Promises]] |

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 23 - Choice for life]]"
+  - "Episode 23 - Choice for life"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -29,5 +29,5 @@ Naval chase after Commodore Briggs demands Voss back (Episode 23).
 
 ## Evidence
 
-- [[Episode 23 - Choice for life]]
+- Episode 23 - Choice for life
 - [[Session 023 — Choice for life]]

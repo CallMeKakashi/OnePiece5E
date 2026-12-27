@@ -5,9 +5,9 @@ date_played: 2025-10-12
 session_order: 6
 sidestory: false
 episode:
-  - "[[Episode 06 - Hallow's End]]"
+  - "Episode 06 - Hallow's End"
 sources:
-  - "[[Episode 06 - Hallow's End]]"
+  - "Episode 06 - Hallow's End"
   - "[[Session 005.5 — Callisto]]"
   - "[[Session 008 — The Lunarfold Tournament Part 1]]"
 aliases:
@@ -112,7 +112,7 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 06 - Hallow's End]] |
+| Transcript | Episode 06 - Hallow's End |
 | Timeline | [[Timeline/Undated/[Event] Hallow's End]] |
 | Prior | [[Session 005.5 — Callisto]] |
 | Next | [[Session 008 — The Lunarfold Tournament Part 1]] |

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 25 - Fire Storm]]"
+  - "Episode 25 - Fire Storm"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -29,7 +29,7 @@ Escort fleet battle: **Commander Leon** (Flame Logia); Lunarian **Alice** burns 
 
 ## Evidence
 
-- [[Episode 25 - Fire Storm]]
+- Episode 25 - Fire Storm
 - [[Session 025 — Fire Storm]]
 
 > Prep outline (session number diverges): 2026-05-24 — Fire Storm (prep outline).

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 46 - Shatter the Dome]]"
+  - "Episode 46 - Shatter the Dome"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -46,5 +46,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 46 - Shatter the Dome]]
+- Episode 46 - Shatter the Dome
 - [[Session 045 — Shatter the Dome]]

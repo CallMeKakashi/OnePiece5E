@@ -6,7 +6,7 @@ publish: true
 sources:
   - "[[1476-01moon [Backstory] The Birth of the Motley Crew]]"
   - "[[Timeline/Undated/[Backstory] Elizabeth Marrow — mortuary escape]]"
-  - "[[Episode 25 - Fire Storm]]"
+  - "Episode 25 - Fire Storm"
   - "Linus's notes"
 ---
 
@@ -58,7 +58,7 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 
 - **Distraction operations** — **Airship crash:** **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** + **[[Carrion Stalker|Carrion Stalkers]]** (killed by [[B.O.B]], [[Roma]], [[Tray]]). **York Town mine:** **[[Cave Render|Cave Renders]]** (bred cannibals; killed by [[Thompson Caneheart]], [[Matthew -The Jack- Burgess|Jack]]). Meant to draw the party while island work goes unnoticed.
 - Threatening Den Den Mushi contact; bounty hunters sent for Pasha.
-- **Fire Storm** — Mist form abducts [[Alice]] and [[Malphas]]; [[Calder Voss]] escapes ([[Episode 25 - Fire Storm]]).
+- **Fire Storm** — Mist form abducts [[Alice]] and [[Malphas]]; [[Calder Voss]] escapes (Episode 25 - Fire Storm).
 - **Callisto** — Research facility destroyed; survivors blame Blackhand; Mugen / Briggs spin ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
 
 ## Related

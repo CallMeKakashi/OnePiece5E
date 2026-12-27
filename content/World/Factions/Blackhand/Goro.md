@@ -8,7 +8,7 @@ aliases:
   - Greyhound
 faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 sources:
-  - "[[Episode 42 - Impossible Odds]]"
+  - "Episode 42 - Impossible Odds"
 ---
 
 # Goro

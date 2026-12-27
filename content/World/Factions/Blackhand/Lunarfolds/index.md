@@ -25,7 +25,7 @@ The **Lunarfolds** are a field unit of the [[World/Factions/Blackhand/index|Blac
 ## History
 
 - **Reverse Mountain**: Baptiste, Roma, [[Veyl Corven]] and [[Serica Corven]] cross into the Grand Line. The collapsed sails fill by themselves after Serica smacks the mast ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]).
-- **Crew named** in [[Episode 06 - Hallow's End]] (~02:59). Baptiste settles on "Lunarfolds", a unit of the [[World/Factions/Blackhand/index|Blackhand]] pirates. Veyl and Serica ([[World/Factions/Sixfold/index|Sixfold]]) are part of the crew "for the time being".
+- **Crew named** in Episode 06 - Hallow's End (~02:59). Baptiste settles on "Lunarfolds", a unit of the [[World/Factions/Blackhand/index|Blackhand]] pirates. Veyl and Serica ([[World/Factions/Sixfold/index|Sixfold]]) are part of the crew "for the time being".
 
 ## Ships
 

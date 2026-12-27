@@ -3,8 +3,8 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 36 - Heist for Hostages Part 2]]"
-  - "[[Episode 35 - Heist for hostages Part 1]]"
+  - "Episode 36 - Heist for Hostages Part 2"
+  - "Episode 35 - Heist for hostages Part 1"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -35,6 +35,6 @@ The same night, the crew frees the last hostages at the [[West Town]] docks and 
 
 ## Evidence
 
-- [[Episode 36 - Heist for Hostages Part 2]]
-- [[Episode 35 - Heist for hostages Part 1]]
+- Episode 36 - Heist for Hostages Part 2
+- Episode 35 - Heist for hostages Part 1
 - [[Session 035 — Heist for Hostages]]

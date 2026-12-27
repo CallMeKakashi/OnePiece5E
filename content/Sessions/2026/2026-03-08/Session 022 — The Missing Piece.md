@@ -5,10 +5,10 @@ date_played: 2026-03-08
 session_order: 22
 sidestory: false
 episode: [
-   "[[Episode 22 - The Missing Piece]]"
+   "Episode 22 - The Missing Piece"
 ]
 sources: [
-   "[[Episode 22 - The Missing Piece]]",
+   "Episode 22 - The Missing Piece",
    "[[Session 021 — House of Justice]]"
 ]
 aliases:
@@ -36,7 +36,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 22 - The Missing Piece]]. The prep below is not canon.
+> Source: Episode 22 - The Missing Piece. The prep below is not canon.
 
 1. **Lou returns.** Lou comes back to the ship scratched, without Baptiste. Tigor reads that the captain is in trouble. Tigor stays to watch the helm, and Bob goes ashore to find out what happened. Bob is arrested in the Valehart mansion after posing as a doctor and is driven off in a Marine wagon, cuffed.
 2. **Roma and Linus.** Roma falls into a cell and meets Linus, who has just walked through a wall. Linus tells him that he found [[Dr Nikolai Tesla]]'s lab and research. [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], one of Nikolai's subjects, is being kept alive and was sent to [[Zou]] in the care of **[[Pasha]]**, a former [[World/Factions/Sixfold/index|Sixfold]] friend. Roma and Linus wait five minutes, then sneak to the warship at the dock.
@@ -80,7 +80,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 22 - The Missing Piece]] |
+| Transcript | Episode 22 - The Missing Piece |
 | Timeline | [[Timeline/Undated/[Event] The Missing Piece]] |
 | Prior | [[Session 021 — House of Justice]] |
 | Raw | `Transcripts/2026-03-08/Episode 22 - The Missing Piece.txt` |

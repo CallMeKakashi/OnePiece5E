@@ -5,10 +5,10 @@ date_played: 2026-05-24
 session_order: 32
 sidestory: false
 episode: [
-   "[[Episode 32 - Spider's Head]]"
+   "Episode 32 - Spider's Head"
 ]
 sources: [
-   "[[Episode 32 - Spider's Head]]",
+   "Episode 32 - Spider's Head",
    "[[Session 031 — A walk through the town]]"
 ]
 aliases:
@@ -60,6 +60,6 @@ The warehouse on the beach outside [[Brooktown]] and the caves beneath it; Roma 
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 32 - Spider's Head]] |
+| Transcript | Episode 32 - Spider's Head |
 | Prior | [[Session 031 — A walk through the town]] |
 | PCs | [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |

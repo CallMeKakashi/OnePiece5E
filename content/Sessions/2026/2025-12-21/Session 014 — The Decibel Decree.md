@@ -5,9 +5,9 @@ date_played: 2025-12-21
 session_order: 14
 sidestory: false
 episode:
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
 sources:
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
   - "[[Session 013 — The Reaper]]"
   - "[[Session 015 — Animal Within]]"
 aliases:
@@ -32,7 +32,7 @@ On the silent island of [[World/World Map/Grand Line/Decibella Kingdom/index|Dec
 
 ## Actual play outcomes
 
-> Source: [[Episode 14 - The Decibel Decree]]. The prep below is not canon.
+> Source: Episode 14 - The Decibel Decree. The prep below is not canon.
 
 1. **The gate.** Baptiste, posing as a noble, is rebuffed by the guards, runs back, and blasts through the gate on horseback. His fist only touches the gate; a wave of Haki knocks out two guards and sends one flying. The world "turned gray," his will "crushed theirs," and he gets a splitting headache. He had felt it before but never used it. This is the first, unconscious sign of Conqueror's Haki. The megaphones announce "decibel spike detected at North Gate, deploying House [[World/Factions/Tremor/index|Tremor]]."
 2. **Silent capital.** Commoners wear steel jaw-locks and avoid the crew. The horse is left tied; Roma had earlier thrown a guard into a lake where a translucent tentacle took him (a one-off Grand Line creature, see [[Lake Tentacle]]).
@@ -86,7 +86,7 @@ Resolved this session: Soefra/Cadence history, the Opera House hostage, Cadence 
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 14 - The Decibel Decree]] |
+| Transcript | Episode 14 - The Decibel Decree |
 | Timeline | [[Timeline/Undated/[Event] The Decibel Decree]] |
 | Prior | [[Session 013 — The Reaper]] |
 | Next | [[Session 015 — Animal Within]] |

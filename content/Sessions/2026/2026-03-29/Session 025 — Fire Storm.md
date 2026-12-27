@@ -5,10 +5,10 @@ date_played: 2026-03-29
 session_order: 25
 sidestory: false
 episode: [
-   "[[Episode 25 - Fire Storm]]"
+   "Episode 25 - Fire Storm"
 ]
 sources: [
-   "[[Episode 25 - Fire Storm]]",
+   "Episode 25 - Fire Storm",
    "2026-05-24 — Fire Storm (prep outline)",
    "[[Session 024 — The Friendly Baron]]"
 ]
@@ -39,7 +39,7 @@ Starts in the [[Cassian Valehart|Valehart]] mansion on [[World/World Map/Grand L
 
 ## Actual play outcomes
 
-> Source: [[Episode 25 - Fire Storm]]. The prep below is not canon.
+> Source: Episode 25 - Fire Storm. The prep below is not canon.
 
 1. **Waking in the mansion.** Roma wakes with Bob resuscitating him. Jefferson tells them to respect the mahogany floor and says Lord Valehart wants any able-bodied person. Cassian and Goru show Malphas the den den mushi on loop. Roma's clothes are lost in town, so he wears a chef's outfit, and Jefferson tells him to return it intact.
 2. **Aegir.** Baptiste hears the voice say "Finally, I have recovered enough". It says he will lose everything he loves and then come back, and wakes on deck with Linus saying the rings are worsening and "we do not want another incident". Aegir is trying to take control. No mechanical cost.
@@ -91,7 +91,7 @@ Starts in the [[Cassian Valehart|Valehart]] mansion on [[World/World Map/Grand L
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 25 - Fire Storm]] |
+| Transcript | Episode 25 - Fire Storm |
 | Timeline | [[Timeline/Undated/[Event] Fire Storm]] |
 | Prior | [[Session 024 — The Friendly Baron]] |
 | Prep outline | 2026-05-24 — Fire Storm (prep outline) |

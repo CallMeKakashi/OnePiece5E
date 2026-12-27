@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -34,5 +34,5 @@ Arrival at silent capital **Decibella**; sound illegal; hideout **The Discord**;
 
 ## Evidence
 
-- [[Episode 14 - The Decibel Decree]]
+- Episode 14 - The Decibel Decree
 - [[Session 014 — The Decibel Decree]]

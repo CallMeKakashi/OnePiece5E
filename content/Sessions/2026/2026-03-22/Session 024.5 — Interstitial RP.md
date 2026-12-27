@@ -5,10 +5,10 @@ date_played: 2026-03-22
 session_order: 24.5
 sidestory: false
 episode: [
-   "[[Episode 24 - The Friendly Baron]]"
+   "Episode 24 - The Friendly Baron"
 ]
 sources: [
-   "[[Episode 24 - The Friendly Baron]]",
+   "Episode 24 - The Friendly Baron",
    "[[Session 024 — The Friendly Baron]]"
 ]
 aliases:
@@ -30,7 +30,7 @@ Aboard the crew's ship and the Valehart mansion, straight after [[Session 024 �
 
 ## Actual play outcomes
 
-> **Not a broadcast episode.** The Ace's call and scenes on the ship during [[Episode 24 - The Friendly Baron]]. See also [[Session 024 — The Friendly Baron]].
+> **Not a broadcast episode.** The Ace's call and scenes on the ship during Episode 24 - The Friendly Baron. See also [[Session 024 — The Friendly Baron]].
 
 ---
 
@@ -330,5 +330,5 @@ Dravos steps in, voice firm but calm.
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 24 - The Friendly Baron]] |
+| Transcript | Episode 24 - The Friendly Baron |
 | Timeline | [[Timeline/Undated/[Event] The Friendly Baron]] |

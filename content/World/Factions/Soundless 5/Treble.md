@@ -4,7 +4,7 @@ faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 16 - Broken Promises]]"
+  - "Episode 16 - Broken Promises"
 ---
 # Treble
 

@@ -5,10 +5,10 @@ date_played: 2026-04-26
 session_order: 27
 sidestory: false
 episode: [
-   "[[Episode 27 - Testing Tempers]]"
+   "Episode 27 - Testing Tempers"
 ]
 sources: [
-   "[[Episode 27 - Testing Tempers]]",
+   "Episode 27 - Testing Tempers",
    "[[Session 026 — Daliance of Hearts]]"
 ]
 aliases:
@@ -69,7 +69,7 @@ The [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]] (Brookt
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 27 - Testing Tempers]] |
+| Transcript | Episode 27 - Testing Tempers |
 | Prior | [[Session 026 — Daliance of Hearts]] |
 | Raw | `Transcripts/2026-04-26/Episode 27 - Testing Tempers.txt` |
 | PCs | [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |

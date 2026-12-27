@@ -5,10 +5,10 @@ date_played: 2026-05-17
 session_order: 31
 sidestory: false
 episode: [
-   "[[Episode 31 - A walk through the town]]"
+   "Episode 31 - A walk through the town"
 ]
 sources: [
-   "[[Episode 31 - A walk through the town]]",
+   "Episode 31 - A walk through the town",
    "[[Session 030 — Something Are A Miss]]"
 ]
 aliases:
@@ -86,6 +86,6 @@ The crew's ship and [[Yorktown]], the [[Jackson Farm|Jacksons' farm]] outside [[
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 31 - A walk through the town]] |
+| Transcript | Episode 31 - A walk through the town |
 | Prior | [[Session 030 — Something Are A Miss]] |
 | PCs | [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |

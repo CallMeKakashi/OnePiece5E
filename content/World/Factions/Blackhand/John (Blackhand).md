@@ -6,7 +6,7 @@ publish: true
 aliases:
   - John
 sources:
-  - "[[Episode 41 - My Foe]]"
+  - "Episode 41 - My Foe"
 ---
 
 ## Description

@@ -3,7 +3,7 @@ type: faction
 status: draft
 publish: true
 sources:
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
 ---
 
 # Omen Sisters

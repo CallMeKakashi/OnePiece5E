@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 32 - Spider's Head]]"
+  - "Episode 32 - Spider's Head"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -32,5 +32,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 32 - Spider's Head]]
+- Episode 32 - Spider's Head
 - [[Session 032 — Spider's Head]]

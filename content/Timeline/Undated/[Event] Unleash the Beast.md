@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 48 - Unleash the Beast]]"
+  - "Episode 48 - Unleash the Beast"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -44,5 +44,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 48 - Unleash the Beast]]
+- Episode 48 - Unleash the Beast
 - [[Session 047 — Unleash the Beast]]

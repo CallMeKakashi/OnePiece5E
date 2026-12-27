@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 04 - Masquerade of the Stolen Keys]]"
+  - "Episode 04 - Masquerade of the Stolen Keys"
 related_world:
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
@@ -34,5 +34,5 @@ Casino phase of the [[World Government Bank]] job at [[World/World Map/East Blue
 
 ## Evidence
 
-- [[Episode 04 - Masquerade of the Stolen Keys]]
+- Episode 04 - Masquerade of the Stolen Keys
 - [[Session 004 — Masquerade of the Stolen Keys]]

@@ -36,7 +36,7 @@ Stat blocks migrated from `Sessions/2026/2025-10-12 — 🕷 The Spider’s Nest
 
 ## Overview
 
-The Spider Nest Pirates suffered heavy losses — most of the original officers are dead ("six feet under" per Daniel). Silas, the old Tyrant, was killed by "our boss" [[Simon The One Armed Tyrant|Simon]], who took the title. The remaining crew regrouped under him. On [[World/World Map/Grand Line/Callisto/index|Callisto]], Daniel, Ben and Chloe ambushed Sixfold and the party ([[Session 005.5 — Callisto]]), then allied with them to destroy [[Hallow]]'s facility and gave them passage north on their ship ([[Episode 06 - Hallow's End]]).
+The Spider Nest Pirates suffered heavy losses — most of the original officers are dead ("six feet under" per Daniel). Silas, the old Tyrant, was killed by "our boss" [[Simon The One Armed Tyrant|Simon]], who took the title. The remaining crew regrouped under him. On [[World/World Map/Grand Line/Callisto/index|Callisto]], Daniel, Ben and Chloe ambushed Sixfold and the party ([[Session 005.5 — Callisto]]), then allied with them to destroy [[Hallow]]'s facility and gave them passage north on their ship (Episode 06 - Hallow's End).
 
 After the ravine collapse on the Juniper Islands, [[Matthew -The Jack- Burgess|Jack]] told the [[World/Factions/Guiseppi Family/index|Guiseppis]] about the Spider Nest Pirates' involvement in the ravine ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
 

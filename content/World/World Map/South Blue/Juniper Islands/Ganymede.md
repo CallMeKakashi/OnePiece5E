@@ -3,10 +3,10 @@ type: location
 status: draft
 publish: true
 sources:
-  - "[[Episode 22 - The Missing Piece]]"
-  - "[[Episode 38 - A Spider's Tale Part 1]]"
-  - "[[Episode 39 - Ganymede Trials]]"
-  - "[[Episode 40 - Paint it Black]]"
+  - "Episode 22 - The Missing Piece"
+  - "Episode 38 - A Spider's Tale Part 1"
+  - "Episode 39 - Ganymede Trials"
+  - "Episode 40 - Paint it Black"
 ---
 
 # Ganymede

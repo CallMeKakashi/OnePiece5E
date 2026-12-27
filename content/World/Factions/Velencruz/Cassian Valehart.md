@@ -4,8 +4,8 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 21 - House of Justice]]"
-  - "[[Episode 22 - The Missing Piece]]"
+  - "Episode 21 - House of Justice"
+  - "Episode 22 - The Missing Piece"
 foundry_template_json: "Foundry/actors-json/Cassian_Valehart.json"
 foundry_actor_id: "MqilDzEChn3Ipwjb"
 foundry_live_slug: "cassian-valehart"

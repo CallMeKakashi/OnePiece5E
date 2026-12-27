@@ -3,8 +3,8 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 20 - Price of Freedom Part 1]]"
-  - "[[Episode 20 - Price of Freedom Part 2]]"
+  - "Episode 20 - Price of Freedom Part 1"
+  - "Episode 20 - Price of Freedom Part 2"
 ---
 
 # Freefield

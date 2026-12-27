@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 28 - A Conqueror's Will]]"
+  - "Episode 28 - A Conqueror's Will"
 related_world:
   - "[[Baptiste]]"
   - "[[Mira the Unbreakable]]"
@@ -29,5 +29,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 28 - A Conqueror's Will]]
+- Episode 28 - A Conqueror's Will
 - [[Session 028 — A Conqueror's Will]]

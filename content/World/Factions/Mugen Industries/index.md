@@ -15,7 +15,7 @@ Industrial/corporate faction behind the [[World/World Map/Grand Line/Callisto/in
 
 ## Overview
 
-Mugen Industries ran the industrial and research facility on **[[World/World Map/Grand Line/Callisto/index|Callisto]]**: chimeras, Nikolai's fusion program, and the cogwork Core ("Divine Furnace"). The party destroyed it in [[Episode 06 - Hallow's End]], and the island sank ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]). Hallow's journal suggests the same process may be running at other sites.
+Mugen Industries ran the industrial and research facility on **[[World/World Map/Grand Line/Callisto/index|Callisto]]**: chimeras, Nikolai's fusion program, and the cogwork Core ("Divine Furnace"). The party destroyed it in Episode 06 - Hallow's End, and the island sank ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]). Hallow's journal suggests the same process may be running at other sites.
 
 The Marines halted Mugen contracts after the G-45 Enforcer Armors malfunctioned at Spirit Cliff ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
 

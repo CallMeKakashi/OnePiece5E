@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 42 - Impossible Odds]]"
+  - "Episode 42 - Impossible Odds"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -60,5 +60,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 42 - Impossible Odds]]
+- Episode 42 - Impossible Odds
 - [[Session 041 — Impossible Odds]]

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 22 - The Missing Piece]]"
+  - "Episode 22 - The Missing Piece"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -29,5 +29,5 @@ Roma and Linus free Zim from a seastone cell on Voss's warship; Baptiste, Malpha
 
 ## Evidence
 
-- [[Episode 22 - The Missing Piece]]
+- Episode 22 - The Missing Piece
 - [[Session 022 — The Missing Piece]]

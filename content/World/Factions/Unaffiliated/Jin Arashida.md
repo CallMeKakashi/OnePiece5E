@@ -6,7 +6,7 @@ publish: true
 aliases:
   - Jin
 sources:
-  - "[[Episode 48 - Unleash the Beast]]"
+  - "Episode 48 - Unleash the Beast"
 ---
 
 # Jin Arashida

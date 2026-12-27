@@ -41,4 +41,4 @@ On [[World/World Map/Grand Line/Callisto/index|Callisto]]; see [[Session 005.5 â
 ## Evidence
 
 - [[Session 005.5 â€” Callisto]]
-- Recap at the start of [[Episode 06 - Hallow's End]]
+- Recap at the start of Episode 06 - Hallow's End

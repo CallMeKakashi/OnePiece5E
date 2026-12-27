@@ -4,7 +4,7 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 24 - The Friendly Baron]]"
+  - "Episode 24 - The Friendly Baron"
 ---
 
 # Jefferson Talley

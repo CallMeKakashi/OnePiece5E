@@ -7,7 +7,7 @@ aliases:
   - Matty
   - Chile
 sources:
-  - "[[Episode 47 - Into the Lion's Den]]"
+  - "Episode 47 - Into the Lion's Den"
 ---
 
 # Matty and Chile

@@ -5,10 +5,10 @@ date_played: 2025-12-07
 session_order: 12
 sidestory: false
 episode: [
-   "[[Episode 12 - Clown Tricks]]"
+   "Episode 12 - Clown Tricks"
 ]
 sources: [
-   "[[Episode 12 - Clown Tricks]]",
+   "Episode 12 - Clown Tricks",
    "[[Session 011 — Welcome to the Jungle]]"
 ]
 aliases:
@@ -86,7 +86,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 12 - Clown Tricks]] |
+| Transcript | Episode 12 - Clown Tricks |
 | Timeline | [[Timeline/Undated/[Event] Clown Tricks]] |
 | Prior | [[Session 011 — Welcome to the Jungle]] |
 | Next | [[Session 013 — The Reaper]] |

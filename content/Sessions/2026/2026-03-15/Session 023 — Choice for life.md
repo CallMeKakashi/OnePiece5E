@@ -5,10 +5,10 @@ date_played: 2026-03-15
 session_order: 23
 sidestory: false
 episode: [
-   "[[Episode 23 - Choice for life]]"
+   "Episode 23 - Choice for life"
 ]
 sources: [
-   "[[Episode 23 - Choice for life]]",
+   "Episode 23 - Choice for life",
    "[[Session 022 — The Missing Piece]]"
 ]
 aliases:
@@ -35,7 +35,7 @@ At sea off [[World/World Map/Grand Line/Noosehold/index|Noosehold]] and [[World/
 
 ## Actual play outcomes
 
-> Source: [[Episode 23 - Choice for life]]. The prep below is not canon.
+> Source: Episode 23 - Choice for life. The prep below is not canon.
 
 1. **Briggs's call.** A den den mushi rings on the top deck. [[Commodore Briggs]] speaks in an altered voice, says taking the vehicle was a mistake, and demands the crew hand over Voss. His aide reports they have arrived at Decibella, where the new king is waiting. Baptiste refuses, and Briggs vows to collect Voss's corpse. Linus finds a device on the car's wheel and throws it overboard. Linus doubts the choice, and Baptiste says it was never theirs to decide for Decibella. The call tells Briggs that the crew holds Voss and has ties to [[Riff Sin|Riff]], so Riff's fate and his "choice" are left for next session.
 2. **The naval battle.** Warships from Lex Imperia close in. The ship is at 560/600 HP with one swivel gun. A first volley costs it 32 HP, and a huge cannon hit takes 213, leaving it at about 300 with irreparable damage. The horses panic and a sabre-toothed tiger breaks its cage. Roma's air elemental whirlwinds Marines off the enemy bow. Baptiste jumps aboard the enemy ship and dodges their volleys. Malphas's call lightning explodes the big cannon; Baptiste is caught in the blast and badly hurt. Later, trying to cut a rope and swing, he falls into the sea and drowns, and Roma pulls him out. Bob drowns too (his armor is heavy) and is hauled up with Roma and Linus. A cannonball then knocks Baptiste out, and Linus brings him back up. Tigor handles the helm and Malphas uses gust of wind to gain distance.
@@ -80,7 +80,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 23 - Choice for life]] |
+| Transcript | Episode 23 - Choice for life |
 | Timeline | [[Timeline/Undated/[Event] Choice for life]] |
 | Prior | [[Session 022 — The Missing Piece]] |
 | Raw | `Transcripts/2026-03-15/Episode 23 - Choice for life.txt` |

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 33 - In the wild]]"
+  - "Episode 33 - In the wild"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -33,5 +33,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 33 - In the wild]]
+- Episode 33 - In the wild
 - [[Session 033 — In the wild]]

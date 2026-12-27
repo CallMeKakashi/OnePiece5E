@@ -4,9 +4,9 @@ type: session
 date_played: 2026-07-26
 session_order: 37
 sidestory: false
-episode: "[[Episode 38 - A Spider's Tale Part 1]]"
+episode: "Episode 38 - A Spider's Tale Part 1"
 sources: [
-   "[[Episode 38 - A Spider's Tale Part 1]]",
+   "Episode 38 - A Spider's Tale Part 1",
    "[[Session 036 — Lost in the Mist]]"
 ]
 aliases:
@@ -77,7 +77,7 @@ The same morning as [[Session 036 — Lost in the Mist|Session 36]], within the 
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 38 - A Spider's Tale Part 1]] |
+| Transcript | Episode 38 - A Spider's Tale Part 1 |
 | Prior | [[Session 036 — Lost in the Mist]] |
 | Planned (DM prep, not what happened) | [[Ganymede\|Ganimede]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

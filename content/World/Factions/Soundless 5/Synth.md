@@ -4,7 +4,7 @@ faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 15 - Animal Within]]"
+  - "Episode 15 - Animal Within"
 foundry_actor_id: "kXEWfuIbBrfYQGpO"
 foundry_live_slug: "luna-synth"
 ---

@@ -4,7 +4,7 @@ type: event
 status: draft
 sources:
   - "DM-supplied backstory (pasted 2026-10-02)"
-  - "[[Episode 14 - The Decibel Decree]]"
+  - "Episode 14 - The Decibel Decree"
 related_world:
   - "[[Baptiste]]"
   - "[[Blackhand Cane]]"

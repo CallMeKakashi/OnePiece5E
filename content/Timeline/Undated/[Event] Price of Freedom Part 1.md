@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 20 - Price of Freedom Part 1]]"
+  - "Episode 20 - Price of Freedom Part 1"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -27,5 +27,5 @@ The crew leaves Decibella and puts in at [[World/World Map/Grand Line/Freefield/
 
 ## Evidence
 
-- [[Episode 20 - Price of Freedom Part 1]]
+- Episode 20 - Price of Freedom Part 1
 - [[Session 020 — Price of Freedom Part 1]]

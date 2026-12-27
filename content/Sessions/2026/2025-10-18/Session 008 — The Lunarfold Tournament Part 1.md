@@ -5,10 +5,10 @@ date_played: 2025-10-18
 session_order: 8
 sidestory: false
 episode: [
-   "[[Episode 08 - The Lunarfold Tournament Part 1]]"
+   "Episode 08 - The Lunarfold Tournament Part 1"
 ]
 sources: [
-   "[[Episode 08 - The Lunarfold Tournament Part 1]]",
+   "Episode 08 - The Lunarfold Tournament Part 1",
    "[[Session 006 — Hallow's End]]",
    "[[Session 009 — The Lunarfold Tournament Part 2]]"
 ]
@@ -84,7 +84,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 08 - The Lunarfold Tournament Part 1]] |
+| Transcript | Episode 08 - The Lunarfold Tournament Part 1 |
 | Timeline | [[Timeline/Undated/[Event] The Lunarfold Tournament Part 1]] |
 | Interlude (before) | [[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]] |
 | Prior (arc) | [[Session 006 — Hallow's End]] |

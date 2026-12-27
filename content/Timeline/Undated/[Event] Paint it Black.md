@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 40 - Paint it Black]]"
+  - "Episode 40 - Paint it Black"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -48,5 +48,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 40 - Paint it Black]]
+- Episode 40 - Paint it Black
 - [[Session 039 — Paint it Black]]

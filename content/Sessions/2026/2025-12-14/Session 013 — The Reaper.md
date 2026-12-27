@@ -5,10 +5,10 @@ date_played: 2025-12-14
 session_order: 13
 sidestory: false
 episode: [
-   "[[Episode 13 - The Reaper (No DM Audio)]]"
+   "Episode 13 - The Reaper (No DM Audio)"
 ]
 sources: [
-   "[[Episode 13 - The Reaper (No DM Audio)]]",
+   "Episode 13 - The Reaper (No DM Audio)",
    "[[Session 012 — Clown Tricks]]"
 ]
 aliases:
@@ -50,7 +50,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Sources: the Episode 13 transcript and [[Episode 14 - The Decibel Decree]]. Detail is thin. The prep below is not canon.
+> Sources: the Episode 13 transcript and Episode 14 - The Decibel Decree. Detail is thin. The prep below is not canon.
 
 1. **Sixfold leave**: the crew sleeps with [[Esper Grimrose]] tied up (the Scorpion Unit fight is in [[Session 012 — Clown Tricks|Session 12]]). Next morning, while they travel back toward the island, Veyl and Serica read the news of [[Vireth]] ("Vireth Strikes [[Marine Base G-5-5|G-5-5]]", [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Tribune 1478-12moon]]) hitting a South Blue Marine base and taking down a group of Vice Admirals. Veyl reads it as a beacon: *I'm here, come to me.* They take the Scorpion Unit's ship, take Esper, and leave through the Calm Belt for the South Blue.
 2. **W.G.A.R. standoff**: approaching the smoking island, the crew sees an old man fishing; Roma goes to startle him. The crew arrives at the island, which is wrecked. They meet [[Graff Bolt]] and [[Melina Celeste]], who ask them to stand down and hand over the clown and the crab while tracking slave-trader rumours. The [[World/Factions/World Government/Marines/index|Marines]] want Bessie so they can cross the Calm Belt uninterrupted. The party refuses, calling it slavery (and objecting to cuffs on the clown), offers to cooperate and tag along as a middle ground, and demands verification of any promise; things escalate and Graff knocks out the crew with Conqueror's Haki.
@@ -94,7 +94,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 13 - The Reaper (No DM Audio)]] |
+| Transcript | Episode 13 - The Reaper (No DM Audio) |
 | Timeline | [[Timeline/Undated/[Event] The Reaper (No DM Audio)]] |
 | Prior | [[Session 012 — Clown Tricks]] |
 | Next | [[Session 014 — The Decibel Decree]] |

@@ -7,10 +7,10 @@ sidestory: false
 aliases:
   - "2025-07-06 — 003 — Cliffside Gambit"
 episode: [
-   "[[Episode 03 - Cliffside Gambit]]"
+   "Episode 03 - Cliffside Gambit"
 ]
 sources: [
-   "[[Episode 03 - Cliffside Gambit]]",
+   "Episode 03 - Cliffside Gambit",
    "[[Session 002 — Stormwings of Ambercrest]]",
    "[[Session 004 — Masquerade of the Stolen Keys]]"
 ]
@@ -89,7 +89,7 @@ sources: [
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 03 - Cliffside Gambit]] |
+| Transcript | Episode 03 - Cliffside Gambit |
 | Timeline | [[Timeline/Undated/[Event] Fated Encounter]] |
 | Prior | [[Session 002 — Stormwings of Ambercrest]] · [[Timeline/Undated/[Event] The Winged Ally]] |
 | Next | [[Session 004 — Masquerade of the Stolen Keys]] |

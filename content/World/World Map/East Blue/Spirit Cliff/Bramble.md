@@ -4,8 +4,8 @@ type:
   - NPC
 status: draft
 sources:
-  - "[[Episode 02 - Stormwings of Ambercrest]]"
-  - "[[Episode 03 - Cliffside Gambit]]"
+  - "Episode 02 - Stormwings of Ambercrest"
+  - "Episode 03 - Cliffside Gambit"
 ---
 
 # Bramble

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 49 - Beware the Cross]]"
+  - "Episode 49 - Beware the Cross"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -46,5 +46,5 @@ The crew robs a Marine warship in the mist off [[Meridian Island]], and a pirate
 
 ## Evidence
 
-- [[Episode 49 - Beware the Cross]]
+- Episode 49 - Beware the Cross
 - [[Session 049 — Beware the Cross]]

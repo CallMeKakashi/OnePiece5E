@@ -4,7 +4,7 @@ type:
   - NPC
 status: draft
 sources:
-  - "[[Episode 04 - Masquerade of the Stolen Keys]]"
+  - "Episode 04 - Masquerade of the Stolen Keys"
 ---
 
 # Lucien

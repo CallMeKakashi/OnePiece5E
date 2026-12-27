@@ -4,7 +4,7 @@ faction: "[[World/Factions/World Government/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 05 - Midnight Chainbreak]]"
+  - "Episode 05 - Midnight Chainbreak"
 foundry_template_json: "Foundry/actors-json/drez.json"
 foundry_live_slug: "drez"
 aliases:

@@ -29,7 +29,7 @@ Nothing established in play.
 
 ## Backstory
 
-**Silas**, the old Tyrant of the Spider's Nest, is dead, killed by "our boss" Simon ([[Daniel]] to [[Veyl Corven]], [[Episode 06 - Hallow's End]] ~00:14). Simon inherited the Tyrant moniker and took command of the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]].
+**Silas**, the old Tyrant of the Spider's Nest, is dead, killed by "our boss" Simon ([[Daniel]] to [[Veyl Corven]], Episode 06 - Hallow's End ~00:14). Simon inherited the Tyrant moniker and took command of the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]].
 
 **Juniper arc:** With [[Zara Tideborn]], killed the parents at the **West Town** farm during the **[[Hydra Goose]]** / Lunafang-fertilizer incident — cover-up while the family hid in the barn basement (children later rescued by the crew).
 

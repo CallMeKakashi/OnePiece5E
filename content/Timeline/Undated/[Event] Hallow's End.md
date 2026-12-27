@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 06 - Hallow's End]]"
+  - "Episode 06 - Hallow's End"
 related_world:
   - "[[World/World Map/Grand Line/Callisto/index|Callisto]]"
   - "[[Malphas]]"
@@ -43,5 +43,5 @@ Destruction of [[World/Factions/Mugen Industries/index|Mugen Industries]]' facil
 
 ## Evidence
 
-- [[Episode 06 - Hallow's End]]
+- Episode 06 - Hallow's End
 - [[Session 006 — Hallow's End]]

@@ -3,10 +3,10 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 37 - Lost in the Mist]]"
-  - "[[Episode 38 - A Spider's Tale Part 1]]"
-  - "[[Episode 39 - Ganymede Trials]]"
-  - "[[Episode 40 - Paint it Black]]"
+  - "Episode 37 - Lost in the Mist"
+  - "Episode 38 - A Spider's Tale Part 1"
+  - "Episode 39 - Ganymede Trials"
+  - "Episode 40 - Paint it Black"
 ---
 
 # West Town Factory

@@ -4,7 +4,7 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 45 - Odds on Roma]]"
+  - "Episode 45 - Odds on Roma"
 ---
 
 # Tyrell

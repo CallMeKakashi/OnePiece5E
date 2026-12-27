@@ -5,10 +5,10 @@ date_played: 2026-06-14
 session_order: 33
 sidestory: false
 episode: [
-   "[[Episode 33 - In the wild]]"
+   "Episode 33 - In the wild"
 ]
 sources: [
-   "[[Episode 33 - In the wild]]",
+   "Episode 33 - In the wild",
    "[[Session 032 — Spider's Head]]"
 ]
 aliases:
@@ -70,6 +70,6 @@ The caves beneath the beach warehouse outside [[Brooktown]], opening onto a clif
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 33 - In the wild]] |
+| Transcript | Episode 33 - In the wild |
 | Prior | [[Session 032 — Spider's Head]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 43 - A Somber Retreat]]"
+  - "Episode 43 - A Somber Retreat"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -47,5 +47,5 @@ The crew sails west from the [[World/World Map/South Blue/Juniper Islands/index|
 
 ## Evidence
 
-- [[Episode 43 - A Somber Retreat]]
+- Episode 43 - A Somber Retreat
 - [[Session 042 — A Somber Retreat]]

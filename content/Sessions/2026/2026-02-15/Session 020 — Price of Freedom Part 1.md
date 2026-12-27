@@ -5,10 +5,10 @@ date_played: 2026-02-15
 session_order: 20
 sidestory: false
 episode: [
-   "[[Episode 20 - Price of Freedom Part 1]]"
+   "Episode 20 - Price of Freedom Part 1"
 ]
 sources: [
-   "[[Episode 20 - Price of Freedom Part 1]]",
+   "Episode 20 - Price of Freedom Part 1",
    "[[Session 019 — The Walking Dead]]"
 ]
 aliases:
@@ -35,7 +35,7 @@ Leaving [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]
 
 ## Actual play outcomes
 
-> Source: [[Episode 20 - Price of Freedom Part 1]]. The prep below is not canon.
+> Source: Episode 20 - Price of Freedom Part 1. The prep below is not canon.
 
 1. **Departure.** The crew raises its own flag at last and leaves a spare flag with [[Riff Sin]].
 2. **Freefield.** They stop for ship repairs and supplies, including materials to reinforce the cage for their pets (the sabre-toothed tiger and the other animals from Decibella).
@@ -62,7 +62,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 20 - Price of Freedom Part 1]] |
+| Transcript | Episode 20 - Price of Freedom Part 1 |
 | Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 1]] |
 | Prior | [[Session 019 — The Walking Dead]] |
 | Next | [[Session 020 — Price of Freedom Part 2]] |

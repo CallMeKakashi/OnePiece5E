@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 05 - Midnight Chainbreak]]"
+  - "Episode 05 - Midnight Chainbreak"
 related_world:
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
@@ -39,5 +39,5 @@ Midnight **[[World Government Bank]]** raid and street battle at [[World/World M
 
 ## Evidence
 
-- [[Episode 05 - Midnight Chainbreak]]
+- Episode 05 - Midnight Chainbreak
 - [[Session 005 — Midnight Chainbreak]]

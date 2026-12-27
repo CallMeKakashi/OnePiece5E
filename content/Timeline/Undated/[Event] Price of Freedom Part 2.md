@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 20 - Price of Freedom Part 2]]"
+  - "Episode 20 - Price of Freedom Part 2"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -25,5 +25,5 @@ The Sharkfin Pirates kill Rashid al-Saffar on [[World/World Map/Grand Line/Freef
 
 ## Evidence
 
-- [[Episode 20 - Price of Freedom Part 2]]
+- Episode 20 - Price of Freedom Part 2
 - [[Session 020 — Price of Freedom Part 2]]

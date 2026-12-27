@@ -4,9 +4,9 @@ faction: "[[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates
 status: draft
 publish: true
 sources:
-  - "[[Episode 06 - Hallow's End]]"
-  - "[[Episode 08 - The Lunarfold Tournament Part 1]]"
-  - "[[Episode 09 - The Lunarfold Tournament Part 2]]"
+  - "Episode 06 - Hallow's End"
+  - "Episode 08 - The Lunarfold Tournament Part 1"
+  - "Episode 09 - The Lunarfold Tournament Part 2"
   - "[[Session 005.5 — Callisto]]"
   - "[[1478-09sun [Newspaper] Grand Line Tribune — Morning]]"
 foundry_actor_id: "SKw8AaX9YtbHdRRd"

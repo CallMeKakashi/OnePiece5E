@@ -5,10 +5,10 @@ date_played: 2026-03-22
 session_order: 24
 sidestory: false
 episode: [
-   "[[Episode 24 - The Friendly Baron]]"
+   "Episode 24 - The Friendly Baron"
 ]
 sources: [
-   "[[Episode 24 - The Friendly Baron]]",
+   "Episode 24 - The Friendly Baron",
    "[[Session 023 — Choice for life]]",
    "[[Session 024.5 — Interstitial RP]]",
 ]
@@ -37,7 +37,7 @@ Off the nobles' channel, then aboard the noble ship and the crew's ship at night
 
 ## Actual play outcomes
 
-> Source: [[Episode 24 - The Friendly Baron]]. The prep below is not canon.
+> Source: Episode 24 - The Friendly Baron. The prep below is not canon.
 
 1. **The dream.** Waiting for the noble ship, Baptiste falls asleep and sees Aegir's memory of his defeat: crumbled cities and split mountains, then five figures through the smoke. A man in golden-sapphire armour holds a sword set with a stone of swirling golden dust. Beside him stand a woman with a closed third eye, a white-haired, red-eyed man with black wings, a lion-maned mink, and a fishwoman. The man says "This is the end for you, Aegir." A wave hits the ship and Baptiste wakes. No mechanical cost.
 2. **Boarding the noble ship.** The ship has two sails and a black rose with thorns on the top sail. Roma stays on the crew's ship, and Malphas flies Baptiste across at night. They knock out two guards and spot a cylinder with a remote receiver. A rifleman on the mast (Jack) fires warning shots. Baptiste persuades the Baron's people they only want the ship to return to the island.
@@ -74,7 +74,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 24 - The Friendly Baron]] |
+| Transcript | Episode 24 - The Friendly Baron |
 | Timeline | [[Timeline/Undated/[Event] The Friendly Baron]] |
 | Prior | [[Session 023 — Choice for life]] |
 | Raw | `Transcripts/2026-03-22/Episode 24 - The Friendly Baron.txt` |

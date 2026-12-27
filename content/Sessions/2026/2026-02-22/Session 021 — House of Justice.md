@@ -5,11 +5,11 @@ date_played: 2026-02-22
 session_order: 21
 sidestory: false
 episode: [
-   "[[Episode 21 - House of Justice]]"
+   "Episode 21 - House of Justice"
 ]
 sources: [
-   "[[Episode 21 - House of Justice]]",
-   "[[Episode 20 - Price of Freedom Part 2]]"
+   "Episode 21 - House of Justice",
+   "Episode 20 - Price of Freedom Part 2"
 ]
 aliases:
   - 2026-02-22 — House of Justice
@@ -37,7 +37,7 @@ Morning after leaving [[World/World Map/Grand Line/Freefield/index|Freefield]]. 
 
 ## Actual play outcomes
 
-> Source: [[Episode 21 - House of Justice]]. The prep below is not canon.
+> Source: Episode 21 - House of Justice. The prep below is not canon.
 
 1. **The tunnel.** Baptiste wakes from a dream of his body being cut up to feed a sick person and of blood drawn onto himself, ending in hatred and endless suffering. Dravos is pacing nervously; after a failed attempt in the past he tries again and opens a Thousand-Mile Tunnel to carry the ship north. A teleportation mishap drops the ship out of the tunnel in free fall: everyone takes 13 damage, the ship takes 30 ([[Bramble]]'s reinforcements save it) and Dravos passes out. Tigor puts him to bed.
 2. **Twin islands.** The crew sees two islands joined by a bridge. Marine ships crowd the right-hand island and civilian boats the left. They take a long loop around Noosehold, and Tigor finds a cave dock. Tigor, Bob and the animals stay with the ship; Roma cooks breakfast, and the crew's short rest includes his treats (extra d8 HP).
@@ -75,7 +75,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 21 - House of Justice]] |
+| Transcript | Episode 21 - House of Justice |
 | Timeline | [[Timeline/Undated/[Event] House of Justice]] |
 | Prior | [[Session 020 — Price of Freedom Part 2]] |
 | Raw | `Transcripts/2026-02-22/Episode 21 - House of Justice.txt` |

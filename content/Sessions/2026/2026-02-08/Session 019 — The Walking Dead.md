@@ -5,10 +5,10 @@ date_played: 2026-02-08
 session_order: 19
 sidestory: false
 episode: [
-   "[[Episode 19 - The Walking Dead]]"
+   "Episode 19 - The Walking Dead"
 ]
 sources: [
-   "[[Episode 19 - The Walking Dead]]",
+   "Episode 19 - The Walking Dead",
    "[[Session 018 — Gentle Giant Pirates]]"
 ]
 aliases:
@@ -35,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 19 - The Walking Dead]]. The prep below is not canon.
+> Source: Episode 19 - The Walking Dead. The prep below is not canon.
 
 1. **The Davy Back Fight finishes (the crew wins 3-0; three games, starting in [[Session 018 — Gentle Giant Pirates|S18]] with Bob over Facade, the first bout of Game 1).** Devil fruit powers were banned in the first game only.
    - **Bob vs Shako.** Bob uses Shield repeatedly, Divine Smite, and the [[Cursed Bloodstone]] (the luck stone "bong" Riff gave him in S17; advantage on initiative). He vomits toxic blood in Shako's face. Shako goes down and Bob wins, then passes out.
@@ -79,7 +79,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 19 - The Walking Dead]] |
+| Transcript | Episode 19 - The Walking Dead |
 | Timeline | [[Timeline/Undated/[Event] The Walking Dead]] |
 | Prior | [[Session 018 — Gentle Giant Pirates]] |
 | Raw | `Transcripts/2026-02-08/Episode 19 - The Walking Dead.txt` |

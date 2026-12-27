@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 29 - Realizing your Power]]"
+  - "Episode 29 - Realizing your Power"
 related_world:
   - "[[Baptiste]]"
   - "[[Midori]]"
@@ -34,5 +34,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 29 - Realizing your Power]]
+- Episode 29 - Realizing your Power
 - [[Session 029 — Realizing your Power]]

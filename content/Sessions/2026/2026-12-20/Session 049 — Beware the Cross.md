@@ -4,9 +4,9 @@ type: session
 date_played: 2026-12-20
 session_order: 49
 sidestory: false
-episode: "[[Episode 49 - Beware the Cross]]"
+episode: "Episode 49 - Beware the Cross"
 sources: [
-   "[[Episode 49 - Beware the Cross]]",
+   "Episode 49 - Beware the Cross",
    "[[Session 048 — Not Recorded]]"
 ]
 aliases:
@@ -121,6 +121,6 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 49 - Beware the Cross]] |
+| Transcript | Episode 49 - Beware the Cross |
 | Prior | [[Session 048 — Not Recorded]] (not recorded); before it [[Session 047 — Unleash the Beast]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

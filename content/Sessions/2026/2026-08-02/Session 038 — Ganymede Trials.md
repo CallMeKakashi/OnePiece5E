@@ -4,9 +4,9 @@ type: session
 date_played: 2026-08-02
 session_order: 38
 sidestory: false
-episode: "[[Episode 39 - Ganymede Trials]]"
+episode: "Episode 39 - Ganymede Trials"
 sources: [
-   "[[Episode 39 - Ganymede Trials]]",
+   "Episode 39 - Ganymede Trials",
    "[[Session 037 — A Spider's Tale]]"
 ]
 aliases:
@@ -95,7 +95,7 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 39 - Ganymede Trials]] |
+| Transcript | Episode 39 - Ganymede Trials |
 | Prior | [[Session 037 — A Spider's Tale]] |
 | Planned (DM prep, not what happened) | [[Ganymede\|Ganimede]], [[Session 02-08-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 30 - Something Are A Miss]]"
+  - "Episode 30 - Something Are A Miss"
 related_world:
   - "[[Matthew -The Jack- Burgess]]"
   - "[[Midori]]"
@@ -32,5 +32,5 @@ Mutated animals at the [[Jackson Farm]] and the trail of [[LunaFang Serum|Lunafa
 
 ## Evidence
 
-- [[Episode 30 - Something Are A Miss]]
+- Episode 30 - Something Are A Miss
 - [[Session 030 — Something Are A Miss]]

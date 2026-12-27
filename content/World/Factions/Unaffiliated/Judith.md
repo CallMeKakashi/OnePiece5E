@@ -4,7 +4,7 @@ faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 47 - Into the Lion's Den]]"
+  - "Episode 47 - Into the Lion's Den"
 ---
 
 # Judith

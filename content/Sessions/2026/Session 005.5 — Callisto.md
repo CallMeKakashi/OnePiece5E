@@ -16,7 +16,7 @@ aliases:
 ---
 # Session 005.5 — Callisto
 
-> **Unrecorded.** There is no transcript. [[Episode 06 - Hallow's End]] picks up where this ends.
+> **Unrecorded.** There is no transcript. Episode 06 - Hallow's End picks up where this ends.
 
 ## TL;DR
 

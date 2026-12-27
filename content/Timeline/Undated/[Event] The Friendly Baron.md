@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 24 - The Friendly Baron]]"
+  - "Episode 24 - The Friendly Baron"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -29,5 +29,5 @@ The crew boards **Goru Yamashita**'s noble ship and he agrees to hide them at **
 
 ## Evidence
 
-- [[Episode 24 - The Friendly Baron]]
+- Episode 24 - The Friendly Baron
 - [[Session 024 — The Friendly Baron]]

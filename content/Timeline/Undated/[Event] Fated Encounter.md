@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 03 - Cliffside Gambit]]"
+  - "Episode 03 - Cliffside Gambit"
 related_world:
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
@@ -37,5 +37,5 @@ Play events from **Episode 3**. Follows arrival at [[World/World Map/East Blue/S
 
 ## Evidence
 
-- [[Episode 03 - Cliffside Gambit]]
+- Episode 03 - Cliffside Gambit
 - [[Session 003 — Cliffside Gambit]]

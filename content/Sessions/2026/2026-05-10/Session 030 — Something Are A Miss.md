@@ -5,10 +5,10 @@ date_played: 2026-05-10
 session_order: 30
 sidestory: false
 episode: [
-   "[[Episode 30 - Something Are A Miss]]"
+   "Episode 30 - Something Are A Miss"
 ]
 sources: [
-   "[[Episode 30 - Something Are A Miss]]",
+   "Episode 30 - Something Are A Miss",
    "[[Session 029 — Realizing your Power]]"
 ]
 aliases:
@@ -69,6 +69,6 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 30 - Something Are A Miss]] |
+| Transcript | Episode 30 - Something Are A Miss |
 | Prior | [[Session 029 — Realizing your Power]] |
 | PCs | [[Matthew -The Jack- Burgess\|Jack]] |

@@ -5,10 +5,10 @@ date_played: 2026-02-15
 session_order: 20
 sidestory: false
 episode: [
-   "[[Episode 20 - Price of Freedom Part 2]]"
+   "Episode 20 - Price of Freedom Part 2"
 ]
 sources: [
-   "[[Episode 20 - Price of Freedom Part 2]]",
+   "Episode 20 - Price of Freedom Part 2",
    "[[Session 019 — The Walking Dead]]"
 ]
 aliases:
@@ -35,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 20 - Price of Freedom Part 2]]. The prep below is not canon.
+> Source: Episode 20 - Price of Freedom Part 2. The prep below is not canon.
 
 1. **The Sharkfins arrive.** Once the crew and [[Khael Dhamar]]'s raiders stop fighting, Captain [[Joe -Mitchblade- Mitch|Joe Mitch]] and the Sharkfin Pirates show up, kill [[Rashid al-Saffar]].
 2. **The fight.** The crew and Khael fight the Sharkfins.
@@ -65,7 +65,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 20 - Price of Freedom Part 2]] |
+| Transcript | Episode 20 - Price of Freedom Part 2 |
 | Timeline | [[Timeline/Undated/[Event] Price of Freedom Part 2]] |
 | Prior | [[Session 020 — Price of Freedom Part 1]] |
 | Raw | `Transcripts/2026-02-15/Episode 20 - Price of Freedom Part 2.txt` |

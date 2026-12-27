@@ -7,7 +7,7 @@ aliases:
   - Jay
   - May
 sources:
-  - "[[Episode 46 - Shatter the Dome]]"
+  - "Episode 46 - Shatter the Dome"
   - "[[[Backstory] Mira — Journey Part 2]]"
 ---
 

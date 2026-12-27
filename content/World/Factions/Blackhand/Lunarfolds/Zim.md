@@ -7,11 +7,11 @@ faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 09 - The Lunarfold Tournament Part 2]]"
-  - "[[Episode 21 - House of Justice]]"
-  - "[[Episode 22 - The Missing Piece]]"
-  - "[[Episode 23 - Choice for life]]"
-  - "[[Episode 25 - Fire Storm]]"
+  - "Episode 09 - The Lunarfold Tournament Part 2"
+  - "Episode 21 - House of Justice"
+  - "Episode 22 - The Missing Piece"
+  - "Episode 23 - Choice for life"
+  - "Episode 25 - Fire Storm"
 foundry_actor_id: "HJKNBZ85j9EY3Qys"
 foundry_live_slug: "zim"
 ---

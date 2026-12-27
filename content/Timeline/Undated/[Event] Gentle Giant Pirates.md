@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 18 - Gentle Giant Pirates]]"
+  - "Episode 18 - Gentle Giant Pirates"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -27,5 +27,5 @@ A second week of downtime on Decibella, then a **Davy Back Fight** against the G
 
 ## Evidence
 
-- [[Episode 18 - Gentle Giant Pirates]]
+- Episode 18 - Gentle Giant Pirates
 - [[Session 018 — Gentle Giant Pirates]]

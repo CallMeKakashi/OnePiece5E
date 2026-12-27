@@ -5,7 +5,7 @@ aliases:
   - The Black Ledger of Director Halward Lynne
 sources:
   - "Old Notes/The Black Ledger of Director Halward Lynne.md"
-  - "[[Episode 04 - Masquerade of the Stolen Keys]]"
+  - "Episode 04 - Masquerade of the Stolen Keys"
 related_world:
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World/Factions/Sixfold/index|Sixfold]]"

@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 10 - Sea of Nightmares]]"
+  - "Episode 10 - Sea of Nightmares"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -31,5 +31,5 @@ The two [[Rings of Aegir]] aboard the Spider's Nest ship trap everyone in **shar
 
 ## Evidence
 
-- [[Episode 10 - Sea of Nightmares]]
+- Episode 10 - Sea of Nightmares
 - [[Session 010 — Sea of Nightmares]]

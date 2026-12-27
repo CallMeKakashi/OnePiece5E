@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 12 - Clown Tricks]]"
+  - "Episode 12 - Clown Tricks"
 related_world:
   - "[[Baptiste]]"
   - "[[Roma]]"
@@ -34,5 +34,5 @@ The crew finishes the [[World/Factions/Circle of Clowns/index|Circle of Clowns]]
 
 ## Evidence
 
-- [[Episode 12 - Clown Tricks]]
+- Episode 12 - Clown Tricks
 - [[Session 012 — Clown Tricks]]

@@ -4,7 +4,7 @@ faction: "[[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates
 status: draft
 publish: true
 sources:
-  - "[[Episode 06 - Hallow's End]]"
+  - "Episode 06 - Hallow's End"
   - "[[Session 005.5 — Callisto]]"
 foundry_template_json: "Foundry/actors-json/mikey.json"
 foundry_live_slug: "mikey"

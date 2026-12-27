@@ -5,10 +5,10 @@ date_played: 2025-10-26
 session_order: 9
 sidestory: false
 episode: [
-   "[[Episode 09 - The Lunarfold Tournament Part 2]]"
+   "Episode 09 - The Lunarfold Tournament Part 2"
 ]
 sources: [
-   "[[Episode 09 - The Lunarfold Tournament Part 2]]",
+   "Episode 09 - The Lunarfold Tournament Part 2",
    "[[Session 008 — The Lunarfold Tournament Part 1]]",
    "[[Session 010 — Sea of Nightmares]]"
 ]
@@ -113,7 +113,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 09 - The Lunarfold Tournament Part 2]] |
+| Transcript | Episode 09 - The Lunarfold Tournament Part 2 |
 | Timeline | [[Timeline/Undated/[Event] The Lunarfold Tournament Part 2]] |
 | Prior | [[Session 008 — The Lunarfold Tournament Part 1]] |
 | Next | [[Session 010 — Sea of Nightmares]] |

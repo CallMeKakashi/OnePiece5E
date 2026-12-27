@@ -5,12 +5,12 @@ date_played: 2026-06-28
 session_order: 35
 sidestory: false
 episode: [
-   "[[Episode 36 - Heist for Hostages Part 2]]",
-   "[[Episode 35 - Heist for hostages Part 1]]"
+   "Episode 36 - Heist for Hostages Part 2",
+   "Episode 35 - Heist for hostages Part 1"
 ]
 sources: [
-   "[[Episode 36 - Heist for Hostages Part 2]]",
-   "[[Episode 35 - Heist for hostages Part 1]]",
+   "Episode 36 - Heist for Hostages Part 2",
+   "Episode 35 - Heist for hostages Part 1",
    "[[Session 034 — Linus' Hunch]]"
 ]
 aliases:
@@ -78,7 +78,7 @@ The [[World/Factions/Five Families/Capone Family/index|Capones]]' ship at the [[
 
 | Kind | Note |
 |------|------|
-| Transcript (first half) | [[Episode 36 - Heist for Hostages Part 2]] |
-| Transcript (second half) | [[Episode 35 - Heist for hostages Part 1]] |
+| Transcript (first half) | Episode 36 - Heist for Hostages Part 2 |
+| Transcript (second half) | Episode 35 - Heist for hostages Part 1 |
 | Prior | [[Session 034 — Linus' Hunch]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

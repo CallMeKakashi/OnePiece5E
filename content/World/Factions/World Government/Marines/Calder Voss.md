@@ -4,11 +4,11 @@ faction: "[[World/Factions/World Government/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 05 - Midnight Chainbreak]]"
-  - "[[Episode 21 - House of Justice]]"
-  - "[[Episode 22 - The Missing Piece]]"
-  - "[[Episode 23 - Choice for life]]"
-  - "[[Episode 25 - Fire Storm]]"
+  - "Episode 05 - Midnight Chainbreak"
+  - "Episode 21 - House of Justice"
+  - "Episode 22 - The Missing Piece"
+  - "Episode 23 - Choice for life"
+  - "Episode 25 - Fire Storm"
   - "[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]"
 foundry_template_json: "Foundry/actors-json/vorro.json"
 foundry_actor_id: "Ir84x3cJH8bAEbNe"
@@ -65,9 +65,9 @@ Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]],
 
 ## Episodes 21–25 (Lex Imperia)
 
-- **Commodore** rank on judiciary islands; G-45 armored Marine under his command ([[Episode 21 - House of Justice]]). (rank unverified).
-- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified)) ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- **Escapes** during [[Episode 25 - Fire Storm]] mist attack (unverified).
+- **Commodore** rank on judiciary islands; G-45 armored Marine under his command (Episode 21 - House of Justice). (rank unverified).
+- Captured Ep 22 (confirmed in S22: stripped, papers taken, burned with candle wax by [[Baptiste]]; "branded" (unverified)) (Episode 22 - The Missing Piece–Episode 23 - Choice for life).
+- **Escapes** during Episode 25 - Fire Storm mist attack (unverified).
 
 ## Episode 22
 

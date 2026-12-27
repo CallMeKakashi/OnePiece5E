@@ -4,9 +4,9 @@ type: session
 date_played: 2026-09-06
 session_order: 42
 sidestory: false
-episode: "[[Episode 43 - A Somber Retreat]]"
+episode: "Episode 43 - A Somber Retreat"
 sources: [
-   "[[Episode 43 - A Somber Retreat]]",
+   "Episode 43 - A Somber Retreat",
    "[[Session 041 — Impossible Odds]]"
 ]
 aliases:
@@ -90,7 +90,7 @@ On the crew's ship, heading due west from the [[World/World Map/South Blue/Junip
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 43 - A Somber Retreat]] |
+| Transcript | Episode 43 - A Somber Retreat |
 | Prior | [[Session 041 — Impossible Odds]] |
 | Planned (DM prep, not what happened) | [[Session 06-09-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

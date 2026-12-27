@@ -5,10 +5,10 @@ date_played: 2025-11-02
 session_order: 10
 sidestory: false
 episode: [
-   "[[Episode 10 - Sea of Nightmares]]"
+   "Episode 10 - Sea of Nightmares"
 ]
 sources: [
-   "[[Episode 10 - Sea of Nightmares]]",
+   "Episode 10 - Sea of Nightmares",
    "[[Session 009 — The Lunarfold Tournament Part 2]]"
 ]
 aliases:
@@ -107,7 +107,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 10 - Sea of Nightmares]] |
+| Transcript | Episode 10 - Sea of Nightmares |
 | Timeline | [[Timeline/Undated/[Event] Sea of Nightmares]] |
 | Prior | [[Session 009 — The Lunarfold Tournament Part 2]] |
 | Raw | `Transcripts/2025-11-02/Episode 10 - Sea of Nightmares.txt` |

@@ -5,10 +5,10 @@ date_played: 2026-05-03
 session_order: 29
 sidestory: false
 episode: [
-   "[[Episode 29 - Realizing your Power]]"
+   "Episode 29 - Realizing your Power"
 ]
 sources: [
-   "[[Episode 29 - Realizing your Power]]",
+   "Episode 29 - Realizing your Power",
    "[[Session 028 — A Conqueror's Will]]"
 ]
 aliases:
@@ -79,6 +79,6 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 29 - Realizing your Power]] |
+| Transcript | Episode 29 - Realizing your Power |
 | Prior | [[Session 028 — A Conqueror's Will]] |
 | PCs | [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |

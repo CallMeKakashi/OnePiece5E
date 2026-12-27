@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 27 - Testing Tempers]]"
+  - "Episode 27 - Testing Tempers"
 related_world:
   - "[[Roma]]"
   - "[[B.O.B]]"
@@ -31,5 +31,5 @@ The party splits between a [[Brooktown]] cave and a crashed airship at [[West To
 
 ## Evidence
 
-- [[Episode 27 - Testing Tempers]]
+- Episode 27 - Testing Tempers
 - [[Session 027 — Testing Tempers]]

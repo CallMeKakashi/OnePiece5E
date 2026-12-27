@@ -80,7 +80,7 @@ Red Fangs stole the majority of working samples from a research facility. Additi
   - Field-reported effects/side effects (ledger notes): muscle tearing, mania, cardiac failure.
 
 - **Serum color tags (green/white/red...)**
-  - Mentioned in Driftroot reporting via **[[Episode 23 - Choice for life]]** (Baron Lazarus segment: “serum colors explained (green/white/red…)”).
+  - Mentioned in Driftroot reporting via **Episode 23 - Choice for life** (Baron Lazarus segment: “serum colors explained (green/white/red…)”).
   - Exact mapping of each shade to a specific mutation/side effect is not yet pinned down in canon text.
 
 ### Blueprints

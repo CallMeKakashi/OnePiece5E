@@ -8,8 +8,8 @@ aliases:
   - Aegir ring
   - Ring of Aegir
 sources:
-  - "[[Episode 3 - Cliffside Gambit]]"
-  - "[[Episode 4 - Masquerade of the Stolen Keys]]"
+  - "Episode 3 - Cliffside Gambit"
+  - "Episode 4 - Masquerade of the Stolen Keys"
 related_world:
   - "[[Kirro King]]"
   - "[[Linus Marrow]]"
@@ -22,7 +22,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[W
 ## Known so far
 
 - Referred to at the table as the **“black ring.”**
-- Under active research by [[Linus Marrow]] during [[Episode 3 - Cliffside Gambit]] and [[Episode 4 - Masquerade of the Stolen Keys]].
+- Under active research by [[Linus Marrow]] during Episode 3 - Cliffside Gambit and Episode 4 - Masquerade of the Stolen Keys.
 
 ## The set (Episode 10)
 

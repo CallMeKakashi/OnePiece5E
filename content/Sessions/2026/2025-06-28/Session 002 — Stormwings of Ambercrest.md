@@ -7,10 +7,10 @@ sidestory: false
 aliases:
   - "2025-06-28 — 002 — Stormwings of Ambercrest"
 episode: [
-   "[[Episode 02 - Stormwings of Ambercrest]]"
+   "Episode 02 - Stormwings of Ambercrest"
 ]
 sources: [
-   "[[Episode 02 - Stormwings of Ambercrest]]",
+   "Episode 02 - Stormwings of Ambercrest",
    "[[Session 003 — Cliffside Gambit]]"
 ]
 ---
@@ -95,7 +95,7 @@ sources: [
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 02 - Stormwings of Ambercrest]] |
+| Transcript | Episode 02 - Stormwings of Ambercrest |
 | Timeline | [[Timeline/Undated/[Event] The Winged Ally]] |
 | Raw | `Transcripts/2025-06-28/Episode 02 - Stormwings of Ambercrest.txt` |
 | Next | [[Session 003 — Cliffside Gambit]] |

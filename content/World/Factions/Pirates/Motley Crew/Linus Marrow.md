@@ -6,11 +6,11 @@ publish: true
 aliases:
   - "Linn"
 sources:
-  - "[[Episode 02 - Stormwings of Ambercrest]]"
-  - "[[Episode 21 - House of Justice]]"
-  - "[[Episode 22 - The Missing Piece]]"
-  - "[[Episode 23 - Choice for life]]"
-  - "[[Episode 25 - Fire Storm]]"
+  - "Episode 02 - Stormwings of Ambercrest"
+  - "Episode 21 - House of Justice"
+  - "Episode 22 - The Missing Piece"
+  - "Episode 23 - Choice for life"
+  - "Episode 25 - Fire Storm"
   - "Linus's notes"
 foundry_actor_id: "JXVjZQ1cfcNJybYW"
 foundry_live_slug: "linus-marrow"
@@ -86,9 +86,9 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episodes 21–25
 
-- Reunites with [[Roma]] in prison; phases into cells ([[Episode 21 - House of Justice]]).
-- Leads **Zim** rescue (confirmed S22: with Roma); sea-king bait (unverified); serum intel ([[Episode 22 - The Missing Piece]]–[[Episode 23 - Choice for life]]).
-- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified) ([[Episode 25 - Fire Storm]]).
+- Reunites with [[Roma]] in prison; phases into cells (Episode 21 - House of Justice).
+- Leads **Zim** rescue (confirmed S22: with Roma); sea-king bait (unverified); serum intel (Episode 22 - The Missing Piece–Episode 23 - Choice for life).
+- Identifies **Nikolai/Anton** mist at Fire Storm; [[Malphas]] abducted (unverified) (Episode 25 - Fire Storm).
 
 ## Episode 22
 

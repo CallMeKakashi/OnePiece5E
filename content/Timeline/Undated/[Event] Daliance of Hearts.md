@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 26 - Daliance of Hearts]]"
+  - "Episode 26 - Daliance of Hearts"
 related_world:
   - "[[Mira the Unbreakable]]"
   - "[[Thompson Caneheart]]"
@@ -32,5 +32,5 @@ Arrival on the [[World/World Map/South Blue/Juniper Islands/index|Juniper Island
 
 ## Evidence
 
-- [[Episode 26 - Daliance of Hearts]]
+- Episode 26 - Daliance of Hearts
 - [[Session 026 — Daliance of Hearts]]

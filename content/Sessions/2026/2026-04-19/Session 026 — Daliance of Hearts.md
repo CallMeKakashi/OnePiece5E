@@ -5,10 +5,10 @@ date_played: 2026-04-19
 session_order: 26
 sidestory: false
 episode: [
-   "[[Episode 26 - Daliance of Hearts]]"
+   "Episode 26 - Daliance of Hearts"
 ]
 sources: [
-   "[[Episode 26 - Daliance of Hearts]]",
+   "Episode 26 - Daliance of Hearts",
    "[[Session 025 — Fire Storm]]"
 ]
 aliases:
@@ -36,7 +36,7 @@ A waterfall cave off the [[World/World Map/South Blue/Juniper Islands/index|Juni
 
 ## Actual play outcomes
 
-> Source: [[Episode 26 - Daliance of Hearts]]. The prep below is not canon.
+> Source: Episode 26 - Daliance of Hearts. The prep below is not canon.
 
 1. **The split.** Linus and Zim tell Baptiste they should separate. They take the spare boat to the island to gather information, because Mira does not know they are affiliated with the crew (Linus says he is scared of her). Zim and Baptiste say goodbye. [[Droven Calligos|Droven]] and [[Dravos]] are not mentioned in the scene.
 2. **The waterfall cave.** [[Cade Tigor Cooper|Cade]] steers the ship through a waterfall, with the mast closed. In the cave an armadillo-porcupine sea beast circles the ship and lunges at Baptiste. Roma hears a high-pitched whistle. The beast opens its mouth and a green slime blob crawls to Baptiste: it is Tray, his old friend. Julie, a girl about 4'3" tall who calls herself the mascot of the Braveheart Pirates, jumps out of the beast's tongue, asks for a present and then food for the beast, Crunch. Roma promises to cook.
@@ -69,6 +69,6 @@ A waterfall cave off the [[World/World Map/South Blue/Juniper Islands/index|Juni
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 26 - Daliance of Hearts]] |
+| Transcript | Episode 26 - Daliance of Hearts |
 | Prior | [[Session 025 — Fire Storm]] |
 | Raw | `Transcripts/2026-04-19/Episode 26 - Daliance of Hearts.txt` |

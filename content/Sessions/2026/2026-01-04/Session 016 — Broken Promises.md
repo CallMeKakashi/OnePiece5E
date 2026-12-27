@@ -5,10 +5,10 @@ date_played: 2026-01-04
 session_order: 16
 sidestory: false
 episode: [
-   "[[Episode 16 - Broken Promises]]"
+   "Episode 16 - Broken Promises"
 ]
 sources: [
-   "[[Episode 16 - Broken Promises]]",
+   "Episode 16 - Broken Promises",
    "[[Session 015 — Animal Within]]",
    "2026-05-24 — Howling Thunder (DM prep)"
 ]
@@ -47,7 +47,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 16 - Broken Promises]]. The prep below is not canon.
+> Source: Episode 16 - Broken Promises. The prep below is not canon.
 
 ### Opening: the healer
 
@@ -118,7 +118,7 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 16 - Broken Promises]] |
+| Transcript | Episode 16 - Broken Promises |
 | Timeline | [[Timeline/Undated/[Event] Broken Promises]] |
 | Prior | [[Session 015 — Animal Within]] |
 | Prep (tower) | 2026-05-24 — Howling Thunder (DM prep) |

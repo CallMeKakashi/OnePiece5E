@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 02 - Stormwings of Ambercrest]]"
+  - "Episode 02 - Stormwings of Ambercrest"
 related_world:
   - "[[World/World Map/East Blue/Ambercrest/index|Ambercrest]]"
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
@@ -35,5 +35,5 @@ Events of **Episode 2**. In-world date not pinned — see [[Dates]].
 
 ## Evidence
 
-- Transcript: [[Episode 02 - Stormwings of Ambercrest]]
+- Transcript: Episode 02 - Stormwings of Ambercrest
 - Session index: [[Session 002 — Stormwings of Ambercrest]]

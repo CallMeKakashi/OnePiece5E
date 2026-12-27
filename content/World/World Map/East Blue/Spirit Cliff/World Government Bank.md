@@ -2,7 +2,7 @@
 publish: true
 status: draft
 sources:
-  - "[[Episode 03 - Cliffside Gambit]]"
+  - "Episode 03 - Cliffside Gambit"
 aliases:
   - Worgoman Bank
   - World Goverment Bank

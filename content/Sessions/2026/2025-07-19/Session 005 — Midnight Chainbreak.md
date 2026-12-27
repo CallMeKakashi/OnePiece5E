@@ -7,10 +7,10 @@ sidestory: false
 aliases:
   - "2025-07-19 — 005 — Midnight Chainbreak"
 episode: [
-   "[[Episode 05 - Midnight Chainbreak]]"
+   "Episode 05 - Midnight Chainbreak"
 ]
 sources: [
-   "[[Episode 05 - Midnight Chainbreak]]",
+   "Episode 05 - Midnight Chainbreak",
    "[[Session 004 — Masquerade of the Stolen Keys]]",
    "[[Session 006 — Hallow's End]]"
 ]
@@ -83,7 +83,7 @@ sources: [
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 05 - Midnight Chainbreak]] |
+| Transcript | Episode 05 - Midnight Chainbreak |
 | Timeline | [[Timeline/Undated/[Event] Shackles Broken]] |
 | Prior | [[Session 004 — Masquerade of the Stolen Keys]] |
 | Related recording | [[Session 006 — Hallow's End]] (different cast on mic; G-45 / journal thread) |

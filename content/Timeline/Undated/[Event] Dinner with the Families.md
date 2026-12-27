@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 44 - Dinner with the Families]]"
+  - "Episode 44 - Dinner with the Families"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -52,5 +52,5 @@ related_events:
 
 ## Evidence
 
-- [[Episode 44 - Dinner with the Families]]
+- Episode 44 - Dinner with the Families
 - [[Session 043 — Dinner with the Families]]

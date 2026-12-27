@@ -3,7 +3,7 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 21 - House of Justice]]"
+  - "Episode 21 - House of Justice"
 ---
 
 # Lex Imperia

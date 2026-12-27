@@ -9,7 +9,7 @@ related_world:
   - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "[[Linus Marrow]]"
 sources:
-  - "[[Episode 03 - Cliffside Gambit]]"
+  - "Episode 03 - Cliffside Gambit"
 ---
 
 # Armada

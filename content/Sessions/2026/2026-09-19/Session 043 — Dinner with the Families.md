@@ -4,9 +4,9 @@ type: session
 date_played: 2026-09-19
 session_order: 43
 sidestory: false
-episode: "[[Episode 44 - Dinner with the Families]]"
+episode: "Episode 44 - Dinner with the Families"
 sources: [
-   "[[Episode 44 - Dinner with the Families]]",
+   "Episode 44 - Dinner with the Families",
    "[[Session 042 — A Somber Retreat]]"
 ]
 aliases:
@@ -92,7 +92,7 @@ On the crew's battered ship at sea, straight after [[Session 042 — A Somber Re
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 44 - Dinner with the Families]] |
+| Transcript | Episode 44 - Dinner with the Families |
 | Prior | [[Session 042 — A Somber Retreat]] |
 | Planned (DM prep, not what happened) | [[Session 19-09-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

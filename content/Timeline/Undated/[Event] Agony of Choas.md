@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 17 - Agony of Choas]]"
+  - "Episode 17 - Agony of Choas"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -31,5 +31,5 @@ Fight against [[World/Factions/Aegir/index|Aegir]] in the tower; the **broadcast
 
 ## Evidence
 
-- [[Episode 17 - Agony of Choas]]
+- Episode 17 - Agony of Choas
 - [[Session 017 — Agony of Choas]]

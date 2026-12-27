@@ -5,10 +5,10 @@ date_played: 2026-01-11
 session_order: 17
 sidestory: false
 episode: [
-   "[[Episode 17 - Agony of Choas]]"
+   "Episode 17 - Agony of Choas"
 ]
 sources: [
-   "[[Episode 17 - Agony of Choas]]",
+   "Episode 17 - Agony of Choas",
    "2026-05-24 — Howling Thunder (DM prep)",
    "[[Session 016 — Broken Promises]]"
 ]
@@ -36,7 +36,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 17 - Agony of Choas]]. The prep below is not canon.
+> Source: Episode 17 - Agony of Choas. The prep below is not canon.
 
 1. **Baptiste vs Aegir (the inner dominion).** When a burst of power surged through Baptiste, [[World/Factions/Aegir/index|Aegir]] took over his physical body while Baptiste fought him inside a domain Aegir holds: a void-bodied foe who reconstructs, wields a shadow blade, casts Fireball (a purple and green copy of Baptiste's flames) and says "you've given me the gift of freedom". Baptiste, wingless, trades blows (Haste, element/domain form, flurries) and finally tears him apart. Aegir fades promising to return: "You think you have control? We'll see for how long."
 2. **The fight outside.** With Aegir in Baptiste's body, Roma is hit by a black-void blast, dropped to 0 and out of hybrid form. [[Dravos]] seals the thing in a 100 ft PVC pipe wall, then runs to fetch reinforcements. [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] stabilise Roma (medkit) and fly or climb to the top; Malphas flies up to about 110 ft; the body grapples him and punches with astral fists, and Malphas shoves it off the wall to the ground. Roma rages back in, Riff gives combat inspiration, and the group floors the body. Then Aegir uses Earthquake and Heat Metal on Roma's skillet. Malphas's electric flurry (Thunderbird form) lands three punches; the body shocks, collapses and Baptiste is back. Crystals form, the black spreads across his face and returns into the rings.
@@ -88,7 +88,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 17 - Agony of Choas]] |
+| Transcript | Episode 17 - Agony of Choas |
 | Timeline | [[Timeline/Undated/[Event] Agony of Choas]] |
 | Prior | [[Session 016 — Broken Promises]] |
 | Raw | `Transcripts/2026-01-11/Episode 17 - Agony of Choas.txt` |

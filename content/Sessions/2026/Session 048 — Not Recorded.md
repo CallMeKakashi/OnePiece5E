@@ -7,7 +7,7 @@ sidestory: false
 source: Recap only (unrecorded)
 episode: []
 sources: [
-   "[[Episode 49 - Beware the Cross]]",
+   "Episode 49 - Beware the Cross",
    "[[Session Prep - 6-12-26]]",
    "[[Session 047 — Unleash the Beast]]"
 ]
@@ -16,7 +16,7 @@ aliases:
 ---
 # Session 048 — Not Recorded
 
-> **Unrecorded.** There is no transcript and no episode number. The date is not known; it was played between 2026-10-18 and 2026-12-20. Everything below is **reconstructed** from the start of [[Episode 49 - Beware the Cross]] and the first section of [[Session Prep - 6-12-26]]. A lot more happened that neither of them tells.
+> **Unrecorded.** There is no transcript and no episode number. The date is not known; it was played between 2026-10-18 and 2026-12-20. Everything below is **reconstructed** from the start of Episode 49 - Beware the Cross and the first section of [[Session Prep - 6-12-26]]. A lot more happened that neither of them tells.
 
 ## TL;DR
 
@@ -61,7 +61,7 @@ The story goes on in [[Session 049 — Beware the Cross|Session 49]], with the p
 
 | Kind | Note |
 |------|------|
-| Transcript | none; recap at the start of [[Episode 49 - Beware the Cross]] |
+| Transcript | none; recap at the start of Episode 49 - Beware the Cross |
 | Second source | [[Session Prep - 6-12-26]], first section only. The rest of that page is a plan |
 | Prior | [[Session 047 — Unleash the Beast]] |
 | Next | [[Session 049 — Beware the Cross]] |

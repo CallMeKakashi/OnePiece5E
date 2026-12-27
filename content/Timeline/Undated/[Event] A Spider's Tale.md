@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 38 - A Spider's Tale Part 1]]"
+  - "Episode 38 - A Spider's Tale Part 1"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -37,5 +37,5 @@ The same morning, the crew finds [[Ganymede]], a [[World/Factions/Mugen Industri
 
 ## Evidence
 
-- [[Episode 38 - A Spider's Tale Part 1]]
+- Episode 38 - A Spider's Tale Part 1
 - [[Session 037 — A Spider's Tale]]

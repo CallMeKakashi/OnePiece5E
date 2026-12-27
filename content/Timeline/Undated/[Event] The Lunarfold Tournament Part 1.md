@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 08 - The Lunarfold Tournament Part 1]]"
+  - "Episode 08 - The Lunarfold Tournament Part 1"
 related_world:
   - "[[Malphas]]"
   - "[[Roma]]"
@@ -23,9 +23,9 @@ Shipboard **crew-ranking tournament** after [[World/World Map/Grand Line/Callist
 
 1. **Downtime (~3 days)** — recovery, devil-fruit talk, [[Baptiste]] speed training with Veyl.
 2. **Tournament called** — deck fights; non-lethal only.
-3. **Results** — [[Veyl Corven]] beats [[B.O.B]]; [[Serica Corven]] beats [[Roma]] on captain [[Baptiste]]'s ruling; [[Malphas]] beats Serica. Serica guaranteed **3rd**; Malphas vs Veyl (1st/2nd) and Bob vs Roma (last) in Part 2 ([[Episode 09 - The Lunarfold Tournament Part 2]]).
+3. **Results** — [[Veyl Corven]] beats [[B.O.B]]; [[Serica Corven]] beats [[Roma]] on captain [[Baptiste]]'s ruling; [[Malphas]] beats Serica. Serica guaranteed **3rd**; Malphas vs Veyl (1st/2nd) and Bob vs Roma (last) in Part 2 (Episode 09 - The Lunarfold Tournament Part 2).
 
 ## Evidence
 
-- [[Episode 08 - The Lunarfold Tournament Part 1]]
+- Episode 08 - The Lunarfold Tournament Part 1
 - [[Session 008 — The Lunarfold Tournament Part 1]]

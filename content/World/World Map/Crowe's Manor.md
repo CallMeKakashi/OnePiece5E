@@ -5,7 +5,7 @@ publish: true
 aliases:
   - Crowe's Mansion
 sources:
-  - "[[Episode 47 - Into the Lion's Den]]"
+  - "Episode 47 - Into the Lion's Den"
 ---
 
 # Crowe's Manor

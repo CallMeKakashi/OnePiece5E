@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 45 - Odds on Roma]]"
+  - "Episode 45 - Odds on Roma"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -40,5 +40,5 @@ The crew reaches [[Meridian Island]] for repairs, and [[Roma]] talks himself int
 
 ## Evidence
 
-- [[Episode 45 - Odds on Roma]]
+- Episode 45 - Odds on Roma
 - [[Session 044 — Odds on Roma]]

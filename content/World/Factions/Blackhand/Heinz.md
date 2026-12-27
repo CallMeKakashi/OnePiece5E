@@ -4,7 +4,7 @@ faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 sources:
-  - "[[Episode 41 - My Foe]]"
+  - "Episode 41 - My Foe"
 ---
 
 ## Description

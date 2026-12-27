@@ -3,7 +3,7 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 27 - Testing Tempers]]"
+  - "Episode 27 - Testing Tempers"
 ---
 
 # Brooktown Cave

@@ -3,8 +3,8 @@ publish: true
 type: location
 status: draft
 sources:
-  - "[[Episode 27 - Testing Tempers]]"
-  - "[[Episode 30 - Something Are A Miss]]"
+  - "Episode 27 - Testing Tempers"
+  - "Episode 30 - Something Are A Miss"
 aliases:
   - Westtown
 ---

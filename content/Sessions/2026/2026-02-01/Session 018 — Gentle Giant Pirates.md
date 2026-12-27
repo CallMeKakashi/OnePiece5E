@@ -5,10 +5,10 @@ date_played: 2026-02-01
 session_order: 18
 sidestory: false
 episode: [
-   "[[Episode 18 - Gentle Giant Pirates]]"
+   "Episode 18 - Gentle Giant Pirates"
 ]
 sources: [
-   "[[Episode 18 - Gentle Giant Pirates]]",
+   "Episode 18 - Gentle Giant Pirates",
    "[[Session 017 — Agony of Choas]]"
 ]
 aliases:
@@ -35,7 +35,7 @@ aliases:
 
 ## Actual play outcomes
 
-> Source: [[Episode 18 - Gentle Giant Pirates]]. The prep below is not canon.
+> Source: Episode 18 - Gentle Giant Pirates. The prep below is not canon.
 
 1. **Downtime.**
    - [[B.O.B]], now a Necrotic Savant (his whole kit was rebuilt), is "severely depressed, but that's not new". He trains martial combat with [[Roma]] and trains with [[Baptiste]] and [[Malphas]], and spends more time outside his room.
@@ -77,7 +77,7 @@ Cross-session ledger: [[Open Threads]].
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 18 - Gentle Giant Pirates]] |
+| Transcript | Episode 18 - Gentle Giant Pirates |
 | Timeline | [[Timeline/Undated/[Event] Gentle Giant Pirates]] |
 | Prior | [[Session 017 — Agony of Choas]] |
 | Next | [[Session 019 — The Walking Dead]] |

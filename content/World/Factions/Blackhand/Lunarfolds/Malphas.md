@@ -29,7 +29,7 @@ Devil Fruit: [[Tori Tori no Mi — Model Raicho]].
 ## Personal Quests
 
 - Find his sister **[[Alice]]**, taken during the attack on their Lunarian village
-  - **Lead (Episode 6):** she was held at, or passed through, **G-45**, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] under [[Commodore Briggs]] ([[Episode 06 - Hallow's End]] ~00:51)
+  - **Lead (Episode 6):** she was held at, or passed through, **G-45**, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] under [[Commodore Briggs]] (Episode 06 - Hallow's End ~00:51)
 - Uncover who ordered the raid — figures in white coats bearing the symbol of Libra
 
 ## Backstory

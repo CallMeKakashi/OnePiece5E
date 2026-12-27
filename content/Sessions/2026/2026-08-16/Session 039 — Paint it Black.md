@@ -4,9 +4,9 @@ type: session
 date_played: 2026-08-16
 session_order: 39
 sidestory: false
-episode: "[[Episode 40 - Paint it Black]]"
+episode: "Episode 40 - Paint it Black"
 sources: [
-   "[[Episode 40 - Paint it Black]]",
+   "Episode 40 - Paint it Black",
    "[[Session 038 — Ganymede Trials]]"
 ]
 aliases:
@@ -106,7 +106,7 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 40 - Paint it Black]] |
+| Transcript | Episode 40 - Paint it Black |
 | Prior | [[Session 038 — Ganymede Trials]] |
 | Planned (DM prep, not what happened) | [[Sesison Prep 16-08-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

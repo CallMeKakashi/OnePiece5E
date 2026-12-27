@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 15 - Animal Within]]"
+  - "Episode 15 - Animal Within"
 related_world:
   - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
@@ -32,5 +32,5 @@ The Broadcast Tower **1v1 gauntlet** begins: the PCs fight the [[World/Factions/
 
 ## Evidence
 
-- [[Episode 15 - Animal Within]]
+- Episode 15 - Animal Within
 - [[Session 015 — Animal Within]]

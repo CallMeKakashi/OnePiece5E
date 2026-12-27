@@ -3,7 +3,7 @@ publish: true
 type: event
 status: draft
 sources:
-  - "[[Episode 41 - My Foe]]"
+  - "Episode 41 - My Foe"
 related_world:
   - "[[Baptiste]]"
   - "[[B.O.B]]"
@@ -46,5 +46,5 @@ Suits of armour with missing [[World/Factions/Blackhand/index|Blackhand]] crew i
 
 ## Evidence
 
-- [[Episode 41 - My Foe]]
+- Episode 41 - My Foe
 - [[Session 040 — My Foe]]

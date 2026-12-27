@@ -4,9 +4,9 @@ type: session
 date_played: 2026-08-30
 session_order: 41
 sidestory: false
-episode: "[[Episode 42 - Impossible Odds]]"
+episode: "Episode 42 - Impossible Odds"
 sources: [
-   "[[Episode 42 - Impossible Odds]]",
+   "Episode 42 - Impossible Odds",
    "[[Session 040 — My Foe]]"
 ]
 aliases:
@@ -102,7 +102,7 @@ aliases:
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 42 - Impossible Odds]] |
+| Transcript | Episode 42 - Impossible Odds |
 | Prior | [[Session 040 — My Foe]] |
 | Planned (DM prep, not what happened) | [[Session 31-08-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

@@ -4,9 +4,9 @@ type: session
 date_played: 2026-07-12
 session_order: 36
 sidestory: false
-episode: "[[Episode 37 - Lost in the Mist]]"
+episode: "Episode 37 - Lost in the Mist"
 sources: [
-   "[[Episode 37 - Lost in the Mist]]",
+   "Episode 37 - Lost in the Mist",
    "[[Session 035 — Heist for Hostages]]"
 ]
 aliases:
@@ -79,6 +79,6 @@ The same night as [[Session 035 — Heist for Hostages|Session 35]]: the [[World
 
 | Kind | Note |
 |------|------|
-| Transcript | [[Episode 37 - Lost in the Mist]] |
+| Transcript | Episode 37 - Lost in the Mist |
 | Prior | [[Session 035 — Heist for Hostages]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |
