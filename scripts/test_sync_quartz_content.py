@@ -10,4 +10,5 @@ assert link_folder_pages("[[Blackhand]]", slugs) == "[[World/Blackhand/index|Bla
 assert link_folder_pages("[[Blackhand|them]]", slugs) == "[[World/Blackhand/index|them]]"
 assert link_folder_pages(r"[[Blackhand\|them]]", slugs) == r"[[World/Blackhand/index\|them]]"
 assert link_folder_pages("[[Alice]]", slugs) == "[[Alice]]"
+assert link_folder_pages("[[a/b/b]]", {"a/b/b": "a/b/index"}) == "[[a/b/index|b]]"
 print("ok")

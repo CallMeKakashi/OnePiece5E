@@ -362,7 +362,9 @@ def folder_page_slugs(planning_root: Path) -> dict[str, str]:
                 continue
             published = quartz_publish_relpath(source.relative_to(planning_root / directory), directory)
             if published.name == QUARTZ_INDEX_BASENAME and source.name != INDEX_BASENAME:
-                slugs[source.stem.lower()] = f"{directory}/{published.with_suffix('').as_posix()}"
+                slug = f"{directory}/{published.with_suffix('').as_posix()}"
+                full = source.relative_to(planning_root).with_suffix("").as_posix()
+                slugs[source.stem.lower()] = slugs[full.lower()] = slug
     return slugs
 
 
@@ -376,9 +378,9 @@ def link_folder_pages(text: str, slugs: dict[str, str]) -> str:
             return match.group(0)
         # A trailing backslash means the pipe is escaped inside a table.
         pipe = "\\|" if name.endswith("\\") or anchor.endswith("\\") else "|"
-        return f"[[{slug}{anchor}{alias or pipe + name}]]"
+        return f"[[{slug}{anchor}{alias or pipe + name.split('/')[-1]}]]"
 
-    return re.sub(r"\[\[([^\[\]|#/\\]+)(#[^\[\]|\\]*)?(\\?\|[^\]]*)?\]\]", replace, text)
+    return re.sub(r"\[\[([^\[\]|#\\]+)(#[^\[\]|\\]*)?(\\?\|[^\]]*)?\]\]", replace, text)
 
 
 def sanitize_frontmatter_block(fm: str) -> str:
