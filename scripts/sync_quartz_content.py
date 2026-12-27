@@ -353,6 +353,34 @@ def rewrite_obsidian_index_links(text: str) -> str:
     return text
 
 
+def folder_page_slugs(planning_root: Path) -> dict[str, str]:
+    """Map folder-page names (published as `index`) to their published path."""
+    slugs: dict[str, str] = {}
+    for directory in SYNC_DIRS:
+        for source in (planning_root / directory).rglob("*.md"):
+            if not has_publish_true(source):
+                continue
+            published = quartz_publish_relpath(source.relative_to(planning_root / directory), directory)
+            if published.name == QUARTZ_INDEX_BASENAME and source.name != INDEX_BASENAME:
+                slugs[source.stem.lower()] = f"{directory}/{published.with_suffix('').as_posix()}"
+    return slugs
+
+
+def link_folder_pages(text: str, slugs: dict[str, str]) -> str:
+    """Point bare `[[Name]]` links at the folder page, which no longer has that name."""
+
+    def replace(match: re.Match[str]) -> str:
+        name, anchor, alias = match.group(1), match.group(2) or "", match.group(3)
+        slug = slugs.get(name.strip().lower())
+        if not slug:
+            return match.group(0)
+        # A trailing backslash means the pipe is escaped inside a table.
+        pipe = "\\|" if name.endswith("\\") or anchor.endswith("\\") else "|"
+        return f"[[{slug}{anchor}{alias or pipe + name}]]"
+
+    return re.sub(r"\[\[([^\[\]|#/\\]+)(#[^\[\]|\\]*)?(\\?\|[^\]]*)?\]\]", replace, text)
+
+
 def sanitize_frontmatter_block(fm: str) -> str:
     kept: list[str] = []
     for line in fm.splitlines():
@@ -391,6 +419,7 @@ def stage_content(planning_root: Path, staging_root: Path) -> None:
     content_dir = staging_root / "content"
     content_dir.mkdir(parents=True, exist_ok=True)
     vault_index = build_vault_index(planning_root)
+    slugs = folder_page_slugs(planning_root)
 
     def write_staged(source: Path, destination: Path) -> None:
         destination.parent.mkdir(parents=True, exist_ok=True)
@@ -398,6 +427,7 @@ def stage_content(planning_root: Path, staging_root: Path) -> None:
             text = source.read_text(encoding="utf-8")
             text = expand_dataview(text, vault_index)
             text = sanitize_for_publish(text)
+            text = link_folder_pages(text, slugs)
             destination.write_text(text, encoding="utf-8")
         else:
             shutil.copy2(source, destination)

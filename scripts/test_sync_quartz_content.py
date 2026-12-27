@@ -1,8 +1,13 @@
-from sync_quartz_content import sanitize_for_publish
+from sync_quartz_content import link_folder_pages, sanitize_for_publish
 
 out = sanitize_for_publish(
     "a %%secret%%hidden%%/secret%% b\n## Prep (before play)\nplan\n## Island\nplan2\n## Open threads\nkeep\n"
 )
 assert "hidden" not in out and "plan" not in out and "keep" in out
 assert "plan" not in sanitize_for_publish("x\n## Prep (before play)\nplan\n")
+slugs = {"blackhand": "World/Blackhand/index"}
+assert link_folder_pages("[[Blackhand]]", slugs) == "[[World/Blackhand/index|Blackhand]]"
+assert link_folder_pages("[[Blackhand|them]]", slugs) == "[[World/Blackhand/index|them]]"
+assert link_folder_pages(r"[[Blackhand\|them]]", slugs) == r"[[World/Blackhand/index\|them]]"
+assert link_folder_pages("[[Alice]]", slugs) == "[[Alice]]"
 print("ok")
