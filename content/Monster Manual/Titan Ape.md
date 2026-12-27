@@ -25,14 +25,14 @@ Ecology tier above **[[Ravine Scylla|Ravine Scyllas]]** and **[[River Serpent|Ri
 
 - [[Session 033 — In the wild|Session 33]] — a young ape-bear and an adult; [[Session 034 — Linus' Hunch|Session 34]] — [[Tray]] kills all the titan apes.
 - **Brook Town ravine / largest chamber** — Ecology note; first met in Session 33.
-- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** · **[[Session Prep - The Light Beyond the Horizon|Session 28]]** — region reference.
+- **[[Session 025 — Juniper Islands|Juniper Islands prep]]** · **[[Session 028 — A Conqueror's Will|Session 28]]** — region reference.
 
 ## Related
 
 - [[River Serpent]] — fellow deep-cave apex; met in the same delve
 - [[Ravine Scylla]] · [[Ashscale Basilisk]] · [[Lamprey Horror]] · [[Crystalback Scorpion]] · [[Carrion Vulture]] — Brook Town ravine ecology
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
-- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
+- [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session 028 — A Conqueror's Will|Session 28]]
 - [[Monster Manual/index|Monster Manual]]
 
 ## Adult

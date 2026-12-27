@@ -18,25 +18,25 @@ aliases:
 
 ### Summary
 
-- Prep: strip marine **trackers** from Den Den Mushi; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] tinkers radios; party adopts **Masquerade** disguises ([[Baptiste]] masks; [[Red]] as **Raven**, [[Roma]] as **Oroboros** actor tokens).
+- Prep: strip marine **trackers** from Den Den Mushi; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] tinkers radios; party adopts **Masquerade** disguises ([[Baptiste]] masks; [[🎶 Red — “The Songbird of the Black Comet”|Red]] as **Raven**, [[Roma]] as **Oroboros** actor tokens).
 - [[Linus Marrow]] / Lin studies the [[Rings of Aegir|black ring]] from [[Kirro King]] hideout; Armada lore (scriptures, Blackhand).
-- Casino **poker** run: [[Baptiste]] as Mr. Masquerade; [[Red]] invisible support; [[Roma]] drugged asleep early; ~**9.1M berries** won from director's chips.
-- [[Red]] in marine boots: director **Halward** lured to bathroom, knocked out; **keys** + notebook (bribery, laundering — matches [[The Black Ledger of Director Halward Lynne]]) taken; body hidden in stall.
+- Casino **poker** run: [[Baptiste]] as Mr. Masquerade; [[🎶 Red — “The Songbird of the Black Comet”|Red]] invisible support; [[Roma]] drugged asleep early; ~**9.1M berries** won from director's chips.
+- [[🎶 Red — “The Songbird of the Black Comet”|Red]] in marine boots: director **Halward** lured to bathroom, knocked out; **keys** + notebook (bribery, laundering — matches [[The Black Ledger of Director Halward Lynne]]) taken; body hidden in stall.
 - [[Lucien]] (casino investor) parley with Masquerade; marines nearly discover Halward; party escapes; **bank heist** next session.
 
 ### People (links)
 
 | Role | Note |
 |------|------|
-| Crew | [[🦾 Saplea D. Isla — “Dreadnaught”]], [[Roma]], [[Red]], [[Baptiste]], [[Linus Marrow]] |
-| Disguises | Masquerade ([[Baptiste]]), Raven ([[Red]]), Oroboros ([[Roma]]) |
+| Crew | [[🦾 Saplea D. Isla — “Dreadnaught”]], [[Roma]], [[🎶 Red — “The Songbird of the Black Comet”|Red]], [[Baptiste]], [[Linus Marrow]] |
+| Disguises | Masquerade ([[Baptiste]]), Raven ([[🎶 Red — “The Songbird of the Black Comet”|Red]]), Oroboros ([[Roma]]) |
 | Sixfold | [[Serica Corven]] (house visit) |
 | Casino | [[Lucien]], [[Delaroth Halward|Director Halward Lynne]] |
 
 ### Loot & gear
 
 - ~9,100,000 berries (casino)
-- Director's **keys** ([[Red]])
+- Director's **keys** ([[🎶 Red — “The Songbird of the Black Comet”|Red]])
 - Ledger notebook contents (see black ledger note)
 - Marine armor pieces split across party
 

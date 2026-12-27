@@ -5,7 +5,7 @@ type: index
 
 # Journals
 
-In-character or between-session journal entries. Template: [[Journal Template]].
+In-character or between-session journal entries. Template: the journal template.
 
 ### By crew
 

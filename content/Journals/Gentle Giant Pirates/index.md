@@ -17,4 +17,4 @@ In-character and between-session logs from the [[World/Factions/Blackhand/Gentle
 | [[Day 6-7]] | Marine brig, mist cure, crew naming, departure      |        |
 
 
-New entries: use [[Journal Template]].
+New entries: use the journal template.

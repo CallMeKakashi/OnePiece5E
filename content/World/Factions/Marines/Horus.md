@@ -31,7 +31,7 @@ Nothing established in play.
 - **Unity War** — In [[[Backstory] Mira — Journey Part 1]], a Marine named Horus stands with his comrade Eulisis ([[Blackhand Cane]]) in [[Vruvia]] and warns him that the child Mira "will hate you all her life"; he calls Eulisis a fool for taking her. That this is the same man as Vice Admiral Horus is implied (same name, same era as Blackhand's Marine service) but not stated outright.
 - **Driftroot Isle** — As a visiting Commodore he dove into the Old City fire and saved survivors, including [[Commander Leon|Leon]] ([[🗡️ Goru Yamashita (formerly Goru Valencruz)]]).
 - **Krake's Maw** — Raided Grinjaw's pirate contest and crushed the future [[World/Factions/Motley Crew/index|Motley Crew]] until [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] got them out ([[1476-01moon [Backstory] The Birth of the Motley Crew]]; [[[Backstory] Linus — The Motley Crew]]).
-- **Campaign 1** — Ambushed and easily defeated the crew at Craw Island ([[Session 3 - The Carnival and the Collapse]]).
+- **Campaign 1** — Ambushed and easily defeated the crew at Craw Island (Session 3 - The Carnival and the Collapse).
 
 ## Episode 15
 

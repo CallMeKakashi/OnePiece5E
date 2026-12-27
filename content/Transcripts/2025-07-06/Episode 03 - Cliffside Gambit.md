@@ -30,7 +30,7 @@ aliases:
 
 | Role | Note |
 |------|------|
-| Crew | [[🦾 Saplea D. Isla — “Dreadnaught”]], [[Roma]], [[Red]], [[Baptiste]], [[Linus Marrow]] |
+| Crew | [[🦾 Saplea D. Isla — “Dreadnaught”]], [[Roma]], [[🎶 Red — “The Songbird of the Black Comet”|Red]], [[Baptiste]], [[Linus Marrow]] |
 | Shipwright | [[Bramble]] |
 | Sixfold | [[Veyl Corven]], [[Serica Corven]] |
 | Bank target | Director (see [[The Black Ledger of Director Halward Lynne]]) |

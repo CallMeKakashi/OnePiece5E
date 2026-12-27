@@ -31,12 +31,12 @@ Notes
 
 | Character                       | Art       | Token | Backstory         | Faction                          | Powers/Role                          |
 | ------------------------------- | --------- | ----- | ----------------- | -------------------------------- | ------------------------------------ |
-| [[Mira the Unbreakable\|Mira]](28)                        | Done      | -     | I have it         | [[World/Factions/Blackhand/index|Blackhand]]                        | air+captain                          |
-| [[Ju Lee Caneheart\|JuLee]](10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
+| [[Mira the Unbreakable\|Mira]] (28)                        | Done      | -     | I have it         | [[World/Factions/Blackhand/index|Blackhand]]                        | air+captain                          |
+| [[Ju Lee Caneheart\|JuLee]] (10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
 | Tray (18)                       | Done      | -     | I have it         | Blackhand                        | eyes+navigator                       |
 | Tom (20)                        | Done      | -     | I have it         | Blackhand                        | swordsman+assistant+medic            |
-| [[King]](37)                        | done      | -     | I have it         | [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] / [[World/Factions/Capone Family/index|Capone Family]] | Leader of RFG+ mythical zoan         |
-| [[Queen]](33)                       | done      | -     | I have it         | Royal Flush Gang / Capone Family | Financier + spy                      |
+| [[King]] (37)                        | done      | -     | I have it         | [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] / [[World/Factions/Capone Family/index|Capone Family]] | Leader of RFG+ mythical zoan         |
+| [[Queen]] (33)                       | done      | -     | I have it         | Royal Flush Gang / Capone Family | Financier + spy                      |
 | Arno Capone (32)                | done      | -     | I have it         | Capone Family                    | Thug/Grunt                           |
 | Mezcal Guiseppi (85)            | done/dead | -     | I have it         | [[World/Factions/Guiseppi Family/index|Guiseppi Family]]                  | previous boss of the Guiseppi Family |
 | Scotch (65, M)                  | dead      |       | will decide later | Guiseppi Family                  |                                      |

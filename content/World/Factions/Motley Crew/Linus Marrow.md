@@ -11,7 +11,7 @@ sources:
   - "[[Episode 22 - The Missing Piece]]"
   - "[[Episode 23 - Choice for life]]"
   - "[[Episode 25 - Fire Storm]]"
-  - "[[Linus — Notes]]"
+  - "Linus's notes"
 foundry_actor_id: "JXVjZQ1cfcNJybYW"
 foundry_live_slug: "linus-marrow"
 ---

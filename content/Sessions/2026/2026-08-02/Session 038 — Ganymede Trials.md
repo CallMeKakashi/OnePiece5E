@@ -97,5 +97,5 @@ aliases:
 |------|------|
 | Transcript | [[Episode 39 - Ganymede Trials]] |
 | Prior | [[Session 037 — A Spider's Tale]] |
-| Planned (DM prep, not what happened) | [[Sessions/Ganimede\|Ganimede]], [[Session 02-08-26]] |
+| Planned (DM prep, not what happened) | [[Ganymede\|Ganimede]], [[Session 02-08-26]] |
 | PCs | [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Roma]] |

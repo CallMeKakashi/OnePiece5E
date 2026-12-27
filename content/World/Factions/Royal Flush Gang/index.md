@@ -26,4 +26,4 @@ Organized crew tied to the Capone conflict on the Juniper Islands arc. Operates 
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]
 - [[World/Factions/Guiseppi Family/index|Guiseppi Family]] — opposing syndicate in the Juniper conflict
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
-- Session 27 · [[Session Prep - The Light Beyond the Horizon|Session 28]]
+- Session 27 · [[Session 028 — A Conqueror's Will|Session 28]]
