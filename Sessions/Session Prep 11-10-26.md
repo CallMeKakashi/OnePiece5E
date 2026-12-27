@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 - The crew goes to meet Mr. Hawthorne.
 - Hawthorne tells them about his past
 	- Some quotes

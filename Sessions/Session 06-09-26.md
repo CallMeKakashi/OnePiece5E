@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 Jack you seem to having the same repeating nightmare ever since you fell unconscious
 
 You seeing the dismembered bodies of Thompson and Roma... as you lie in the pool of their blood. You see feet move in a black and white vignette as that was all you could see through your eye as the last moment you remember is watching your own dismembered arm lying on the ground... while you still stand waiting for the pain... but with all that surrounded you at that moment the adrenaline running through your veins no ones seems to realize even you as you bleed profusely through your shoulder... the last moment you do remember is you falling face first on the deck of a ship...

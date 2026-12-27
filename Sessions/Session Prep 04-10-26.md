@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 - Baptiste as you are talking to the crew and coming up with the ways you can somehow rig the match in your favor your eyes wander as you see a man lock eyes with you in the crowded street splitting off from the shipwright docks. back into the main city... you remeber this shit stain from spirit cliff its Director Delroth Halward... you see as the panic sets in his eyes. He seems to be walking around on his own no guards of any kind as he starts to a bunch of people and scurries off in a hurry.
 - See where this thread goes
 

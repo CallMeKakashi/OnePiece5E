@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 # Session Prep - 20-12-26: The Warship Heist
 
 Previous: [[Session Prep - 6-12-26]] (recap of the last session, DM's account). Everything here is **planned, not canon**.

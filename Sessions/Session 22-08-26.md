@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 From the last burst of the storm everyone had lost their footing as they are flung into various parts of town ...
 
 Bob, Roma, Baptiste and Jack you all wake up trapped in the same room where Bosco was resting... But Bosco is nowhere to be found.

@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 ### Part 2 (Zenzara)
 
 On the other side, you see Queen jumping around the whole room. She yells out to Jack.

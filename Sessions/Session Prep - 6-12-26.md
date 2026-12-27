@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 ## Recap of the last session (DM's account, not from a transcript)
 
 - The party went shopping for [[Cade Tigor Cooper|Cade]] (Tigor), the NPC helmsman, to prepare a **surprise birthday party** for him, held the next day. **Today's session opens with that party.** (Check: the party is throwing it for Cade.)

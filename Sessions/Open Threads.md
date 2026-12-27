@@ -1,7 +1,7 @@
 ---
 type: index
 status: draft
-publish: false
+publish: true
 ---
 
 # Open Threads

@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 - The crew arrives on Meridian Island nightime.
 	- Before landing conversation not to forget
 		- Tray talks to Jack abt what happened in the fight

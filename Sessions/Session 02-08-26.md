@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 >As you all collect what remains of your will to stay loyal to your goal of stopping the bloodshed above. You muster your strength as your limbs on the brink of fatigue almost give out... you cover your wounds with what supplies you could muster from your surrounding. 
 >The elevator doors slide up almost challenging you to face what's ahead.. You enter the elevator as the doors slam shut an without any greeting this time Simon continues you can hear the poison in his words
 

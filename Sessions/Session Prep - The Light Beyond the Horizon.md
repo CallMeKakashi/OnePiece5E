@@ -1,7 +1,7 @@
 ---
 type: session-prep
 status: draft
-publish: false
+publish: true
 ---
 
 # The Light Beyond the Horizon (not yet played)

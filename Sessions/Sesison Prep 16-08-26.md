@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 Continue the fight
 
 At the end of the fight

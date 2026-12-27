@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 ## Resume here
 
 Paused mid-fight: Kyle has just gone hybrid form. Previous prep: [[Session Prep 11-10-26]] (planned, not canon).
