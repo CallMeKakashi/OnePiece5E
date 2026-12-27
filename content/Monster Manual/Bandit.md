@@ -21,7 +21,7 @@ foundry_live_slug: "bandit"
 
 ## Appearances
 
-- **Random encounters** — no fixed arc; add `[[Sessions/…]]` only when a specific fight used this stat block.
+- **Random encounters** — no fixed arc; add `…` only when a specific fight used this stat block.
 
 ## Related
 

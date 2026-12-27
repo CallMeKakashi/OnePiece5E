@@ -36,7 +36,7 @@ Nothing established in play.
 
 ## Episode 3
 
-- Target of the key-theft plan; not met on-table ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Target of the key-theft plan; not met ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
@@ -46,6 +46,16 @@ Nothing established in play.
 
 - Ordered Sixfold to intercept the crew; target in the bank is the **chest** from [[Bramble]]'s job, not the decoy book or public ledger.
 - Appears in person and confronts [[Linus Marrow|Linus]] about the burned deeds. He held the town's debt deeds (no hostages) ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+
+## Episode 46
+
+- Runs from [[Baptiste]] on [[Meridian Island]]. Lost his post after [[Spirit Cliff]] and is now Andrew Crowe's accountant. Has heard that the Sea King attacks are staged, and doubts that the dome is [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Is let go with the advice to take what he can from Crowe's accounts ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 48
+
+- Recommended [[Jin Arashida|Jin]] to [[Andrew Crowe]] ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Is dragged in by [[Hawthorne]]. Knows where Crowe's money is: on a ship that returns the next day with a battalion of Marines. Has the papers about the faked dome in his office, and has to stay until the crew has its money ([[Session 047 — Unleash the Beast|Episode 48]]).
 
 ## Related
 

@@ -24,7 +24,7 @@ related_events:
 
 # Interlude — Red Departs and Reverse Mountain
 
-Downtime write-up the DM posted in #downtime-actions on 2025-09-13, between [[Timeline/Undated/[Event] Shackles Broken|Episode 5]] and the unrecorded [[Timeline/Undated/[Event] Callisto — Hallow's Trap|Callisto session]]. The text is verbatim.
+Downtime between [[Timeline/Undated/[Event] Shackles Broken|Episode 5]] and the unrecorded [[Timeline/Undated/[Event] Callisto — Hallow's Trap|Callisto session]]. The text is verbatim.
 
 ## **Spirit Cliff (East Blue)**
 
@@ -74,5 +74,5 @@ As the sails carried them forward, Droven’s silhouette melted into the blizzar
 
 ## Notes
 
-- The sails filling by themselves is the ship's **Klabautermann** (DM, 2026-09-26). The same spirit sails the ship away in [[Timeline/Undated/[Event] Hallow's End|Episode 6]].
-- "Linn" (called "he") is probably [[Linus Marrow]]. This is not confirmed by the DM.
+- The sails filling by themselves is the ship's **Klabautermann**. The same spirit sails the ship away in [[Timeline/Undated/[Event] Hallow's End|Episode 6]].
+- "Linn" (called "he") is probably [[Linus Marrow]]. This is not confirmed.

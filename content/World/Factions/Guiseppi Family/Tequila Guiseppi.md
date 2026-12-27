@@ -48,6 +48,10 @@ Nothing established in play.
 
 - Is tied up in the [[West Town]] bar with the rest of the family, to be executed after a last meal. [[Amareno Capone|Amareno]] lets them go when [[Io]] arrives ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 42
+
+- Is carried unconscious out of a farm by [[Nerolo Donatelli|Nerolo]], who takes him to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

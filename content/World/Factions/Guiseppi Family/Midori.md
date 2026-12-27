@@ -20,9 +20,9 @@ Fishman from CragHammer. An old travelling fishman who came across the injured s
 
 ## Role
 
-Temporary ally of the crew, not a member. An old travelling fishman, played by Shako's player (DM).
+Temporary ally of the crew, not a member. An old travelling fishman.
 
-**Table play:** Killed the mutated bull at the Jacksons' farm near [[West Town]]; [[Matthew -The Jack- Burgess|Jack]] killed the [[Hydra Goose]].
+Killed the mutated bull at the Jacksons' farm near [[West Town]]; [[Matthew -The Jack- Burgess|Jack]] killed the [[Hydra Goose]].
 
 ## Personal Quests
 

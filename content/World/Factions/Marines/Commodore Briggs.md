@@ -16,7 +16,7 @@ sources:
 
 ## Description
 
-Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spirit Cliff]] (DM, 2026-09-26). Tribune articles print the unit as "G-4.5".
+Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spirit Cliff]]. Tribune articles print the unit as "G-4.5".
 
 ## Role
 
@@ -44,6 +44,10 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spiri
 
 - Takes Baptiste's den den mushi call in a distorted voice and warns that anything done to Voss will be returned tenfold. Baptiste answers that the Marines struck first and he will return Voss; the line stays open on static ([[Session 025 — Fire Storm|Episode 25]]).
 - Also says Baptiste's decision about his "little friend" has come too late: "It is done" ([[Session 025 — Fire Storm|Episode 25]]).
+
+## Episode 46
+
+- [[Cline The Plague|Cline]] tells [[Baptiste]] that he took [[Luna]] away because she was not safe with Briggs, who has destroyed all their lives. Baptiste promises Cline help if Briggs comes after him ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Related
 

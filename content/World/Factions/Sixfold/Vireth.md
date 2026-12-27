@@ -46,6 +46,10 @@ Vireth is not one person. [[Ronan]] found a fusion fruit in the North Blue about
 
 - Had sent the [[Sixfold]] after the eight original Spiders (told on [[Callisto]]) ([[Session 006 — Hallow's End|Episode 6]]).
 
+## Episode 46
+
+- [[Cline The Plague|Cline]] has a [[Vivre Card|vivre card]] that Vireth gave him long ago. It used to lead to the South Blue and now points north. [[Baptiste]] promises to look for him next, and [[Zim]] has the card ([[Session 045 — Shatter the Dome|Episode 46]]).
+
 ## Related
 
 - [[Sixfold]]

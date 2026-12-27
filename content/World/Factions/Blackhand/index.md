@@ -28,7 +28,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 - [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea D. Isla]]
 - [[Mira the Unbreakable]] — 4th Fleet Commander
 
-## Lunarfolds (player crew unit)
+## Lunarfolds
 
 → *Main article: [[Lunarfolds]]*
 
@@ -48,6 +48,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 
 ## Blackhand executives (other fleets)
 
+- [[Goro]] — 2nd Fleet Commander
 - [[Droven Calligos]] — 2nd Fleet right hand ("Remnant")
 - [[Alice]] — Malphas's sister (rescued in lore fiction)
 

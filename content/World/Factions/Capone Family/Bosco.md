@@ -31,7 +31,7 @@ Nothing established in play.
 ## Episode 34
 
 - Fights the crew in the West Town docks kitchen and is knocked down and tied up. ([[Session 034 — Linus' Hunch|Episode 34]]).
-- Jack knows that a man who once put his hands near Bosco's face had a whole hand eaten (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Jack knows that a man who once put his hands near Bosco's face had a whole hand eaten ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Episode 35
 
@@ -54,6 +54,10 @@ Nothing established in play.
 ## Episode 41
 
 - Is gone from the upstairs room when the crew wakes up there ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Is attacked by [[Rhum Guiseppi|Rhum]] in a storage house and beats him with the brass knuckles that [[Baptiste]] lends him. [[Goro]] knocks him out and buries him under a hut; [[Salvatore]] carries him away ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Related
 

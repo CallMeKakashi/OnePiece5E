@@ -26,4 +26,4 @@ Simon's live sheet also lists yokai techniques not yet tied to the named yokai a
 
 ## Episode 35
 
-- Simon conjures [[Aburasen]], [[Kagemegan]], [[Kurohime]], a bound figure in a hat and an ogre with an arm made of arms at the [[West Town]] docks; the last two are not named. When Aburasen burns, the yokai it lit vanish and the ogre stays (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Simon conjures [[Aburasen]], [[Kagemegan]], [[Kurohime]], a bound figure in a hat and an ogre with an arm made of arms at the [[West Town]] docks; the last two are not named. When Aburasen burns, the yokai it lit vanish and the ogre stays ([[Session 035 — Heist for Hostages|Episodes 35–36]]).

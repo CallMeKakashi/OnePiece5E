@@ -25,3 +25,11 @@ Guild whose top operative is known as **Number One**.
 - [[Vesper]]
 - [[Kyle Bloodfin]] — Scorpion Unit, rank 9 (dead)
 - [[Esper Grimrose]] — Scorpion Unit, rank 19
+
+## Episode 45
+
+- Kanto, a bounty hunter of the guild, turns up at the docks of [[Meridian Island]] with his dragon. [[B.O.B]] and [[Malphas]] have met him before ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven|Frosthaven]]) ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 48
+
+- [[Kanto]] is dead, killed by [[Baptiste]] on [[Meridian Island]] ([[Session 047 — Unleash the Beast|Episode 48]]).

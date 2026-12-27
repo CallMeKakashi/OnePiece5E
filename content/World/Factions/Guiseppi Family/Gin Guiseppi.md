@@ -52,6 +52,14 @@ Nothing established in play.
 
 - Is tied up in the [[West Town]] bar with the rest of the family, to be executed after a last meal. [[Amareno Capone|Amareno]] lets them go when [[Io]] arrives ([[Session 039 — Paint it Black|Episode 40]]).
 
+## Episode 42
+
+- Has black veins and fights [[Salvatore]] and [[Baptiste]], growing as he heals. Salvatore knocks him out and later takes him to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Is taken aside by [[Baptiste]]: they have earned each other's respect, and Gin can come to him if things do not work out ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

@@ -19,7 +19,7 @@ related_events:
 
 # Agony of Choas
 
-Fight against [[Aegir]] in the tower; the **broadcast tower collapses**; recovery with the Gentle Giant Pirates (Episode 17). **≠** 2026-05-24 — Howling Thunder (DM prep) (DM prep only).
+Fight against [[Aegir]] in the tower; the **broadcast tower collapses**; recovery with the Gentle Giant Pirates (Episode 17).
 
 ## Beats
 

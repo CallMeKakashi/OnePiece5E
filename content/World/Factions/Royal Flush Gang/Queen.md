@@ -35,7 +35,7 @@ Nothing established in play.
 ## Episode 34
 
 - Trains Jack at the other camp while the others do not know ([[Session 034 — Linus' Hunch|Episode 34]]).
-- Would have faced worse than execution as a traitor for refusing the war (DM, 2026-12-25) ([[Session 034 — Linus' Hunch|Episode 34]]).
+- Would have faced worse than execution as a traitor for refusing the war ([[Session 034 — Linus' Hunch|Episode 34]]).
 
 ## Episode 37
 
@@ -52,6 +52,18 @@ Nothing established in play.
 ## Episode 41
 
 - Gave [[The Joker|Joker]] [[Thompson Caneheart|Thompson]]'s sword. Leaps around a broken building to stay out of [[Zenzara]]'s sight and warns the crew not to look her in the eye ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Helps to beat [[Zenzara]] and takes her to safety. Is knocked out by [[Obsidian]]'s Conqueror's Haki and escapes on the crew's ship ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Leaves the crew's ship by boat with [[King]] and [[The Joker|Joker]] to look for [[Amareno Capone|Amareno]]. [[The Ace|Ace]] cannot reach them ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is back with the [[Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

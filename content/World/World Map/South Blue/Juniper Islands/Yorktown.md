@@ -26,3 +26,7 @@ Island in the [[Juniper Islands]] and the crew's base. The [[Risky Choice]] tave
 ## Episode 29
 
 - Gin's men ambush Baptiste in the streets; Midori and an injured sea beast arrive at the docks ([[Session 029 — Realizing your Power|Episode 29]]).
+
+## Episode 43
+
+- A Marine ship docks nearby to capture the mafia families, fires on [[Vodka Guiseppi|Vodka]] and takes [[Cade Tigor Cooper|Cade]] aboard. [[Bessy Jr|Bessie]] breaks him out, and the ship is destroyed (Cade's account) ([[Session 042 — A Somber Retreat|Episode 43]]).

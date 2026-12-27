@@ -30,7 +30,7 @@ Lunarian fighter and member of the [[Lunarfolds]]. Sails under [[Blackhand Cane]
 
 Devil Fruit: [[Uchu Uchu no Mi]].
 
-**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Cade Tigor Cooper]] and [[Tray]] (transcript pending).
+**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Cade Tigor Cooper]] and [[Tray]].
 
 **Ravine collapse:** Buried when the ravine collapsed; unconscious for nearly three weeks at [[Linus Marrow|Linus]]'s clinic ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
 
@@ -125,11 +125,6 @@ Baptiste felt the question like a hand on his chest. He thought of the girl with
 
 He looked up at the man whose smile had not faltered even in the teeth of battle. The word rose from somewhere small and stubborn inside him: "Freedom."
 
-### Babylon (the Gambino job)
-
-> **Party does not know this.** Full beats in [[Timeline/Undated/[Event] Babylon]].
-
-Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**, an enforcer for the Gambino Family, a slave-trading mafia, after watching masked men drag a boy from his home. The family keeps a caged mermaid whose song charms its guests; it fails on Haruki, and he taps two fingers to his heart ("I'm awake"). He asks only for time with the singer; she tells him of the cages, the drugs, and a child she freed, and says she once wished to dance at a masquerade ball. When he finally frees her, the Gambino siblings spring a trap. She sings a deadly song, collapses the estate, and walks into the fire, pressing a small heirloom into his hand ("if you find one of my kind… tell them"). The papers call it **BABYLON**; Haruki is named a terrorist and she "The Wailing Siren." Blackhand finds him days later: "You survived. That's different." Haruki is burned; **Masquerade** is born.
 
 ## Episode 2
 
@@ -194,7 +189,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 14
 
 - Rebuffed at Decibella's capital gate while posing as a noble, he blasts through it on horseback with his **first, unconscious Conqueror's Haki**: three guards collapse without a touch, the world "turns gray," and he gets a splitting headache. He later learns control from [[Mira the Unbreakable|Mira]] (later session).
-- Knocks out two Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards, killing one with a punch. [[Lady Soefra Anthem|Soefra]]'s voice charms him; it recalls the mermaid from [[Timeline/Undated/[Event] Babylon|Babylon]] ("she was dead, why is she here"), and he knocks [[Riff Sin]] unconscious before snapping out of it on a 20. Helps down Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Knocks out two Echo spies, helps kill [[Baron Woofer]] (bursts his speaker armor), and with [[Malphas]] clears the Opera House guards, killing one with a punch. [[Lady Soefra Anthem|Soefra]]'s voice charms him, and he knocks [[Riff Sin]] unconscious before snapping out of it on a 20. Helps down Soefra and [[Sephra Anthem|Sephra]] and rescues [[Cadence]]. Approves [[B.O.B]]'s shot at the Liberty Bell ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 15
 
@@ -208,7 +203,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 17
 
-- A burst of power lets [[Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable. Dreams of the mermaid ([[Timeline/Undated/[Event] Babylon]]). Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
+- A burst of power lets [[Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable. Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 
@@ -220,7 +215,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 
 ## Episode 20
 
-- Punches Captain [[Joe -Mitchblade- Mitch|Mitch]] onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with his void arms, killing him (DM). Follows the teleporting fighter through the void and hits the back of his head ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Punches Captain [[Joe -Mitchblade- Mitch|Mitch]] onto the sword while [[Khael Dhamar|Khael]] stabs him in the back, then pulls the blade through with his void arms, killing him. Follows the teleporting fighter through the void and hits the back of his head ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 
@@ -243,17 +238,17 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 25
 
 - Aegir speaks in the rings ("I have recovered enough") and Linus says the rings are worsening. Baptiste threatens the Commodore over the den den mushi about Voss, boards Leon's warship first, revives Bob with a med kit, and at 1 HP drinks the black vial mid-fight (Large, wings back, Con 20, temporary). Droven punches him afterwards and wants nothing to do with him. Nikolai's mist takes Voss from his cabin hold ([[Session 025 — Fire Storm|Episode 25]]).
-- During the call to the Commodore, Voss is mutilated and left gagged (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
+- During the call to the Commodore, Voss is mutilated and left gagged ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 26
 
 - Splits from Linus and Zim, reunites with Tray, and is hugged by Mira. Asks Mira and Rum about Bramble. Meets the Giuseppes with Jack. Tells Mira that Linus and the others are on the island. Loses to Mira first (unconscious by round two) and is the only one left standing after her Haki test; she says he may have potential in Conqueror's ([[Session 026 — Daliance of Hearts|Episode 26]]).
-- Once belonged to Mira's spy unit, mostly operating alone. Takes Conqueror's Haki on levelling up (DM, 2026-12-25) ([[Session 026 — Daliance of Hearts|Episode 26]]).
+- Once belonged to Mira's spy unit, mostly operating alone. Takes Conqueror's Haki on levelling up ([[Session 026 — Daliance of Hearts|Episode 26]]).
 
 ## Episode 28
 
 - Trains against a sea beast under Mira, manifests a horned void visor, escapes its gut and drives it off with Conqueror's Haki. Then beats Gin in the street and faces down Rhum ([[Session 028 — A Conqueror's Will|Episode 28]]).
-- Is briefed on Bob's and Jack's missions, including the likeness to Callisto (DM, 2026-12-25) ([[Session 028 — A Conqueror's Will|Episode 28]]).
+- Is briefed on Bob's and Jack's missions, including the likeness to Callisto ([[Session 028 — A Conqueror's Will|Episode 28]]).
 
 ## Episode 29
 
@@ -286,7 +281,7 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 38
 
 - Recognises Zara, stuns the three-headed creature and kicks another into a vat. Drinks a green vial and grows armadillo scales and a snout for a while. Tears out the forge's cogs ([[Session 037 — A Spider's Tale|Episode 38]]).
-- Revives Roma with an unknown black liquid. [[Aegir]] seizes his hand to keep him from injecting it himself (DM); he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
+- Revives Roma with an unknown black liquid. [[Aegir]] seizes his hand to keep him from injecting it himself; he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
 
 ## Episode 39
 
@@ -304,8 +299,66 @@ Under [[Blackhand Cane]], Baptiste goes undercover for four years as **Haruki**,
 ## Episode 41
 
 - Wakes in the [[West Town]] bar without his supplies and arms himself with brass knuckles that he holds together with void. Their blast goes through a suit of armour and through [[B.O.B]] ([[Session 040 — My Foe|Episode 41]]).
-- Makes the deal with [[The Ace|Ace]] and talks [[Roma]] into it. Recognises [[Heinz]] and two others from [[Blackhand]] in the suits, and realises that [[Mira the Unbreakable|Mira]] is shut in the storm with [[Obsidian]] (DM) ([[Session 040 — My Foe|Episode 41]]).
+- Makes the deal with [[The Ace|Ace]] and talks [[Roma]] into it. Recognises [[Heinz]] and two others from [[Blackhand]] in the suits, and realises that [[Mira the Unbreakable|Mira]] is shut in the storm with [[Obsidian]] ([[Session 040 — My Foe|Episode 41]]).
 - Is given [[Thompson Caneheart|Thompson]]'s sword by [[The Joker|Joker]]. His Conqueror's Haki shuts down all the suits around [[Arancia Marlon|Arancia]], who now owes him. Covers [[Zenzara]] in darkness and charges her ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Pours the red ink into [[Thompson Caneheart|Thompson]] and gives him his sword back. Is turned partly to stone by [[Zenzara]], shakes it off and knocks her out. Catches a dart of black liquid meant for [[Ju Lee Caneheart|Julie]] and calms her down. [[Cedro Moulan|Cedro]] remembers him from before and asks to be found later ([[Session 041 — Impossible Odds|Episode 42]]).
+- Recognises [[Chained Wolf-Beast|Greyhound]] by a necklace as [[Goro]], holds his own against Goro's Conqueror's Haki and lets Julie take Goro away ([[Session 041 — Impossible Odds|Episode 42]]).
+- Recognises [[Obsidian]] as [[Blackhand Cane]]: "That is my captain." Is pinned to the ground by a conjured greatsword (0 HP) and healed by [[B.O.B]]. Neither his Haki nor his banishment holds Obsidian ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Hears [[Cade Tigor Cooper|Cade]]'s report and [[Linus Marrow|Linus]]'s account of the wounded, and looks in on [[Goro]], who lies sedated in his room. Says that joining the crew is [[Matthew -The Jack- Burgess|Jack]]'s own choice ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Shakes hands with [[The Ace|Ace]] on taking Jack along, and gets an ear den den mushi that reaches her ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Meets [[Cline The Plague|Cline]], whom Linus has hidden on the ship, and is asked to let him stay ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is pulled down by the [[Rings of Aegir|rings]] while [[Simon The One Armed Tyrant|Simon]] looks on, and fights it with his astral arms ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Finds [[Goro]] without breath or pulse and questions [[Cline The Plague|Cline]] about the child. Tells [[Tray]] that it is not his fault, and carries [[Ju Lee Caneheart|Julie]] away before she can see [[Mira the Unbreakable|Mira]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Kicks in a door on the *Omerta* and ends the quarrel of the mafia families. Makes his peace with [[Gin Guiseppi|Gin]], asks [[Zenzara]] for a Blood Fury tattoo and is asked a favour by [[Cedro Moulan|Cedro]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Shakes hands with [[Matthew -The Jack- Burgess|Jack]], whose arm of [[Seastone and Seastone Items|seaprism stone]] weakens him. Drags the tentacles of a sea monster into one bunch, and the crew kills it together ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Flies over the walls of [[Meridian Island]] and gets the crew's money together for the way in. Promises [[Cade Tigor Cooper|Cade]] to pay for any animals he finds there ([[Session 044 — Odds on Roma|Episode 45]]).
+- Plays poker at the casino in his mask with [[Matthew -The Jack- Burgess|Jack]], and learns that [[Roma]]'s fight with [[Tyrell]] is to the death. Puts 1,000,000 bellies of the crew's money on Roma ([[Session 044 — Odds on Roma|Episode 45]]).
+- Tells Roma the truth about the fight and tests the morph ball with him. Asks for advice in the night: get Tyrell drunk or poisoned ([[Session 044 — Odds on Roma|Episode 45]]).
+- Gives the crew's ship its new name, [[The First Ship|Haruki's Moon]] ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Catches [[Delroth Halward]] in an alley of [[Meridian Island]], hears that the Sea King attacks are staged, and lets him go ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Shows [[Cline The Plague|Cline]] the newspaper about [[Commodore Briggs]]' daughter. His [[Rings of Aegir|rings]] react to Cline: he is the vessel. Gets a [[Vivre Card|vivre card]] for [[Vireth]] from him ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Burns the ropes off [[Bessy Jr|Bessie]], flies her out of the shelling and breaks the dome of the island with her. Sets her down in the [[Calm Belt]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Cannot move [[Tyrell]]'s hand from his shoulder ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Knocks out [[Jay and May]] and hundreds of guards with his Conqueror's Haki, and stops [[Roma]] by knocking Jay out. Takes the poisoned [[Ju Lee Caneheart|Julie]] to the ship ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Crosses blows with a masked vigilante at night, tells him that the dome was a fake, and is asked to a meeting at midnight ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Asks [[Tray]] to let [[Akira]] know that the crew has [[Goro]]. Meets [[Hawthorne]] at midnight and agrees to go into [[Crowe's Manor]] as his prisoner. His bounty is read out on a broadcast: 119 million bellies ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Tries to bend a Sea King in the [[Calm Belt]] to his will, and has to flee from a whole swarm ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Knocks out [[Shin]], [[Jay and May]] and all their pirates with his Conqueror's Haki, and leaves the family to [[Thompson Caneheart|Thompson]] and Tray ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Makes a lion fight for him, then flies at [[Andrew Crowe]]'s box. [[Kyle Sollen|Kyle]] holds him in mid-air. He breaks free, attacks Kyle and answers the sphinx's first riddle with "perspective" ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Fights [[Kyle Sollen|Kyle]] and [[Tyrell]], and cannot break the sphinx's riddle with his Conqueror's Haki ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Chokes [[Kanto]]'s dragon with two giant astral arms. It tells him that he does not hold the power necessary for the [[Rings of Aegir|rings]] ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Pulls Kanto out of the dragon. The rings tear loose from his chest, and he drags them back with a black hole. Pushes the dragon down its own hole with a second one before it explodes. **Kanto dies** ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Has no money and little trust for [[Jin Arashida|Jin]]. Tells [[Roma]] to give Kyle one more day to pay ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Tells the crew to find presents for [[Cade Tigor Cooper|Cade]]'s surprise party ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] a floor full of animals for his birthday, together with [[B.O.B]]. Brings [[Thompson Caneheart|Thompson]] along on the heist and sends [[Tray]] off to find a present ([[Session 049 — Beware the Cross|Episode 49]]).
+- Asks the world who the biggest threat is: "Beware the man who wears a cross on his chest." Tells the others only to look out for such a man ([[Session 049 — Beware the Cross|Episode 49]]).
+- His bell fragment wakes a Marine on the warship. The song of the lieutenant in command brings back the lullaby. He takes the crew for [[Gambino Family|Gambinos]], knocks out [[Roma]] and Thompson with his Conqueror's Haki and wounds Thompson, until Thompson knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
+- Takes her badge, medkit, papers and the two keys to the vault ([[Session 049 — Beware the Cross|Episode 49]]).
+- Flies the lieutenant through cannon fire to [[Captain Grinjaw|Jagged Grinjaw]], the man with the cross, and shakes off her second song. Clashes with Grinjaw in mid-air, Conqueror's Haki against Armament Haki, and throws him back. The fight goes on ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Live sheet (Foundry)
 

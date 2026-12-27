@@ -23,7 +23,7 @@ A worker on [[W.G.A.R.]] who wears a tiger costume, and the younger brother of [
 
 Helmsman of the [[Lunarfolds]], sailing under the [[Blackhand]] banner.
 
-**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Tray]] (transcript pending). *(Also on the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] / [[Daniel]] — same Juniper arc.)*
+**Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Tray]]. *(Also on the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] / [[Daniel]] — same Juniper arc.)*
 
 ## Personal Quests
 
@@ -377,7 +377,7 @@ traits:
 ## Episode 33
 
 - Turns a scorpion on the others, helps carry Daniel and is buried in the collapse ([[Session 033 — In the wild|Episode 33]]).
-- Gives his potion to Daniel (DM, 2026-12-25) ([[Session 033 — In the wild|Episode 33]]).
+- Gives his potion to Daniel ([[Session 033 — In the wild|Episode 33]]).
 
 ## Episode 34
 
@@ -390,6 +390,37 @@ traits:
 ## Episode 37
 
 - Is unaccounted for: Vodka has not seen him and the crew has heard nothing since he rowed the hostages away ([[Session 036 — Lost in the Mist|Episode 37]]).
+
+## Episode 42
+
+- Turns up with [[Linus Marrow|Linus]] on the crew's ship, which [[Bessy Jr]] drags over land, and gets the crew out of [[West Town]]. He is battered; what happened to him has not been told ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Steers the damaged ship due west. Tells [[Baptiste]] what kept him: a Marine ship near [[Yorktown]] opened fire on [[Vodka Guiseppi|Vodka]], and the Marines took him aboard because they thought that he was a hostage of the mafia. [[Bessy Jr|Bessie]] broke them out ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Overheard a man on a den den mushi who has come to eliminate the remnants of the [[Blackhand]] pirates. Found two stowaways on the ship with [[Linus Marrow|Linus]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Is at the helm when [[Simon The One Armed Tyrant|Simon]] appears on deck, and screams for the captain ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is on deck with [[Simon The One Armed Tyrant|Simon]]. [[B.O.B]] pays for a pack of bounty cards in his name ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- May buy any animals he finds on [[Meridian Island]]; [[Baptiste]] will pay. The crew has missed his birthday. Goes to the casino with Baptiste and [[Matthew -The Jack- Burgess|Jack]] ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 48
+
+- His birthday has been forgotten. [[Baptiste]] plans a surprise party for him on the ship ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Session 48 (not recorded)
+
+- Everybody goes shopping for his presents ([[Session 048 — Not Recorded|Session 48]]).
+
+## Episode 49
+
+- Turned 17 a few days ago. The crew surprises him with a party on [[The First Ship|Haruki's Moon]]. [[Baptiste]] and [[B.O.B]] give him a floor full of animals ([[Session 049 — Beware the Cross|Episode 49]]).
+- Winces at [[Matthew -The Jack- Burgess|Jack]]'s gloves of real animal paws, and apologises for it later. When the species of his island were dying out, each of them was given the last animal of its kind to look after. His was a tiger ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Live sheet (Foundry)
 

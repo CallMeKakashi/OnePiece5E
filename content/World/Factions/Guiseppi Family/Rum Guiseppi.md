@@ -37,7 +37,7 @@ Nothing established in play.
 ## Episode 30
 
 - Shares a drink with Jack at the Risky Choice; Zim warns that he is gathering information on Jack's side ([[Session 030 — Something Are A Miss|Episode 30]]).
-- His brother (unnamed) has left for the South Blue to look into Jack's side, giving Jack a month (DM, 2026-12-25) ([[Session 030 — Something Are A Miss|Episode 30]]).
+- His brother (unnamed) has left for the South Blue to look into Jack's side, giving Jack a month ([[Session 030 — Something Are A Miss|Episode 30]]).
 
 ## Episode 37
 
@@ -50,6 +50,14 @@ Nothing established in play.
 ## Episode 40
 
 - Is tied up in the [[West Town]] bar with the rest of the family, to be executed after a last meal. [[Amareno Capone|Amareno]] lets them go when [[Io]] arrives ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 42
+
+- Saves [[Amareno Capone|Amareno]], who came to kill him. Lies unconscious in the dance hall, wakes long enough to shoot [[Limonte Russo|Limonte]] in the hand ("You talk too much") and passes out again. Amareno carries him to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Hears from [[Baptiste]] how things stand: Blackhand fleets turned, and the families unable to go home for now ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Live sheet (Foundry)
 

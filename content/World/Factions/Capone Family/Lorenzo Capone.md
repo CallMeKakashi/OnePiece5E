@@ -33,7 +33,7 @@ Nothing established in play.
 
 ## Episode 37
 
-- The Ace's recording shows the attack: his bodyguard is shot in a market, then he is. A Giuseppe-marked pistol was used, which the Capones take as proof (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+- The Ace's recording shows the attack: his bodyguard is shot in a market, then he is. A Giuseppe-marked pistol was used, which the Capones take as proof ([[Session 036 — Lost in the Mist|Episode 37]]).
 
 ## Episode 40
 

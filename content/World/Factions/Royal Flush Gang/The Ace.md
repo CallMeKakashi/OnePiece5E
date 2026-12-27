@@ -51,12 +51,12 @@ Nothing established in play.
 
 ## Episode 35
 
-- Is the "girl" Salvatore calls insane for pulling strings in the back; once Simon appears, he says she was not crazy after all (DM) ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
+- Is the "girl" Salvatore calls insane for pulling strings in the back; once Simon appears, he says she was not crazy after all ([[Session 035 — Heist for Hostages|Episodes 35–36]]).
 
 ## Episode 37
 
 - Shows the crew a recording of the attack on [[Lorenzo Capone]] and asks them to find evidence in the [[West Town Factory]]. Gave Jack a 30% chance of surviving ([[Session 036 — Lost in the Mist|Episode 37]]).
-- At dawn, from above a building in West Town, signals Jack to stay away and mouths "he's here", meaning [[The Joker]] (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+- At dawn, from above a building in West Town, signals Jack to stay away and mouths "he's here", meaning [[The Joker]] ([[Session 036 — Lost in the Mist|Episode 37]]).
 
 ## Episode 39
 
@@ -72,6 +72,19 @@ Nothing established in play.
 
 - Fights the suits of armour beside [[Tray]] with a wounded leg. Her eyes turn blue, with letters running through them, when she tells [[Baptiste]] where to strike ([[Session 040 — My Foe|Episode 41]]).
 - Apologises to the crew and offers a deal: they bring everyone in, and the [[Royal Flush Gang]] helps get [[Mira the Unbreakable|Mira]] out. Finds out how to shut the suits down. Keeps Tray with her and waits in the bar ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Shoots at [[Obsidian]] to draw him away from [[King]], [[Queen]] and [[The Joker|Joker]] and tells the crew to stall him: "it all makes sense" to her now. She has not explained it. Escapes on the crew's ship ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Helps [[Linus Marrow|Linus]] with the operations and sits with [[Matthew -The Jack- Burgess|Jack]]. Says that her fruit is making her dumber and that she should have seen this coming. When Jack's [[Seastone and Seastone Items|seaprism stone]] arm switches it off, her anger comes out: whoever is behind the "experiment" has to pay ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Asks [[Baptiste]] to take Jack along, because she, [[King]], [[Queen]] and [[The Joker|Joker]] may not work independently. They shake hands, and she gives him an ear den den mushi that reaches her ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 49
+
+- Calls [[Matthew -The Jack- Burgess|Jack]] at two in the morning. He hears "Marine" through the static, and then the line is dead. When he calls back, it cuts off at once ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

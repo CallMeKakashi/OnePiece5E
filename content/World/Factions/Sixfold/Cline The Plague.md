@@ -26,7 +26,7 @@ Also a founding member of the [[Motley Crew]].
 
 [[Sixfold]] operative. Devil Fruit: [[Eki Eki no Mi]] (Sick-Sick). CR 3 (XP 700).
 
-**Current status (1478):** Named by the Grand Line Tribune as the primary suspect in the kidnapping of **Commodore Briggs**' daughter; Briggs offers 1,000,000,000 berries for her safe return ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]). **Planned (DM prep, [[Session 06-09-26]], [[Session 19-09-26]] — not yet confirmed at the table):** hidden below deck on the party's ship with a child, [[Luna]], whose identity he has not told [[Linus Marrow|Linus]]; his radiation keeps others at a distance.
+**Current status (1478):** Named by the Grand Line Tribune as the primary suspect in the kidnapping of **Commodore Briggs**' daughter; Briggs offers 1,000,000,000 berries for her safe return ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]).
 
 ## Personal Quests
 
@@ -35,6 +35,21 @@ Nothing established in play.
 ## Backstory
 
 Founding member of the [[Motley Crew]]. Backstory chapter involving [[Malphas]] lives on Malphas's page — see [[Malphas]].
+
+## Episode 43
+
+- Is hiding from Marines on the crew's ship, in [[Linus Marrow|Linus]]'s room, with a child whose name he does not give. Green reptilian eyes, a metal mask that drips black smoke, and bands of rotted, blackened paper on his clothes ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Gives off a radiation that he can no longer control: [[B.O.B]]'s toes begin to boil. Asks for [[Zim]]'s paper booklet, which is lost, and to be taken to the others or given a boat ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is questioned by [[Baptiste]] after the child with him has put [[Mira the Unbreakable|Mira]] and [[Goro]] into a deathlike sleep ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 46
+
+- Admits that he took [[Luna]] away from [[Commodore Briggs]], because she was not safe there. Says that he only exists to protect her ([[Session 045 — Shatter the Dome|Episode 46]]).
+- **Is the vessel**: the [[Rings of Aegir|rings]] glow and shake when [[Baptiste]] comes near him with them. Baptiste only tells him that they have to do with his past ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Gives Baptiste a blackened [[Vivre Card|vivre card]] for [[Vireth]], and wears cuffs of [[Seastone and Seastone Items|seaprism stone]] so that he does not harm the shipwrights ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Stat Block
 

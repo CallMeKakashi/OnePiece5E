@@ -18,7 +18,7 @@ related_events:
 
 # The Walking Dead
 
-Davy Back Fight continuation from Episode 18; night hunt for the escaped twin [[Lady Soefra Anthem]] (Episode 19). Title not spoken on-table.
+Davy Back Fight continuation from Episode 18; night hunt for the escaped twin [[Lady Soefra Anthem]] (Episode 19).
 
 ## Beats
 

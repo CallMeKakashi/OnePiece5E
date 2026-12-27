@@ -11,7 +11,7 @@ One of the five mafia families of the West Blue; part of the assault party along
 
 ## Members
 
-- [[Limonte Russo]] — right-hand man
+- [[Limonte Russo]] — right-hand man (dead)
 
 ## Related
 

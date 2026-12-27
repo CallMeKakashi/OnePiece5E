@@ -11,6 +11,7 @@ In-character or between-session journal entries. Template: [[Journal Template]].
 
 - [[Journals/Gentle Giant Pirates/Gentle Giant Pirates|Gentle Giant Pirates]]
 
+- [[Annihilation awaits]]
 - [[Day 2]]
 - [[Day 3]]
 - [[Day 4]]

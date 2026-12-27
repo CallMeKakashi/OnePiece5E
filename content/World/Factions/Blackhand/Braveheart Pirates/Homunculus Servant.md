@@ -33,7 +33,7 @@ Built by OHM, the AI that powers [[Facade]].
 
 ## Appearances
 
-- Fielded with **[[Facade]]** on the Braveheart crew (add `[[Sessions/…]]` when the drone fights separately).
+- Fielded with **[[Facade]]** on the Braveheart crew (add `…` when the drone fights separately).
 
 ## Episode 16
 

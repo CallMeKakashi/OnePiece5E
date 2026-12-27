@@ -26,7 +26,7 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 ## Description
 
-**Bessy Jr.** (table/STT sometimes **Bessie**) — infant **sea beast** raised as the pet and **living vessel** of **Bessy Sr.** (alias **Bubbles D. Clown**), a clown handler from the **Circle of Clowns** / **Ring of Clowns** traveling circus-slave trade (). Gargantuan hermit-crab sea beast (CR 5): swim/walk, **Crush** attach, claw knockdown, grapple **Bite**.
+**Bessy Jr.** (sometimes **Bessie**) — infant **sea beast** raised as the pet and **living vessel** of **Bessy Sr.** (alias **Bubbles D. Clown**), a clown handler from the **Circle of Clowns** / **Ring of Clowns** traveling circus-slave trade (). Gargantuan hermit-crab sea beast (CR 5): swim/walk, **Crush** attach, claw knockdown, grapple **Bite**.
 
 ## Role
 
@@ -34,7 +34,7 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 **Rescue:** **[[Midori]]** pulled **Bessy Jr.** from the **South Blue island** where ex-Admiral **[[Graff Bolt]]** was slain breaking up a covert slave ring ([[1478-03sun [Newspaper] Grand Line Tribune — Midday]]). Discord also lists the crab as **Midori's Friend** (Sea King-class companion).
 
-**Table play:** In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[B.O.B]] levitates [[Roma]] over the water, and [[Baptiste]], on B.O.B's prompt, wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
+In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[B.O.B]] levitates [[Roma]] over the water, and [[Baptiste]], on B.O.B's prompt, wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
 
 ## Personal Quests
 
@@ -50,7 +50,7 @@ Nothing established in play.
 
 ## Episode 13
 
-- Leaves with [[Graff Bolt]] and [[Melina Celeste]] ([[Session 013 — The Reaper|Episode 13]]). She later rejoins the crew (DM, 2026-12-25).
+- Leaves with [[Graff Bolt]] and [[Melina Celeste]] ([[Session 013 — The Reaper|Episode 13]]). She later rejoins the crew.
 
 ## Episode 29
 
@@ -63,6 +63,28 @@ Nothing established in play.
 ## Episode 34
 
 - Safe with the ships after Midori's death. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
+## Episode 42
+
+- Carries the crew's ship into [[West Town]] in her claws and runs off with it, sideways, into the forest ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Swims in front of the ship and then sleeps, exhausted. [[Baptiste]] wakes her to lift [[B.O.B]] and a net full of fish out of the sea. She eats kelp, not fish ([[Session 042 — A Somber Retreat|Episode 43]]).
+- [[Cade Tigor Cooper|Cade]] tells how she broke into a Marine ship near [[Yorktown]] and got him out ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is attacked by the tentacles of a sea monster, which the crew kills ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 46
+
+- Is dragged to [[Meridian Island]], tied up and shelled as a staged Sea King attack; one shot goes through a claw. [[Baptiste]] flies her out and breaks the dome with her ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Is set down in the [[Calm Belt]] behind the island, where she feels at home, and waits there for the crew ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 49
+
+- [[B.O.B]] fetches her from the [[Calm Belt]] and has her follow the crew under water to the Marine warship. He tells nobody ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Related
 

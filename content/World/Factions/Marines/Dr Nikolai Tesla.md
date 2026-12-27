@@ -43,15 +43,20 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 
 ## Episode 37
 
-- His mist splits the crew in the forest outside West Town with illusions and false voices, and a drone's red light blinks overhead as they get out (DM) ([[Session 036 — Lost in the Mist|Episode 37]]).
+- His mist splits the crew in the forest outside West Town with illusions and false voices, and a drone's red light blinks overhead as they get out ([[Session 036 — Lost in the Mist|Episode 37]]).
 
 ## Episode 38
 
 - Is not present; Simon presents the regenerating creatures in [[Ganymede]] and on the stranded airship as his work. His mist scanned the crew, and the forge there builds [[Mechanical Copy|mechanical copies]] from the result ([[Session 037 — A Spider's Tale|Episode 38]]).
 
+## Episode 42
+
+- Is the voice from [[Io]]. Calls [[Obsidian]] his creation and says that once "the red ring" is finished he will raise him to godhood ([[Session 041 — Impossible Odds|Episode 42]]).
+- Orders "Protocol C": the armour suits in [[West Town]] blow up to hide [[Mugen Industries|Mugen]]'s part, and a beam pulls Obsidian back. Obsidian resists ([[Session 041 — Impossible Odds|Episode 42]]).
+
 ## Episode threads
 
-- **Distraction operations** — **Airship crash:** **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** + **[[Carrion Stalker|Carrion Stalkers]]** (killed by [[B.O.B]], [[Roma]], [[Tray]]). **York Town mine:** **[[Cave Render|Cave Renders]]** (bred cannibals; killed by [[Thompson Caneheart]], [[Matthew -The Jack- Burgess|Jack]]). Meant to draw the party while island work goes unnoticed (sessions/transcripts pending).
+- **Distraction operations** — **Airship crash:** **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** + **[[Carrion Stalker|Carrion Stalkers]]** (killed by [[B.O.B]], [[Roma]], [[Tray]]). **York Town mine:** **[[Cave Render|Cave Renders]]** (bred cannibals; killed by [[Thompson Caneheart]], [[Matthew -The Jack- Burgess|Jack]]). Meant to draw the party while island work goes unnoticed.
 - Threatening Den Den Mushi contact; bounty hunters sent for Pasha.
 - **Fire Storm** — Mist form abducts [[Alice]] and [[Malphas]]; [[Calder Voss]] escapes ([[Episode 25 - Fire Storm]]).
 - **Callisto** — Research facility destroyed; survivors blame Blackhand; Mugen / Briggs spin ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]).

@@ -9,7 +9,7 @@ sources:
 
 ## Description
 
-Alive but unresponsive (DM), with a burnt and melted face and the [[Blackhand]] tattoo.
+Alive but unresponsive, with a burnt and melted face and the [[Blackhand]] tattoo.
 
 ## Role
 

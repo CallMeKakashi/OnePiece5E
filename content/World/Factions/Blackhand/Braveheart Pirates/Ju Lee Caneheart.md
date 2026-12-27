@@ -24,7 +24,7 @@ A girl about 4'3" who calls herself the mascot of the [[Braveheart Pirates]] (ca
 
 Mascot. Devil Fruit: [[Peto Peto no Mi]].
 
-Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obedience; she does it to animals and tried it on [[Roma]], who failed. She kicks [[Tray]] across a room for pulling her hand away. [[Thompson Caneheart]] warns newcomers to be careful of her. The source of the power was not named at the table.
+Treats everyone as a pet. A pat on the head forces a Wisdom save and compels obedience; she does it to animals and tried it on [[Roma]], who failed. She kicks [[Tray]] across a room for pulling her hand away. [[Thompson Caneheart]] warns newcomers to be careful of her. The source of the power is not known.
 
 ## Personal Quests
 
@@ -57,6 +57,31 @@ Saved as a baby from a raid by Shu, who named her; freed with Shu and [[Tray]] b
 ## Episode 40
 
 - Is hidden in [[Crunch]]'s shell in the [[West Town]] bar. Crunch carries her off underground, wrapped in a cloth ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 42
+
+- Screams for [[Mira the Unbreakable|Mira]], [[Tray]] and Thompson from [[Crunch]]'s head at a farm in [[West Town]]. Her fruit's power takes hold of [[Roma]] from a distance. [[Baptiste]] calms her down and catches a dart aimed at her ([[Session 041 — Impossible Odds|Episode 42]]).
+- Comes back when Baptiste calls, lays her head on the unconscious [[Goro]] and says he is hurt, scared and looking for his friends. Takes him underground with Crunch, against the crew's doubts ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Comes aboard the crew's ship with [[Crunch]] and [[Goro]]. Has a rough time, and [[Linus Marrow|Linus]] puts her to sleep ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Is carried away asleep by [[Baptiste]], so that she does not see [[Mira the Unbreakable|Mira]] without breath. Later tells him about her training with [[Luu|Lou]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+
+## Episode 45
+
+- Plays the noble lady whose guards the crew pretend to be, and gets them past the guards of [[Meridian Island]] ([[Session 044 — Odds on Roma|Episode 45]]).
+
+## Episode 46
+
+- Is poisoned with Sea King venom at the dojo on [[Meridian Island]] and held with a blade at her neck by [[Jay and May|May]]. [[Luna]] heals her. Remembers only that [[Thompson Caneheart|Thompson]] was arguing with somebody. Stays on the ship and plays with Luna ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 49
+
+- Makes [[Cade Tigor Cooper|Cade]] a necklace of shells for his birthday ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Build template (Foundry)
 

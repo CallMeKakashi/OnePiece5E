@@ -49,7 +49,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 8
 
-- On ship during crew-ranking tournament; watches bracket fights with [[Chloe]] (end of recording).
+- On ship during crew-ranking tournament; watches bracket fights with [[Chloe]].
 
 ## Episode 9
 
@@ -70,11 +70,11 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 32
 
-- Is found legless in the crate (Simon's doing; DM), survives the explosion and fights alongside the crew ([[Session 032 — Spider's Head|Episode 32]]).
+- Is found legless in the crate (Simon's doing), survives the explosion and fights alongside the crew ([[Session 032 — Spider's Head|Episode 32]]).
 
 ## Episode 33
 
-- Walls off pursuers from B.O.B's back. Simon came for Daniel because Daniel turned Simon's people against him (DM) ([[Session 033 — In the wild|Episode 33]]).
+- Walls off pursuers from B.O.B's back. Simon came for Daniel because Daniel turned Simon's people against him ([[Session 033 — In the wild|Episode 33]]).
 
 ## Episode 34
 
@@ -99,6 +99,14 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 ## Episode 41
 
 - Is not seen; his black cocoon is gone from the bar ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Is still missing. [[Thompson Caneheart|Thompson]] says that Daniel kept apologising during the stabbing ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Is still missing. He was not with [[Zim]] and the families on the *Omerta* either ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

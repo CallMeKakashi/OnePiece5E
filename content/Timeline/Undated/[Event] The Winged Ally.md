@@ -23,7 +23,7 @@ related_events:
 
 # The Winged Ally
 
-Play events from **Episode 2** (recording). In-world date not pinned — see [[Dates]].
+Events of **Episode 2**. In-world date not pinned — see [[Dates]].
 
 ## Beats
 

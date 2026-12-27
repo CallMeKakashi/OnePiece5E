@@ -30,7 +30,15 @@ Nothing established in play.
 
 ## Episode 40
 
-- Is in the [[West Town]] bar with the other families. Likely the man in the blue coat (DM) who calms [[Limonte Russo|Limonte]] down and persuades [[Amareno Capone|Amareno]] to let the crew move around ([[Session 039 — Paint it Black|Episode 40]]).
+- Is in the [[West Town]] bar with the other families. Likely the man in the blue coat who calms [[Limonte Russo|Limonte]] down and persuades [[Amareno Capone|Amareno]] to let the crew move around ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Episode 42
+
+- Fights suits of armour at a farm and carries [[Tequila Guiseppi|Tequila]] to safety. Wants [[Ju Lee Caneheart|Julie]] knocked out. Gives [[Matthew -The Jack- Burgess|Jack]] [[Limonte Russo|Limonte]]'s gun, because Limonte has seemed off ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Gives [[B.O.B]] a polearm handle for his two hand axes, and a glove, free of charge. [[Matthew -The Jack- Burgess|Jack]] puts his gun on the table and asks what he got out of all this ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

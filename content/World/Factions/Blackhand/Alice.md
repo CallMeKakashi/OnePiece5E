@@ -37,7 +37,7 @@ Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 
 ## Leads
 
-- **G-45** ([[Episode 06 - Hallow's End]], ~00:51): when [[Malphas]] asks about his sister, the answer points to G-45, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. She was held at, or passed through, G-45 (DM, 2026-09-26).
+- **G-45** ([[Episode 06 - Hallow's End]], ~00:51): when [[Malphas]] asks about his sister, the answer points to G-45, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. She was held at, or passed through, G-45.
 
 - **White-haired, red-eyed flyer** ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]): [[Zim]] reports that when [[Droven Calligos]] attacked a North Blue Marine post, someone saw another flying devil fruit user with white hair and red eyes. [[Malphas]] believes it was Alice (a lead, not confirmed).
 
@@ -49,7 +49,7 @@ Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 ## Episode 25
 
 - The flying figure that burned the Marine warship, there to help Droven. Reunites with [[Malphas]] on the sinking ship and recognises him in his hybrid form. A Marine sniper's shots hit her (6, then 56). Her Conqueror's Haki knocks out the whole ship but Malphas and Tigor. Aboard the crew's ship she says she has a lead on "that code guy" and warns of "the doctor", then is taken with Malphas by Nikolai's mist ([[Session 025 — Fire Storm|Episode 25]]).
-- Tells Malphas that the Doctor has already experimented on them. Will return, with Malphas, near the end of the campaign (DM, 2026-12-25) ([[Session 025 — Fire Storm|Episode 25]]).
+- Tells Malphas that the Doctor has already experimented on them. ([[Session 025 — Fire Storm|Episode 25]]).
 
 ## Episode 39
 

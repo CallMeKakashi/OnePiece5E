@@ -22,7 +22,7 @@ related_events:
 
 ## Status
 
-Lost: it was aboard the crew's first ship when that ship sailed off from [[Callisto]] ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]; DM, 2026-10-01).
+Lost: it was aboard the crew's first ship when that ship sailed off from [[Callisto]] ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Related
 

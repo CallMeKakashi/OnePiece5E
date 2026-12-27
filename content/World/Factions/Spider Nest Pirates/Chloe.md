@@ -40,7 +40,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 9
 
-- Recognizes [[Informant (Loguetown)]] during confrontation on deck ("This one").
+- Recognizes Informant (Loguetown) during confrontation on deck ("This one").
 
 ## Episode 10
 
@@ -50,6 +50,10 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 - Present in the Spider's Nest nightmare with [[Daniel]] and [[Ben]]. At [[W.G.A.R.]] she stays aboard ship ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - [[Roma]] wakes everyone from the nightmare by hitting her in the head ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+
+## Episode 44
+
+- Is on board the ship that takes [[Simon The One Armed Tyrant|Simon]] away ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 

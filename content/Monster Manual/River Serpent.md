@@ -24,7 +24,7 @@ Usually hibernating and laying low in deeper wall-burrows until the cycle turns 
 ## Appearances
 
 - [[Session 033 — In the wild|Session 33]] — giant many-eyed serpents hunt the tunnels; [[Session 034 — Linus' Hunch|Session 34]] — [[Tray]] kills two snakes.
-- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session Prep - The Light Beyond the Horizon|Session 28]]**). Add `[[Sessions/…]]` if a serpent wakes during a return delve.
+- **Brook Town ravine / cave system** — Ecology note; **not confirmed on table** in the **[[Ashscale Basilisk|Ashscale Basilisk]]** fight (**[[Session Prep - The Light Beyond the Horizon|Session 28]]**). Add `…` if a serpent wakes during a return delve.
 - **[[Session 025 — Juniper Islands|Juniper Islands prep]]** — region reference.
 
 ## Related

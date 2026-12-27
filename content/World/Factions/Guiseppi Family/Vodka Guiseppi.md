@@ -44,6 +44,18 @@ Nothing established in play.
 
 - Rows the crew and the last dock hostages away, drops the crew at a forest with a map and takes the hostages back ([[Session 036 — Lost in the Mist|Episode 37]]).
 
+## Episode 42
+
+- Comes to [[West Town]] invisible on the crew's ship. With [[Linus Marrow|Linus]] she raises a bubble around ship and crab that lets a slash pass straight through ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Was fired on by a Marine ship near [[Yorktown]] ([[Cade Tigor Cooper|Cade]]'s account). Helps [[Linus Marrow|Linus]] below deck on the crew's ship ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- Collapses from [[Simon The One Armed Tyrant|Simon]]'s Haki. [[Linus Marrow|Linus]] treats her, and she should recover ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:10 UTC*

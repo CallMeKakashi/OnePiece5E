@@ -21,7 +21,7 @@ foundry_live_slug: "giant-crab"
 
 ## Appearances
 
-- **Unused** — add `[[Sessions/…]]` when first deployed.
+- **Unused** — add `…` when first deployed.
 
 ## Related
 

@@ -44,6 +44,15 @@ Nothing established in play.
 
 - Is under the black serum, with black veins on her neck and arms, and hunts [[Queen]] through a broken building. Her gaze works only if she makes eye contact. [[Baptiste]] covers her in darkness, and the fight begins ([[Session 040 — My Foe|Episode 41]]).
 
+## Episode 42
+
+- Fights with a glass eye that petrifies even in the dark, an ooze of acid, healing potions and a disguise as [[Queen]]. [[Baptiste]] knocks her out; the black veins fade as she bleeds ([[Session 041 — Impossible Odds|Episode 42]]).
+- Wakes when [[B.O.B]] gives her a potion: "They poisoned me", through a puncture in the neck. Queen takes her to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 44
+
+- Is asked by [[Baptiste]] for a Blood Fury tattoo ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Capone Family]]

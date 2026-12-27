@@ -26,7 +26,7 @@ related_events:
 
 ## Beats
 
-1. **Trap** — Simon sets off an explosion in the warehouse; he had sealed [[Daniel]] in the crate and taken Daniel's legs (DM).
+1. **Trap** — Simon sets off an explosion in the warehouse; he had sealed [[Daniel]] in the crate and taken Daniel's legs.
 2. **Caves** — The crew falls into a ravine and is split, fighting lampreys, a burrowing [[Ravine Scylla]], vultures and scorpions.
 3. **Roma** — Training near [[Yorktown]], [[Roma]] nearly kills [[Kara (Mink)|Kara]], stops and heals Kara.
 

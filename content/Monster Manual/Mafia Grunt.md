@@ -21,7 +21,7 @@ foundry_live_slug: "mafia-grunt"
 
 ## Appearances
 
-- **Guiseppi / Juniper arcs** — add `[[Sessions/…]]` when a session fight uses this token.
+- **Guiseppi / Juniper arcs** — add `…` when a session fight uses this token.
 
 ## Related
 

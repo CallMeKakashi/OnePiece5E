@@ -12,7 +12,7 @@ publish: true
 
 ## Episode 9
 
-- [[Zim]] leaves the crew for Loguetown in [[Daniel Coyle|Daniel]]'s lifeboat ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
+- [[Zim]] leaves the crew for Loguetown in Daniel's lifeboat ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]).
 
 ## Sessions
 

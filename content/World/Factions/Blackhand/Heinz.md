@@ -9,7 +9,7 @@ sources:
 
 ## Description
 
-A cook with a cheerful smile and dumb dad jokes. Alive but unresponsive (DM), with a burnt and melted face and the [[Blackhand]] tattoo.
+A cook with a cheerful smile and dumb dad jokes. Alive but unresponsive, with a burnt and melted face and the [[Blackhand]] tattoo.
 
 ## Role
 

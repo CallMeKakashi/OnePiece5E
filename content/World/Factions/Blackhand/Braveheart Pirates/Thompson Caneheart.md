@@ -23,7 +23,7 @@ foundry_live_slug: "thompson"
 
 Vice captain. Related: [[Tray]], [[Ju Lee Caneheart]], [[Blackhand Cane]] family name.
 
-**Table play:** Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Matthew -The Jack- Burgess|Jack]] (Nikolai distraction; transcript pending).
+Slew **[[Cave Render|Cave Renders]]** in the York Town abandoned mine with [[Matthew -The Jack- Burgess|Jack]] (Nikolai distraction).
 
 ## Personal Quests
 
@@ -44,12 +44,12 @@ Nothing established in play.
 ## Episode 27
 
 - Hands out Mira's orders: Bob and Roma to the Westtown crash with Tray, and Jack to a Brooktown cave. In the cave he kills crawlers with his fists, is dragged off by a palm-covered creature and hung in slime, and collapses a wall to get out. Later hears Bob's report and says Tray thinks nothing can happen to him as long as Mira is around, but "the old man" and Goro are gone ([[Session 027 — Testing Tempers|Episode 27]]).
-- Warns Bob not to trust Jack just yet, and says he has known Tray since they were kids (DM, 2026-12-25) ([[Session 027 — Testing Tempers|Episode 27]]).
+- Warns Bob not to trust Jack just yet, and says he has known Tray since they were kids ([[Session 027 — Testing Tempers|Episode 27]]).
 
 ## Episode 29
 
 - Admits breaking the cave pin to test Jack, trains him and offers a truce, then watches his call with suspicion ([[Session 029 — Realizing your Power|Episode 29]]).
-- Knows about Ace (DM, 2026-12-25) ([[Session 029 — Realizing your Power|Episode 29]]).
+- Knows about Ace ([[Session 029 — Realizing your Power|Episode 29]]).
 
 ## Episode 30
 
@@ -74,6 +74,36 @@ Nothing established in play.
 ## Episode 41
 
 - Disappears from the bar while [[Tray]] is fighting. The crew finds him unconscious against a wall, next to [[Queen]]'s fight with [[Zenzara]]. [[Baptiste]] has his sword ([[Session 040 — My Foe|Episode 41]]).
+
+## Episode 42
+
+- Comes to when [[Baptiste]] gives him the red ink. Says that [[Daniel]] kept apologising while stabbing him. Meditates until his wounds close, then sends [[Ju Lee Caneheart|Julie]] away ([[Session 041 — Impossible Odds|Episode 42]]).
+- Catches [[Mira the Unbreakable|Mira]] when [[Obsidian]] throws her down, and loses all hope trying to stop the bleeding. [[Matthew -The Jack- Burgess|Jack]] saves him from [[Heathcliff|Cole Heathcliff]]'s slash. Escapes on the crew's ship ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Helps [[Linus Marrow|Linus]] with the operations. Fears that [[Mira the Unbreakable|Mira]] will not pull through until [[Roma]] grabs him by the collar; thanks him and falls asleep ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 46
+
+- Lets [[Jay and May|Jay]] beat him at the dojo on [[Meridian Island]], because Jay and [[Jay and May|May]] have promised to leave them alone afterwards. Jay calls him "Shu". [[Baptiste]] and [[Roma]] get him out ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Tells the crew how he met [[Mira the Unbreakable|Mira]]. Jay and May are his cousins, and his uncle leads the pirates that Andrew Crowe has hired as his Elite Guard. Wishes that he had not left them alive ([[Session 045 — Shatter the Dome|Episode 46]]).
+
+## Episode 47
+
+- Has a bounty of 250 million bellies. Hears from [[Hawthorne]] that his uncle [[Shin]] is with [[Andrew Crowe]], and goes into [[Crowe's Manor]] as a prisoner to close that book ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Tells [[Baptiste]] to leave the family to him and [[Tray]]. They **kill and behead Shin, [[Jay and May|Jay]] and [[Jay and May|May]]** with his cursed blade. Their souls are trapped with the people whom they made him kill for them ([[Session 046 — Into the Lion's Den|Episode 47]]).
+
+## Episode 48
+
+- Brings the heads of [[Shin]], [[Jay and May|Jay]] and [[Jay and May|May]] in a bag. He has to take them, and the blade, to a very specific place to be done with his family ([[Session 047 — Unleash the Beast|Episode 48]]).
+- Calms [[Roma]] down with his breathing training ([[Session 047 — Unleash the Beast|Episode 48]]).
+
+## Episode 49
+
+- Gives [[Cade Tigor Cooper|Cade]] a pocket knife. Joins the four on the heist, although he thinks that it is too easy. The sword on his back is missing ([[Session 049 — Beware the Cross|Episode 49]]).
+- Is wounded by [[Baptiste]] and [[B.O.B]], who are under the song of the Marine lieutenant. **Knocks her out** with his palm, which ends the fight ([[Session 049 — Beware the Cross|Episode 49]]).
+- Gets her rapier and her dagger from Baptiste ([[Session 049 — Beware the Cross|Episode 49]]).
 
 ## Build template (Foundry)
 

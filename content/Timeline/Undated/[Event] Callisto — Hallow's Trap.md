@@ -27,7 +27,7 @@ related_events:
 
 # Callisto — Hallow's Trap
 
-Unrecorded session on [[Callisto]], known only from the DM's account; see [[Session 005.5 — Callisto]]. It follows [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]] and leads straight into [[Timeline/Undated/[Event] Hallow's End]].
+On [[Callisto]]; see [[Session 005.5 — Callisto]]. It follows [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]] and leads straight into [[Timeline/Undated/[Event] Hallow's End]].
 
 ## Beats
 
@@ -40,5 +40,5 @@ Unrecorded session on [[Callisto]], known only from the DM's account; see [[Sess
 
 ## Evidence
 
-- [[Session 005.5 — Callisto]] (DM account, no transcript)
+- [[Session 005.5 — Callisto]]
 - Recap at the start of [[Episode 06 - Hallow's End]]

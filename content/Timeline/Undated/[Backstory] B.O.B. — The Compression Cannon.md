@@ -12,7 +12,7 @@ related_events:
 
 # B.O.B. — The Compression Cannon
 
-Young Bob and [[Ronan]] at the Scholars' Guild: an experimental compression cannon misfires straight up, and Bob improvises a steel-plate ramp and piston "suspension system" to save the machine, with Ronan bracing the plate beside him. Short story by player Xenos.
+Young Bob and [[Ronan]] at the Scholars' Guild: an experimental compression cannon misfires straight up, and Bob improvises a steel-plate ramp and piston "suspension system" to save the machine, with Ronan bracing the plate beside him.
 
 ---
 

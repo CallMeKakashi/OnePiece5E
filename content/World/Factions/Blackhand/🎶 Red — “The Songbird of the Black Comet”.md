@@ -215,6 +215,10 @@ Red blacks out — memory fractured ever since.
 
 - Gets into the bank alone using Halward's keys and secures Bramble's chest from the director's cabin without opening it, along with a small diary. Throws the diary at [[Serica Corven]] as a peace offering, and later drops the chest to stop the fight ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
+## Episode 44
+
+- Is not present. [[Simon The One Armed Tyrant|Simon]] leaves a bounty poster of Red on the crew's sail and gives them one month to reach [[Krake's Maw]] ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## 🧠 Meta Notes (Mechanics)
 
 - **System:** DnD 5e

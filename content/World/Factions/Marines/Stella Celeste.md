@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-One of the "Tragic Three" of the Unity War, deceased. Shares a surname with [[Melina Celeste]], and the relationship is not yet confirmed at the table.
+One of the "Tragic Three" of the Unity War, deceased. Shares a surname with [[Melina Celeste]], and the relationship is not confirmed.
 
 ## Role
 

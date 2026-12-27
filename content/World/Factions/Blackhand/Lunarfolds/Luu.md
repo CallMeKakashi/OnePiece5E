@@ -43,6 +43,18 @@ Nothing established in play.
 
 - Wins the Battle of Beasts in the [[Davy Back Fight]] ([[Session 019 — The Walking Dead|Episode 19]]).
 
+## Episode 42
+
+- Runs to [[Baptiste]] and grows as big as [[Bessy Jr]], tears the last flying suits of armour apart and shrinks back to normal in his arms ([[Session 041 — Impossible Odds|Episode 42]]).
+
+## Episode 43
+
+- Sleeps at [[Baptiste]]'s feet. [[Cade Tigor Cooper|Cade]] tells how he and [[Linus Marrow|Linus]] met: Lou had grown almost as big as [[Bessy Jr|Bessie]], with Linus on his back, and had started running as if he had heard something ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Episode 44
+
+- [[Baptiste]] asks [[Ju Lee Caneheart|Julie]] about his training and hears his side as well. Watches over [[Goro]] with Baptiste ([[Session 043 — Dinner with the Families|Episode 44]]).
+
 ## Related
 
 - [[Lunarfolds]]
