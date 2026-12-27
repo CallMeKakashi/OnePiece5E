@@ -4,7 +4,7 @@ status: draft
 publish: true
 ---
 
-Revolutionary group from [[Decibella Kingdom]] fighting against the [[Soundless 5]]'s oppressive silence regime.
+Revolutionary group from [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]] fighting against the [[World/Factions/Soundless 5/index|Soundless 5]]'s oppressive silence regime.
 
 ## Members
 
@@ -14,7 +14,7 @@ Revolutionary group from [[Decibella Kingdom]] fighting against the [[Soundless 
 
 ## Overview
 
-The Decibella Revolutionary is a resistance movement operating within [[Decibella Kingdom]], opposing the enforced silence imposed by the ruling [[Soundless 5]]. Members operate from hidden bases in the slums, using music and sound as acts of defiance. Their fight is existential — sound itself is rebellion.
+The Decibella Revolutionary is a resistance movement operating within [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], opposing the enforced silence imposed by the ruling [[World/Factions/Soundless 5/index|Soundless 5]]. Members operate from hidden bases in the slums, using music and sound as acts of defiance. Their fight is existential — sound itself is rebellion.
 
 ## Episode 16
 

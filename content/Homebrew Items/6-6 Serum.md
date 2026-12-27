@@ -11,7 +11,7 @@ aliases:
 
 ## Description
 
-Infinity-symbol vials that turn users into feral hybrids, linked to [[Mugen Industries]].
+Infinity-symbol vials that turn users into feral hybrids, linked to [[World/Factions/Mugen Industries/index|Mugen Industries]].
 
 ## Sessions
 

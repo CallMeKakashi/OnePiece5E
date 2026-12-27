@@ -1,9 +1,9 @@
 ---
 publish: true
 type: journal
-crew: "[[Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Day 3
-location: "[[Driftroot Isle]] — bandit outpost, Driftwood outskirts"
+location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — bandit outpost, Driftwood outskirts"
 created: 2025-12-21
 status: canon
 tags:

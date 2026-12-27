@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Retired Admiral of the Marines.
 
 ## Role
 
-Retired Admiral of the [[Marines]].
+Retired Admiral of the [[World/Factions/Marines/index|Marines]].
 
 ## Personal Quests
 

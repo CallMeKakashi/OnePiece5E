@@ -20,7 +20,7 @@ related_events:
 
 # Clown Tricks
 
-The crew finishes the [[Circle of Clowns]] aboard their ship, wins over the Sea King [[Bessy Jr|Bessie Jr]]'s handler, and bluffs a slave-trade contact (Episode 12).
+The crew finishes the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] aboard their ship, wins over the Sea King [[Bessy Jr|Bessie Jr]]'s handler, and bluffs a slave-trade contact (Episode 12).
 
 ## Beats
 
@@ -30,7 +30,7 @@ The crew finishes the [[Circle of Clowns]] aboard their ship, wins over the Sea 
 4. **Giggles** — questioned, then killed by the crew.
 5. **The call** — a slave-trade contact answers the den den mushi; Baptiste impersonates Bubbles asking for a reward. Told to bring the slaves to South Blue.
 6. **Rest and return** — long rest on Bessie Jr's back mid-ocean, then back to W.G.A.R., where the Spider's Nest has already left.
-7. **Scorpion Unit** — the [[Shadow Guild]] pair attack; [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]] and [[Esper Grimrose]] is captured.
+7. **Scorpion Unit** — the [[World/Factions/Shadow Guild/index|Shadow Guild]] pair attack; [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]] and [[Esper Grimrose]] is captured.
 
 ## Evidence
 

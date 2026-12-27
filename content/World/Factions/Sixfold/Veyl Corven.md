@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sixfold]]"
+faction: "[[World/Factions/Sixfold/index|Sixfold]]"
 status: draft
 publish: true
 sources:
@@ -18,11 +18,11 @@ foundry_live_slug: "veyl-corven"
 
 ## Description
 
-Sixfold operative at [[Spirit Cliff]] (transcript: "Whale" / Wyll). Sibling of [[Serica Corven]]. **Speed-Speed** user — extreme movement; carries allies and presses fights at high velocity. Early transcripts misheard phasing (that is [[Linus Marrow]]'s [[Phezu Phezu no Mi]]). Bounty poster **redacted** in Episode 3.
+Sixfold operative at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (transcript: "Whale" / Wyll). Sibling of [[Serica Corven]]. **Speed-Speed** user — extreme movement; carries allies and presses fights at high velocity. Early transcripts misheard phasing (that is [[Linus Marrow]]'s [[Phezu Phezu no Mi]]). Bounty poster **redacted** in Episode 3.
 
 ## Role
 
-[[Sixfold]] operative. Founding member of the [[Motley Crew]]. Ranked **3rd** on crew ladder after tournament.
+[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Ranked **3rd** on crew ladder after tournament.
 
 Devil Fruit: [[Soku Soku no Mi]].
 
@@ -32,13 +32,13 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. Sent by [[Linus Marrow]] to observe the crew at Spirit Cliff.
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative. Sent by [[Linus Marrow]] to observe the crew at Spirit Cliff.
 
 ## Episode 3
 
 - Marketplace altercation after party fights marines; parley with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s crew.
 - Sent by [[Linus Marrow]] to "test the waters"; declines helping with casino drink swap.
-- Speaks of a [[Sixfold]] treaty ("we can't kill him"), terms unknown ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Speaks of a [[World/Factions/Sixfold/index|Sixfold]] treaty ("we can't kill him"), terms unknown ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
 
@@ -52,11 +52,11 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Session 005.5
 
-- Meets the party on [[Callisto]] with [[Serica Corven]]; cut off in the Spider ambush and fights [[Ben]], then crashes into the Core from above with him beaten ([[Session 005.5 — Callisto]]).
+- Meets the party on [[World/World Map/Grand Line/Callisto/index|Callisto]] with [[Serica Corven]]; cut off in the Spider ambush and fights [[Ben]], then crashes into the Core from above with him beaten ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
-- Carries [[Roma]] / [[B.O.B]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[Lunarfolds]] "for the time being".
+- Carries [[Roma]] / [[B.O.B]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] "for the time being".
 
 ## Episode 8
 
@@ -91,8 +91,8 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative. 
 
 ## Related
 
-- [[Sixfold]]
-- [[Motley Crew]]
+- [[World/Factions/Sixfold/index|Sixfold]]
+- [[World/Factions/Motley Crew/index|Motley Crew]]
 - [[Serica Corven]]
 - [[Linus Marrow]]
 ## Foundry build (bb-rehearsal)

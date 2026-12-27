@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 status: draft
 publish: true
 sources:
@@ -18,7 +18,7 @@ foundry_live_slug: "ju-lee"
 
 ## Description
 
-A girl about 4'3" who calls herself the mascot of the [[Braveheart Pirates]] (called "Julie" in earlier session notes). Rides and commands [[Crunch]], the armadillo-porcupine sea beast.
+A girl about 4'3" who calls herself the mascot of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] (called "Julie" in earlier session notes). Rides and commands [[Crunch]], the armadillo-porcupine sea beast.
 
 ## Role
 

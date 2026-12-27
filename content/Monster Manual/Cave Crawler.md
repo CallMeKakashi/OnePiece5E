@@ -21,7 +21,7 @@ Blind creature of the [[Brooktown Cave]] that hunts by sound.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

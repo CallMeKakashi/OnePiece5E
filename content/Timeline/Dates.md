@@ -14,7 +14,7 @@ In-world date anchors (approximate unless a timeline entry pins finer precision)
 ## 1476
 
 - **Motley Crew** — ~2 months before the Virellis incident; pinned: [[1476-01moon [Backstory] The Birth of the Motley Crew]]
-- **[[Virellis Kingdom|Virellis]] incident** (Aralia Cindross) — 1476; month TBD
+- **[[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] incident** (Aralia Cindross) — 1476; month TBD
 
 ## 1477
 

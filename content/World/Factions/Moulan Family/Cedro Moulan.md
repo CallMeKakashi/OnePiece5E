@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Moulan Family]]"
+faction: "[[World/Factions/Moulan Family/index|Moulan Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Current boss of the Moulan Family.
 
 ## Role
 
-Current boss of the [[Moulan Family]]; part of the West Blue assault party. Attended the [[Royal Flush Gang]]'s poker-table meeting at the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
+Current boss of the [[World/Factions/Moulan Family/index|Moulan Family]]; part of the West Blue assault party. Attended the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting at the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 
 Workshop stat spec (build template, not the live sheet): Rogue (Ringmaster) 12, CR 8; Noble background, Captain role — `op5e/dev/generate-foundry-actor/specs/cedro-spec.json`.
 
@@ -42,5 +42,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Moulan Family]]
+- [[World/Factions/Moulan Family/index|Moulan Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

@@ -17,7 +17,7 @@ related_world:
 
 # Rings of Aegir
 
-Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[Spirit Cliff]] arc for research. [[Linus Marrow]] is the primary investigator and uses the Armada as a workspace / information hub.
+Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] arc for research. [[Linus Marrow]] is the primary investigator and uses the Armada as a workspace / information hub.
 
 ## Known so far
 
@@ -29,7 +29,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 - There are **five** rings (DM, 2026-10-01). Two are now worn by [[Baptiste]] (ring finger and pinky): **Kirro's black ring**, which Baptiste carried, and **the ring [[Malphas]] and [[B.O.B]] brought from the North Blue** (taken by [[Droven Calligos]] from Kanto's chest in [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]). They were kept together in [[Veyl Corven]]'s blue box, where they joined end to end like an infinity symbol.
 - In [[Session 010 — Sea of Nightmares|Episode 10]] they glowed purple and fed shared nightmares to everyone aboard. Bob's theory: the rings feed on emotions, objects or memories; a dreamer wakes only by willingly dying in the dream or by someone breaking the cycle. Identify returned the whisper "connect the strings".
 - Once worn they latch on and can't be pulled off. Their **patron** claims the wearer: "I became your patron as soon as you put those rings on." It wants its **vessel** found, itself revived, and the rest of the rings gathered.
-- *DM note*: the patron is **Aegir** (the party learns the name later). It once possessed **Cecil Cindross** of [[Virellis Kingdom|Virellis]] through a single ring.
+- *DM note*: the patron is **Aegir** (the party learns the name later). It once possessed **Cecil Cindross** of [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] through a single ring.
 - Wearer effects: see [[Baptiste]] and [[Session 010 — Sea of Nightmares#Loot & changes]].
 
 ## Open questions
@@ -44,7 +44,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 
 ## Episode 39
 
-- All three rings slide off [[Baptiste]] when he breaks [[Aegir]]'s domain with his will. He keeps them hidden ([[Session 038 — Ganymede Trials|Episode 39]]).
+- All three rings slide off [[Baptiste]] when he breaks [[World/Factions/Aegir/index|Aegir]]'s domain with his will. He keeps them hidden ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
 
@@ -60,7 +60,7 @@ Black ring(s) recovered from [[Kirro King]]’s hideout and carried into the [[S
 
 ## Episode 45
 
-- [[B.O.B]] warns [[Baptiste]] that the dragon of Kanto ([[Shadow Guild]]) can sniff the rings out, even when they are hidden ([[Session 044 — Odds on Roma|Episode 45]]).
+- [[B.O.B]] warns [[Baptiste]] that the dragon of Kanto ([[World/Factions/Shadow Guild/index|Shadow Guild]]) can sniff the rings out, even when they are hidden ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Episode 46
 

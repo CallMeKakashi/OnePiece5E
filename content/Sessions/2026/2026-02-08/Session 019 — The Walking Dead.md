@@ -19,19 +19,19 @@ aliases:
 ## TL;DR
 
 - The [[Davy Back Fight]] for [[Dravos]] ends with the crew winning all three games. Game 1, the three-on-three, began in S18 with Bob beating Facade and ends with [[B.O.B]] beating [[Shako]] and [[Roma]] beating [[Malak Samum]]; [[Luu]] wins the Battle of Beasts, and [[Baptiste]] knocks out [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] in round 1.
-- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[Marines]], and Dravos agrees to work with the crew for now.
+- [[Malphas]] and Baptiste find Dravos in the forest. Baptiste learns his brother is [[Droven Calligos|Droven]], held by the [[World/Factions/Marines/index|Marines]], and Dravos agrees to work with the crew for now.
 - Roma tries to take [[Riff Sin]] along in a barrel; Baptiste makes it conditional on finding the surviving twin. Roma and Bob chase her trail to the sea and lose it. The crew leaves at sunrise.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
-- [[Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
-- [[Decibella Kingdom|Decibella]]: [[Riff Sin]]
+- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
+- [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]]: [[Riff Sin]]
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
 
 ## Where/When
 
-[[Decibella Kingdom]], the arena and then the forest, directly after [[Session 018 — Gentle Giant Pirates|S18]]. The night before the crew sails.
+[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], the arena and then the forest, directly after [[Session 018 — Gentle Giant Pirates|S18]]. The night before the crew sails.
 
 ## Actual play outcomes
 
@@ -43,7 +43,7 @@ aliases:
    - **Battle of Beasts.** [[Luu]], Baptiste's wolf cub, wins the race; Fenris's monkey passes out. Roma accuses the other side of cheating with a banana.
    - **Baptiste vs Fenris.** Baptiste uses Haste, a clone, his astral arm, Stunning Strike and his elemental domain. The first punch that lands knocks Fenris out in round 1.
 2. **Aftermath.**
-   - Baptiste tells Fenris to get stronger before going after [[Cline The Plague|Cline]]; anything to do with the [[Sixfold]] is going to be difficult.
+   - Baptiste tells Fenris to get stronger before going after [[Cline The Plague|Cline]]; anything to do with the [[World/Factions/Sixfold/index|Sixfold]] is going to be difficult.
    - Bob talks to [[Facade]], who cannot remember the name of the person who mended him after the blowup. It means nothing to Bob; they part as "brothers from different mothers" and the handshake leaves bad-smelling blood on Bob's hand.
    - Baptiste gives the people of Decibella a farewell speech.
 3. **Dravos.** Malphas and Baptiste find him in the forest. Baptiste calls Mira, who gives him free rein, and learns Dravos's brother is [[Droven Calligos|Droven]], captured by the Marines. Dravos is told Droven is alive and the crew means to free him. He agrees to work with the crew for now. The crew plans to leave at sunrise.
@@ -64,7 +64,7 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - **Dravos**: works with the crew for now, to reach Droven in the North Blue. **Resolved** ([[Session 025 — Fire Storm|S25]]): Droven is freed.
-- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on [[Noosehold]] and [[Calder Voss|Voss]] says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): [[Linus Marrow|Linus]] and Dravos free him.
+- **Droven**: held by the Marines; his execution is in two weeks. In [[Session 021 — House of Justice|S21]] the Marines are building his gallows on [[World/World Map/Grand Line/Noosehold/index|Noosehold]] and [[Calder Voss|Voss]] says it is next week. **Resolved** ([[Session 025 — Fire Storm|S25]]): [[Linus Marrow|Linus]] and Dravos free him.
 - **[[Lady Soefra Anthem|Soefra]]**: escaped; the trail ended at sea, so she is still loose and probably has some Anthem troops.
 - **Riff**: stays on Decibella; Roma's attempt to take him is closed unless the twin is found.
 - **Facade's creator**: Facade cannot recall the name of whoever mended him after the blowup.

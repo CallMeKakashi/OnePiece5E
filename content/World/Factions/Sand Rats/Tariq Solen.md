@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sand Rats]]"
+faction: "[[World/Factions/Sand Rats/index|Sand Rats]]"
 status: draft
 publish: true
 foundry_actor_id: "Ngqk76KZRUQzmX3p"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Sand Rats]]
+- [[World/Factions/Sand Rats/index|Sand Rats]]
 
 ## Live sheet (Foundry)
 

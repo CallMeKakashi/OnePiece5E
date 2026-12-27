@@ -20,7 +20,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Droven Calligos]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/suraimu-suraimu-no-mi.webp|registry-image]]
 
@@ -41,7 +41,7 @@ Campaign-registered **Logia** devil fruit (**Slime-Slime**). Current eater: [[Dr
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass logia intangibility and slime defenses where noted in session.
 - **Elemental body** — logia intangibility unless struck with haki or countered by the element.
 

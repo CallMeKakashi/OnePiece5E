@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
@@ -26,7 +26,7 @@ A young Lunarian man with black wings and burning eyes. His movements carry the 
 
 ## Role
 
-Lunarian fighter and member of the [[Lunarfolds]]. Sails under [[Blackhand Cane]]. Newspaper coverage of Spirit Cliff: [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]].
+Lunarian fighter and member of the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]. Sails under [[Blackhand Cane]]. Newspaper coverage of Spirit Cliff: [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]].
 
 Devil Fruit: [[Uchu Uchu no Mi]].
 
@@ -128,11 +128,11 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 ## Episode 2
 
-- Recruited at the [[Ambercrest]] docks as the "winged ally"; joins the crew under "orders" to make allies. [[Mira the Unbreakable|Mira]] warns that his wings must stay hidden from the Marines at [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Recruited at the [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] docks as the "winged ally"; joins the crew under "orders" to make allies. [[Mira the Unbreakable|Mira]] warns that his wings must stay hidden from the Marines at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
-- Crew ally at [[Spirit Cliff]] with his wings kept undercover while the crew plans the [[World Government Bank]] heist ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Crew ally at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] with his wings kept undercover while the crew plans the [[World Government Bank]] heist ([[Session 003 — Cliffside Gambit|Episode 3]]).
 - Knocks out one of the marines and takes [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s incapacitating drink ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
 ## Episode 4
@@ -147,17 +147,17 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 ## Session 005.5
 
-- Arrives on [[Callisto]] via Reverse Mountain with [[Roma]], [[Veyl Corven]] and [[Serica Corven]] ([[Session 005.5 — Callisto]]).
+- Arrives on [[World/World Map/Grand Line/Callisto/index|Callisto]] via Reverse Mountain with [[Roma]], [[Veyl Corven]] and [[Serica Corven]] ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
 - As captain, reads [[Hallow]]'s journal in the workshop; takes the journal, the burnt photo, Hallow's office key and ฿200,000.
-- His black hole pulls Hallow prone in the graveyard. The crew is named the [[Lunarfolds]] ([[Session 006 — Hallow's End|Episode 6]]).
+- His black hole pulls Hallow prone in the graveyard. The crew is named the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] ([[Session 006 — Hallow's End|Episode 6]]).
 - Takes +2 Dexterity at level-up ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
-- As captain, declares the [[Lunarfolds]] officially a crew and calls the ranking tournament; referees it himself. Asks each crewmate their goals. His own: a place where his people, long hunted, can settle, and to restore their reputation ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
+- As captain, declares the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] officially a crew and calls the ranking tournament; referees it himself. Asks each crewmate their goals. His own: a place where his people, long hunted, can settle, and to restore their reputation ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Episode 9
 
@@ -172,14 +172,14 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 ## Episode 11
 
-- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[Spider Nest Pirates|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
-- At [[W.G.A.R.]] he frees a staffer ("I relieve you from your duties… return to the world") who runs off, and is the target of the bowling pin that starts the fight with the [[Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Touches the rings so the crew, [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]] enter the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare, where he lands the finishing blow on the nightmare [[Pasha]]. Afterwards he alone stays behind with the patron ([[Rings of Aegir|Aegir]]), which says he did not use the rings' power and that he will "lose everything" and obey. It was a one-off bluff to control him and does not change his nightly saves.
+- At [[W.G.A.R.]] he frees a staffer ("I relieve you from your duties… return to the world") who runs off, and is the target of the bowling pin that starts the fight with the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Knocks out [[Giggles D. Cloud]] after [[B.O.B|Bob]] warps him back ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
 - Makes the pitch that turns the handler [[Bubbles D. Clown|Bubbles]] against the clowns, on [[B.O.B]]'s prompt. After the fight, **poses as the clowns' new recruit** ("Bozo 2.0") on their den den mushi to a slave-trade contact (name unknown): the captain died, "we still have the merchandise" — the clowns were already dead ([[Session 012 — Clown Tricks|Episode 12]]).
-- Kills [[Kyle Bloodfin]] with [[Malphas]] (a shared punch to the head), interrogates [[Esper Grimrose]] and takes one of her poison daggers. Asks [[Zim]] to find a trusted reporter to expose [[Mugen Industries|Mugen]] ([[Session 012 — Clown Tricks|Episode 12]]).
+- Kills [[Kyle Bloodfin]] with [[Malphas]] (a shared punch to the head), interrogates [[Esper Grimrose]] and takes one of her poison daggers. Asks [[Zim]] to find a trusted reporter to expose [[World/Factions/Mugen Industries/index|Mugen]] ([[Session 012 — Clown Tricks|Episode 12]]).
 
 ## Episode 13
 
@@ -198,12 +198,12 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 ## Episode 16
 
 - Takes a call on a den den mushi at the tower gate and pockets it (content unknown).
-- Stabbed through the chest by [[Coda]], he hears [[Aegir]] offer help for a ride to his vessel and refuses. His flames fuse into his void arms on their own; he levels to 5 (Mote of Hell replaces Fireball) and kills Coda after a serum transformation.
+- Stabbed through the chest by [[Coda]], he hears [[World/Factions/Aegir/index|Aegir]] offer help for a ride to his vessel and refuses. His flames fuse into his void arms on their own; he levels to 5 (Mote of Hell replaces Fireball) and kills Coda after a serum transformation.
 - Knocks out the berserk [[Roma]] in two rounds and carries him up. In the control room he resists, feigns obedience, walks up to the Emperor ([[Rias Decibel]]) and kills him with a swing that snaps his head; a third ring of Aegir then fuses onto his hand ([[Session 016 — Broken Promises|Episode 16]]). His wings have been gone since W.G.A.R.
 
 ## Episode 17
 
-- A burst of power lets [[Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable. Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
+- A burst of power lets [[World/Factions/Aegir/index|Aegir]] take his body; he fights Aegir in an inner dominion and wins, as Malphas's punches stop the body outside. Collapses; wings gone, crystals and black spread back into the rings. Fenris treats him: paralysed from the waist down, hemorrhaging, wings unrecoverable. Calls Mira and gets Voss over the radio about Zim ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 
@@ -281,12 +281,12 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 ## Episode 38
 
 - Recognises Zara, stuns the three-headed creature and kicks another into a vat. Drinks a green vial and grows armadillo scales and a snout for a while. Tears out the forge's cogs ([[Session 037 — A Spider's Tale|Episode 38]]).
-- Revives Roma with an unknown black liquid. [[Aegir]] seizes his hand to keep him from injecting it himself; he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
+- Revives Roma with an unknown black liquid. [[World/Factions/Aegir/index|Aegir]] seizes his hand to keep him from injecting it himself; he does it anyway and heals ([[Session 037 — A Spider's Tale|Episode 38]]).
 
 ## Episode 39
 
 - Reads the names Malphas and Alice in [[Ganymede]]'s glass tube and destroys a [[Mechanical Copy|mechanical copy]] of [[Malphas]] ([[Session 038 — Ganymede Trials|Episode 39]]).
-- The black liquid orders him to kill, and he beats [[B.O.B]] unconscious while [[Aegir]] demands that he beg. He refuses, breaks Aegir's domain and stops his last blow in time ([[Session 038 — Ganymede Trials|Episode 39]]).
+- The black liquid orders him to kill, and he beats [[B.O.B]] unconscious while [[World/Factions/Aegir/index|Aegir]] demands that he beg. He refuses, breaks Aegir's domain and stops his last blow in time ([[Session 038 — Ganymede Trials|Episode 39]]).
 - All three [[Rings of Aegir]] slide off him, and he hides them on himself. Stuns [[Zara Tideborn|Zara]] at the last gates ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
@@ -294,12 +294,12 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 - Stuns [[Zara Tideborn|Zara]], goes down in her second barrage and is woken with a potion. His Conqueror's Haki forces [[The Joker|Joker]] to his knees ([[Session 039 — Paint it Black|Episode 40]]).
 - Saves the Lunafang and Aegir papers from the fire. The Aegir text tells him that his three [[Rings of Aegir|rings]] stand for the terror of the unknown, the poison of malice and the bitterness of wanting ([[Session 039 — Paint it Black|Episode 40]]).
 - Carries [[Roma]] and then [[B.O.B]] through the collapsing [[Ganymede]] and holds off the falling chimney with his astral arms ([[Session 039 — Paint it Black|Episode 40]]).
-- Wakes in sea prism cuffs in a [[West Town]] bar, argues with [[Amareno Capone|Amareno]] for the [[Guiseppi Family|Giuseppes]] and is untied. Frees [[Tray]] from the box ([[Session 039 — Paint it Black|Episode 40]]).
+- Wakes in sea prism cuffs in a [[West Town]] bar, argues with [[Amareno Capone|Amareno]] for the [[World/Factions/Guiseppi Family/index|Giuseppes]] and is untied. Frees [[Tray]] from the box ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 41
 
 - Wakes in the [[West Town]] bar without his supplies and arms himself with brass knuckles that he holds together with void. Their blast goes through a suit of armour and through [[B.O.B]] ([[Session 040 — My Foe|Episode 41]]).
-- Makes the deal with [[The Ace|Ace]] and talks [[Roma]] into it. Recognises [[Heinz]] and two others from [[Blackhand]] in the suits, and realises that [[Mira the Unbreakable|Mira]] is shut in the storm with [[Obsidian]] ([[Session 040 — My Foe|Episode 41]]).
+- Makes the deal with [[The Ace|Ace]] and talks [[Roma]] into it. Recognises [[Heinz]] and two others from [[World/Factions/Blackhand/index|Blackhand]] in the suits, and realises that [[Mira the Unbreakable|Mira]] is shut in the storm with [[Obsidian]] ([[Session 040 — My Foe|Episode 41]]).
 - Is given [[Thompson Caneheart|Thompson]]'s sword by [[The Joker|Joker]]. His Conqueror's Haki shuts down all the suits around [[Arancia Marlon|Arancia]], who now owes him. Covers [[Zenzara]] in darkness and charges her ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
@@ -356,7 +356,7 @@ He looked up at the man whose smile had not faltered even in the teeth of battle
 
 - Gives [[Cade Tigor Cooper|Cade]] a floor full of animals for his birthday, together with [[B.O.B]]. Brings [[Thompson Caneheart|Thompson]] along on the heist and sends [[Tray]] off to find a present ([[Session 049 — Beware the Cross|Episode 49]]).
 - Asks the world who the biggest threat is: "Beware the man who wears a cross on his chest." Tells the others only to look out for such a man ([[Session 049 — Beware the Cross|Episode 49]]).
-- His bell fragment wakes a Marine on the warship. The song of the lieutenant in command brings back the lullaby. He takes the crew for [[Gambino Family|Gambinos]], knocks out [[Roma]] and Thompson with his Conqueror's Haki and wounds Thompson, until Thompson knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
+- His bell fragment wakes a Marine on the warship. The song of the lieutenant in command brings back the lullaby. He takes the crew for [[World/Factions/Gambino Family/index|Gambinos]], knocks out [[Roma]] and Thompson with his Conqueror's Haki and wounds Thompson, until Thompson knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
 - Takes her badge, medkit, papers and the two keys to the vault ([[Session 049 — Beware the Cross|Episode 49]]).
 - Flies the lieutenant through cannon fire to [[Captain Grinjaw|Jagged Grinjaw]], the man with the cross, and shakes off her second song. Clashes with Grinjaw in mid-air, Conqueror's Haki against Armament Haki, and throws him back. The fight goes on ([[Session 049 — Beware the Cross|Episode 49]]).
 

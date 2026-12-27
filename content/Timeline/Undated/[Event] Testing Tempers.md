@@ -26,7 +26,7 @@ The party splits between a [[Brooktown]] cave and a crashed airship at [[West To
 
 1. **Cave** — [[Matthew -The Jack- Burgess|Jack]] and [[Thompson Caneheart]] are sealed in by a cave-in; Jack frees Thompson from the creatures.
 2. **Airship** — [[Roma]], [[B.O.B]] and [[Tray]] find regenerating stitched creatures; Bob and Roma first use Armament Haki to kill them.
-3. **Wreck** — The airship was crashed on purpose; Bob links the creatures to the mutations from [[Callisto]].
+3. **Wreck** — The airship was crashed on purpose; Bob links the creatures to the mutations from [[World/World Map/Grand Line/Callisto/index|Callisto]].
 4. **Sato** — Bob recognises [[Zim]], undercover as "Sato", secretary to [[Rum Guiseppi]].
 
 ## Evidence

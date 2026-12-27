@@ -10,7 +10,7 @@ sources:
 
 ### Development Process
 
-The **Lunafang Serum** originated as a clandestine weapons program within the **MADS Germa Division**—a secured R&D wing under **Judge Vinsmoke**. When Judge Vinsmoke abandoned the project to pursue artificial-human work, he divested the entire division to the **Marines**. Marine leadership showed little interest; however, **Commodore Briggs** saw the division as a lever for his parallel enterprise, **[[Mugen Industries]]**, and installed **[[Dr Nikolai Tesla]]** as the lead scientist and primary visionary.
+The **Lunafang Serum** originated as a clandestine weapons program within the **MADS Germa Division**—a secured R&D wing under **Judge Vinsmoke**. When Judge Vinsmoke abandoned the project to pursue artificial-human work, he divested the entire division to the **Marines**. Marine leadership showed little interest; however, **Commodore Briggs** saw the division as a lever for his parallel enterprise, **[[World/Factions/Mugen Industries/index|Mugen Industries]]**, and installed **[[Dr Nikolai Tesla]]** as the lead scientist and primary visionary.
 
 On **Driftroot**, **Nyx Velencruz** and **[[Dr Nikolai Tesla]]** continued refinement in the **Old City** (overseen by a hired **[[Berserker]]** until a crazed **[[Saber-Toothed Tiger]]** test subject killed him). Aiming to create enhanced combatants, the project relied heavily on unethical human experimentation. Among the subjects, one stood out—**Subject-0**, referred to as **Zero** in internal documentation. Zero, a Mink, exhibited remarkable resilience and adaptability, which intrigued the scientists and led to the further refinement of the serum.
 

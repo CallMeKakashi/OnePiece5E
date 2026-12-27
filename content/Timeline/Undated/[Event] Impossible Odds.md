@@ -52,9 +52,9 @@ related_events:
 ## Beats
 
 1. **House to house** — The crew stops [[Zenzara]], calms [[Ju Lee Caneheart|Julie]] down and, with [[Salvatore]] and [[Bosco]], beats [[Rhum Guiseppi|Rhum]] and [[Gin Guiseppi|Gin]].
-2. **Goro** — [[Chained Wolf-Beast|Greyhound]] is [[Goro]], commander of [[Blackhand]]'s Second Fleet. [[Roma]] knocks him out in Sulong form, and Julie takes him away.
+2. **Goro** — [[Chained Wolf-Beast|Greyhound]] is [[Goro]], commander of [[World/Factions/Blackhand/index|Blackhand]]'s Second Fleet. [[Roma]] knocks him out in Sulong form, and Julie takes him away.
 3. **The dance hall** — [[Limonte Russo|Limonte]] tries to kill [[Amareno Capone|Amareno]] and is shot dead by [[Matthew -The Jack- Burgess|Jack]]. Amareno gives up the war.
-4. **Mira falls** — Obsidian runs her through and beats [[Tray]] and the [[Royal Flush Gang]]. [[Baptiste]] recognises him as Blackhand Cane, and [[Dr Nikolai Tesla|Nikolai]] claims him as his creation.
+4. **Mira falls** — Obsidian runs her through and beats [[Tray]] and the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. [[Baptiste]] recognises him as Blackhand Cane, and [[Dr Nikolai Tesla|Nikolai]] claims him as his creation.
 5. **Heathcliff** — [[Heathcliff|Cole Heathcliff]] comes for bounties and clashes with Obsidian. Jack foresees a deadly slash, steps in front of it and loses an arm.
 6. **Escape** — [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Vodka Guiseppi|Vodka]], [[Luu|Lou]] and [[Bessy Jr]] bring the ship, and [[King]] moves everyone on board.
 

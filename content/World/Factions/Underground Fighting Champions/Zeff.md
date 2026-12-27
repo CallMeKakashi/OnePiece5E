@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Underground Fighting Champions]]"
+faction: "[[World/Factions/Underground Fighting Champions/index|Underground Fighting Champions]]"
 status: draft
 publish: true
 ---

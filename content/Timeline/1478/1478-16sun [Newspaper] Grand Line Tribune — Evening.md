@@ -13,7 +13,7 @@ related_events:
   - "[[1478-09sun [Newspaper] Grand Line Tribune — Morning]]"
   - "[[1478-03sun [Newspaper] Grand Line Tribune — Midday]]"
 related_world:
-  - "[[Decibella Kingdom]]"
+  - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Lady Soefra Anthem]]"
 ---
 

@@ -9,7 +9,7 @@ sources:
 
 # Yorktown
 
-Island in the [[Juniper Islands]] and the crew's base. The [[Risky Choice]] tavern, where the [[Guiseppi Family]] meets, stands here, and so do the docks and a training ground on the outskirts.
+Island in the [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]] and the crew's base. The [[Risky Choice]] tavern, where the [[World/Factions/Guiseppi Family/index|Guiseppi Family]] meets, stands here, and so do the docks and a training ground on the outskirts.
 
 ## Episode 26
 

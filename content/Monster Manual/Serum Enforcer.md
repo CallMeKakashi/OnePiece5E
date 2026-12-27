@@ -22,7 +22,7 @@ Lumafang overuse mutation; ring enforcer / mini-boss creature.
 ## Related
 
 - [[LunaFang Serum]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

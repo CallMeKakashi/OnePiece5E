@@ -1,12 +1,12 @@
 ---
 publish: true
 type: index
-crew: "[[Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 ---
 
 # Gentle Giant Pirates — journals
 
-In-character and between-session logs from the [[Gentle Giant Pirates]] arc on [[Driftroot Isle]] (East Blue).
+In-character and between-session logs from the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]] arc on [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] (East Blue).
 
 | Entry       | Focus                                               |        |
 | ----------- | --------------------------------------------------- | ------ |

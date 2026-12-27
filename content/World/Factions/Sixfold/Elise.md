@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sixfold]]"
+faction: "[[World/Factions/Sixfold/index|Sixfold]]"
 status: draft
 publish: true
 aliases:

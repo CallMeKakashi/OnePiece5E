@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Decibella Revolutionary]]"
+faction: "[[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]"
 status: draft
 publish: true
 sources:
@@ -19,7 +19,7 @@ Once forced into silence by the kingdom's iron jaw-lock. The lock came off when 
 
 ## Role
 
-Leader of the rebellion base within the [[Decibella Revolutionary]]. Stood beside [[Riff Sin]] during the resistance, steady and burning; in the early days their rhythm had to carry what words could not.
+Leader of the rebellion base within the [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]. Stood beside [[Riff Sin]] during the resistance, steady and burning; in the early days their rhythm had to carry what words could not.
 
 Devil Fruit: [[Shire Shire no Mi]] (after the death of [[Rias Decibel]]).
 
@@ -29,7 +29,7 @@ Went on a mission with Keera — outcome unknown.
 
 ## Backstory
 
-Ran wild with [[Riff Sin]] in the slums of [[Decibella Kingdom]], making music in broken streets, carving joy between hunger and fear. Rose to lead the rebellion base. On the last night before a critical mission, she strapped her gear on in silence, squeezed Riff's shoulder once, and left with Keera into the tunnels.
+Ran wild with [[Riff Sin]] in the slums of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], making music in broken streets, carving joy between hunger and fear. Rose to lead the rebellion base. On the last night before a critical mission, she strapped her gear on in silence, squeezed Riff's shoulder once, and left with Keera into the tunnels.
 
 ## Episode 14
 

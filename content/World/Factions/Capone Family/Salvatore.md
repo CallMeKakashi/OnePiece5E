@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Capone Family]]"
+faction: "[[World/Factions/Capone Family/index|Capone Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Capone Family enforcer.
 
 ## Role
 
-Enforcer of the [[Capone Family]]; part of the West Blue assault party.
+Enforcer of the [[World/Factions/Capone Family/index|Capone Family]]; part of the West Blue assault party.
 
 Workshop stat spec (build template, not the live sheet): Brawler (Daredevil) 11, CR 11; Smuggler background, Master at Arms role — `op5e/dev/generate-foundry-actor/specs/salvatore-spec.json`.
 
@@ -53,7 +53,7 @@ Nothing established in play.
 
 ## Episode 42
 
-- Crashes through a wall with [[Gin Guiseppi|Gin]] and knocks him out with eight blows. Says that the boss has forgiven the [[Guiseppi Family|Giuseppes]]. Is bitten by [[Goro]], then carries [[Bosco]], Rhum and Gin to safety ([[Session 041 — Impossible Odds|Episode 42]]).
+- Crashes through a wall with [[Gin Guiseppi|Gin]] and knocks him out with eight blows. Says that the boss has forgiven the [[World/Factions/Guiseppi Family/index|Giuseppes]]. Is bitten by [[Goro]], then carries [[Bosco]], Rhum and Gin to safety ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Episode 44
 
@@ -61,5 +61,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Capone Family]]
+- [[World/Factions/Capone Family/index|Capone Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

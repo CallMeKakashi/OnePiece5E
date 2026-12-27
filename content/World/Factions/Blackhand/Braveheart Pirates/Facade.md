@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 status: draft
 publish: true
 sources:
@@ -14,7 +14,7 @@ foundry_live_slug: "fa-ade"
 
 ## Description
 
-Recent recruit of the [[Braveheart Pirates]] — an **undead cyborg** artificer shell animated and directed by **OHM**, an onboard AI. Outwardly Façade; inwardly machine intelligence plus necrotech augmentations.
+Recent recruit of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] — an **undead cyborg** artificer shell animated and directed by **OHM**, an onboard AI. Outwardly Façade; inwardly machine intelligence plus necrotech augmentations.
 
 ## Role
 
@@ -49,7 +49,7 @@ Secured by [[Malak Samum]] as "Operation: Facade"; rescued by Malak from bandits
 
 ## Related
 
-- [[Homunculus Servant]] · [[Braveheart Pirates]] · [[Malak Samum]]
+- [[Homunculus Servant]] · [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] · [[Malak Samum]]
 
 ## Foundry build (bb-rehearsal, 2026-10-10)
 

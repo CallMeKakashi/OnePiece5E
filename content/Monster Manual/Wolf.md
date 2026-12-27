@@ -23,7 +23,7 @@ Stock SRD wolf. One of the animals [[Riff Sin]] gave the crew, bound for the W.G
 
 - [[Luu]] — the crew's wolf cub
 - [[Saber-Toothed Tiger]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Live sheet (Foundry)
 

@@ -17,4 +17,4 @@ Dragon covered in crystals with [[Kanto]] grown into its chest. Under the crysta
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

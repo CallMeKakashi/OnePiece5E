@@ -13,7 +13,7 @@ related_world:
   - "[[Linus Marrow]]"
   - "[[🦾 Saplea D. Isla — “Dreadnaught”]]"
   - "[[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]"
-  - "[[Frosthaven]]"
+  - "[[World/World Map/North Blue/Frosthaven/index|Frosthaven]]"
   - "[[Frosthaven NPC's]]"
   - "[[1478-01moon [Newspaper] Navy Commander Slain — Frosthaven]]"
 related_events:

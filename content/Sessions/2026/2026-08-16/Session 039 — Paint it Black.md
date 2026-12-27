@@ -19,17 +19,17 @@ aliases:
 - The crew beats [[Zara Tideborn|Zara]], but the button she dropped opens the shutters on a horde of monsters. [[The Joker|Joker]] cuts them all down in the dark, then nearly turns on the crew.
 - In [[Ganymede]]'s last room the crew saves two papers and a recording: [[Rhum Guiseppi|Rhum]], with black veins up his neck, is the one who shot [[Lorenzo Capone]].
 - [[Simon The One Armed Tyrant|Simon]] blows the facility up. The crew gets out, and the shockwave throws them into [[Mira the Unbreakable|Mira]]'s sandstorm.
-- They wake in a bar in [[West Town]] as prisoners of the [[Capone Family]]. [[Amareno Capone|Amareno]] wants Rhum's head, hears them out, and in the end lets the [[Guiseppi Family|Giuseppes]] go.
+- They wake in a bar in [[West Town]] as prisoners of the [[World/Factions/Capone Family/index|Capone Family]]. [[Amareno Capone|Amareno]] wants Rhum's head, hears them out, and in the end lets the [[World/Factions/Guiseppi Family/index|Giuseppes]] go.
 - [[Io]] appears over the town. An unknown voice speaks of a "perfect being" and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]. Mira closes the storm around them and flings everyone else away.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
 - In Ganymede: [[Zara Tideborn|Zara]] with [[Byakkōmaru]], [[The Joker|Joker]], [[Simon The One Armed Tyrant|Simon]] (voice only), [[Aburasen]], [[The Ace|Ace]] (by earpiece)
-- [[Capone Family]]: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Zenzara]]
+- [[World/Factions/Capone Family/index|Capone Family]]: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Zenzara]]
 - The other West Blue families: [[Limonte Russo|Limonte]], [[Nerolo Donatelli|Nerolo]], [[Ribes Donatelli|Ribes]], [[Cedro Moulan|Cedro]], [[Arancia Marlon|Arancia]]
-- [[Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
-- Prisoners: [[Zim]], [[Rhum Guiseppi|Rhum]] and the other [[Guiseppi Family|Giuseppes]], [[Tray]], [[Thompson Caneheart|Thompson]], [[Crunch]], [[Ju Lee Caneheart|Julie]]; [[Daniel]], sealed in a black cocoon
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
+- Prisoners: [[Zim]], [[Rhum Guiseppi|Rhum]] and the other [[World/Factions/Guiseppi Family/index|Giuseppes]], [[Tray]], [[Thompson Caneheart|Thompson]], [[Crunch]], [[Ju Lee Caneheart|Julie]]; [[Daniel]], sealed in a black cocoon
 - Finale: [[Mira the Unbreakable|Mira]], [[Obsidian]], [[Chained Wolf-Beast|Greyhound]], an unknown voice from [[Io]]
 
 ## Where/When
@@ -60,7 +60,7 @@ aliases:
     - [[The Ace|Ace]], white-haired and in a red coat, writes in a notebook on top of a locked metal box. [[Tray]] is in it.
     - The left wall is torn open. [[Crunch]] is tied down with cables, curled up around something.
     - [[Thompson Caneheart|Thompson]] lies bleeding and unconscious beside a big black cylinder.
-    - Zim and all the [[Guiseppi Family|Giuseppes]] are tied up.
+    - Zim and all the [[World/Factions/Guiseppi Family/index|Giuseppes]] are tied up.
     - Jack wakes up with his gear still on him, next to the Joker, who asks "bossman" for more ramen. The cook is [[Amareno Capone|Amareno]], the new head of the Capones.
 20. **The evidence.** Amareno means to execute the Giuseppes after their meal. Jack blames Simon and shows the recording. The Capones draw their guns: the man on it is a Giuseppe. Amareno's answer is that Rhum pulled the trigger, controlled or not, and has to die, and that Simon will pay as well. His side has had injuries and deaths too. Baptiste and Roma tell him that the Giuseppes were pushed into this war just as his own people were. Amareno slams his hand on the bar, asks if he is supposed to watch his father die, and then wants to hear more about Simon.
 21. **Ink.** He has [[Zenzara]] heal them. She draws tattoos on them that fade as they work, which gives the crew a long rest, B.O.B included. Roma complains about the salt and bites [[Salvatore]]'s hand, and Salvatore knocks him out.
@@ -72,7 +72,7 @@ aliases:
 27. **"Must protect".** A man from one of the families asks Baptiste whether he can control Crunch, since a small girl could. Crunch only rumbles "must protect" and stays curled up.
 28. **King and Mira.** Queen shouts for King, who crashes in, slightly scratched, and kisses her. Mira walks in after him. She is past talking and rises into the air to lay the place to waste. A card appears above her and another below her, they close, and both she and King are gone.
 29. **The shadow.** A giant sphere slides over the town, too big to enter the storm. Everybody runs outside. Baptiste opens the box, and Tray hugs him and punches Thompson back to health.
-30. **Amareno lets them go.** He walks up to Zim with a knife: "I'm not the man you think I am." He cuts her loose and tells her to get the Giuseppes somewhere safe; he had been waiting for this. He is sorry that he doubted the crew, but he will have someone's head. He tells Jack that it was not fair to force the [[Royal Flush Gang]] into this. It is the Capones' fight now, and the gang may stay out of it.
+30. **Amareno lets them go.** He walks up to Zim with a knife: "I'm not the man you think I am." He cuts her loose and tells her to get the Giuseppes somewhere safe; he had been waiting for this. He is sorry that he doubted the crew, but he will have someone's head. He tells Jack that it was not fair to force the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] into this. It is the Capones' fight now, and the gang may stay out of it.
 31. **Crunch digs.** Freed from the cables, Crunch lifts Julie, wrapped in a cloth, in one big palm and disappears into the ground with her.
 32. **The voice.** An unknown voice, with a way of talking much like [[Linus Marrow|Linus]]'s, booms from the sphere. It welcomes its "dear subjects" to "the building blocks of the Red Circle". They are only the fourth experiment of this kind. The dead will be used to create "the perfect being". "I grace you with the true power of [[Io]]."
 33. **Obsidian and Greyhound.** Two capsules land in front of Mira and King, and many smaller objects fly out of the sphere. From one capsule steps [[Obsidian]], in metal armour from head to toe with a visor and what is left of a captain's hat and clothes. From the other comes [[Chained Wolf-Beast|Greyhound]], the wolf-beast from [[Session 025 — Fire Storm|Session 25]], chained to the capsule and tearing at Mira. Obsidian's Conqueror's Haki meets Mira's and King's, and the sky turns black before it fades.
@@ -80,12 +80,12 @@ aliases:
 
 ## Open threads
 
-- **[[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]**: shut in the storm with [[Mira the Unbreakable|Mira]]. Who or what they are is unknown. *[[Session 040 — My Foe|S40]]: Baptiste realises that Mira is trapped with Obsidian; the [[Royal Flush Gang]] offers to help free her.* *[[Session 041 — Impossible Odds|S41]]: settled: Obsidian is [[Blackhand Cane]], and Greyhound is [[Goro]].*
+- **[[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]**: shut in the storm with [[Mira the Unbreakable|Mira]]. Who or what they are is unknown. *[[Session 040 — My Foe|S40]]: Baptiste realises that Mira is trapped with Obsidian; the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] offers to help free her.* *[[Session 041 — Impossible Odds|S41]]: settled: Obsidian is [[Blackhand Cane]], and Greyhound is [[Goro]].*
 - **The voice from [[Io]]**: not identified. What the "Red Circle" and the "perfect being" are is unknown. *[[Session 041 — Impossible Odds|S41]]: it is [[Dr Nikolai Tesla|Nikolai]]'s.*
 - **What Mira told King**: the crew could not hear it.
 - **Everybody is scattered**: the storm flung the crew's friends and enemies all over the area. *[[Session 040 — My Foe|S40]]: the crew starts to gather them at the bar; [[Arancia Marlon|Arancia]], [[Ribes Donatelli|Ribes]], [[Brandy Guiseppi|Brandy]], [[Queen]] and [[Thompson Caneheart|Thompson]] are found.* *[[Session 041 — Impossible Odds|S41]]: all are found except [[Daniel]].*
 - **[[Daniel]]**: sealed in the black cocoon in the bar. [[Thompson Caneheart|Thompson]] is back on his feet. *[[Session 040 — My Foe|S40]]: the cocoon is gone from the bar, and Thompson is found unconscious.* *[[Session 041 — Impossible Odds|S41]]: still missing.* *[[Session 043 — Dinner with the Families|S43]]: still missing.*
-- **[[Rhum Guiseppi|Rhum]]**: the shooter, while under the serum. [[Amareno Capone|Amareno]] let the [[Guiseppi Family|Giuseppes]] go, but wants someone's head. *[[Session 041 — Impossible Odds|S41]]: beaten under the serum once more. Salvatore says that Amareno has forgiven the Giuseppes.*
+- **[[Rhum Guiseppi|Rhum]]**: the shooter, while under the serum. [[Amareno Capone|Amareno]] let the [[World/Factions/Guiseppi Family/index|Giuseppes]] go, but wants someone's head. *[[Session 041 — Impossible Odds|S41]]: beaten under the serum once more. Salvatore says that Amareno has forgiven the Giuseppes.*
 - **[[Crunch]] and [[Ju Lee Caneheart|Julie]]**: gone underground. *[[Session 041 — Impossible Odds|S41]]: both are found, and leave underground with [[Goro]].*
 - **[[Zara Tideborn|Zara]]**: taken away alive by the blue arms. [[Simon The One Armed Tyrant|Simon]] is still at large. *[[Session 042 — A Somber Retreat|S42]]: Simon appears on the deck of the crew's ship.* *[[Session 043 — Dinner with the Families|S43]]: both leave on a ship that disappears.*
 - **The papers**: the Aegir text, the Lunafang page and the vials are meant for Linus. *[[Session 040 — My Foe|S40]]: the papers are taken and the vials broken.*

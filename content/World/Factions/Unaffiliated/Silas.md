@@ -2,14 +2,14 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 ---
 
 # Silas
 
 ## Description
 
-The old Tyrant, killed by the [[Spider Nest Pirates|Spider's Nest]]'s boss, [[Simon The One Armed Tyrant|Simon]].
+The old Tyrant, killed by the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]]'s boss, [[Simon The One Armed Tyrant|Simon]].
 
 ## Role
 

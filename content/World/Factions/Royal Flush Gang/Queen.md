@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Royal Flush Gang]]"
+faction: "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
 status: draft
 publish: true
 sources:
@@ -13,11 +13,11 @@ foundry_live_slug: "queen"
 
 ## Description
 
-Financier and spy of the [[Royal Flush Gang]].
+Financier and spy of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]].
 
 ## Role
 
-Financier and spy of the [[Royal Flush Gang]]. Led talks with [[Arno Capone]] and [[Mira the Unbreakable|Mira]] on Juniper Island after the hit on [[Lorenzo Capone]], urging respect for Lorenzo's wish for peace (world-lore, 2026-04-12). Sent [[Matthew -The Jack- Burgess|Jack]] the warning "Keep an eye on the Spectre" via [[The Ace]] ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
+Financier and spy of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. Led talks with [[Arno Capone]] and [[Mira the Unbreakable|Mira]] on Juniper Island after the hit on [[Lorenzo Capone]], urging respect for Lorenzo's wish for peace (world-lore, 2026-04-12). Sent [[Matthew -The Jack- Burgess|Jack]] the warning "Keep an eye on the Spectre" via [[The Ace]] ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
 
 ## Personal Quests
 
@@ -47,7 +47,7 @@ Nothing established in play.
 
 ## Episode 40
 
-- Tells [[Baptiste]] how [[Daniel]] stabbed [[Thompson Caneheart|Thompson]] and sealed himself in. Says the gang is gathering ships to take the [[Guiseppi Family|Giuseppes]] to West Blue for punishment, and calls [[King]] back ([[Session 039 — Paint it Black|Episode 40]]).
+- Tells [[Baptiste]] how [[Daniel]] stabbed [[Thompson Caneheart|Thompson]] and sealed himself in. Says the gang is gathering ships to take the [[World/Factions/Guiseppi Family/index|Giuseppes]] to West Blue for punishment, and calls [[King]] back ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 41
 
@@ -63,11 +63,11 @@ Nothing established in play.
 
 ## Episode 44
 
-- Is back with the [[Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Is back with the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 
-- [[Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] · [[King]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
 
 ## Live sheet (Foundry)
 

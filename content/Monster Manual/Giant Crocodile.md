@@ -25,7 +25,7 @@ foundry_live_slug: "giant-crocodile"
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:29 UTC*

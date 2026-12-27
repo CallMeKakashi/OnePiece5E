@@ -5,14 +5,14 @@ publish: true
 sources:
   - "[[Episode 03 - Cliffside Gambit]]"
 related_world:
-  - "[[Spirit Cliff]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
 related_actors:
   - "[[Bramble]]"
 ---
 
 # Bramble & Brothers
 
-Shipwright operation and dockyard on [[Spirit Cliff]]. The crew first makes contact here at the start of [[Episode 03 - Cliffside Gambit]], where [[Bramble]] offers a Grand Line–capable ship in exchange for a job against the [[World Government Bank]].
+Shipwright operation and dockyard on [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]. The crew first makes contact here at the start of [[Episode 03 - Cliffside Gambit]], where [[Bramble]] offers a Grand Line–capable ship in exchange for a job against the [[World Government Bank]].
 
 ## Role on Spirit Cliff
 
@@ -38,6 +38,6 @@ Shipwright operation and dockyard on [[Spirit Cliff]]. The crew first makes cont
 
 ## Related
 
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[Bramble]]
 - [[World Government Bank]]

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unknown]]"
+faction: "[[World/Factions/Unknown/index|Unknown]]"
 status: draft
 publish: true
 foundry_actor_id: "MT8fwqGzW17ZpITW"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Unknown]]
+- [[World/Factions/Unknown/index|Unknown]]
 - [[Coda]]
 
 ## Live sheet (Foundry)

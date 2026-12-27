@@ -1,17 +1,17 @@
 ---
 type: actor
-faction: "[[Motley Crew]]"
+faction: "[[World/Factions/Motley Crew/index|Motley Crew]]"
 status: draft
 publish: true
 ---
 
 ## Description
 
-Founding member of the [[Motley Crew]], now dead.
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now dead.
 
 ## Role
 
-Founding member of the [[Motley Crew]].
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]].
 
 ## Personal Quests
 

@@ -26,10 +26,10 @@ Mercenary organization (reformed after the Motley Crew prologue). Headquarters a
 
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]
-- Undated: raided one of the [[Shadow Guild]]'s main bases — reportedly no deaths, but most of its hunters crippled; news of it reached the guild's Number One, [[The Joker]] ([[[Backstory] Joker — Man in Red]])
+- Undated: raided one of the [[World/Factions/Shadow Guild/index|Shadow Guild]]'s main bases — reportedly no deaths, but most of its hunters crippled; news of it reached the guild's Number One, [[The Joker]] ([[[Backstory] Joker — Man in Red]])
 
 ## Related
 
-- [[Blackhand]] — collusion at Spirit Cliff treasury raid
-- [[Spirit Cliff]]
+- [[World/Factions/Blackhand/index|Blackhand]] — collusion at Spirit Cliff treasury raid
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - Prologue Draft 1 (superseded): cited in `sources` on [[1476-01moon [Backstory] The Birth of the Motley Crew]]; not kept as a separate note

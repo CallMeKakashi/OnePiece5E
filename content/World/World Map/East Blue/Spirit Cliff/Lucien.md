@@ -9,7 +9,7 @@ sources:
 
 # Lucien
 
-Casino investor at [[Spirit Cliff]]; long-running partner of branch director **[[Delroth Halward|Halward]]** (see [[The Black Ledger of Director Delroth Halward]]). Knows the cover identity **Masquerade** ([[Baptiste]]).
+Casino investor at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]; long-running partner of branch director **[[Delroth Halward|Halward]]** (see [[The Black Ledger of Director Delroth Halward]]). Knows the cover identity **Masquerade** ([[Baptiste]]).
 
 ## Episode 3
 
@@ -23,5 +23,5 @@ Casino investor at [[Spirit Cliff]]; long-running partner of branch director **[
 ## Related
 
 - [[World Government Bank]]
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[Baptiste]]

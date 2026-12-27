@@ -17,4 +17,4 @@ Lion far bigger than a lion should be.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

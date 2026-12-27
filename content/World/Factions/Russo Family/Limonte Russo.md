@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Russo Family]]"
+faction: "[[World/Factions/Russo Family/index|Russo Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Right-hand man of the Russo Family. Dead ([[Session 041 — Impossible Odds|Epis
 
 ## Role
 
-Right-hand man of the [[Russo Family]]; part of the West Blue assault party.
+Right-hand man of the [[World/Factions/Russo Family/index|Russo Family]]; part of the West Blue assault party.
 
 Workshop stat spec (build template, not the live sheet): Marksman (Bounty Hunter) 12, CR 10; Gambler background, Master at Arms role — `op5e/dev/generate-foundry-actor/specs/limonte-spec.json`.
 
@@ -46,5 +46,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Russo Family]]
+- [[World/Factions/Russo Family/index|Russo Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

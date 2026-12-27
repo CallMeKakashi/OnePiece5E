@@ -55,4 +55,4 @@ Broadcast/recording units. Session numbers may not match episode numbers — ali
 - [[Episode 47 - Into the Lion's Den]]
 - [[Episode 48 - Unleash the Beast]]
 - [[Episode 49 - Beware the Cross]]
-- [[Transcripts]]
+- [[Transcripts/index|Transcripts]]

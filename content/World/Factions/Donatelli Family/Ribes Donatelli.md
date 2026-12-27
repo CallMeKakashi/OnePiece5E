@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Donatelli Family]]"
+faction: "[[World/Factions/Donatelli Family/index|Donatelli Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Successor of [[Nerolo Donatelli]].
 
 ## Role
 
-Successor of [[Nerolo Donatelli]] in the [[Donatelli Family]]; part of the West Blue assault party.
+Successor of [[Nerolo Donatelli]] in the [[World/Factions/Donatelli Family/index|Donatelli Family]]; part of the West Blue assault party.
 
 ## Personal Quests
 
@@ -44,5 +44,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Donatelli Family]]
+- [[World/Factions/Donatelli Family/index|Donatelli Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

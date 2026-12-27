@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 aliases:

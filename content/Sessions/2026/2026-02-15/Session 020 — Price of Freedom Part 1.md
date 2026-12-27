@@ -18,20 +18,20 @@ aliases:
 
 ## TL;DR
 
-- The crew sails from [[Decibella Kingdom|Decibella]] under its own flag for the first time and leaves a spare with [[Riff Sin]].
-- They put in at [[Freefield]] for ship repairs and supplies. [[Bramble]] quotes the repair price and Mayor [[Rashid al-Saffar]] offers to cover it if the crew protects his chili plantation from pirates and bandits.
+- The crew sails from [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]] under its own flag for the first time and leaves a spare with [[Riff Sin]].
+- They put in at [[World/World Map/Grand Line/Freefield/index|Freefield]] for ship repairs and supplies. [[Bramble]] quotes the repair price and Mayor [[Rashid al-Saffar]] offers to cover it if the crew protects his chili plantation from pirates and bandits.
 - Talking to Rashid's captives shows the mayor is a slave trader (he offered them to the crew "to pass the time"). The crew goes out to meet [[Khael Dhamar]]'s raiders.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
 - Freefield: [[Rashid al-Saffar]], [[Bramble]] (the shipwright who quoted the price), a captive woman (unnamed)
-- [[Sand Rats]]: [[Khael Dhamar]]
+- [[World/Factions/Sand Rats/index|Sand Rats]]: [[Khael Dhamar]]
 - Decibella: [[Riff Sin]]
 
 ## Where/When
 
-Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Session 019 — The Walking Dead|S19]].
+Leaving [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], then [[World/World Map/Grand Line/Freefield/index|Freefield]] island, directly after [[Session 019 — The Walking Dead|S19]].
 
 ## Actual play outcomes
 
@@ -41,7 +41,7 @@ Leaving [[Decibella Kingdom]], then [[Freefield]] island, directly after [[Sessi
 2. **Freefield.** They stop for ship repairs and supplies, including materials to reinforce the cage for their pets (the sabre-toothed tiger and the other animals from Decibella).
 3. **The noble cover.** The crew passes itself off as nobles of a forgotten Lunar house that helped the Decibella rebellion and is rebuilding.
 4. **The offer.** [[Bramble]] quotes the repair price: 20 million, bargained down to 10 million. Mayor [[Rashid al-Saffar]] offers to give the crew the money in exchange for protecting his chili plantation from pirates and bandits.
-5. **The truth.** First they talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Then [[Khael Dhamar]]'s raiders come and the crew goes out to see them, talks them round, offers help and agrees to get the captives off the island; while the break-in goes on, [[Malphas]] takes money and maps from Rashid's room. The [[Sharkfin Pirates]] arrive after that.
+5. **The truth.** First they talk privately with a captive woman and learn Rashid is a slave trader; he had offered captives to the crew "to pass the time". Then [[Khael Dhamar]]'s raiders come and the crew goes out to see them, talks them round, offers help and agrees to get the captives off the island; while the break-in goes on, [[Malphas]] takes money and maps from Rashid's room. The [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] arrive after that.
 6. **The horse.** [[B.O.B|Bob]] turns a horse into a miniature cyborg he controls by telepathy.
 
 ## Open threads

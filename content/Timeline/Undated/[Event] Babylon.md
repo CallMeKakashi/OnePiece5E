@@ -8,7 +8,7 @@ sources:
 related_world:
   - "[[Baptiste]]"
   - "[[Blackhand Cane]]"
-  - "[[Blackhand]]"
+  - "[[World/Factions/Blackhand/index|Blackhand]]"
 related_events:
   - "[[Timeline/Undated/[Event] The Decibel Decree]]"
 ---
@@ -30,5 +30,5 @@ related_events:
 
 - [[Session 014 — The Decibel Decree|Session 14]]: Soefra's voice charms Baptiste and recalls "the mermaid"; he thinks "she was dead."
 - [[Session 017 — Agony of Choas|Session 17]]: Baptiste dreams of a mermaid ("a happy memory"); still secret from the party.
-- [[Session 024.5 — Interstitial RP|Session 24.5]]: Baptiste went by Haruki four years ago while working for the [[Gambino Family]].
+- [[Session 024.5 — Interstitial RP|Session 24.5]]: Baptiste went by Haruki four years ago while working for the [[World/Factions/Gambino Family/index|Gambino Family]].
 - [[Session 029 — Realizing your Power|Session 29]]: the Gambinos are dead, their children alive; [[Tequila Guiseppi]] says Baptiste is why the old man washed his hands of them.

@@ -6,7 +6,7 @@ aliases:
   - Commander Goro
   - Goro the Man-eater
   - Greyhound
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 sources:
   - "[[Episode 42 - Impossible Odds]]"
 ---
@@ -15,11 +15,11 @@ sources:
 
 ## Description
 
-"The Man-eater", commander of [[Blackhand]]'s Second Fleet, which went missing with him. Wears a necklace with a sea king tooth. Now a giant, wolf-like beast called [[Chained Wolf-Beast|Greyhound]]. A pirate ship under Goro found and later contested [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
+"The Man-eater", commander of [[World/Factions/Blackhand/index|Blackhand]]'s Second Fleet, which went missing with him. Wears a necklace with a sea king tooth. Now a giant, wolf-like beast called [[Chained Wolf-Beast|Greyhound]]. A pirate ship under Goro found and later contested [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]] in a Davy Back Fight ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]).
 
 ## Role
 
-Commander of [[Blackhand]]'s Second Fleet; [[Droven Calligos|Droven]] is his right hand. [[B.O.B]]'s mission is to learn what happened to Goro's missing fleet ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]).
+Commander of [[World/Factions/Blackhand/index|Blackhand]]'s Second Fleet; [[Droven Calligos|Droven]] is his right hand. [[B.O.B]]'s mission is to learn what happened to Goro's missing fleet ([[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]).
 
 ## Personal Quests
 
@@ -44,4 +44,4 @@ Gave [[Baptiste]] a sea king tooth necklace like his own as a parting gift on th
 
 ## Related
 
-- [[B.O.B]] · [[Blackhand]] · [[Droven Calligos]] · [[Chained Wolf-Beast]]
+- [[B.O.B]] · [[World/Factions/Blackhand/index|Blackhand]] · [[Droven Calligos]] · [[Chained Wolf-Beast]]

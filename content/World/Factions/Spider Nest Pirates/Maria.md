@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -13,7 +13,7 @@ sources:
 
 ## Description
 
-**Maria The Alluring** — member of the [[Spider Nest Pirates]]. Shorter woman with pale skin, long straight black hair with heavy bangs, and narrow pinkish eyes; cream kimono and dark obi under a loose black haori with floral sleeves.
+**Maria The Alluring** — member of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. Shorter woman with pale skin, long straight black hair with heavy bangs, and narrow pinkish eyes; cream kimono and dark obi under a loose black haori with floral sleeves.
 
 ## Role
 

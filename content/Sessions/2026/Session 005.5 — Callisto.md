@@ -20,9 +20,9 @@ aliases:
 
 ## TL;DR
 
-- After the [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|Reverse Mountain interlude]], both parties and [[Veyl Corven]] and [[Serica Corven]] meet up on [[Callisto]] in the Grand Line.
+- After the [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|Reverse Mountain interlude]], both parties and [[Veyl Corven]] and [[Serica Corven]] meet up on [[World/World Map/Grand Line/Callisto/index|Callisto]] in the Grand Line.
 - They see workers (children among them) labouring day and night in terrible conditions.
-- [[Hallow]] sends them to a large building, claiming it holds a clue about **[[Vireth]]**, the man [[Sixfold]] is hunting. It is a trap: the [[Spider Nest Pirates]] are on the island and hold a grudge against Veyl and Serica.
+- [[Hallow]] sends them to a large building, claiming it holds a clue about **[[Vireth]]**, the man [[World/Factions/Sixfold/index|Sixfold]] is hunting. It is a trap: the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]] are on the island and hold a grudge against Veyl and Serica.
 - The group is split up. The party fights [[Daniel]] and [[Chloe]], then follows Hallow through the facility to the Core, where he sets his chimeras on them. Veyl and Serica crash in from above with a beaten [[Ben]].
 
 ## Cast
@@ -36,17 +36,17 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]])
-- [[Serica Corven]] ([[Sixfold]])
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
+- [[Serica Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
 
 ### Antagonists
 
-- [[Hallow]] ([[Mugen Industries]])
-- [[Daniel]] · [[Ben]] · [[Chloe]] ([[Spider Nest Pirates]])
+- [[Hallow]] ([[World/Factions/Mugen Industries/index|Mugen Industries]])
+- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ## Where/When
 
-- **Location**: [[Callisto]] (Grand Line). The Mugen Industries facility: factories, the garbage chute and trash compactors, the corridors, and the Core (the "Divine Furnace").
+- **Location**: [[World/World Map/Grand Line/Callisto/index|Callisto]] (Grand Line). The Mugen Industries facility: factories, the garbage chute and trash compactors, the corridors, and the Core (the "Divine Furnace").
 - **In-world date**: 1478, after the [[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain|Reverse Mountain interlude]] and immediately before [[Session 006 — Hallow's End|Hallow's End]]; exact date TBD. This comes before the Callisto collapse reported in [[1478-12moon [Newspaper] Grand Line Tribune — Morning]].
 
 ## Actual play outcomes

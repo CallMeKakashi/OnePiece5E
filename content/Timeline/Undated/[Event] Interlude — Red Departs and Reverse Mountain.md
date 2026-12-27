@@ -4,7 +4,7 @@ type: interlude
 status: draft
 sources:
 related_world:
-  - "[[Spirit Cliff]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[🎶 Red — “The Songbird of the Black Comet”|Red]]"
   - "[[Jack S. Parrow]]"
   - "[[Baptiste]]"
@@ -16,7 +16,7 @@ related_world:
   - "[[B.O.B]]"
   - "[[Droven Calligos]]"
   - "[[Mira the Unbreakable]]"
-  - "[[Callisto]]"
+  - "[[World/World Map/Grand Line/Callisto/index|Callisto]]"
 related_events:
   - "[[Timeline/Undated/[Event] Shackles Broken]]"
   - "[[Timeline/Undated/[Event] Callisto — Hallow's Trap]]"

@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-A [[Mugen Industries]] site in the south: a giant floating sphere ([[Session 039 — Paint it Black|Episode 40]]).
+A [[World/Factions/Mugen Industries/index|Mugen Industries]] site in the south: a giant floating sphere ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Sessions
 

@@ -19,12 +19,12 @@ A walled island that the crew reaches after the [[Calm Belt]]. It is strict abou
 - **The open city**: the part outside the dome. The lights go out there, and people run away.
 - **The Seaking Tooth**: the tavern where the crew meets [[Kyle Sollen|Kyle]] and [[Roma]] falls out with [[Tyrell]].
 - **The casino**: where [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] play poker.
-- **Bramble's yard**: run by one of the [[Bramble & Brothers|Bramble brothers]].
+- **Bramble's yard**: run by one of the [[World/Factions/Bramble & Brothers/index|Bramble brothers]].
 - **Tony's shop**: Tony, a tiger, sells odd and deadly wares.
 
 ## Episode 45
 
-- The crew gets in as the escort of a noble lady, played by [[Ju Lee Caneheart|Julie]]. Kanto of the [[Shadow Guild]] turns up at the docks ([[Session 044 — Odds on Roma|Episode 45]]).
+- The crew gets in as the escort of a noble lady, played by [[Ju Lee Caneheart|Julie]]. Kanto of the [[World/Factions/Shadow Guild/index|Shadow Guild]] turns up at the docks ([[Session 044 — Odds on Roma|Episode 45]]).
 - [[Roma]] accepts a fight against [[Tyrell]], which turns out to be to the death ([[Session 044 — Odds on Roma|Episode 45]]).
 - A masked figure tells [[Matthew -The Jack- Burgess|Jack]] that the crew has to leave before the lights go out, or die ([[Session 044 — Odds on Roma|Episode 45]]).
 - The crew leaves [[The First Ship|Haruki's Moon]] with Bramble for a refit ([[Session 044 — Odds on Roma|Episode 45]]).

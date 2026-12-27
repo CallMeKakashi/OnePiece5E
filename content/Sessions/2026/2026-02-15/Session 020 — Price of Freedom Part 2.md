@@ -18,9 +18,9 @@ aliases:
 
 ## TL;DR
 
-- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[Sharkfin Pirates]] arrive at [[Freefield]], and kill Mayor [[Rashid al-Saffar]].
+- [[Joe -Mitchblade- Mitch|Joe Mitch]]'s [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] arrive at [[World/World Map/Grand Line/Freefield/index|Freefield]], and kill Mayor [[Rashid al-Saffar]].
 - The crew fights the Sharkfins alongside [[Khael Dhamar]]: Mitch and the teleporting fighter die, the pistol user is knocked out, and [[Eric]] leaves with a second man.
-- [[Bramble]] turns in [[Joe -Mitchblade- Mitch|Mitch]]'s 100 million bounty: 50 million each, the crew's half taken as repairs and upgrades. [[Khael Dhamar|Khael]]'s [[Sand Rats]] take the captives away. No level-up.
+- [[Bramble]] turns in [[Joe -Mitchblade- Mitch|Mitch]]'s 100 million bounty: 50 million each, the crew's half taken as repairs and upgrades. [[Khael Dhamar|Khael]]'s [[World/Factions/Sand Rats/index|Sand Rats]] take the captives away. No level-up.
 
 ## Cast
 
@@ -31,7 +31,7 @@ aliases:
 
 ## Where/When
 
-[[Freefield]], the plantation and the forest around it, directly after [[Session 020 — Price of Freedom Part 1|Part 1]].
+[[World/World Map/Grand Line/Freefield/index|Freefield]], the plantation and the forest around it, directly after [[Session 020 — Price of Freedom Part 1|Part 1]].
 
 ## Actual play outcomes
 

@@ -1,7 +1,7 @@
 ---
 foundry_actor_id_alt: "WH9GAqozh8v5myL9"
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
@@ -21,7 +21,7 @@ A worker on [[W.G.A.R.]] who wears a tiger costume, and the younger brother of [
 
 ## Role
 
-Helmsman of the [[Lunarfolds]], sailing under the [[Blackhand]] banner.
+Helmsman of the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]], sailing under the [[World/Factions/Blackhand/index|Blackhand]] banner.
 
 **Latest session:** Brook Town ravine caves — slew **[[Carrion Vulture|Carrion Vultures]]** and **[[Crystalback Scorpion|Crystalback Scorpions]]** with [[Baptiste]] and [[Tray]]. *(Also on the **[[Ashscale Basilisk|Ashscale Basilisk]]** pack fight with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] / [[Daniel]] — same Juniper arc.)*
 
@@ -398,7 +398,7 @@ traits:
 ## Episode 43
 
 - Steers the damaged ship due west. Tells [[Baptiste]] what kept him: a Marine ship near [[Yorktown]] opened fire on [[Vodka Guiseppi|Vodka]], and the Marines took him aboard because they thought that he was a hostage of the mafia. [[Bessy Jr|Bessie]] broke them out ([[Session 042 — A Somber Retreat|Episode 43]]).
-- Overheard a man on a den den mushi who has come to eliminate the remnants of the [[Blackhand]] pirates. Found two stowaways on the ship with [[Linus Marrow|Linus]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Overheard a man on a den den mushi who has come to eliminate the remnants of the [[World/Factions/Blackhand/index|Blackhand]] pirates. Found two stowaways on the ship with [[Linus Marrow|Linus]] ([[Session 042 — A Somber Retreat|Episode 43]]).
 - Is at the helm when [[Simon The One Armed Tyrant|Simon]] appears on deck, and screams for the captain ([[Session 042 — A Somber Retreat|Episode 43]]).
 
 ## Episode 44

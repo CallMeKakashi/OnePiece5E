@@ -13,7 +13,7 @@ sources:
 
 ## Description
 
-A [[Mugen Industries]] facility under the [[West Town Factory]] in [[West Town]], South Blue. [[Calder Voss]]'s papers marked it as a New World site, which is wrong (DM). Destroyed by [[Simon The One Armed Tyrant|Simon]] in [[Session 039 — Paint it Black|Episode 40]].
+A [[World/Factions/Mugen Industries/index|Mugen Industries]] facility under the [[West Town Factory]] in [[West Town]], South Blue. [[Calder Voss]]'s papers marked it as a New World site, which is wrong (DM). Destroyed by [[Simon The One Armed Tyrant|Simon]] in [[Session 039 — Paint it Black|Episode 40]].
 
 Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visitors over den den mushi speakers. Known so far:
 

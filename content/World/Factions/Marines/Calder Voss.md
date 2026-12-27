@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -30,11 +30,11 @@ foundry_live_slug: "calder-voss"
 
 **Appearance:** A young man with pale skin, sharp angular features, and thick, tousled white hair styled in voluminous, unruly spikes, with long bangs falling across his forehead. He has striking crimson-pink eyes beneath dark, slightly furrowed eyebrows, giving him an intense, cold stare. Small scars and faint marks are visible beneath one eye and along his face and neck. He wears a black, high-collared coat over a partially unbuttoned white shirt, with the collar loosely open to reveal his upper chest. His expression is stern and composed, with a defined jawline and a serious, intimidating presence.
 
-Marine officer who began as a founding member of the [[Motley Crew]] under the name **Vorro**.
+Marine officer who began as a founding member of the [[World/Factions/Motley Crew/index|Motley Crew]] under the name **Vorro**.
 
 ## Role
 
-**Marine Captain** at [[Spirit Cliff]] (G-45), later promoted to **Commodore** on judiciary islands.
+**Marine Captain** at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (G-45), later promoted to **Commodore** on judiciary islands.
 
 ## Personal Quests
 
@@ -42,12 +42,12 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[Motley Crew]], now serving in the [[Marines]].
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now serving in the [[World/Factions/Marines/index|Marines]].
 
 ## Episode 5
 
 - Commands response to the **[[World Government Bank]]** raid; first-class marines under his orders.
-- Faces the Blackhand-linked crew with [[Sixfold]] still acting for [[Delroth Halward|Halward]]; after [[Linus Marrow]] burns the deeds, threatens that it won't matter if everyone is dead. Clash unresolved at session end.
+- Faces the Blackhand-linked crew with [[World/Factions/Sixfold/index|Sixfold]] still acting for [[Delroth Halward|Halward]]; after [[Linus Marrow]] burns the deeds, threatens that it won't matter if everyone is dead. Clash unresolved at session end.
 - Did not know about [[Delroth Halward|Halward]]'s scheme; sees [[Baptiste]]'s wings ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Episode 10
@@ -89,8 +89,8 @@ Founding member of the [[Motley Crew]], now serving in the [[Marines]].
 
 ## Related
 
-- [[Motley Crew]]
-- [[Spirit Cliff]]
+- [[World/Factions/Motley Crew/index|Motley Crew]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[World Government Bank]]
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]
 

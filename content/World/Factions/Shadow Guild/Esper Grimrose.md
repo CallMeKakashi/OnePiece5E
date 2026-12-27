@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Shadow Guild]]"
+faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 status: draft
 publish: true
 ---
@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-Member of the [[Shadow Guild]], **Scorpion Unit**, rank **19**.
+Member of the [[World/Factions/Shadow Guild/index|Shadow Guild]], **Scorpion Unit**, rank **19**.
 
 ## Role
 
@@ -33,4 +33,4 @@ Her brother belonged to the Reaper unit, which [[Baptiste]] and [[Malphas]] kill
 
 ## Related
 
-- [[Shadow Guild]] · [[Kyle Bloodfin]] · [[Veyl Corven]] · [[Sixfold]]
+- [[World/Factions/Shadow Guild/index|Shadow Guild]] · [[Kyle Bloodfin]] · [[Veyl Corven]] · [[World/Factions/Sixfold/index|Sixfold]]

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -22,7 +22,7 @@ Marine **G-9** commander with burn-scar rapier. **Flame Logia** awakening mid-fi
 
 ## Role
 
-Commander in the [[Marines]] (G-9). Escort fleet duelist. [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] asked party to spare him when possible.
+Commander in the [[World/Factions/Marines/index|Marines]] (G-9). Escort fleet duelist. [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] asked party to spare him when possible.
 
 Devil Fruit: [[Mera Mera no Mi]].
 

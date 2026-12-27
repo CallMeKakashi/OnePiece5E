@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 aliases:
   - 'Jonathan Jackson'
   - 'Jacksons'

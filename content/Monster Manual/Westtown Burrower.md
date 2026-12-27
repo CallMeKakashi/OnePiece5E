@@ -21,7 +21,7 @@ Burrowing creature at the [[West Town|Westtown]] airship crash that regrows head
 
 - [[Aberrant Abomination]]
 - [[Carrion Stalker]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sixfold]]"
+faction: "[[World/Factions/Sixfold/index|Sixfold]]"
 status: draft
 publish: true
 sources:
@@ -20,11 +20,11 @@ sources:
 **Race:** Human
 **Alignment:** Chaotic Neutral
 
-Also a founding member of the [[Motley Crew]].
+Also a founding member of the [[World/Factions/Motley Crew/index|Motley Crew]].
 
 ## Role
 
-[[Sixfold]] operative. Devil Fruit: [[Eki Eki no Mi]] (Sick-Sick). CR 3 (XP 700).
+[[World/Factions/Sixfold/index|Sixfold]] operative. Devil Fruit: [[Eki Eki no Mi]] (Sick-Sick). CR 3 (XP 700).
 
 **Current status (1478):** Named by the Grand Line Tribune as the primary suspect in the kidnapping of **Commodore Briggs**' daughter; Briggs offers 1,000,000,000 berries for her safe return ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]).
 
@@ -34,7 +34,7 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[Motley Crew]]. Backstory chapter involving [[Malphas]] lives on Malphas's page — see [[Malphas]].
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Backstory chapter involving [[Malphas]] lives on Malphas's page — see [[Malphas]].
 
 ## Episode 43
 

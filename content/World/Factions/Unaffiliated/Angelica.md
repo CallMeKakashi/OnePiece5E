@@ -2,18 +2,18 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 ---
 
 # Angelica
 
 ## Description
 
-The top courtesan at the [[Lunes Brothel]] in [[Noosehold]].
+The top courtesan at the [[Lunes Brothel]] in [[World/World Map/Grand Line/Noosehold/index|Noosehold]].
 
 ## Role
 
-Courtesan at the Lunes Brothel in [[Noosehold]].
+Courtesan at the Lunes Brothel in [[World/World Map/Grand Line/Noosehold/index|Noosehold]].
 
 ## Personal Quests
 

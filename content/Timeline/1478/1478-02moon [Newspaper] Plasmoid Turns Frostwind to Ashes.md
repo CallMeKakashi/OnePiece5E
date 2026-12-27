@@ -10,7 +10,7 @@ edition: Special Edition
 status: draft
 sources:
 related_world:
-  - "[[Frostwind]]"
+  - "[[World/World Map/North Blue/Frostwind/index|Frostwind]]"
 related_events:
   - "[[1478-01moon [Newspaper] Navy Commander Slain — Frosthaven]]"
   - "[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]"

@@ -23,7 +23,7 @@ Dead raised from the Callisto graveyard by [[RyeNera]].
 
 - [[RyeNera]]
 - [[Hallow]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

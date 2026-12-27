@@ -22,7 +22,7 @@ Drawn by [[Linus Marrow|Linus]]'s lure, it wrecks the pursuing warship. Also the
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

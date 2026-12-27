@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/treble-anthem.json"
@@ -16,7 +16,7 @@ Tall, slender woman wearing a dress made of stained glass and carrying a baton. 
 
 **Alive and at large**; probably has some Anthem troops with her.
 
-One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
+One of the [[World/Factions/Soundless 5/index|Soundless 5]], the enforcers of silence in [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]].
 
 ## Personal Quests
 

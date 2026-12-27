@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Royal Flush Gang]]"
+faction: "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
 status: draft
 publish: true
 sources:
@@ -13,11 +13,11 @@ foundry_live_slug: "king"
 
 ## Description
 
-Leader of the [[Royal Flush Gang]] and a Conqueror's Haki user.
+Leader of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] and a Conqueror's Haki user.
 
 ## Role
 
-Leader of the [[Royal Flush Gang]]. Conqueror's Haki user; can build a house of cards strong enough to absorb a cursed blade's eruptions. Tried to warn the [[Capone Family]] against hasty decisions ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
+Leader of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. Conqueror's Haki user; can build a house of cards strong enough to absorb a cursed blade's eruptions. Tried to warn the [[World/Factions/Capone Family/index|Capone Family]] against hasty decisions ([[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]).
 
 ## Personal Quests
 
@@ -63,11 +63,11 @@ Nothing established in play.
 
 ## Episode 44
 
-- Is back with the [[Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
+- Is back with the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]], on the *Omerta* ([[Session 043 — Dinner with the Families|Episode 44]]).
 
 ## Related
 
-- [[Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] · [[Queen]] · [[The Ace]] · [[The Joker]] · [[Matthew -The Jack- Burgess]]
 - [[Graff Bolt]]
 
 ## Live sheet (Foundry)

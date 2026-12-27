@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -16,11 +16,11 @@ sources:
 
 ## Description
 
-**Eight-Legs Widow** — wild card of the [[Spider Nest Pirates]].
+**Eight-Legs Widow** — wild card of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]].
 
 ## Role
 
-Member of the [[Spider Nest Pirates]]. [[Daniel]] risks everything to extract her from [[Hallow]]'s facility.
+Member of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. [[Daniel]] risks everything to extract her from [[Hallow]]'s facility.
 
 ## Personal Quests
 
@@ -36,7 +36,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Episode 6
 
-- Freed after party deal with Daniel; carried along by [[Veyl Corven]] while he evacuates [[Callisto]].
+- Freed after party deal with Daniel; carried along by [[Veyl Corven]] while he evacuates [[World/World Map/Grand Line/Callisto/index|Callisto]].
 
 ## Episode 9
 

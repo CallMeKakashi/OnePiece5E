@@ -2,7 +2,7 @@
 type:
   - NPC
 publish: true
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 ---
 
@@ -71,7 +71,7 @@ status: draft
     
 - His connection to Tusk and Jack will reemerge mid-campaign.
 
-- **Departure** ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]): after an encounter with his past at [[Spirit Cliff]], [[Jack S. Parrow]] helps him get his memories back. He admits he is no Mink but a Zoan user of the **Parrot-Parrot Fruit**, and leaves with [[Baptiste]]'s blessing to settle unfinished business with his old crew.
+- **Departure** ([[Timeline/Undated/[Event] Interlude — Red Departs and Reverse Mountain]]): after an encounter with his past at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]], [[Jack S. Parrow]] helps him get his memories back. He admits he is no Mink but a Zoan user of the **Parrot-Parrot Fruit**, and leaves with [[Baptiste]]'s blessing to settle unfinished business with his old crew.
     
 
 - **Episode 5** ([[Session 005 — Midnight Chainbreak|Episode 5]]): gets into the [[World Government Bank]] with [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] using Halward's stolen keys and secures **Bramble's chest** from the director's cabin without opening it.
@@ -198,7 +198,7 @@ Red blacks out — memory fractured ever since.
 
 ## Episode 2
 
-- [[Roma]]'s breakfast reveals a grim detail about [[Kirro King|Kirro]]. Buys studded leather armor at a marine surplus shop. [[Mira the Unbreakable|Mira]] warns him that "Tusk's men" operate near [[Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- [[Roma]]'s breakfast reveals a grim detail about [[Kirro King|Kirro]]. Buys studded leather armor at a marine surplus shop. [[Mira the Unbreakable|Mira]] warns him that "Tusk's men" operate near [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 - Only Red and [[Roma]] ate [[Kirro King]], whom Roma killed in Episode 1 ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3

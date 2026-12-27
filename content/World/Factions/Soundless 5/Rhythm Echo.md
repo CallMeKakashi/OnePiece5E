@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
@@ -12,7 +12,7 @@ foundry_live_slug: "rhythm-echo"
 
 ## Description
 
-**Rhythm Echo** — No. 3 of the [[Soundless 5]]. Dual-wields daggers per the prep; in play he shifts a room's axis around one target and fights with sonic hammer blades (see [[Session 015 — Animal Within]]).
+**Rhythm Echo** — No. 3 of the [[World/Factions/Soundless 5/index|Soundless 5]]. Dual-wields daggers per the prep; in play he shifts a room's axis around one target and fights with sonic hammer blades (see [[Session 015 — Animal Within]]).
 
 ## Role
 

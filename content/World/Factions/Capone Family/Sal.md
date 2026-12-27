@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Capone Family]]"
+faction: "[[World/Factions/Capone Family/index|Capone Family]]"
 ---
 
 # Sal
@@ -13,7 +13,7 @@ Capone sniper at the [[West Town]] docks, knocked out by [[Baptiste]].
 
 ## Role
 
-Sniper for the [[Capone Family]].
+Sniper for the [[World/Factions/Capone Family/index|Capone Family]].
 
 ## Personal Quests
 

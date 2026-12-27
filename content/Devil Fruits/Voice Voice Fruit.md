@@ -14,8 +14,8 @@ attunement: none
 
 | | |
 | --- | --- |
-| **Owner** | The Emperor of [[Decibella Kingdom]] |
-| **Registry** | [[Devil Fruits]] |
+| **Owner** | The Emperor of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 

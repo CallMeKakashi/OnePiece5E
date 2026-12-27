@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sharkfin Pirates]]"
+faction: "[[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]"
 status: draft
 publish: true
 foundry_actor_id: "RUetUHcf3ExOvGl4"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Sharkfin Pirates]]
+- [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]
 
 ## Live sheet (Foundry)
 

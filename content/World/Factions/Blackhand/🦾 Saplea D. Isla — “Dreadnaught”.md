@@ -2,7 +2,7 @@
 type:
   - NPC
 publish: true
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 ---
 
@@ -206,12 +206,12 @@ Engineer and armorer of [[Blackhand Cane]]'s crew.
 
 ## Episode 2
 
-- Integrates looted chain mail into the Dreadnaught suit (AC increase). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[Spirit Cliff]]. Makes progress on the puzzle box (6 of 100) ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Integrates looted chain mail into the Dreadnaught suit (AC increase). Buys a Jet dial (100,000 berries; expended while testing) and a captain wood carving (20,000 berries). Drops the fake voice and starts learning navigation on the way to [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]. Makes progress on the puzzle box (6 of 100) ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 - [[Sora]] leaves and gives her the map and navigation supplies. Sells the scale mail for 75,000 berries ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 3
 
-- Meets [[Bramble]] at [[Bramble & Brothers]]; the crew takes his job (steal a small chest from the [[World Government Bank]] director's cabin) for a Grand Line–capable ship. Marines recognize her bounty in the market, sparking a scuffle. [[Linus Marrow]] invites her to the [[Armada]] to discuss the [[Rings of Aegir|black ring]] ([[Session 003 — Cliffside Gambit|Episode 3]]).
+- Meets [[Bramble]] at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]]; the crew takes his job (steal a small chest from the [[World Government Bank]] director's cabin) for a Grand Line–capable ship. Marines recognize her bounty in the market, sparking a scuffle. [[Linus Marrow]] invites her to the [[Armada]] to discuss the [[Rings of Aegir|black ring]] ([[Session 003 — Cliffside Gambit|Episode 3]]).
 - Seen outside the suit for the first time (a short girl with cat ears). Weights [[Bramble]]'s dice and brews an incapacitating drink for [[Baptiste]]. Her Dreadnaught bounty is ฿50,000,000 ([[Session 003 — Cliffside Gambit|Episode 3]]).
 - Gets one full set of the marines' special armor after the market fight ([[Session 003 — Cliffside Gambit|Episode 3]]).
 
@@ -222,7 +222,7 @@ Engineer and armorer of [[Blackhand Cane]]'s crew.
 
 ## Episode 5
 
-- Keeps watch outside the [[World Government Bank]] at [[Spirit Cliff]] as a fake guard while [[🎶 Red — “The Songbird of the Black Comet”|Red]] goes in with Halward's stolen keys ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Keeps watch outside the [[World Government Bank]] at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] as a fake guard while [[🎶 Red — “The Songbird of the Black Comet”|Red]] goes in with Halward's stolen keys ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 - Attacks [[Serica Corven]], is badly hurt and orders the chest handed over ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ---

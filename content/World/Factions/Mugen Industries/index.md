@@ -4,18 +4,18 @@ status: draft
 publish: true
 ---
 
-Industrial/corporate faction behind the [[Callisto]] facility, chimeras, cogwork technology and the **G-45 Enforcer Armors**, a product line named for the Marine G-45 unit at [[Spirit Cliff]] ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
+Industrial/corporate faction behind the [[World/World Map/Grand Line/Callisto/index|Callisto]] facility, chimeras, cogwork technology and the **G-45 Enforcer Armors**, a product line named for the Marine G-45 unit at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
 
 ## Members
 
 - [[Hallow]]: Callisto station master (deceased, killed by [[RyeNera]])
 - [[Dr Nikolai Tesla]]: "the Doctor", lead scientist (patronage of [[Commodore Briggs]] and the Marine G-45 unit; Germa exile)
 - [[RyeNera]] — two-human amalgam prototype (deceased)
-- Linked, not members: the [[Soundless 5]] of [[Decibella Kingdom]] (6/6 serum, [[Session 016 — Broken Promises|Episode 16]])
+- Linked, not members: the [[World/Factions/Soundless 5/index|Soundless 5]] of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]] (6/6 serum, [[Session 016 — Broken Promises|Episode 16]])
 
 ## Overview
 
-Mugen Industries ran the industrial and research facility on **[[Callisto]]**: chimeras, Nikolai's fusion program, and the cogwork Core ("Divine Furnace"). The party destroyed it in [[Episode 06 - Hallow's End]], and the island sank ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]). Hallow's journal suggests the same process may be running at other sites.
+Mugen Industries ran the industrial and research facility on **[[World/World Map/Grand Line/Callisto/index|Callisto]]**: chimeras, Nikolai's fusion program, and the cogwork Core ("Divine Furnace"). The party destroyed it in [[Episode 06 - Hallow's End]], and the island sank ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]). Hallow's journal suggests the same process may be running at other sites.
 
 The Marines halted Mugen contracts after the G-45 Enforcer Armors malfunctioned at Spirit Cliff ([[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]).
 
@@ -23,7 +23,7 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 ## Episode 16
 
-- The [[Soundless 5]] were involved with Mugen Industries, which owned Callisto. Their 6/6 serum vials match the green fluid from Hallow's lab ([[Session 016 — Broken Promises|Episode 16]]).
+- The [[World/Factions/Soundless 5/index|Soundless 5]] were involved with Mugen Industries, which owned Callisto. Their 6/6 serum vials match the green fluid from Hallow's lab ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 22
 
@@ -44,7 +44,7 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 ## Episode 41
 
-- Suits of armour drop on [[West Town]] in pods like [[Obsidian]]'s. The people inside are missing [[Blackhand]] crew. [[Ribes Donatelli|Ribes]] and [[Zenzara]] are under the black serum ([[Session 040 — My Foe|Episode 41]]).
+- Suits of armour drop on [[West Town]] in pods like [[Obsidian]]'s. The people inside are missing [[World/Factions/Blackhand/index|Blackhand]] crew. [[Ribes Donatelli|Ribes]] and [[Zenzara]] are under the black serum ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 

@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-Youngest son of [[Virellis Kingdom|Virellis]] who usurped the throne while [[Aegir]] possessed him through one of the [[Rings of Aegir]].
+Youngest son of [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] who usurped the throne while [[World/Factions/Aegir/index|Aegir]] possessed him through one of the [[Rings of Aegir]].
 
 ## Sessions
 

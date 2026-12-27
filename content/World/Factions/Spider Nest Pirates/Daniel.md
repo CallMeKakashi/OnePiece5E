@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -20,11 +20,11 @@ foundry_live_slug: "daniel"
 
 ## Description
 
-**No-Knees Phantom** — navigator of the [[Spider Nest Pirates]].
+**No-Knees Phantom** — navigator of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]].
 
 ## Role
 
-Navigator of the [[Spider Nest Pirates]]. Survived; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. Found in a sealed crate outside [[Brooktown]], legs taken by Simon; in the caves beneath it with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] ([[Session 032 — Spider's Head|Episode 32]]).
+Navigator of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. Survived; allied briefly with party to destroy [[Hallow]]'s facility and free [[Chloe]]. Found in a sealed crate outside [[Brooktown]], legs taken by Simon; in the caves beneath it with [[Matthew -The Jack- Burgess|Jack]] and [[B.O.B]] ([[Session 032 — Spider's Head|Episode 32]]).
 
 Devil Fruit: [[Koru Koru no Mi]] (Coal-Coal).
 

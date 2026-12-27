@@ -14,18 +14,18 @@ Historical pirate crew — the founding group from which several current faction
 - [[Astor]] — swordsman
 - [[Ronan]] — fishman
 - [[Linus Marrow]] — doctor
-- [[Liz]] — current [[Sixfold]] leader
-- [[Veyl Corven]] — now [[Sixfold]] operative
-- [[Serica Corven]] — now [[Sixfold]] operative
+- [[Liz]] — current [[World/Factions/Sixfold/index|Sixfold]] leader
+- [[Veyl Corven]] — now [[World/Factions/Sixfold/index|Sixfold]] operative
+- [[Serica Corven]] — now [[World/Factions/Sixfold/index|Sixfold]] operative
 - [[Aralia]]
-- [[Cline The Plague]] — now [[Sixfold]]
-- [[Calder Voss]] — now [[Marines]]
-- [[Simon The One Armed Tyrant]] — now [[Spider Nest Pirates]] captain
+- [[Cline The Plague]] — now [[World/Factions/Sixfold/index|Sixfold]]
+- [[Calder Voss]] — now [[World/Factions/Marines/index|Marines]]
+- [[Simon The One Armed Tyrant]] — now [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]] captain
 - [[Rias Decibel]]
 
 ## Related
 
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]
-- [[Sixfold]]
-- [[Marines]]
-- [[Spider Nest Pirates]]
+- [[World/Factions/Sixfold/index|Sixfold]]
+- [[World/Factions/Marines/index|Marines]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]

@@ -8,7 +8,7 @@ rarity: unique
 attunement: none
 sources:
 related_source:
-  - "[[Chapter 6 Devil Fruits]]"
+  - "[[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]"
 ---
 
 # Yuki Yuki no Mi — Model: Yeti
@@ -18,7 +18,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Roma]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/yukiyukinomi-yeti.png|registry-image]]
 
@@ -47,12 +47,12 @@ Campaign-registered **Logia** devil fruit. Current eater: [[Roma]].
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass many paramecia defenses where noted in session.
 - **Elemental body** — logia intangibility unless struck with haki or countered by the element.
 
 ## See also
 
-- [[Chapter 6 Devil Fruits]]
+- [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
 - Owner: [[Roma]]
 - [[Roma]]

@@ -17,7 +17,7 @@ foundry_live_slug: "mafia-grunt"
 
 ## Role
 
-**Generic [[Guiseppi Family]] foot soldier** (CR 1) — everyday mafia muscle, not a named NPC. Use for tavern shakedowns, dock intimidation, family turf fights, and any scene that needs interchangeable Guiseppi enforcers without rolling a unique stat block.
+**Generic [[World/Factions/Guiseppi Family/index|Guiseppi Family]] foot soldier** (CR 1) — everyday mafia muscle, not a named NPC. Use for tavern shakedowns, dock intimidation, family turf fights, and any scene that needs interchangeable Guiseppi enforcers without rolling a unique stat block.
 
 ## Appearances
 
@@ -25,9 +25,9 @@ foundry_live_slug: "mafia-grunt"
 
 ## Related
 
-- [[Guiseppi Family]]
+- [[World/Factions/Guiseppi Family/index|Guiseppi Family]]
 - [[Rum Guiseppi]] — current boss
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:14 UTC*

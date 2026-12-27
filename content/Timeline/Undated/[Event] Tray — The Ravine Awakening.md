@@ -5,7 +5,7 @@ status: draft
 sources:
 related_world:
   - "[[Tray]]"
-  - "[[Blackhand]]"
+  - "[[World/Factions/Blackhand/index|Blackhand]]"
 related_events: []
 ---
 

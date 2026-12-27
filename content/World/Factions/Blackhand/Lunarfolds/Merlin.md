@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 foundry_actor_id: "SDUt9VaNjYMrUwQS"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Lunarfolds]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]
 
 ## Live sheet (Foundry)
 

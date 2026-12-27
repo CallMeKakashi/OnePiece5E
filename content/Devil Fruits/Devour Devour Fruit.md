@@ -15,7 +15,7 @@ attunement: none
 | | |
 | --- | --- |
 | **Owner** | [[Horus]] (Vice Admiral "The Maw") |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 

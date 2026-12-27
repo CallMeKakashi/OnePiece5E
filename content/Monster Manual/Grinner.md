@@ -30,7 +30,7 @@ Export-backed sheet uses mind-stunning screeching and rapid regeneration unless 
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 - [[Cave Render]] — feral cave-line predecessor / pack muscle
 - [[Smiling Watcher]] — another intelligent “mine-horror” entry for the same broader vibe
 ## Live sheet (Foundry)

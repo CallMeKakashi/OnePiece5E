@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 aliases:
@@ -24,7 +24,7 @@ sources:
 
 ## Role
 
-[[Marines]] Admiral Candidate (the Tribune calls him a "former Admiral Candidate"). Back on active duty and handling questions over the backlash against [[Mugen Industries]] after its dismissal by Marine authorities.
+[[World/Factions/Marines/index|Marines]] Admiral Candidate (the Tribune calls him a "former Admiral Candidate"). Back on active duty and handling questions over the backlash against [[World/Factions/Mugen Industries/index|Mugen Industries]] after its dismissal by Marine authorities.
 
 Workshop build spec (not a live sheet): human fighter (champion) level 19, CR 18.
 
@@ -42,4 +42,4 @@ Lay in a long-term coma from the end of the **Unity War** (see [[Vruvia]]) until
 
 ## Related
 
-- [[Marines]] · [[Mugen Industries]]
+- [[World/Factions/Marines/index|Marines]] · [[World/Factions/Mugen Industries/index|Mugen Industries]]

@@ -18,10 +18,10 @@ aliases:
 
 ## TL;DR
 
-- The crew subdues the [[Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[Baptiste]], on [[B.O.B]]'s prompt, turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
+- The crew subdues the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] aboard their ship and fights **[[Bessy Jr|Bessie Jr]]**, the Giant Crab Sea King that carries it. [[Baptiste]], on [[B.O.B]]'s prompt, turns the handler, **[[Bubbles D. Clown]]**, against the clowns.
 - Captain **[[Giggles D. Cloud]]** is questioned and killed; every other clown dies in combat.
 - A den den mushi reaches a slave-trade contact. [[Baptiste]] poses as the clowns' new recruit.
-- The [[Shadow Guild]]'s Scorpion Unit attacks: [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]], and [[Esper Grimrose]] is captured.
+- The [[World/Factions/Shadow Guild/index|Shadow Guild]]'s Scorpion Unit attacks: [[Baptiste]] and [[Malphas]] kill [[Kyle Bloodfin]], and [[Esper Grimrose]] is captured.
 - The crew takes a long rest on Bessie Jr's back at sea and heads back toward [[W.G.A.R.]].
 
 ## Cast
@@ -32,7 +32,7 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]]) · [[Serica Corven]] (Sixfold)
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]]) · [[Serica Corven]] (Sixfold)
 
 ### Other actors
 
@@ -40,7 +40,7 @@ aliases:
 - [[Bubbles D. Clown]] — Bessie Jr's handler; the crew call him **Bessie Senior**
 - [[Bessy Jr|Bessie Jr]] — Giant Crab Sea King
 - Slave-trade contact on the den den mushi (name unknown)
-- [[Kyle Bloodfin]] — [[Shadow Guild]] Scorpion Unit (dies)
+- [[Kyle Bloodfin]] — [[World/Factions/Shadow Guild/index|Shadow Guild]] Scorpion Unit (dies)
 - [[Esper Grimrose]] — Shadow Guild Scorpion Unit (captured)
 
 ## Where/When
@@ -58,12 +58,12 @@ aliases:
 - **Giggles**: questioned, he keeps yelling at Bubbles, and the crew kills him afterwards. All the other clowns die in combat. No slaves were aboard.
 - **The call**: the crew searches the bodies and tries a den den mushi. A slave-trade contact picks up and says to bring the captured slaves to South Blue. Baptiste poses as the new recruit ("Bozo 2.0": the captain died, "we still have the merchandise"). The clowns were already dead. Later, reporting the two dead Scorpion members to the same contact, the ask is a promotion, or else "a mermaid".
 - **Bounty posters** arrive ("it's all of us"): [[B.O.B|Bob]] is "Hex Machina" (24), Malphas 30, Serica 150, and there is a "Guillotine Liz". There is news of [[Cline The Plague|Cline]]: [[Malphas]] says Cline saved him from "the experiment thing" (they were captured on a transport together) and he owes a debt.
-- **Scorpion Unit attack**: the [[Shadow Guild]]'s Scorpion Unit comes after the crew ([[Kyle Bloodfin]], a bull shark fishman, and [[Esper Grimrose]]). Open season has been declared on all [[Blackhand]] crew since [[Blackhand Cane]]'s disappearance. [[Bessy Jr|Bessie Jr]] loses a limb; it is healed, not regrown. Kyle gets [[Roma]]'s neck in his jaws, and [[Baptiste]] and [[Malphas]] punch him in the head together and kill him.
+- **Scorpion Unit attack**: the [[World/Factions/Shadow Guild/index|Shadow Guild]]'s Scorpion Unit comes after the crew ([[Kyle Bloodfin]], a bull shark fishman, and [[Esper Grimrose]]). Open season has been declared on all [[World/Factions/Blackhand/index|Blackhand]] crew since [[Blackhand Cane]]'s disappearance. [[Bessy Jr|Bessie Jr]] loses a limb; it is healed, not regrown. Kyle gets [[Roma]]'s neck in his jaws, and [[Baptiste]] and [[Malphas]] punch him in the head together and kill him.
 - **Esper**: captured and interrogated; she is after revenge for her brother in the [[Reaper Unit|Reaper unit]]. Baptiste tells her the brother "knew things he shouldn't have known" and had to be taken care of, and offers to send her to join him; Roma threatens her toes. [[Veyl Corven|Veyl]] takes responsibility for her and stops the party from killing her.
 - **The clown's body**: Roma butchers and spices it and feeds it to Bessie.
 - **Rest**: the crew takes a long rest on Bessie Jr's back mid-ocean, heading back to the reserve island. The session ends at sea.
 - **Deity scene**: [[Malphas]] refuses a deity's offer again ("He's immortal. He needs me more than I need him").
-- **The reporter**: [[Baptiste]] calls [[Zim]] and asks her to give the island evidence to a trusted reporter: "I want [[Mugen Industries|Mugen]] to go down."
+- **The reporter**: [[Baptiste]] calls [[Zim]] and asks her to give the island evidence to a trusted reporter: "I want [[World/Factions/Mugen Industries/index|Mugen]] to go down."
 
 ## Open threads
 

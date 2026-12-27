@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 ---
 
 # Akira

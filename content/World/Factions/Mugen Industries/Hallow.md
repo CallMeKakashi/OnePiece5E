@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Mugen Industries]]"
+faction: "[[World/Factions/Mugen Industries/index|Mugen Industries]]"
 status: draft
 publish: true
 sources:
@@ -18,7 +18,7 @@ Human lineman/station master with a hammer and no devil fruit. Daniel first call
 
 ## Role
 
-- **[[Callisto]]**: **station master** (quartermaster) of the Mugen Industries facility on the island, part of **[[Dr Nikolai Tesla]]**'s ("the Doctor") amalgam program. Controls the chimeras and holds the **remote** (red-button failsafe) for the Core, the "Divine Furnace".
+- **[[World/World Map/Grand Line/Callisto/index|Callisto]]**: **station master** (quartermaster) of the Mugen Industries facility on the island, part of **[[Dr Nikolai Tesla]]**'s ("the Doctor") amalgam program. Controls the chimeras and holds the **remote** (red-button failsafe) for the Core, the "Divine Furnace".
 - **Status: dead.** Killed by his own amalgam [[RyeNera]] in [[Episode 06 - Hallow's End]].
 - Field operator for Nikolai's chimera and fusion work; distinct from the named amalgams **[[RyeNera]]** and **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]**.
 
@@ -45,7 +45,7 @@ Nothing established in play.
 ## Related
 
 - [[Dr Nikolai Tesla]] · [[RyeNera]]
-- [[Spider Nest Pirates]]
-- [[Callisto]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/World Map/Grand Line/Callisto/index|Callisto]]
 - [[Timeline/Undated/[Event] Hallow's End]]
 - [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Callisto collapse press]]

@@ -17,24 +17,24 @@ aliases:
 
 ## TL;DR
 
-On the silent island of [[Decibella Kingdom]], [[Baptiste]]'s first (unconscious) Conqueror's Haki flattens the capital gate guards. The crew fights [[Echo Spy|House Echo spies]] in the slums, meets [[Riff Sin]] and the commoner rebels, kills [[Baron Woofer]] when the Discord hideout is raided, climbs "the Channel" to the noble district, and rescues [[Cadence]] from the twin sisters [[Lady Soefra Anthem|Soefra]] and [[Sephra Anthem|Sephra]] in the Opera House. [[B.O.B]] topples the Liberty Bell; the [[Soundless 5]] shrug it off and challenge the crew to a game for their keys inside the Broadcast Tower. Session ends with a long rest before the tower.
+On the silent island of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], [[Baptiste]]'s first (unconscious) Conqueror's Haki flattens the capital gate guards. The crew fights [[Echo Spy|House Echo spies]] in the slums, meets [[Riff Sin]] and the commoner rebels, kills [[Baron Woofer]] when the Discord hideout is raided, climbs "the Channel" to the noble district, and rescues [[Cadence]] from the twin sisters [[Lady Soefra Anthem|Soefra]] and [[Sephra Anthem|Sephra]] in the Opera House. [[B.O.B]] topples the Liberty Bell; the [[World/Factions/Soundless 5/index|Soundless 5]] shrug it off and challenge the crew to a game for their keys inside the Broadcast Tower. Session ends with a long rest before the tower.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[Malphas]], [[Roma]], [[B.O.B]]
 - Allies: [[Cade Tigor Cooper|Tigor]], [[Riff Sin]], [[Cadence]] (unconscious), [[Sloan]] (elder, "Sloan Sick")
-- Enemies: Echo spies, [[Mezzo Troop|Mezzo troopers]], [[Baron Woofer]], [[Lady Soefra Anthem]], [[Sephra Anthem]], [[Soundless 5]] ([[Coda]] and four unnamed)
+- Enemies: Echo spies, [[Mezzo Troop|Mezzo troopers]], [[Baron Woofer]], [[Lady Soefra Anthem]], [[Sephra Anthem]], [[World/Factions/Soundless 5/index|Soundless 5]] ([[Coda]] and four unnamed)
 - Cameo: [[Vera]] (one of the [[Omen Sisters]]), referred to, not present
 
 ## Where/When
 
-[[Decibella Kingdom]]: the shattered north gate, the slums, the Discord hideout, the Channel (ventilation shaft), the Gilded District, the Royal Opera House, and the Broadcast Tower (outside). Immediately after [[Session 013 — The Reaper|S13]]; the crew sailed from [[W.G.A.R.]] along a log pose stolen from a W.G.A.R. merchant and stopped at the island for animals for [[Bugor]]'s reserve.
+[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]: the shattered north gate, the slums, the Discord hideout, the Channel (ventilation shaft), the Gilded District, the Royal Opera House, and the Broadcast Tower (outside). Immediately after [[Session 013 — The Reaper|S13]]; the crew sailed from [[W.G.A.R.]] along a log pose stolen from a W.G.A.R. merchant and stopped at the island for animals for [[Bugor]]'s reserve.
 
 ## Actual play outcomes
 
 > Source: [[Episode 14 - The Decibel Decree]]. The prep below is not canon.
 
-1. **The gate.** Baptiste, posing as a noble, is rebuffed by the guards, runs back, and blasts through the gate on horseback. His fist only touches the gate; a wave of Haki knocks out two guards and sends one flying. The world "turned gray," his will "crushed theirs," and he gets a splitting headache. He had felt it before but never used it. This is the first, unconscious sign of Conqueror's Haki. The megaphones announce "decibel spike detected at North Gate, deploying House [[Tremor]]."
+1. **The gate.** Baptiste, posing as a noble, is rebuffed by the guards, runs back, and blasts through the gate on horseback. His fist only touches the gate; a wave of Haki knocks out two guards and sends one flying. The world "turned gray," his will "crushed theirs," and he gets a splitting headache. He had felt it before but never used it. This is the first, unconscious sign of Conqueror's Haki. The megaphones announce "decibel spike detected at North Gate, deploying House [[World/Factions/Tremor/index|Tremor]]."
 2. **Silent capital.** Commoners wear steel jaw-locks and avoid the crew. The horse is left tied; Roma had earlier thrown a guard into a lake where a translucent tentacle took him (a one-off Grand Line creature, see [[Lake Tentacle]]).
 3. **Echo spies.** Four or five Echo spies ambush them in the slums ("broke the gate… gate… gate"). Malphas kills one with his own tuning fork; Baptiste knocks out two, including one who tries to flee and is brought down by Roma's javelin. The two captives later die by their own poison pills. Spies carry whistles (subwoofer-like) and bite poison pills when captured. A red-haired guitarist, [[Riff Sin]], arrives, boosts Roma with a riff, and leads the crew into a hidden house; the crew takes the whistles and bells.
 4. **The Discord.** Riff learns the crew was sent by [[Vera]] ("Kira" is a slip for Vera); he curses her. Their hideout is a bunker of commoners and rebels under elder [[Sloan]]. Riff explains Decibella's houses (Echo spies, Tremor soldiers, Anthem elites, the disgraced [[House Sin]]) and the **Decibel Decree**: the Emperor can make anyone who hears him obey. The rebellion is five years old, the decree older. The plan: [[Cadence]] and Vera went to the Upper City to change the jaw-lock frequency at the Broadcast Tower; Cadence was captured. Vera's claim that she got ships for the commoners' evacuation was a lie to keep Riff cooperating.
@@ -59,7 +59,7 @@ The Emperor holds the **Voice Voice Fruit** (Special Paramecia), taken by killin
 - [[Coda]] offers the ship back if the crew leaves and lets the commoners die. The crew refuses.
 - The jaw-locks explode if the wearer goes too far away.
 - The fish-shaped healing chips are [[Roma]]'s own treats, not loot.
-- The other four of the [[Soundless 5]] show on the balcony, not matched to names: a huge armored man, a rope-and-gear man, a woman with a sniper rifle and a green-haired man with sickle blades.
+- The other four of the [[World/Factions/Soundless 5/index|Soundless 5]] show on the balcony, not matched to names: a huge armored man, a rope-and-gear man, a woman with a sniper rifle and a green-haired man with sickle blades.
 
 ## Open threads
 

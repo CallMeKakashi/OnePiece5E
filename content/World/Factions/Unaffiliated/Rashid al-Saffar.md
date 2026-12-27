@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/rashid-alsafar.json"
@@ -12,11 +12,11 @@ foundry_live_slug: "rashid-al-saffar"
 
 ## Description
 
-Mayor of [[Freefield]] and owner of a chili plantation that fronts a slave trade. Lawful evil. Killed by the [[Sharkfin Pirates]] in [[Session 020 — Price of Freedom Part 2|Episode 20]].
+Mayor of [[World/World Map/Grand Line/Freefield/index|Freefield]] and owner of a chili plantation that fronts a slave trade. Lawful evil. Killed by the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] in [[Session 020 — Price of Freedom Part 2|Episode 20]].
 
 ## Role
 
-Mayor of [[Freefield]] and slave trader.
+Mayor of [[World/World Map/Grand Line/Freefield/index|Freefield]] and slave trader.
 
 ## Personal Quests
 

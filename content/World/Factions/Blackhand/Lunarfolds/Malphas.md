@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
@@ -22,14 +22,14 @@ A Lunarian man with black wings and feathers that spark with barely-contained el
 
 ## Role
 
-Lunarian warrior and member of the [[Lunarfolds]]. Thunder Bird Zoan user. Sails under [[Blackhand Cane]] after being rescued by [[Baptiste]] at a black-market auction.
+Lunarian warrior and member of the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]. Thunder Bird Zoan user. Sails under [[Blackhand Cane]] after being rescued by [[Baptiste]] at a black-market auction.
 
 Devil Fruit: [[Tori Tori no Mi — Model Raicho]].
 
 ## Personal Quests
 
 - Find his sister **[[Alice]]**, taken during the attack on their Lunarian village
-  - **Lead (Episode 6):** she was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]] ([[Episode 06 - Hallow's End]] ~00:51)
+  - **Lead (Episode 6):** she was held at, or passed through, **G-45**, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] under [[Commodore Briggs]] ([[Episode 06 - Hallow's End]] ~00:51)
 - Uncover who ordered the raid — figures in white coats bearing the symbol of Libra
 
 ## Backstory
@@ -424,7 +424,7 @@ And fate shifted.
 
 ## Session 005.5
 
-- Stows away with [[B.O.B]] on a Germa merchant ship to Harpoon Cay, then joins the party on [[Callisto]]; falls down the garbage chute and fights [[Daniel]] and [[Chloe]] ([[Session 005.5 — Callisto]]).
+- Stows away with [[B.O.B]] on a Germa merchant ship to Harpoon Cay, then joins the party on [[World/World Map/Grand Line/Callisto/index|Callisto]]; falls down the garbage chute and fights [[Daniel]] and [[Chloe]] ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
@@ -446,7 +446,7 @@ And fate shifted.
 
 ## Episode 11
 
-- Shocks [[B.O.B|Bob]] when he crashes, to no effect. At the [[Circle of Clowns]] fight, chases an escaping clown's speedboat toward the Calm Belt while [[Veyl Corven|Veyl]] rams it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Shocks [[B.O.B|Bob]] when he crashes, to no effect. At the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] fight, chases an escaping clown's speedboat toward the Calm Belt while [[Veyl Corven|Veyl]] rams it ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
 
@@ -487,7 +487,7 @@ And fate shifted.
 
 ## Episode 20
 
-- Fights the [[Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
+- Fights the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Episode 21
 

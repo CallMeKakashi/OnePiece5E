@@ -20,7 +20,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Veyl Corven]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/soku-soku-no-mi.png|registry-image]]
 
@@ -48,7 +48,7 @@ After speed training (notably with [[Baptiste]] during downtime before the Lunar
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass many paramecia defenses where noted in session.
 
 ## See also

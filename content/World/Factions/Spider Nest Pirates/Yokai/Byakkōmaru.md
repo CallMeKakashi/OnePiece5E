@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 yokai_tier: Ancient
 status: draft
 publish: true
@@ -20,7 +20,7 @@ sources:
 
 ## Role
 
-One of the [[Yokai]] of [[Simon The One Armed Tyrant|Simon]]'s [[Yokai Yokai no Mi]].
+One of the [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]] of [[Simon The One Armed Tyrant|Simon]]'s [[Yokai Yokai no Mi]].
 
 Abilities: Merge, ???
 

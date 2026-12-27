@@ -19,8 +19,8 @@ aliases:
 ## TL;DR
 
 - The two [[Rings of Aegir]] in [[Veyl Corven|Veyl]]'s box pull everyone aboard into **shared nightmares**. The crew's nightmare (a Marine ambush with [[Daniel]] betraying them) is broken by [[B.O.B|Bob]] and [[Baptiste]].
-- Awake at midnight, Bob traces the rings' energy. Baptiste **puts both rings on** (they latch and won't come off) so the crew can enter Veyl and [[Serica Corven|Serica]]'s nightmare: the [[Virellis Kingdom|Virellis]] throne room.
-- There the rings' **patron** demands Baptiste find its vessel and revive it. Baptiste refuses; the patron vows to haunt him. Veyl and Serica wake. The [[Spider Nest Pirates|Spider's Nest]] crew are still trapped.
+- Awake at midnight, Bob traces the rings' energy. Baptiste **puts both rings on** (they latch and won't come off) so the crew can enter Veyl and [[Serica Corven|Serica]]'s nightmare: the [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] throne room.
+- There the rings' **patron** demands Baptiste find its vessel and revive it. Baptiste refuses; the patron vows to haunt him. Veyl and Serica wake. The [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] crew are still trapped.
 
 ## Cast
 
@@ -33,7 +33,7 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]])
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Spider's Nest (aboard, asleep)
@@ -42,7 +42,7 @@ aliases:
 
 ### In the nightmares only
 
-- [[Calder Voss]] and [[G-45]] [[Marines]] · "Project Wonderland" (wearing [[Alice]]'s face) · visions of [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Bob's mother · the patron
+- [[Calder Voss]] and [[G-45]] [[World/Factions/Marines/index|Marines]] · "Project Wonderland" (wearing [[Alice]]'s face) · visions of [[🎶 Red — “The Songbird of the Black Comet”|Red]] and Bob's mother · the patron
 
 ## Where/When
 
@@ -60,7 +60,7 @@ aliases:
 ### Nightmare 2 — the crew's shared ambush
 
 - An explosion rocks the ship. Over a den den mushi a Marine ship demands surrender; [[Daniel]] says he called them in and traps Baptiste, Malphas and Bob in bars.
-- [[Calder Voss|Voss]] arrives with the G-45 armours "in the name of [[Commodore Briggs]]", wanting the two Lunarians alive for [[Mugen Industries|Mugen]] research, and unleashes **Project Wonderland**: a winged armour that, when Roma tears its helmet off, wears Malphas's sister's face with the eyes and mouth stitched shut. Veyl and Serica are missing.
+- [[Calder Voss|Voss]] arrives with the G-45 armours "in the name of [[Commodore Briggs]]", wanting the two Lunarians alive for [[World/Factions/Mugen Industries/index|Mugen]] research, and unleashes **Project Wonderland**: a winged armour that, when Roma tears its helmet off, wears Malphas's sister's face with the eyes and mouth stitched shut. Veyl and Serica are missing.
 - Two bodies hang from the Marine ship's mast: [[🎶 Red — “The Songbird of the Black Comet”|Red]] and **Bob's mother**. Voss taunts Bob that her last word was "Basilisk". Bob reveals he changed his name and identity so that nothing he did would reach his family.
 - The fight: Roma kills Daniel by dropping on him from Baptiste's grip; Ben drowns; Baptiste and Roma kill or throw off the Marines; Bob warps Voss into the sea, then drags him under.
 - **The tells**: no smoke from the cannons, no birds or animals, no wind; Bob's mother has no wrinkles, though she should have aged. Bob and Baptiste snap out of it first and pull the others out.
@@ -79,7 +79,7 @@ aliases:
 - Baptiste reaches for the **bell fragment**, and the patron's head turns towards him.
 - Bob talks Serica back into fighting; Malphas shocks Veyl out of his despair ("I won't let yours be taken the same as mine"). The figure fights as a Hexblade warlock: Finger of Death kills Bob; later Circle of Death kills Veyl and Serica, leaves Baptiste unconscious and knocks Malphas out of bird form. Roma stays standing and talks to it.
 - The figure realises it is caught in one of its own conjured nightmares. It pulls Baptiste close: "**I am your patron.** Child, I became your patron as soon as you put those rings on." It wants Baptiste to **find its vessel and revive it** so it can conquer the world, and to find the rest of the rings. Baptiste's deception fails and he refuses; the patron vows to haunt him "every waking moment" until he gives in. "We will have our meeting next time."
-- The patron is **[[Aegir]]**; the party learns the name later. In the past it possessed **[[Cecil Cindross]]**, the usurping youngest son of [[Virellis Kingdom|Virellis]], through a single ring; the nightmare version wore all five.
+- The patron is **[[World/Factions/Aegir/index|Aegir]]**; the party learns the name later. In the past it possessed **[[Cecil Cindross]]**, the usurping youngest son of [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]], through a single ring; the nightmare version wore all five.
 
 ### Waking
 
@@ -91,7 +91,7 @@ aliases:
 Cross-session ledger: [[Open Threads]].
 
 - ~~**Spider's Nest still trapped** in their own shared nightmare.~~ Resolved in [[Session 011 — Welcome to the Jungle|Session 11]] (the crew won the nightmare).
-- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and the rings come off him; Aegir is still in them. *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*
+- **The patron**: wants its vessel found and itself revived; "find the rest" of the five rings. Update ([[Session 017 — Agony of Choas|S17]]): [[World/Factions/Aegir/index|Aegir]] took Baptiste's body and lost to him in an inner dominion; contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): Aegir says he has recovered enough and threatens Baptiste. Update ([[Session 038 — Ganymede Trials|S38]]): Baptiste breaks Aegir's domain and the rings come off him; Aegir is still in them. *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*
 - **Baptiste's nightly saves**: DC 13 Wisdom each long rest; three failures in a row temporarily shift him to evil. Update: the nightmares did not return; Aegir takes things from Baptiste by mood instead.
 - **Bob's real name and identity**, and his mother's "Basilisk". Update ([[Session 024.5 — Interstitial RP|S24.5]]): [[The Ace|Ace]]'s file places Bob at [[Basilisk Point]], raised by a woman called [[Elara]].
 - **Vireth "killed"** in the throne-room memory: resolved. It was a shared nightmare of Veyl and Serica's, which the crew entered to rescue them; Vireth was never killed there.

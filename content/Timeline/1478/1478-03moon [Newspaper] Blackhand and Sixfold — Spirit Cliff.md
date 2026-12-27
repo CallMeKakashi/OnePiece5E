@@ -10,9 +10,9 @@ edition: Special Marine Dispatch
 status: draft
 sources:
 related_world:
-  - "[[Spirit Cliff]]"
-  - "[[Sixfold]]"
-  - "[[Blackhand]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
+  - "[[World/Factions/Blackhand/index|Blackhand]]"
   - "[[The Black Ledger of Director Delroth Halward]]"
 related_events:
   - "[[1478-02moon [Newspaper] Plasmoid Turns Frostwind to Ashes]]"

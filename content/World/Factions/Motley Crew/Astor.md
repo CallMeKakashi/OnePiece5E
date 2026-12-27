@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Motley Crew]]"
+faction: "[[World/Factions/Motley Crew/index|Motley Crew]]"
 status: draft
 publish: true
 ---
@@ -11,7 +11,7 @@ Swordsman of exceptional speed and aerial capability.
 
 ## Role
 
-Founding member of the [[Motley Crew]]. Mentored by [[Blackhand|Blackhand Cane]].
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Mentored by [[World/Factions/Blackhand/index|Blackhand Cane]].
 
 ## Personal Quests
 

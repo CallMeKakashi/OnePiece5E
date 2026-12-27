@@ -18,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- Scenes straight after [[Session 024 — The Friendly Baron|Session 24]]: [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
+- Scenes straight after [[Session 024 — The Friendly Baron|Session 24]]: [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
 
 ## Cast
 
@@ -75,9 +75,9 @@ _A few minutes later._
 
 “Starting with the mink, Roma. Not much is known about him. He’s from [[Zou]], the Mink Island.”
 
-“He likes food and cooking. He was a wandering chef for a while, and apparently [[Blackhand]] picked him because he liked his food.”
+“He likes food and cooking. He was a wandering chef for a while, and apparently [[World/Factions/Blackhand/index|Blackhand]] picked him because he liked his food.”
 
-“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[Marines]] a lot, even before he joined the Blackhand Pirates.”
+“He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[World/Factions/Marines/index|Marines]] a lot, even before he joined the Blackhand Pirates.”
 
 “Overall… a wildcard.”
 
@@ -99,7 +99,7 @@ _A few minutes later._
 
 “Hardest to find any information on. But I am me.”
 
-“He went by the name Haruki four years ago when he was working for the [[Gambino Family|Gambino]] family.”
+“He went by the name Haruki four years ago when he was working for the [[World/Factions/Gambino Family/index|Gambino]] family.”
 
 “The losers that kept bragging about a mermaid…”
 

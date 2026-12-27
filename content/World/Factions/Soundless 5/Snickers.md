@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 foundry_actor_id: "uB5qO9VekOUFLW9H"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Soundless 5]]
+- [[World/Factions/Soundless 5/index|Soundless 5]]
 
 ## Live sheet (Foundry)
 

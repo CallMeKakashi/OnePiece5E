@@ -24,8 +24,8 @@ aliases:
 ## Cast
 
 - PC: [[Baptiste]]
-- [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]]
-- [[Guiseppi Family|Giuseppe family]]: [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] (innkeeper)
+- [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]]
+- [[World/Factions/Guiseppi Family/index|Giuseppe family]]: [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] (innkeeper)
 
 ## Where/When
 
@@ -42,7 +42,7 @@ Mira's training ground by the sea, then the [[Risky Choice]] and the streets of 
 7. **Gin and Vodka.** Baptiste asks the two about themselves. Gin says he need not tell a pirate anything, calls them rivals, and says his and his crew's names will soon be known at sea. Vodka leaves to see the boss. Gin tells Baptiste not to look at her; Baptiste says she is Gin's sister, not his lover, and Gin swings at him.
 8. **Street fight.** Baptiste drags Gin outside. A crowd gathers. Gin's fists swell and hit harder, but Baptiste stuns him and pummels him.
 9. **Rhum steps in.** Rhum catches the last punch, ink leaking where they touch. Gin spits blood and staggers off to the docks.
-10. **The warning.** Rhum moves through ink to block Baptiste's way: this is the mafia's world, leave our people alone; whoever you are with, we will put you in the ground. He calls Gin a dumb kid who will be taught manners; Baptiste tells him to raise his brother properly and walks past. Baptiste has also been told what Bob and Jack did on their missions, including the likeness to [[Callisto]].
+10. **The warning.** Rhum moves through ink to block Baptiste's way: this is the mafia's world, leave our people alone; whoever you are with, we will put you in the ground. He calls Gin a dumb kid who will be taught manners; Baptiste tells him to raise his brother properly and walks past. Baptiste has also been told what Bob and Jack did on their missions, including the likeness to [[World/World Map/Grand Line/Callisto/index|Callisto]].
 
 ## Open threads
 

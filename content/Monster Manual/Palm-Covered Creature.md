@@ -20,7 +20,7 @@ Palm-covered creature with a hollow in its chest; drags [[Thompson Caneheart|Tho
 ## Related
 
 - [[Brooktown Cave]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

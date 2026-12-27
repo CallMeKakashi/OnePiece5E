@@ -2,9 +2,9 @@
 publish: true
 type: journal
 journal_style: chronicle
-crew: "[[Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Days 6–7
-location: "[[Driftroot Isle]] → South Blue"
+location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] → South Blue"
 created: 2025-12-21
 status: canon
 tags:
@@ -19,8 +19,8 @@ related_sessions:
 
 ## Setting
 
-- **When:** Marine brig incident through departure from [[Driftroot Isle]]
-- **Where:** Marine vessel, [[Driftroot Isle]] (Egg Bank, docks, Old City aftermath), open sea
+- **When:** Marine brig incident through departure from [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]
+- **Where:** Marine vessel, [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] (Egg Bank, docks, Old City aftermath), open sea
 - **Author:** Ship chronicle (third person; compiled after the fact)
 
 ## Entry
@@ -37,7 +37,7 @@ Something inhaled behind him. Wood creaked. Iron groaned. Fenris rose—bigger, 
 
 ### Driftroot Isle — mist and Leon
 
-[[Driftroot Isle]] burned when the crew arrived—smoke in the canopy, bells in the east, silvery mist along the rooftops. **Commander Leon** faced a hulking silhouette in the street. **Shako** read the fight before it began; Fenris stepped between Leon and the crew with a growl: *Don't touch my crew.*
+[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] burned when the crew arrived—smoke in the canopy, bells in the east, silvery mist along the rooftops. **Commander Leon** faced a hulking silhouette in the street. **Shako** read the fight before it began; Fenris stepped between Leon and the crew with a growl: *Don't touch my crew.*
 
 **[[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]]** recognized Leon from the orphanage years and struck him for poisoning the island—for the mist, the rivers, for **Laziel** and officer Drez. Leon swore he was confined to the ship, that he'd been told it was aid. **Nyx** called it training blind. The crew demanded proof, not excuses.
 
@@ -65,11 +65,11 @@ Leon left at dawn to hunt Drez, saluting like a man, not a Marine. Goru took the
 
 When [[Dravos]] grinned about a **Thousand Mile Tunnel**, Malik refused on principle; Shako insisted physics was crying. The **Rustwing** screamed up the Red Line and fell into the South Blue with the crew laughing and screaming alive.
 
-The **[[Gentle Giant Pirates]]** were born—not from fear, but from choosing each other anyway.
+The **[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]** were born—not from fear, but from choosing each other anyway.
 
 ## Loose threads
 
 - **Drez** and Marine experiments (gorillas, mist, locket serum)
-- Leon hunting Drez; Goru ruling [[Driftroot Isle]]
+- Leon hunting Drez; Goru ruling [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]
 - Akira still away on [[Mira the Unbreakable|Mira]]'s mission
 - Nix's fate after the island arc

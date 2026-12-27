@@ -8,7 +8,7 @@ sources:
 
 # Lex Imperia
 
-The judiciary island across the bridge from [[Noosehold]]: the high court, whose basement holds about 1,900 cells, public petition lines and Marine warships. Lawyers such as [[Cassian Valehart]] work here; [[Judge Valehart]] presides over [[Zim]]'s case here.
+The judiciary island across the bridge from [[World/World Map/Grand Line/Noosehold/index|Noosehold]]: the high court, whose basement holds about 1,900 cells, public petition lines and Marine warships. Lawyers such as [[Cassian Valehart]] work here; [[Judge Valehart]] presides over [[Zim]]'s case here.
 
 ## Episode 21
 

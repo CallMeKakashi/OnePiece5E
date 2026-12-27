@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sharkfin Pirates]]"
+faction: "[[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]"
 status: draft
 publish: true
 foundry_actor_id: "5skcJYUMS9YQSEZo"
@@ -11,11 +11,11 @@ foundry_live_slug: "joe-mitchblade-mitch"
 
 ## Description
 
-Captain of the [[Sharkfin Pirates]], killed on [[Freefield]].
+Captain of the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]], killed on [[World/World Map/Grand Line/Freefield/index|Freefield]].
 
 ## Role
 
-Captain of the [[Sharkfin Pirates]]. Killed by the crew on [[Freefield]].
+Captain of the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]. Killed by the crew on [[World/World Map/Grand Line/Freefield/index|Freefield]].
 
 ## Personal Quests
 
@@ -31,7 +31,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Sharkfin Pirates]]
+- [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]
 
 ## Live sheet (Foundry)
 

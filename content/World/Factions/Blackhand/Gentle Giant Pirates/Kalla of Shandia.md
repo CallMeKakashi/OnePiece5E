@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Gentle Giant Pirates]]"
+faction: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 status: draft
 publish: true
 sources:
@@ -23,7 +23,7 @@ A young scholar from the cloud island of Shandia, high in the White Sea. Calm an
 
 ## Role
 
-Scholar, linguist, and puzzle-solver aboard the [[Gentle Giant Pirates]], a unit of the [[Blackhand]]. Works for [[Blackhand Cane]] as a translator and text decoder under a one-year contract. Though a man of peace, he knows strength is sometimes needed to preserve what's precious.
+Scholar, linguist, and puzzle-solver aboard the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]], a unit of the [[World/Factions/Blackhand/index|Blackhand]]. Works for [[Blackhand Cane]] as a translator and text decoder under a one-year contract. Though a man of peace, he knows strength is sometimes needed to preserve what's precious.
 
 ## Personal Quests
 

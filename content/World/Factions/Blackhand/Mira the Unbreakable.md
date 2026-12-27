@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 sources:
@@ -30,7 +30,7 @@ Carries a kind, almost motherly smile, especially toward her family and crew —
 
 ## Role
 
-**4th Fleet Commander** of the [[Blackhand]]; captain of the [[Braveheart Pirates]]. Commands immense respect both within and beyond the crew.
+**4th Fleet Commander** of the [[World/Factions/Blackhand/index|Blackhand]]; captain of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]. Commands immense respect both within and beyond the crew.
 
 **Current Bounty:** 125,000,000 berries
 
@@ -56,7 +56,7 @@ It is said she once withstood **two weeks of torture at the hands of CP0**, yet 
 
 To them — and to many others — Mira is nothing short of a god, the one who showed them a better life, far away from the slums of an unnamed island deep within the New World.
 
-During the [[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone invasion]] of the Juniper Islands, Mira alone keeps the [[Capone Family|Capones]] out of York Town, and [[Zim]] is under her protection.
+During the [[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone invasion]] of the Juniper Islands, Mira alone keeps the [[World/Factions/Capone Family/index|Capones]] out of York Town, and [[Zim]] is under her protection.
 
 ## Abilities
 
@@ -72,8 +72,8 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 ## Episode 2
 
-- Calls the ship by Den Den Mushi: warns of the Marine base at [[Spirit Cliff]], to hide [[Baptiste]]'s wings, of [[Linus Marrow|Linus]]'s ties to [[Sixfold]], and that Red's past may catch up (Tusk's men near Spirit Cliff). Points the crew toward [[Bramble]] for a Grand Line–capable ship ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
-- Has had no reply from [[Blackhand]], asks the crew for backup and gives the route through [[Reverse Mountain]] and the [[Calm Belt]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Calls the ship by Den Den Mushi: warns of the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]], to hide [[Baptiste]]'s wings, of [[Linus Marrow|Linus]]'s ties to [[World/Factions/Sixfold/index|Sixfold]], and that Red's past may catch up (Tusk's men near Spirit Cliff). Points the crew toward [[Bramble]] for a Grand Line–capable ship ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
+- Has had no reply from [[World/Factions/Blackhand/index|Blackhand]], asks the crew for backup and gives the route through [[Reverse Mountain]] and the [[Calm Belt]] ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
 
 ## Episode 17
 
@@ -137,7 +137,7 @@ Feared by enemies, revered by her allies — her legend stretches across seas.
 
 ## Episode 41
 
-- Is still shut in her storm with [[Obsidian]]. The storm has shrunk and grown stronger. The [[Royal Flush Gang]] promises to help get her out ([[Session 040 — My Foe|Episode 41]]).
+- Is still shut in her storm with [[Obsidian]]. The storm has shrunk and grown stronger. The [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] promises to help get her out ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 

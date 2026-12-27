@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sharkfin Pirates]]"
+faction: "[[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]"
 status: draft
 publish: true
 ---
@@ -9,11 +9,11 @@ publish: true
 
 ## Description
 
-Crewman of the [[Sharkfin Pirates]].
+Crewman of the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]].
 
 ## Role
 
-Crewman of the [[Sharkfin Pirates]]. Left without a captain when [[Joe -Mitchblade- Mitch|Joe Mitch]] died.
+Crewman of the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]]. Left without a captain when [[Joe -Mitchblade- Mitch|Joe Mitch]] died.
 
 ## Personal Quests
 
@@ -25,4 +25,4 @@ Nothing established in play.
 
 ## Episode 20
 
-- Survives the fight at [[Freefield]]. The crew asks what will happen to his crew, then sends him away ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- Survives the fight at [[World/World Map/Grand Line/Freefield/index|Freefield]]. The crew asks what will happen to his crew, then sends him away ([[Session 020 — Price of Freedom Part 2|Part 2]]).

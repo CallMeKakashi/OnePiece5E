@@ -1,6 +1,6 @@
 ---
 type: ship
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 aliases:
@@ -12,8 +12,8 @@ The Lunarfolds' first ship. "Klabautermann" is the name of the ghost aboard it, 
 
 ## History
 
-- The ship has a Klabautermann, which is why its sails filled at Reverse Mountain ([[Lunarfolds#Ships]]).
-- [[Session 006 — Hallow's End|Session 6]]: on [[Callisto]] it raised anchor and sailed off with no one aboard, searching for its **old crew**. The bank journal ([[The Black Ledger of Director Delroth Halward]]) was probably aboard.
+- The ship has a Klabautermann, which is why its sails filled at Reverse Mountain ([[World/Factions/Blackhand/Lunarfolds/index#Ships|Lunarfolds]]).
+- [[Session 006 — Hallow's End|Session 6]]: on [[World/World Map/Grand Line/Callisto/index|Callisto]] it raised anchor and sailed off with no one aboard, searching for its **old crew**. The bank journal ([[The Black Ledger of Director Delroth Halward]]) was probably aboard.
 - [[Session 013 — The Reaper|Session 13]]: someone on [[W.G.A.R.]] finds it. The crew recovers it and sails it to the next island, where it is later lost.
 
 ## Open threads
@@ -23,7 +23,7 @@ The Lunarfolds' first ship. "Klabautermann" is the name of the ghost aboard it, 
 
 ## Episode 45
 
-- In tatters when it reaches [[Meridian Island]]. The crew will not part with it and has it refitted by a [[Bramble & Brothers|Bramble]] there, on credit, in two or three days ([[Session 044 — Odds on Roma|Episode 45]]).
+- In tatters when it reaches [[Meridian Island]]. The crew will not part with it and has it refitted by a [[World/Factions/Bramble & Brothers/index|Bramble]] there, on credit, in two or three days ([[Session 044 — Odds on Roma|Episode 45]]).
 - **Is officially named Haruki's Moon.** The name is [[Baptiste]]'s choice. The figurehead is to be a mermaid holding a moon ([[Session 044 — Odds on Roma|Episode 45]]).
 - Flight is not part of the refit: this Bramble cannot do it.
 
@@ -36,7 +36,7 @@ The Lunarfolds' first ship. "Klabautermann" is the name of the ghost aboard it, 
 
 ## Episode 46
 
-- The work at [[Bramble & Brothers|Bramble]]'s yard goes on; it needs two more days. [[Mira the Unbreakable|Mira]] and [[Goro]] lie in a locked room on board ([[Session 045 — Shatter the Dome|Episode 46]]).
+- The work at [[World/Factions/Bramble & Brothers/index|Bramble]]'s yard goes on; it needs two more days. [[Mira the Unbreakable|Mira]] and [[Goro]] lie in a locked room on board ([[Session 045 — Shatter the Dome|Episode 46]]).
 - [[Linus Marrow|Linus]] and [[Cade Tigor Cooper|Cade]] are to protect the ship. A big flame in the sky is the signal to take it to [[Bessy Jr|Bessie]] in the [[Calm Belt]] ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Episode 49
@@ -45,4 +45,4 @@ The Lunarfolds' first ship. "Klabautermann" is the name of the ghost aboard it, 
 
 ## Related
 
-- [[Lunarfolds]] · [[Open Threads]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] · [[Open Threads]]

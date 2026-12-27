@@ -17,10 +17,10 @@ aliases:
 
 ## TL;DR
 
-- This picks up in the Core on [[Callisto]], straight after the unrecorded [[Session 005.5 — Callisto]]. [[Roma]] keeps [[Ben]] down while [[Daniel]] agrees to help destroy the facility.
+- This picks up in the Core on [[World/World Map/Grand Line/Callisto/index|Callisto]], straight after the unrecorded [[Session 005.5 — Callisto]]. [[Roma]] keeps [[Ben]] down while [[Daniel]] agrees to help destroy the facility.
 - [[Veyl Corven|Veyl]]'s ring box flares. The party escapes to [[Hallow]]'s old workshop, reads his journal (which names "the Doctor", [[Dr Nikolai Tesla]]), loots the place and takes a long rest.
 - In the morning they face Hallow in the graveyard. His amalgam [[RyeNera]] kills him, and Ben lands the killing blow on the amalgam. Veyl and [[Serica Corven|Serica]] evacuate the workers, most of them children.
-- Their ship has sailed off by itself. They get passage north on the Spiders' ship, name the crew the **[[Lunarfolds]]**, reach level 4, and sink Callisto with Hallow's red button.
+- Their ship has sailed off by itself. They get passage north on the Spiders' ship, name the crew the **[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]**, reach level 4, and sink Callisto with Hallow's red button.
 
 ## Cast
 
@@ -33,21 +33,21 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]]; Speed Fruit)
-- [[Serica Corven]] ([[Sixfold]])
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]]; Speed Fruit)
+- [[Serica Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
 
 ### Other actors
 
-- [[Daniel]] · [[Ben]] · [[Chloe]] ([[Spider Nest Pirates]])
+- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ### Antagonists
 
-- [[Hallow]] ([[Mugen Industries]]; transcript: "Hello")
+- [[Hallow]] ([[World/Factions/Mugen Industries/index|Mugen Industries]]; transcript: "Hello")
 - [[RyeNera]] (Hallow's amalgam; he calls it "Near")
 
 ## Where/When
 
-- **Location**: [[Callisto]] (Grand Line). The Cogwork Core ("Divine Furnace"), then Hallow's workshop, then the graveyard, then Hallow's office and the docks, then the Spiders' ship at sea.
+- **Location**: [[World/World Map/Grand Line/Callisto/index|Callisto]] (Grand Line). The Cogwork Core ("Divine Furnace"), then Hallow's workshop, then the graveyard, then Hallow's office and the docks, then the Spiders' ship at sea.
 - **In-world date**: 1478, straight after [[Session 005.5 — Callisto]]; exact date TBD. The collapse is reported in [[1478-12moon [Newspaper] Grand Line Tribune — Morning]].
 
 ## Actual play outcomes
@@ -72,10 +72,10 @@ aliases:
   - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). It has a **Klabautermann** that went looking for its old crew.
   - They search Hallow's body and his office. Daniel and Ben burn the bodies.
   - The other buildings are sealed and need ID cards, and breaking the doors fails.
-- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
+- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[World/Factions/Blackhand/index|Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
 - **Level 4 (03:02–03:35)**: Roma takes Berserker. Malphas takes the Mobile feat. B.O.B. takes Fey Touched (Misty Step, Silvery Barbs).
 - **Island destroyed (03:36)**: once they're safely at sea, Roma presses the red button. The core collapses inward and Callisto sinks completely.
-- **Sixfold and the Spiders**: [[Vireth]] had sent the [[Sixfold]] after the eight original Spiders.
+- **Sixfold and the Spiders**: [[Vireth]] had sent the [[World/Factions/Sixfold/index|Sixfold]] after the eight original Spiders.
 - **[[Hallow]]** was a survivor of Borealis.
 - **Frame-up**: Hallow tells the crew "this gets blamed on you".
 - **The first ship**: [[Bramble]] had found it near [[Reverse Mountain]], and something [[Serica Corven|Serica]] did opened its sails.
@@ -84,12 +84,12 @@ aliases:
 ## Open threads
 
 - **Klabautermann ship**: where did their first ship go, and who was its old crew? Found at [[W.G.A.R.]] in [[Session 013 — The Reaper|S13]] and sailed to the next island. "Klabautermann" is the ghost aboard, not the ship's name; the ship is later named *[[The First Ship|Haruki's Moon]]*. Old crew still open. Update ([[Session 019 — The Walking Dead|S19]]): Malphas speaks to the ship's spirit. Update: the crew got the ship back before leaving W.G.A.R.
-- **[[Alice]] at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
+- **[[Alice]] at G-45**: [[Alice]] was held at, or passed through, **G-45**, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] under [[Commodore Briggs]]. Update ([[Session 017 — Agony of Choas|S17]]): Alice is Malphas's sister, rescued by [[Droven Calligos|Droven]] (who was captured); [[Zim]] was caught at [[G-45]] and the crew is heading north. **Resolved** ([[Session 025 — Fire Storm|S25]]): Alice reunites with Malphas, then both are taken by Nikolai's mist.
 - **Kylas**: Daniel's contact, to be told about the Doctor. Who is Kylas?
 - **Zephia**: "what's happening with Zephia"; unidentified.
 - **Ring handover**: [[Linus Marrow|Linus]] held [[Kirro King|Kirro's]] black ring in [[Session 003 — Cliffside Gambit|S3]]–[[Session 004 — Masquerade of the Stolen Keys|S4]]; by now it is in Veyl's box. He passed it to Veyl off-screen (unrecorded).
 - **Ring flare**: what set off the rings, and how is that tied to the earlier island's destruction? **Update**: the box holds two [[Rings of Aegir]] (Kirro's and the North Blue ring); in [[Session 010 — Sea of Nightmares|Episode 10]] they feed shared nightmares, and Baptiste now wears them.
-- **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]].
+- **Divine Furnace elsewhere**: Hallow's journal says this may be happening in other places. [[Dr Nikolai Tesla]] and [[World/Factions/Mugen Industries/index|Mugen Industries]] are still operating. Update ([[Session 022 — The Missing Piece|S22]]): [[Calder Voss|Voss]]'s papers list Mugen sites at [[Io]], [[Europa]], [[Ganymede]] and a rebuilt Callisto. Update ([[Session 037 — A Spider's Tale|S37]]): Ganymede is under the [[West Town Factory]].
 - **Bank journal**: **Confirmed** — it is [[The Black Ledger of Director Delroth Halward|Halward's ledger]], lost aboard the first ship ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Loot & changes

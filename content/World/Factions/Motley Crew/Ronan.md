@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Motley Crew]]"
+faction: "[[World/Factions/Motley Crew/index|Motley Crew]]"
 status: draft
 publish: true
 ---
@@ -11,7 +11,7 @@ Fishman martial artist trained in Fishman Karate. Determined, hot-tempered, prot
 
 ## Role
 
-Founding member of the [[Motley Crew]]. Fighter and martial artist; Devil Fruit user.
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Fighter and martial artist; Devil Fruit user.
 
 ## Personal Quests
 

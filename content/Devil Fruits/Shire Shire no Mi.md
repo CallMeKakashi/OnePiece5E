@@ -20,7 +20,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Cadence]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/shire-shire-no-mi.png|registry-image]]
 
@@ -37,7 +37,7 @@ Campaign-registered **special Paramecia** devil fruit (**Command-Command**)—un
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament or conqueror's haki can resist or break a command before obedience fully sets in.
 
 ## See also

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 sources:
@@ -9,7 +9,7 @@ sources:
 
 ## Description
 
-A cook with a cheerful smile and dumb dad jokes. Alive but unresponsive, with a burnt and melted face and the [[Blackhand]] tattoo.
+A cook with a cheerful smile and dumb dad jokes. Alive but unresponsive, with a burnt and melted face and the [[World/Factions/Blackhand/index|Blackhand]] tattoo.
 
 ## Role
 
@@ -29,5 +29,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Blackhand]]
+- [[World/Factions/Blackhand/index|Blackhand]]
 - [[White G-45 Armor]]

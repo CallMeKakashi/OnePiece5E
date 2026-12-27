@@ -8,9 +8,9 @@ sources:
 
 # Capone Family
 
-One of the five mafia families of the West Blue (with the [[Marlon Family]], [[Moulan Family]], [[Donatelli Family]] and [[Russo Family]]), all of which joined the assault party on the Juniper Islands.
+One of the five mafia families of the West Blue (with the [[World/Factions/Marlon Family/index|Marlon Family]], [[World/Factions/Moulan Family/index|Moulan Family]], [[World/Factions/Donatelli Family/index|Donatelli Family]] and [[World/Factions/Russo Family/index|Russo Family]]), all of which joined the assault party on the Juniper Islands.
 
-An attempt on boss [[Lorenzo Capone]]'s life — blamed on the [[Guiseppi Family]] — broke down negotiations and gave the Capones the justification for war. Per the lore, the negotiations were designed to force the [[Royal Flush Gang]] into a position where war became unavoidable. Capone forces took West Town within minutes of landing, then seized Guiseppi ports until only York Town remained, demanding the heads of every remaining Guiseppi in exchange for sparing the island. The current Capone leader is said to be kind to slaves. See [[Timeline/Undated/[Event] Capone Invasion — Time Skip]].
+An attempt on boss [[Lorenzo Capone]]'s life — blamed on the [[World/Factions/Guiseppi Family/index|Guiseppi Family]] — broke down negotiations and gave the Capones the justification for war. Per the lore, the negotiations were designed to force the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] into a position where war became unavoidable. Capone forces took West Town within minutes of landing, then seized Guiseppi ports until only York Town remained, demanding the heads of every remaining Guiseppi in exchange for sparing the island. The current Capone leader is said to be kind to slaves. See [[Timeline/Undated/[Event] Capone Invasion — Time Skip]].
 
 ## Members
 
@@ -23,6 +23,6 @@ An attempt on boss [[Lorenzo Capone]]'s life — blamed on the [[Guiseppi Family
 
 ## Related
 
-- [[Royal Flush Gang]]
-- [[Guiseppi Family]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]
+- [[World/Factions/Guiseppi Family/index|Guiseppi Family]]
 - [[Mira the Unbreakable]] — holds York Town against the Capones

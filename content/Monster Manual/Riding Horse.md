@@ -17,7 +17,7 @@ foundry_live_slug: "riding-horse"
 
 ## Role
 
-**Generic party mount** (CR 1/4) — ordinary riding horses the **[[Lunarfolds]]** used for overland travel after the **Decibel Decree** arc (guard horses commandeered in **[[Session 014 — The Decibel Decree|Session 14]]**; wrangled again in **[[Episode 17 - Agony of Choas|Episode 17]]** with Roma's whistle). **Not named NPCs** — interchangeable `Riding Horse` stat blocks for the crew's horses, distinct from B.O.B's magical **[[Pegasus]]** mount.
+**Generic party mount** (CR 1/4) — ordinary riding horses the **[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]** used for overland travel after the **Decibel Decree** arc (guard horses commandeered in **[[Session 014 — The Decibel Decree|Session 14]]**; wrangled again in **[[Episode 17 - Agony of Choas|Episode 17]]** with Roma's whistle). **Not named NPCs** — interchangeable `Riding Horse` stat blocks for the crew's horses, distinct from B.O.B's magical **[[Pegasus]]** mount.
 
 ## Appearances
 
@@ -27,10 +27,10 @@ foundry_live_slug: "riding-horse"
 
 ## Related
 
-- [[Lunarfolds]] · [[Baptiste]] · [[Roma]] · [[B.O.B]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] · [[Baptiste]] · [[Roma]] · [[B.O.B]]
 - [[Pegasus]] — B.O.B's separate summoned mount (not this stat block)
 - [[Session 014 — The Decibel Decree|Session 14 - The Decibel Decree]] · [[Session 023 — Choice for life|Session 23 - Choice for life]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:31 UTC*

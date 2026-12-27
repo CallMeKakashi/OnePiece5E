@@ -17,7 +17,7 @@ foundry_live_slug: "pump-up-pirate"
 
 ## Role
 
-**Generic rookie crewmate** (CR 1) for **[[Gin Guiseppi]]**'s grassroots pirate crew — the **Pump-Up Pirates**. Gin is the youngest [[Guiseppi Family]] sibling; he wants out of the family business and onto the open sea instead of mafia turf wars. This stat block is interchangeable deck muscle (dagger, leather, Enthralling Panache) for recruits who sail under Gin's flag — **not a named NPC**.
+**Generic rookie crewmate** (CR 1) for **[[Gin Guiseppi]]**'s grassroots pirate crew — the **Pump-Up Pirates**. Gin is the youngest [[World/Factions/Guiseppi Family/index|Guiseppi Family]] sibling; he wants out of the family business and onto the open sea instead of mafia turf wars. This stat block is interchangeable deck muscle (dagger, leather, Enthralling Panache) for recruits who sail under Gin's flag — **not a named NPC**.
 
 The family does not know about the crew except **[[Whisky Guiseppi]]**, who keeps Gin's secret. Contrast **[[Mafia Grunt]]** for on-the-books Guiseppi street soldiers still tied to Rum's organization.
 
@@ -29,8 +29,8 @@ The family does not know about the crew except **[[Whisky Guiseppi]]**, who keep
 
 - [[Gin Guiseppi]] — captain; [[Kobu Kobu no Mi]] (pump / firepower)
 - [[Whisky Guiseppi]] — only sibling who knows about the crew
-- [[Guiseppi Family]] · [[Mafia Grunt]] — family muscle vs Gin's rogue sailors
-- [[Monster Manual|Monster Manual]]
+- [[World/Factions/Guiseppi Family/index|Guiseppi Family]] · [[Mafia Grunt]] — family muscle vs Gin's rogue sailors
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:21 UTC*

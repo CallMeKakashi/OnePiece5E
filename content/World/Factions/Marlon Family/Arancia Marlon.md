@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marlon Family]]"
+faction: "[[World/Factions/Marlon Family/index|Marlon Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Youngest son of the Marlon Family.
 
 ## Role
 
-Youngest son of the [[Marlon Family]]; part of the West Blue assault party.
+Youngest son of the [[World/Factions/Marlon Family/index|Marlon Family]]; part of the West Blue assault party.
 
 ## Personal Quests
 
@@ -45,5 +45,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Marlon Family]]
+- [[World/Factions/Marlon Family/index|Marlon Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

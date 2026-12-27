@@ -19,5 +19,5 @@ Machine double of a living person, built in the forge of [[Ganymede]] from a sca
 ## Related
 
 - [[Ganymede]]
-- [[Dr Nikolai Tesla]] · [[Mugen Industries]]
-- [[Monster Manual|Monster Manual]]
+- [[Dr Nikolai Tesla]] · [[World/Factions/Mugen Industries/index|Mugen Industries]]
+- [[Monster Manual/index|Monster Manual]]

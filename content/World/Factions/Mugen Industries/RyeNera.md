@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Mugen Industries]]"
+faction: "[[World/Factions/Mugen Industries/index|Mugen Industries]]"
 status: draft
 publish: true
 sources:
@@ -29,7 +29,7 @@ Nothing established in play.
 
 ## Backstory
 
-RyeNera was part of the founding-era experiments on [[Callisto]]. Survivors of the facility collapse blamed pirate sabotage; Mugen and **Commodore Briggs** used the disaster for political cover ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
+RyeNera was part of the founding-era experiments on [[World/World Map/Grand Line/Callisto/index|Callisto]]. Survivors of the facility collapse blamed pirate sabotage; Mugen and **Commodore Briggs** used the disaster for political cover ([[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
 
 ## Episode 6
 
@@ -39,5 +39,5 @@ RyeNera was part of the founding-era experiments on [[Callisto]]. Survivors of t
 
 - [[Dr Nikolai Tesla]]
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]]
-- [[Hallow]] · [[Mugen Industries]]
+- [[Hallow]] · [[World/Factions/Mugen Industries/index|Mugen Industries]]
 - [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Callisto collapse press]]

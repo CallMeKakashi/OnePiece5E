@@ -4,14 +4,14 @@ type: event
 status: draft
 sources:
 related_world:
-  - "[[Capone Family]]"
-  - "[[Guiseppi Family]]"
-  - "[[Royal Flush Gang]]"
+  - "[[World/Factions/Capone Family/index|Capone Family]]"
+  - "[[World/Factions/Guiseppi Family/index|Guiseppi Family]]"
+  - "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
   - "[[Matthew -The Jack- Burgess]]"
   - "[[Linus Marrow]]"
   - "[[Zim]]"
   - "[[Mira the Unbreakable]]"
-  - "[[Spider Nest Pirates]]"
+  - "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 related_events:
   - "[[Timeline/Undated/[Backstory] Joker — Man in Red]]"
 ---
@@ -22,9 +22,9 @@ About a month on the Juniper Islands between the ravine collapse and the crew wa
 
 ## Beats
 
-1. **Ravine collapse** — After the battle with the titan ape, the ravine buries the survivors. [[Matthew -The Jack- Burgess|Jack]] survives a fall into the ocean, reaches shore, and fishermen alert the [[Guiseppi Family]]. Jack reports everything, including the [[Spider Nest Pirates]]' involvement.
+1. **Ravine collapse** — After the battle with the titan ape, the ravine buries the survivors. [[Matthew -The Jack- Burgess|Jack]] survives a fall into the ocean, reaches shore, and fishermen alert the [[World/Factions/Guiseppi Family/index|Guiseppi Family]]. Jack reports everything, including the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]' involvement.
 2. **Clinic** — The rescued crew reach [[Linus Marrow|Linus]]'s clinic barely alive; many stay unconscious for about a month.
-3. **Capone landing** — Right after the ravine incident, [[Capone Family]] forces land and take West Town within minutes. The attack on [[Lorenzo Capone]] gave them the justification allies required; the negotiations had been designed to force the [[Royal Flush Gang]] into war.
+3. **Capone landing** — Right after the ravine incident, [[World/Factions/Capone Family/index|Capone Family]] forces land and take West Town within minutes. The attack on [[Lorenzo Capone]] gave them the justification allies required; the negotiations had been designed to force the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] into war.
 4. **Royal Flush returns** — [[King]] and [[Queen]] turn back before reaching the West Blue. [[The Ace]] arrives a couple of weeks later.
 5. **Guiseppi cornered** — Guiseppi ports fall one by one until only York Town remains. The Capones demand the heads of every remaining Guiseppi in exchange for leaving the islanders untouched, and promise not to harm held territory unless retaliated against.
 6. **Sato** — After several failed attempts, [[Zim]], disguised as "Sato", a woman supposedly escaping Guiseppi enslavement, infiltrates Capone territory and gathers intel. She drops the act on hearing of the crew's near death, waits at the clinic, and resolves to infiltrate the Capone stronghold in West Town (the current Capone leader is said to be kind to slaves).

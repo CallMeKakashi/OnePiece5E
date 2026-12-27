@@ -17,4 +17,4 @@ In-character or between-session journal entries. Template: [[Journal Template]].
 - [[Day 4]]
 - [[Day 5]]
 - [[Day 6-7]]
-- [[Gentle Giant Pirates]]
+- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]

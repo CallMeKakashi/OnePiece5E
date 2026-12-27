@@ -5,7 +5,7 @@ publish: true
 sources:
 foundry_actor_id: "aqpa7CiZ0ehMYdEl"
 foundry_live_slug: "fenris-wolfblood"
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 ---
 
@@ -65,7 +65,7 @@ status: draft
 
 ## Role
 
-Captain of the [[Gentle Giant Pirates]], leading his own unit in Blackhand's fleet.
+Captain of the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]], leading his own unit in Blackhand's fleet.
 
 ## Personal Quests
 
@@ -199,7 +199,7 @@ traits:
 
 ## Episode 17
 
-- Captain of the [[Gentle Giant Pirates]]. Treats Baptiste and Tigor on the beached ship, takes Mira's side (she sent him as backup), and briefs Baptiste: he wants [[Droven Calligos|Droven]] back (Mira told him he was captured) and keeps searching for Cline D. Davis, Linus's other payment. Cooks with Roma; tells Baptiste to go easy on Tigor ([[Session 017 — Agony of Choas|Episode 17]]).
+- Captain of the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]. Treats Baptiste and Tigor on the beached ship, takes Mira's side (she sent him as backup), and briefs Baptiste: he wants [[Droven Calligos|Droven]] back (Mira told him he was captured) and keeps searching for Cline D. Davis, Linus's other payment. Cooks with Roma; tells Baptiste to go easy on Tigor ([[Session 017 — Agony of Choas|Episode 17]]).
 
 ## Episode 18
 

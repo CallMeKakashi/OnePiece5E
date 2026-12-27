@@ -25,7 +25,7 @@ foundry_live_slug: "bandit"
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:33 UTC*

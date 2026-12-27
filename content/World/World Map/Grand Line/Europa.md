@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-A [[Mugen Industries]] site in the west.
+A [[World/Factions/Mugen Industries/index|Mugen Industries]] site in the west.
 
 ## Sessions
 

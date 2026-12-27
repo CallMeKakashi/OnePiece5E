@@ -17,4 +17,4 @@ Factory machinery arm in the Callisto facility that attacks intruders.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

@@ -16,8 +16,8 @@ aliases:
 
 ## TL;DR
 
-- The crew sails west from the [[Juniper Islands]] on a battered ship. [[Linus Marrow|Linus]], [[The Ace|Ace]] and [[Thompson Caneheart|Thompson]] operate below deck. [[Mira the Unbreakable|Mira]] is alive, but her organs are failing.
-- [[Cade Tigor Cooper|Cade]] tells what kept him: Marines near [[Yorktown]] were after the mafia bosses, and a voice on a den den mushi meant to finish off what is left of the [[Blackhand]] pirates.
+- The crew sails west from the [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]] on a battered ship. [[Linus Marrow|Linus]], [[The Ace|Ace]] and [[Thompson Caneheart|Thompson]] operate below deck. [[Mira the Unbreakable|Mira]] is alive, but her organs are failing.
+- [[Cade Tigor Cooper|Cade]] tells what kept him: Marines near [[Yorktown]] were after the mafia bosses, and a voice on a den den mushi meant to finish off what is left of the [[World/Factions/Blackhand/index|Blackhand]] pirates.
 - [[Matthew -The Jack- Burgess|Jack]] dreams of a hooded woman and wakes with a new right arm of [[Seastone and Seastone Items|seaprism stone]], taken from a flying suit. [[Roma]] sees a third eye on his forehead and blames it on tiredness.
 - Ace asks [[Baptiste]] to take Jack along, and they shake on it. She gives him an ear den den mushi that reaches her.
 - Linus has been hiding two stowaways: [[Cline The Plague|Cline]], who gives off a deadly radiation, and a child with long white hair.
@@ -35,7 +35,7 @@ aliases:
 
 ## Where/When
 
-On the crew's ship, heading due west from the [[Juniper Islands]], straight after [[Session 041 — Impossible Odds|Session 41]]. It begins at first light, three to four hours out, and goes on for a few hours more, with a meal and a long rest. Played 2026-09-06.
+On the crew's ship, heading due west from the [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]], straight after [[Session 041 — Impossible Odds|Session 41]]. It begins at first light, three to four hours out, and goes on for a few hours more, with a meal and a long rest. Played 2026-09-06.
 
 ## Actual play outcomes
 
@@ -45,7 +45,7 @@ On the crew's ship, heading due west from the [[Juniper Islands]], straight afte
 4. **The passengers.** Storm clouds still hang over the Juniper Islands behind them. Bessie floats asleep in front of the damaged ship. [[Goro]] lies in Baptiste's room under anaesthetic. [[Crunch]] carried him there, and [[Ju Lee Caneheart|Julie]] came in through the hole in the wall. Crunch now swims somewhere below the ship.
 5. **Fishing.** B.O.B does not need to breathe, so Roma throws him overboard on a rope as a fisherman. The rope snaps and B.O.B sinks in his armour. Cade hands over a net, but with B.O.B and all the fish in it Roma cannot pull it up. Baptiste wakes Bessie, who lifts the lot onto the deck and goes back to sleep. The big fish that Baptiste throws to her as thanks bounce off her head: she only eats kelp. Roma and B.O.B gut what is left.
 6. **Cade's report.** On the way back to [[Yorktown]] he saw a Marine ship docked there. It was sent to stop the mafia conflict and capture all the families, and was waiting for one more Marine to arrive. The Marines spotted [[Vodka Guiseppi|Vodka]] and opened fire. Cade was taken on board because they took him for one of the mafia's hostages. Bessie broke into the ship and got them out; it was destroyed, and the Marines fled.
-7. **The voice on the mushi.** Before he got away, Cade heard a man on a den den mushi: he has arrived and leaves the mafia families to the others, while he eliminates the remnants of the [[Blackhand]] pirates. Cade did not stay to hear the rest. On the way to [[West Town]] they met Linus riding on [[Luu|Lou]], who had grown almost as big as Bessie and had started running as if he had heard something.
+7. **The voice on the mushi.** Before he got away, Cade heard a man on a den den mushi: he has arrived and leaves the mafia families to the others, while he eliminates the remnants of the [[World/Factions/Blackhand/index|Blackhand]] pirates. Cade did not stay to hear the rest. On the way to [[West Town]] they met Linus riding on [[Luu|Lou]], who had grown almost as big as Bessie and had started running as if he had heard something.
 8. **Two strangers.** When Cade and Linus searched the ship for weapons, they found two people. Linus told them to stay in the room at the nose end of the lower deck, where he does his research, and told everybody else to keep away. Cade only saw black hair and a torn brown cloth, and somebody behind it.
 9. **Linus's rounds.** [[Tray]]'s body began to heal by itself as soon as he was impaled. Jack's bleeding has stopped, and an arm of one of the flying suits has fallen on the deck; Linus has permission to fit it. For Mira he has used serums that Joker gave him, but after four hours her organs are still failing, and now it is up to her. Goro is full of tranquillisers for a couple of hours, and there are not many left. Julie has been put to sleep too. Linus wants the crew to stay out, because they have had the black serum in their bodies. He will talk about the strangers later.
 10. **Goro.** Baptiste flies down to the hole in his wall and looks in. Goro lies on the floor beside the bed with a drip in his arm. Baptiste sits down on deck again.
@@ -73,7 +73,7 @@ On the crew's ship, heading due west from the [[Juniper Islands]], straight afte
 - **The others**: Cline wants to get to them. Linus has no trace of them. *[[Session 045 — Shatter the Dome|S45]]: Cline has a [[Vivre Card|vivre card]] that leads to [[Vireth]].*
 - **The hooded woman**: who she is, and what she wants Jack to see, is unknown.
 - **Jack's third eye**: Roma has seen it and does not believe it.
-- **The voice on the den den mushi**: somebody has come to eliminate the remnants of the [[Blackhand]] pirates. Cade did not hear a name.
+- **The voice on the den den mushi**: somebody has come to eliminate the remnants of the [[World/Factions/Blackhand/index|Blackhand]] pirates. Cade did not hear a name.
 - **[[Goro]]**: still a beast, asleep in Baptiste's room. The tranquillisers are running out. *[[Session 043 — Dinner with the Families|S43]]: in a deathlike sleep, without breath or pulse, but alive.*
 - **[[Amareno Capone|Amareno]]**: Joker, Queen and King are looking for him, and Ace cannot reach them. *[[Session 043 — Dinner with the Families|S43]]: Joker, Queen and King are back, with the mafia families.*
 - **[[The Ace|Ace]]**: wants those behind the "experiment" to pay.

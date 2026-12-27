@@ -22,7 +22,7 @@ Fish in the caves under Brooktown that leap onto prey and also attack each other
 ## Related
 
 - [[Carrion Vulture]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

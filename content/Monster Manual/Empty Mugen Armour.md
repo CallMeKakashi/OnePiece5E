@@ -7,7 +7,7 @@ publish: true
 
 ## Role
 
-Empty suit of armour made by [[Mugen Industries]] that fights on its own.
+Empty suit of armour made by [[World/Factions/Mugen Industries/index|Mugen Industries]] that fights on its own.
 
 **Stat block:** not recorded.
 
@@ -17,4 +17,4 @@ Empty suit of armour made by [[Mugen Industries]] that fights on its own.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

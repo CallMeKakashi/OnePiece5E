@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -20,11 +20,11 @@ aliases:
 ---
 ## Description
 
-[[World Government Bank]] branch director at [[Spirit Cliff]]. Older notes call him **Halward Lynne** or **Delaroth**; the Herald spells it **Halwald**. Transcript variants: Delarot, Delrot.
+[[World Government Bank]] branch director at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]. Older notes call him **Halward Lynne** or **Delaroth**; the Herald spells it **Halwald**. Transcript variants: Delarot, Delrot.
 
 ## Role
 
-Robbed at the casino ([[Session 004 — Masquerade of the Stolen Keys|S4]]); author of [[The Black Ledger of Director Delroth Halward|the Black Ledger]]. Detained for debt-based coercion after the bank raid. Antagonist who directed [[Sixfold]] ([[Serica Corven]], [[Veyl Corven]]) to intercept the crew at [[Spirit Cliff]] instead of leaving the matter to the [[Marines]] alone.
+Robbed at the casino ([[Session 004 — Masquerade of the Stolen Keys|S4]]); author of [[The Black Ledger of Director Delroth Halward|the Black Ledger]]. Detained for debt-based coercion after the bank raid. Antagonist who directed [[World/Factions/Sixfold/index|Sixfold]] ([[Serica Corven]], [[Veyl Corven]]) to intercept the crew at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] instead of leaving the matter to the [[World/Factions/Marines/index|Marines]] alone.
 
 ## Personal Quests
 
@@ -49,7 +49,7 @@ Nothing established in play.
 
 ## Episode 46
 
-- Runs from [[Baptiste]] on [[Meridian Island]]. Lost his post after [[Spirit Cliff]] and is now Andrew Crowe's accountant. Has heard that the Sea King attacks are staged, and doubts that the dome is [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Runs from [[Baptiste]] on [[Meridian Island]]. Lost his post after [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] and is now Andrew Crowe's accountant. Has heard that the Sea King attacks are staged, and doubts that the dome is [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
 - Is let go with the advice to take what he can from Crowe's accounts ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Episode 48
@@ -59,7 +59,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Sixfold]]
-- [[Spirit Cliff]]
+- [[World/Factions/Sixfold/index|Sixfold]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[Veyl Corven]]
 - [[Serica Corven]]

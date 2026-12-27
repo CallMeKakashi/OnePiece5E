@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Decibella Revolutionary]]"
+faction: "[[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]"
 status: draft
 publish: true
 foundry_actor_id: "HF6ciPFhsoIAFvx4"
@@ -31,7 +31,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Decibella Revolutionary]]
+- [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]
 
 ## Live sheet (Foundry)
 

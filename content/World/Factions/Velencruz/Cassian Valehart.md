@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
@@ -15,11 +15,11 @@ foundry_live_slug: "cassian-valehart"
 
 ## Description
 
-Lawyer at the high court on [[Lex Imperia]], son of [[Judge Valehart]], and a fighter whose flute turns into a long baton, *Requiem of Clause* (the Valehart crest). Black spiked hair, blue eyes, three-piece suit; his dingy office has a permanent line of petitioners. Called "the only lawyer useful for our kind" by locals. He is related to the [[Velencruz]] family (how is not known).
+Lawyer at the high court on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]], son of [[Judge Valehart]], and a fighter whose flute turns into a long baton, *Requiem of Clause* (the Valehart crest). Black spiked hair, blue eyes, three-piece suit; his dingy office has a permanent line of petitioners. Called "the only lawyer useful for our kind" by locals. He is related to the [[World/Factions/Velencruz/index|Velencruz]] family (how is not known).
 
 ## Role
 
-Lawyer at the high court on [[Lex Imperia]].
+Lawyer at the high court on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]].
 
 ## Personal Quests
 

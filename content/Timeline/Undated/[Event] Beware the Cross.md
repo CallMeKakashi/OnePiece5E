@@ -17,7 +17,7 @@ related_world:
   - "[[Kyle Sollen]]"
   - "[[Tyrell]]"
   - "[[The Ace]]"
-  - "[[Bramble & Brothers]]"
+  - "[[World/Factions/Bramble & Brothers/index|Bramble & Brothers]]"
   - "[[Corwin Tally]]"
   - "[[Captain Grinjaw]]"
   - "[[The First Ship]]"

@@ -18,8 +18,8 @@ aliases:
 
 - The storm throws the crew into an upstairs room of the bar in [[West Town]], without most of their gear. They arm themselves with what they find.
 - Pods open and [[White G-45 Armor|armour suits]] attack. There are people inside. Several suits blow themselves up before the bar is clear.
-- [[The Ace|Ace]] offers a deal: bring everyone back to the bar, and the [[Royal Flush Gang]] will help get [[Mira the Unbreakable|Mira]] out of the storm.
-- Under the helmets are missing [[Blackhand]] crew: [[Heinz]], [[Vinegar]] and [[John (Blackhand)|John]], burnt, melted and unresponsive.
+- [[The Ace|Ace]] offers a deal: bring everyone back to the bar, and the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] will help get [[Mira the Unbreakable|Mira]] out of the storm.
+- Under the helmets are missing [[World/Factions/Blackhand/index|Blackhand]] crew: [[Heinz]], [[Vinegar]] and [[John (Blackhand)|John]], burnt, melted and unresponsive.
 - [[The Joker|Joker]] hands over [[Thompson Caneheart|Thompson]]'s sword. The crew helps [[Arancia Marlon|Arancia]] stop [[Ribes Donatelli|Ribes]], who has the black veins, and then finds [[Zenzara]] in the same state, with [[Queen]] dodging her and Thompson unconscious.
 
 ## Cast
@@ -44,7 +44,7 @@ aliases:
     - Roma sees that the rolling pin is metal and stamped "Kura 3", a brand he has hated since his days in cruise ship kitchens. He takes it anyway, with 30 pounds of flour.
     - Jack opens a hidden compartment in a chest: a sawed-off shotgun with a blade on the front and six shells.
 4. **Out of the room.** B.O.B and Roma lift the rubble and Baptiste clears the way with his astral arms. Smaller versions of [[Obsidian]]'s capsule have come through the roof. Roma runs for the stairs to look for his pan.
-5. **The suits.** The pods open, and out step suits of armour much like the one from [[Noosehold]] ([[Session 022 — The Missing Piece|Session 22]]). They fly, punch and fire beams. Baptiste's knuckles slip twice. The third time his strike leaves his fist as a blast: it goes through the suit, through B.O.B behind it and through the wall. Such a shot takes a toll on him.
+5. **The suits.** The pods open, and out step suits of armour much like the one from [[World/World Map/Grand Line/Noosehold/index|Noosehold]] ([[Session 022 — The Missing Piece|Session 22]]). They fly, punch and fire beams. Baptiste's knuckles slip twice. The third time his strike leaves his fist as a blast: it goes through the suit, through B.O.B behind it and through the wall. Such a shot takes a toll on him.
 6. **Blood.** B.O.B cuts a suit open and blood pours out. There are people inside.
 7. **The first blast.** That suit stops moving, turns red and starts to beep. Baptiste picks it up with his astral arms and throws it at another one in the air. It implodes into a tiny black hole and takes the other suit and the chandeliers with it.
 8. **Downstairs.** Baptiste drops to the ground floor. [[Tray]] is fighting six more suits and arguing with a limping [[The Ace|Ace]] about who saved whom. The black cylinder with [[Daniel]] in it is gone. Tray was told to watch [[Thompson Caneheart|Thompson]] and has lost him.
@@ -55,7 +55,7 @@ aliases:
 13. **Ace explains.** Tray heals Ace's leg. She gives Jack a new ear snail, but the others can only call her, not the other way round. She calls the crew "lunar lunatics", apologises for all the misunderstandings and says that she tried to speak up for them. She fears that their own allies have been turned against them, and mentions serum 22, "the black one".
 14. **The deal.** She has arranged a way out through the hole that [[Crunch]] dug. If the crew brings everyone in, the whole Royal Flush Gang will help get Mira out. King says that whoever is in there with her is bad news. Tray stays with Ace, who says he would die out there. Baptiste makes it clear that his own people come first. To Jack she says that "the boss", [[Amareno Capone|Amareno]], has to get out safely and that nobody else is a priority.
 15. **Family matters.** Ace opens a chest full of shells for Jack's shotgun, and Tray heals everybody. Roma has had enough of helping people who took his pan and turned him to stone. Baptiste reminds him that [[Zim]], [[Cade Tigor Cooper|Cade]], Daniel, [[Salvatore]] and Bosco are still out there. Roma gives in, but wants full back tattoos for it, and will beat Jack up afterwards for threatening to put Tray in a chest again.
-16. **Under the helmets.** Ace finds out how the suits are powered and shuts the last ones down. The people inside go limp, their faces burnt and melted. They are alive but do not respond. They have the [[Blackhand]] tattoo.
+16. **Under the helmets.** Ace finds out how the suits are powered and shuts the last ones down. The people inside go limp, their faces burnt and melted. They are alive but do not respond. They have the [[World/Factions/Blackhand/index|Blackhand]] tattoo.
     - [[Heinz]] was a cook in [[Renzo]]'s crew. Baptiste and Roma know him; one of his dishes was so bad that they scrubbed pots for days.
     - [[Vinegar]] worked in the kitchen with Roma.
     - [[John (Blackhand)|John]] was one of the first people B.O.B met when Mira hired B.O.B to decipher artifacts for Blackhand.
@@ -73,8 +73,8 @@ aliases:
 
 - **[[Zenzara]]**: has the black veins and fights everyone. The fight has only just begun. *[[Session 041 — Impossible Odds|S41]]: settled: beaten and free of the serum.*
 - **[[Thompson Caneheart|Thompson]]**: unconscious beside that fight. Baptiste has his sword and the red ink for his wounds. *[[Session 041 — Impossible Odds|S41]]: settled: he wakes and has his sword back.*
-- **[[Mira the Unbreakable|Mira]] and [[Obsidian]]**: still in the storm. The [[Royal Flush Gang]] will help free her once the crew has brought everyone in. *[[Session 041 — Impossible Odds|S41]]: the storm is over. Obsidian has run her through; her fate is open.*
-- **The people in the suits**: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others from [[Blackhand]] have been turned into husks. Who did it, how, and whether they can be saved is unknown. *[[Session 041 — Impossible Odds|S41]]: Nikolai has the suits in the town blown up. Whether these three were still inside was not said.*
+- **[[Mira the Unbreakable|Mira]] and [[Obsidian]]**: still in the storm. The [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] will help free her once the crew has brought everyone in. *[[Session 041 — Impossible Odds|S41]]: the storm is over. Obsidian has run her through; her fate is open.*
+- **The people in the suits**: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others from [[World/Factions/Blackhand/index|Blackhand]] have been turned into husks. Who did it, how, and whether they can be saved is unknown. *[[Session 041 — Impossible Odds|S41]]: Nikolai has the suits in the town blown up. Whether these three were still inside was not said.*
 - **Who else is under the black serum**: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Salvatore]] and [[Bosco]] have not been found yet. *[[Session 041 — Impossible Odds|S41]]: Rhum and Gin are. Cade, Salvatore and Bosco are not, and Zim is carried to safety unconscious.*
 - **[[Daniel]]**: his cocoon is gone from the bar. *[[Session 041 — Impossible Odds|S41]]: still missing.* *[[Session 043 — Dinner with the Families|S43]]: still missing.*
 - **[[Amareno Capone|Amareno]]**: [[The Ace|Ace]] wants him out safely before anyone else. Where he is is unknown. *[[Session 041 — Impossible Odds|S41]]: settled: saved from Limonte, and on his way out of the town.*

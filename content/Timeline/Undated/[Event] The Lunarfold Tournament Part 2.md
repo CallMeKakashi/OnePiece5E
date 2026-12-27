@@ -11,7 +11,7 @@ related_world:
   - "[[Veyl Corven]]"
   - "[[Serica Corven]]"
   - "[[Zim]]"
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
 related_events:
   - "[[Timeline/Undated/[Event] The Lunarfold Tournament Part 1]]"
   - "[[Timeline/Undated/[Event] Sea of Nightmares]]"

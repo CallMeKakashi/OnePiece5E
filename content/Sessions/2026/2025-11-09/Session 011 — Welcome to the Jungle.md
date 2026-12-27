@@ -18,9 +18,9 @@ aliases:
 
 ## TL;DR
 
-- The crew enters the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), beats a nightmare-only **[[Pasha]]**, and wakes. [[Roma]] unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs [[Baptiste]].
+- The crew enters the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare (a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square), beats a nightmare-only **[[Pasha]]**, and wakes. [[Roma]] unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs [[Baptiste]].
 - [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were **fused with [[Vireth]]'s power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
-- [[B.O.B|Bob]]'s fuel core crashes and Roma revives him. The party reaches **[[W.G.A.R.]]** and meets the **[[Circle of Clowns]]**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, another clown escapes by speedboat ([[Malphas]] chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
+- [[B.O.B|Bob]]'s fuel core crashes and Roma revives him. The party reaches **[[W.G.A.R.]]** and meets the **[[World/Factions/Circle of Clowns/index|Circle of Clowns]]**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, another clown escapes by speedboat ([[Malphas]] chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
 
 ## Cast
 
@@ -33,7 +33,7 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]])
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Other actors
@@ -41,7 +41,7 @@ aliases:
 - [[Daniel]] · [[Ben]] · [[Chloe]]
 - [[Cade Tigor Cooper|Tigor]] (the smoking "tiger" performer)
 - [[Bugor|Bore]] the bear ([[W.G.A.R.]] ticket-taker, in costume)
-- [[Giggles D. Cloud]], captain of the [[Circle of Clowns]], and his "brothers"
+- [[Giggles D. Cloud]], captain of the [[World/Factions/Circle of Clowns/index|Circle of Clowns]], and his "brothers"
 - In the nightmare only: a nightmare version of [[Pasha]] (a Sixfold lion-mink), and the patron
 
 ## Where/When
@@ -58,7 +58,7 @@ aliases:
 - In his rampage Roma pounds [[Veyl Corven|Veyl]] down twice.
 - The crew wins with no deaths and no extra exhaustion; as Daniel realises it is a nightmare, Roma wakes everyone by hitting [[Chloe]] in the head.
 - **Nightmare-only Pasha**: the real Pasha is alive and has left Sixfold. Only one Sixfold member died at Virellis.
-- **[[Aegir]]'s bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
+- **[[World/Factions/Aegir/index|Aegir]]'s bluff**: Baptiste alone stays behind. The patron says he did not use the rings' power and that he will "lose everything" and obey. This was a one-off lie or bluff to control Baptiste; it does not change his nightly saves.
 
 ### Real — aftermath
 

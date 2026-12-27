@@ -1,7 +1,7 @@
 ---
 foundry_actor_id_alt: "XuWCaHUPRKsodXop"
 type: actor
-faction: "[[Velencruz]]"
+faction: "[[World/Factions/Velencruz/index|Velencruz]]"
 status: draft
 publish: true
 foundry_actor_id: "XuWCaHUPRKsodXop"
@@ -28,7 +28,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Velencruz]]
+- [[World/Factions/Velencruz/index|Velencruz]]
 - [[🗡️ Goru Yamashita (formerly Goru Valencruz)]]
 
 ### Mikey (untransformed)

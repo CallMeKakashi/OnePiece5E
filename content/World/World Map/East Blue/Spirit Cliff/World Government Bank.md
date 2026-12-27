@@ -10,12 +10,12 @@ aliases:
 
 # World Government Bank
 
-World Government facility and bank branch on [[Spirit Cliff]]. The **branch director’s cabin** holds a small chest [[Bramble]] wants stolen (Episode 3 deal). Heavy marine patrols inside and around the city; no secret entrance per Bramble's blueprints.
+World Government facility and bank branch on [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]. The **branch director’s cabin** holds a small chest [[Bramble]] wants stolen (Episode 3 deal). Heavy marine patrols inside and around the city; no secret entrance per Bramble's blueprints.
 
 ## Overview
 
 - **Type**: World Government facility (bank branch)
-- **Primary function**: treasury operations, deposits/seizures, and financial control for [[Spirit Cliff]].
+- **Primary function**: treasury operations, deposits/seizures, and financial control for [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]].
 - **Security posture**: uniformed guards, controlled access, and rapid-response coordination with local Marine assets.
 
 ## Staff & leadership
@@ -40,5 +40,5 @@ World Government facility and bank branch on [[Spirit Cliff]]. The **branch dire
 - [[The Black Ledger of Director Delroth Halward]]
 - [[Delroth Halward|Director Delroth Halward]]
 - [[Bramble]]
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]

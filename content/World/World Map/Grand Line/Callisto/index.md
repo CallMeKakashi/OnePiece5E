@@ -11,7 +11,7 @@ sources:
 
 # Callisto
 
-Grand Line industrial island run by **[[Mugen Industries]]**. [[Hallow]] was station master, and it housed [[Dr Nikolai Tesla]]'s ("the Doctor") fusion and chimera program. Its workers, many of them children, laboured day and night in poor conditions. Transcript speech-to-text: "Calisto" / "Colisto".
+Grand Line industrial island run by **[[World/Factions/Mugen Industries/index|Mugen Industries]]**. [[Hallow]] was station master, and it housed [[Dr Nikolai Tesla]]'s ("the Doctor") fusion and chimera program. Its workers, many of them children, laboured day and night in poor conditions. Transcript speech-to-text: "Calisto" / "Colisto".
 
 **Status: destroyed.** It sank after [[Roma]] triggered Hallow's red-button failsafe in [[Episode 06 - Hallow's End]].
 
@@ -31,6 +31,6 @@ Grand Line industrial island run by **[[Mugen Industries]]**. [[Hallow]] was sta
 
 ## Related
 
-- [[Mugen Industries]] · [[Hallow]] · [[RyeNera]] · [[Dr Nikolai Tesla]] · [[Commodore Briggs]]
-- [[Spider Nest Pirates]]
+- [[World/Factions/Mugen Industries/index|Mugen Industries]] · [[Hallow]] · [[RyeNera]] · [[Dr Nikolai Tesla]] · [[Commodore Briggs]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
 - [[Islands]]

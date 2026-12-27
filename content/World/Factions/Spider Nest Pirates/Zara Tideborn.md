@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -22,7 +22,7 @@ Blonde, horned brawler whose body is marked with constellation-like lines; surgi
 
 ## Role
 
-First Mate of the Spider's Nest ([[Spider Nest Pirates]]); shares the surname Tideborn with captain [[Simon The One Armed Tyrant|Simon]]. Status: Alive (character-art, 2026-07-27). **Juniper arc:** With [[Simon The One Armed Tyrant|Simon]], killed the West Town farm parents during the **[[Hydra Goose]]** incident to conceal **[[LunaFang Serum|Lunafang]]**-laced fertilizer ([[Dr Nikolai Tesla]]'s spread).
+First Mate of the Spider's Nest ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]); shares the surname Tideborn with captain [[Simon The One Armed Tyrant|Simon]]. Status: Alive (character-art, 2026-07-27). **Juniper arc:** With [[Simon The One Armed Tyrant|Simon]], killed the West Town farm parents during the **[[Hydra Goose]]** incident to conceal **[[LunaFang Serum|Lunafang]]**-laced fertilizer ([[Dr Nikolai Tesla]]'s spread).
 
 ## Personal Quests
 
@@ -63,9 +63,9 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Related
 
-- [[Spider Nest Pirates]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
 - [[Simon The One Armed Tyrant]]
-- [[Yokai]]
+- [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]]
 
 ## Live sheet (Foundry)
 

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -16,19 +16,19 @@ sources:
 
 ## Description
 
-Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spirit Cliff]]. Tribune articles print the unit as "G-4.5".
+Marine **Commodore** in command of the **G-45** unit, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]. Tribune articles print the unit as "G-4.5".
 
 ## Role
 
 - **Commander of G-45.** Officers serving under him include Captain [[Calder Voss]] (Motley-era alias **Vorro**) and Captain [[Drez Crown, Captain of G-45|Drez Crown]].
-- **[[Mugen Industries]]**: owner and major shareholder. Patron of [[Dr Nikolai Tesla]]'s experiments (the [[Callisto]] facility, [[RyeNera]], the [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] line). After the Callisto collapse he claimed the Enforcer-Armour malfunctions were pirate sabotage ([[1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
-- **Arms Initiative**: approved it with Mugen in response to the [[Lunarfolds]] ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
-- **[[Decibella Kingdom]]**: took personal command of the investigation into the coup ([[1478-09sun [Newspaper] Grand Line Tribune — Morning]]). He later arranged the peace conference where [[Riff Sin]] was killed; Marine reports call it self-defence ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
+- **[[World/Factions/Mugen Industries/index|Mugen Industries]]**: owner and major shareholder. Patron of [[Dr Nikolai Tesla]]'s experiments (the [[World/World Map/Grand Line/Callisto/index|Callisto]] facility, [[RyeNera]], the [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] line). After the Callisto collapse he claimed the Enforcer-Armour malfunctions were pirate sabotage ([[1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
+- **Arms Initiative**: approved it with Mugen in response to the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
+- **[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]**: took personal command of the investigation into the coup ([[1478-09sun [Newspaper] Grand Line Tribune — Morning]]). He later arranged the peace conference where [[Riff Sin]] was killed; Marine reports call it self-defence ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 - [[Blackhand (Cyber)]] serves as an enforcer of Lord Halric and Commodore Briggs.
 
 ## Personal Quests
 
-- **Daughter kidnapped.** He blames Cline "The Plague" of [[Sixfold]] and offers **1 billion berries** for her safe return ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]).
+- **Daughter kidnapped.** He blames Cline "The Plague" of [[World/Factions/Sixfold/index|Sixfold]] and offers **1 billion berries** for her safe return ([[1478-22moon [Newspaper] Grand Line Tribune — Evening]]).
 
 ## Backstory
 
@@ -38,7 +38,7 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spiri
 ## Episode 23
 
 - Calls Voss's den den mushi in an altered voice, demands the crew hand over Voss and vows to collect his corpse. His aide reports they have reached Decibella, where the new king is waiting. Baptiste refuses and threatens him, and Briggs sends the Lex Imperia warships after the crew ([[Session 023 — Choice for life|Episode 23]]).
-- Was at [[Decibella Kingdom|Decibella]] to confirm it joins the World Government; [[Lady Soefra Anthem]] told him about the crew ([[Session 023 — Choice for life|Episode 23]]).
+- Was at [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]] to confirm it joins the World Government; [[Lady Soefra Anthem]] told him about the crew ([[Session 023 — Choice for life|Episode 23]]).
 
 ## Episode 25
 
@@ -51,6 +51,6 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spiri
 
 ## Related
 
-- [[Marines]] · [[Mugen Industries]] · [[Dr Nikolai Tesla]]
+- [[World/Factions/Marines/index|Marines]] · [[World/Factions/Mugen Industries/index|Mugen Industries]] · [[Dr Nikolai Tesla]]
 - [[Calder Voss]] · [[Drez Crown, Captain of G-45]]
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]

@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Gentle Giant Pirates]]"
+faction: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 ---
 
 # Vex

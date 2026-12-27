@@ -10,7 +10,7 @@ Crime family / pirate syndicate. Devil-fruit-heavy roster in .
 
 ## Capone war
 
-Blamed for the hit on [[Lorenzo Capone]]. During the time skip the [[Capone Family]] took West Town and every Guiseppi port except York Town, held only thanks to [[Mira the Unbreakable|Mira]]. The Capones demand the heads of every remaining Guiseppi in exchange for sparing the islanders ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+Blamed for the hit on [[Lorenzo Capone]]. During the time skip the [[World/Factions/Capone Family/index|Capone Family]] took West Town and every Guiseppi port except York Town, held only thanks to [[Mira the Unbreakable|Mira]]. The Capones demand the heads of every remaining Guiseppi in exchange for sparing the islanders ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Members
 

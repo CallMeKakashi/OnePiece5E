@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 aliases:
   - 'Luca the guide'
 ---
@@ -11,11 +11,11 @@ aliases:
 
 ## Description
 
-A guide in [[Noosehold]] who leads [[Roma]] to the [[Lunes Brothel]]; Roma pays him 10,000 Beli.
+A guide in [[World/World Map/Grand Line/Noosehold/index|Noosehold]] who leads [[Roma]] to the [[Lunes Brothel]]; Roma pays him 10,000 Beli.
 
 ## Role
 
-Guide in [[Noosehold]].
+Guide in [[World/World Map/Grand Line/Noosehold/index|Noosehold]].
 
 ## Personal Quests
 

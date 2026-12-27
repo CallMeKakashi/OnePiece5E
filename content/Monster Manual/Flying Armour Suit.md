@@ -13,8 +13,8 @@ Armoured suit with a person sealed inside. It flies, punches and fires beams, an
 
 ## Appearances
 
-- [[Session 040 — My Foe|Session 40]] — Came out of pods; the people inside bore the [[Blackhand]] tattoo. Also fought in [[Session 041 — Impossible Odds|Session 41]] and [[Session 042 — A Somber Retreat|Session 42]].
+- [[Session 040 — My Foe|Session 40]] — Came out of pods; the people inside bore the [[World/Factions/Blackhand/index|Blackhand]] tattoo. Also fought in [[Session 041 — Impossible Odds|Session 41]] and [[Session 042 — A Somber Retreat|Session 42]].
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

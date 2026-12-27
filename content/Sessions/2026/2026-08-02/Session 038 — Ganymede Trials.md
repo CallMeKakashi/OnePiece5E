@@ -18,13 +18,13 @@ aliases:
 
 - Deeper in [[Ganymede]], projections show the battle above in [[West Town]], and [[Simon The One Armed Tyrant|Simon]] says why the blood matters: blood from people with strong wills works best for his "process".
 - A plate puzzle splits the crew. [[Baptiste]] destroys a mechanical copy of [[Malphas]]; [[Matthew -The Jack- Burgess|Jack]] destroys one of [[Alice]] after it drops [[Roma]].
-- The black liquid from last session wakes up with one command: kill. Jack has to shoot Roma down, and Baptiste beats a trusting [[B.O.B]] unconscious before he breaks [[Aegir]]'s domain. All three [[Rings of Aegir]] fall off him.
+- The black liquid from last session wakes up with one command: kill. Jack has to shoot Roma down, and Baptiste beats a trusting [[B.O.B]] unconscious before he breaks [[World/Factions/Aegir/index|Aegir]]'s domain. All three [[Rings of Aegir]] fall off him.
 - [[Zara Tideborn|Zara]] waits at the last gates. The session ends mid-fight, just after a tiger of smoke merges with her.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- Antagonists: [[Simon The One Armed Tyrant|Simon]] (voice only), [[Zara Tideborn|Zara]], [[Aegir]] (in Baptiste's mind)
+- Antagonists: [[Simon The One Armed Tyrant|Simon]] (voice only), [[Zara Tideborn|Zara]], [[World/Factions/Aegir/index|Aegir]] (in Baptiste's mind)
 - Opponents: [[Mechanical Copy|mechanical copies]] of [[Alice]] and [[Malphas]]; [[Byakkōmaru]], the smoke tiger
 - Others: [[The Ace]] (by earpiece), [[The Joker]] (unseen)
 - On the projections: [[Tray]], [[Thompson Caneheart|Thompson]], [[Daniel]], [[Queen]], [[Mira the Unbreakable|Mira]], [[King]], [[Gin Guiseppi|Gin]], [[Tequila Guiseppi|Tequila]], [[Brandy Guiseppi|Brandy]], [[Rum Guiseppi|Rum]], [[Rhum Guiseppi|Rhum]], [[Salvatore]], [[Bosco]], [[Ju Lee Caneheart|Julie]], [[Crunch]] and several people the crew does not know
@@ -54,7 +54,7 @@ aliases:
 10. **The Alice copy.** Her fireballs burn Roma twice, and the second drops him. Jack finds her core with Observation Haki, shoots it, walks up and shoots her in the head. He stabilises Roma.
 11. **"Our gifts".** Simon hopes they liked the gifts: "We have worked very hard to perfect the serum." The projection shows Thompson bleeding from the gut and vomiting blood. He falls, and black veins run through Daniel's face.
 12. **Kill.** The same veins spread over Baptiste, Roma and B.O.B. All three are fully healed, and one word repeats in their heads: kill. It comes from the black injections. Roma wakes and goes for Jack; Baptiste and B.O.B go for each other.
-13. **A voice in the ear.** A chained blade smashes through the roof of Jack's room and leaves a snail with an earpiece. It is [[The Ace|Ace]], who has heard about Jack's situation from [[The Joker]]. Behind her Tray shouts that he is "third in command" of the [[Braveheart Pirates]] and wants to be taken seriously. Ace calls out Roma's every move before he makes it.
+13. **A voice in the ear.** A chained blade smashes through the roof of Jack's room and leaves a snail with an earpiece. It is [[The Ace|Ace]], who has heard about Jack's situation from [[The Joker]]. Behind her Tray shouts that he is "third in command" of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] and wants to be taken seriously. Ace calls out Roma's every move before he makes it.
 14. **B.O.B shakes it off.** The veins sink into B.O.B's newly formed body and are gone. He stops fighting, dodges, and tells Baptiste that he trusts him.
 15. **Jack drops Roma.** With Ace's calls Jack shoots Roma until he falls unconscious. The veins recede; the serum is spent. The way out opens.
 16. **"See you on the other side".** The door has been slashed apart. In front of it lie neatly placed supplies and a note: "see you on the other side", with a winking face. The blade and the supplies are the Joker's. Jack knows from Ace that the Joker is about; the others can only guess. Jack pours a superior potion into Roma, who wakes and asks what happened. Roma takes the copy's swords. One of the two lights turns green.
@@ -75,7 +75,7 @@ aliases:
 - **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.* *[[Session 040 — My Foe|S40]]: Thompson is found unconscious, and Daniel's cocoon is gone.* *[[Session 041 — Impossible Odds|S41]]: Thompson recovers; Daniel is still missing.*
 - **[[Simon The One Armed Tyrant|Simon]]'s process**: he needs the blood of the strong-willed. What it is for, and what Io, "Obsidian" and "Greyhound" will do, is unknown. *[[Session 039 — Paint it Black|S39]]: Io arrives and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]; an unknown voice speaks of a "perfect being".* *[[Session 041 — Impossible Odds|S41]]: Obsidian is [[Blackhand Cane]], and Greyhound is [[Goro]].*
 - **The old admiral and the girl who escaped**: not identified.
-- **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[Aegir]] is still in them, and still wants his vessel. *[[Session 039 — Paint it Black|S39]]: Baptiste still has them, and learns what the three stand for.* *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*
+- **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[World/Factions/Aegir/index|Aegir]] is still in them, and still wants his vessel. *[[Session 039 — Paint it Black|S39]]: Baptiste still has them, and learns what the three stand for.* *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*
 - **The black liquid**: it heals, and later orders the user to kill. Baptiste holds two more injections. *[[Session 039 — Paint it Black|S39]]: [[Rhum Guiseppi|Rhum]] had the black veins when he shot Lorenzo.* *[[Session 040 — My Foe|S40]]: the injections are broken; [[Ribes Donatelli|Ribes]] and [[Zenzara]] have the black veins.*
 - **[[The Joker]]**: helps Jack from out of sight. Why is unknown. *[[Session 039 — Paint it Black|S39]]: Joker shows himself and nearly kills the crew.*
 - **The spiders' tale**: told up to the eldest's return; who the eldest is has not been said. *[[Session 039 — Paint it Black|S39]]: told to the end; the eldest is still not named.*

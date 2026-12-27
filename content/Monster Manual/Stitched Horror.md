@@ -25,7 +25,7 @@ Deployed from the **crashed airship** as part of Nikolai's **distraction** while
 
 ## Appearances
 
-- **Airship crash** — Same fight as the **[[Aberrant Abomination]]**, **[[Carrion Stalker|Carrion Stalkers]]**, and **[[Red Maw Beast|Red Maw Beasts]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / **[[Lunarfolds]]**). Played in [[Session 027 — Testing Tempers|Session 27]].
+- **Airship crash** — Same fight as the **[[Aberrant Abomination]]**, **[[Carrion Stalker|Carrion Stalkers]]**, and **[[Red Maw Beast|Red Maw Beasts]]**; **slain** by [[B.O.B]], [[Roma]], and [[Tray]] (Blackhand / **[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]**). Played in [[Session 027 — Testing Tempers|Session 27]].
 - **[[Ganymede]] laboratory** — unfinished pig-like creatures attack with the rest and are killed ([[Session 037 — A Spider's Tale|Session 37]]).
 
 ## Related
@@ -33,8 +33,8 @@ Deployed from the **crashed airship** as part of Nikolai's **distraction** while
 - [[Aberrant Abomination]] · [[Carrion Stalker]] · [[Red Maw Beast]] — same crash, same killers
 - [[Cave Render]] — parallel Nikolai distraction (York Town mine)
 - [[B.O.B]] · [[Roma]] · [[Tray]]
-- [[Dr Nikolai Tesla]] · [[Mugen Industries]]
-- [[Monster Manual|Monster Manual]]
+- [[Dr Nikolai Tesla]] · [[World/Factions/Mugen Industries/index|Mugen Industries]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:41 UTC*

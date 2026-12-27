@@ -7,7 +7,7 @@ sources:
   - "Sessions/Session 28"
 foundry_actor_id: "Yc3DVf7tPevq09Vj"
 foundry_live_slug: "midori"
-faction: "[[Guiseppi Family]]"
+faction: "[[World/Factions/Guiseppi Family/index|Guiseppi Family]]"
 ---
 
 ## Visuals
@@ -50,7 +50,7 @@ Found [[Bessy Jr|the beast]] two weeks before arriving in [[Yorktown]], in a col
 
 ## Related
 
-- [[Guiseppi Family]]
+- [[World/Factions/Guiseppi Family/index|Guiseppi Family]]
 - [[Matthew -The Jack- Burgess]]
 - [[Linus Marrow]]
 - [[Baptiste]]

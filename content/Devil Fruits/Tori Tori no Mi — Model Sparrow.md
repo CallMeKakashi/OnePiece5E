@@ -18,7 +18,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Jack S. Parrow]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/tori-tori-sparrow.png|registry-image]]
 
@@ -39,7 +39,7 @@ Campaign-registered **Zoan** devil fruit. Current eater: [[Jack S. Parrow]].
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass many paramecia defenses where noted in session.
 
 ## See also

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 aliases:
@@ -30,11 +30,11 @@ foundry_live_slug: "seabeast-hermit-crab"
 
 ## Role
 
-**[[Lunarfolds]] companion (for now)** — crew-associated sea-beast pet / vessel. Listed under the Lunarfold Pirates while custody and story beats settle.
+**[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] companion (for now)** — crew-associated sea-beast pet / vessel. Listed under the Lunarfold Pirates while custody and story beats settle.
 
 **Rescue:** **[[Midori]]** pulled **Bessy Jr.** from the **South Blue island** where ex-Admiral **[[Graff Bolt]]** was slain breaking up a covert slave ring ([[1478-03sun [Newspaper] Grand Line Tribune — Midday]]). Discord also lists the crab as **Midori's Friend** (Sea King-class companion).
 
-In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[B.O.B]] levitates [[Roma]] over the water, and [[Baptiste]], on B.O.B's prompt, wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
+In [[Session 012 — Clown Tricks|Session 12]] she is the **Giant Crab Sea King** that carries the [[World/Factions/Circle of Clowns/index|Circle of Clowns]]' ship, controlled by her handler [[Bubbles D. Clown]] (the crew's nickname for him: **Bessie Senior**). She goes hostile once the clowns are knocked out; [[Veyl Corven]] distracts her, [[B.O.B]] levitates [[Roma]] over the water, and [[Baptiste]], on B.O.B's prompt, wins Bubbles over with promises of freedom and good treatment. The crew then takes a long rest on her back and rides her back toward W.G.A.R. In [[Session 013 — The Reaper|Session 13]], [[Graff Bolt]] and [[Melina Celeste]] ask the crew to hand her and Bubbles over; the crew refuses and is knocked out. She and Bubbles wait at the beach near W.G.A.R. until Graff and Melina are ready to leave, while the crew stays to deal with the old ship. This is the same individual as the Discord "Bessy Jr." entry above.
 
 ## Personal Quests
 
@@ -88,10 +88,10 @@ Nothing established in play.
 
 ## Related
 
-- [[Lunarfolds]] · [[B.O.B]] · [[Veyl Corven]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] · [[B.O.B]] · [[Veyl Corven]]
 - [[Midori]] · [[Graff Bolt]]
 - [[Giant Crab]] — smaller crab stat token
-- [[Soundless 5]] — **Circle of Clowns** ([[Chuckles]] · [[Giggles]] · [[Snickers]] · [[Wheeze]])
+- [[World/Factions/Soundless 5/index|Soundless 5]] — **Circle of Clowns** ([[Chuckles]] · [[Giggles]] · [[Snickers]] · [[Wheeze]])
 - [[Episode 11 - Welcome to the Jungle]] · [[Episode 12 - Clown Tricks]] · [[Episode 13 - The Reaper (No DM Audio)]]
 -  — Bessy Sr. / Bessy portraits
 

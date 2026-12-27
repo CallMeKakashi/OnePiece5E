@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
@@ -15,7 +15,7 @@ Member of the Soundless Five. Cousin of [[Riff Sin]].
 
 ## Role
 
-One of the [[Soundless 5]], the enforcers of silence in [[Decibella Kingdom]].
+One of the [[World/Factions/Soundless 5/index|Soundless 5]], the enforcers of silence in [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]].
 
 ## Personal Quests
 

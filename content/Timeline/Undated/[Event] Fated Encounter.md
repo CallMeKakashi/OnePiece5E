@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 03 - Cliffside Gambit]]"
 related_world:
-  - "[[Spirit Cliff]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
   - "[[Bramble]]"
   - "[[🦾 Saplea D. Isla — “Dreadnaught”]]"
@@ -15,7 +15,7 @@ related_world:
   - "[[Linus Marrow]]"
   - "[[Veyl Corven]]"
   - "[[Serica Corven]]"
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "[[Kirro King]]"
 related_events:
   - "[[Timeline/Undated/[Event] The Winged Ally]]"
@@ -24,11 +24,11 @@ related_events:
 
 # Fated Encounter
 
-Play events from **Episode 3**. Follows arrival at [[Spirit Cliff]] after [[Timeline/Undated/[Event] The Winged Ally]].
+Play events from **Episode 3**. Follows arrival at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] after [[Timeline/Undated/[Event] The Winged Ally]].
 
 ## Beats
 
-1. **Arrival** — Spirit Cliff harbor; Marine base visible; party meets [[Bramble]] at [[Bramble & Brothers]].
+1. **Arrival** — Spirit Cliff harbor; Marine base visible; party meets [[Bramble]] at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]].
 2. **The deal** — Retrieve chest from [[World Government Bank]] director's cabin for a Grand Line ship; [[Linus Marrow]] studies Kirro [[Rings of Aegir|black ring]]; [[Armada]] invite.
 3. **Prep** — Disguises; casino/poker plan to lift director's keys; marine armor as infiltration cover.
 4. **Market fight** — Marine scuffle; party loots gear and Den Den Mushi; bodies stashed.

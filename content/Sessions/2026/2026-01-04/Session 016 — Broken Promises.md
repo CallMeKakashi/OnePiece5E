@@ -20,7 +20,7 @@ aliases:
 ## TL;DR
 
 - [[Riff Sin|Riff]]'s shotgun forces a [[House Anthem]] healer ([[Lady Soefra Anthem]]) to heal the whole crew; [[Roma]] kills her mute twin ([[Sephra Anthem]]) and Soefra escapes with the guards. [[Cadence]] goes back to the hideout.
-- The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and kills [[Bass Tremor]]. [[Baptiste]] refuses [[Aegir]]'s deal and beats [[Coda]] with his own flames.
+- The tower trials resolve in four rooms. [[Rhythm Echo]] kills [[B.O.B]] and [[Facade]] kills Rhythm. [[Treble]] injects [[Roma]], who goes berserk and kills her. [[Malphas]] unlocks his second Thunderbird form and kills [[Bass Tremor]]. [[Baptiste]] refuses [[World/Factions/Aegir/index|Aegir]]'s deal and beats [[Coda]] with his own flames.
 - Roma's uncontrolled Sulong then attacks Baptiste, who knocks him out in two rounds. Bob is revived as a Necrotic Savant (Ardent Soul, Necrotic Mania).
 - [[Riff Sin]] opens the control-room gate with the five keys and approaches. The Emperor ([[Rias Decibel|Rias]]) wakes and says "Hold"; Baptiste walks up and kills him. A third ring fuses onto Baptiste's hand and the session ends on the cliffhanger.
 
@@ -32,17 +32,17 @@ aliases:
 
 ### Allies and NPCs
 
-- [[Riff Sin]], [[Cadence]], [[Dravos]] (the Mole), [[Facade]], [[Malak Samum]] ("Malik", [[Braveheart Pirates]], sent by [[Mira the Unbreakable|Mira]])
+- [[Riff Sin]], [[Cadence]], [[Dravos]] (the Mole), [[Facade]], [[Malak Samum]] ("Malik", [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]], sent by [[Mira the Unbreakable|Mira]])
 
 ### Opponents
 
-- [[Soundless 5]]: [[Rhythm Echo]], [[Treble]], [[Bass Tremor]], [[Coda]]
+- [[World/Factions/Soundless 5/index|Soundless 5]]: [[Rhythm Echo]], [[Treble]], [[Bass Tremor]], [[Coda]]
 - [[Lady Soefra Anthem]] and [[Sephra Anthem]] (opening scene only)
 - The Emperor ([[Rias Decibel|Rias]])
 
 ## Where/When
 
-- **Location**: [[Decibella Kingdom]], the broadcast tower: the trial floors, then the control room.
+- **Location**: [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], the broadcast tower: the trial floors, then the control room.
 - **In-world date**: continues straight on from [[Session 015 — Animal Within]].
 
 ## Actual play outcomes
@@ -76,9 +76,9 @@ aliases:
 
 ### Floor 5: Baptiste vs Coda
 
-1. [[Coda]] stabs Baptiste with a dagger. [[Aegir]]'s voice offers help in exchange for being taken to his vessel; Baptiste refuses. Aegir says he had been away because taking Baptiste's wings was not that easy.
+1. [[Coda]] stabs Baptiste with a dagger. [[World/Factions/Aegir/index|Aegir]]'s voice offers help in exchange for being taken to his vessel; Baptiste refuses. Aegir says he had been away because taking Baptiste's wings was not that easy.
 2. Baptiste's flames fuse into his void arms on their own. He levels up (Mote of Hell replaces Fireball) and hastes himself.
-3. Coda injects 6/6 and becomes a hyena hybrid, and mimics [[Blackhand]]'s black blade (it passes through Baptiste because Coda doesn't know Haki). Baptiste pummels him, then kills him with a head slam, Coda sighing in relief.
+3. Coda injects 6/6 and becomes a hyena hybrid, and mimics [[World/Factions/Blackhand/index|Blackhand]]'s black blade (it passes through Baptiste because Coda doesn't know Haki). Baptiste pummels him, then kills him with a head slam, Coda sighing in relief.
 
 ### Roma vs Baptiste
 
@@ -87,12 +87,12 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 ### Dravos and Malik
 
 1. [[Dravos]] (the Mole) makes PVC pipes to reach the floors. He introduces himself to Roma and shows his devil fruit on his own pipe wrench, which turns from feather-light to very heavy in Roma's hands; Roma then offers him the frying pan. Blackhand hired him, and he now works with [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], a Blackhand captain with his own unit.
-2. [[Malak Samum]] ("Malik") of the [[Braveheart Pirates]] warns the crew about "Rias", a pirate the Brave Hearts wanted. He gives [[Malphas]] a transponder and says the crew's ship is safe on the shore.
+2. [[Malak Samum]] ("Malik") of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] warns the crew about "Rias", a pirate the Brave Hearts wanted. He gives [[Malphas]] a transponder and says the crew's ship is safe on the shore.
 
 ### The Emperor
 
 1. Riff opens the gate with the five keys. In the control room, a half-bodied man hangs in cables with a black orb in his chest. The Blackhand pirates all knew a bounty on him.
-2. As Riff walks up, before he touches any cable, the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "[[Lunarfolds|Lunarfold]] till we die".
+2. As Riff walks up, before he touches any cable, the Emperor wakes and says "Hold". The Voice Voice Fruit freezes the crew, and the crew make wisdom saves while he asks who they work for. Roma answers "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfold]] till we die".
 3. Baptiste's void-sight sees a ring inside the orb. The Emperor orders him to come. Baptiste resists, feigns obedience, walks up and kills him with a swing that snaps his head; everyone can move again. (Before that, Rias recognises Baptiste's rings, "They're back for me now", and orders them brought to him.) Aegir's voice offers to take the ring, and Baptiste's hand starts pulling the core out. The crew's strength checks fail and the third ring fuses onto Baptiste's hand. The session ends there.
 
 ## Open threads
@@ -101,9 +101,9 @@ Beast Roma breaks out through the third-floor wall and wrecks buildings in the n
 - **Rings of Aegir**: a third ring is on Baptiste. Where are the other two? Update ([[Session 017 — Agony of Choas|S17]]): a burst of power lets Aegir take Baptiste's body; Baptiste beats him in an inner dominion and Aegir is contained in the rings for now. Update ([[Session 025 — Fire Storm|S25]]): the rings are worsening. Update ([[Session 038 — Ganymede Trials|S38]]): all three come off Baptiste.
 - **Baptiste's den den mushi call**: content unrevealed. Update ([[Session 017 — Agony of Choas|S17]]): still not revealed in play; S17 adds calls from Mira and [[Calder Voss|Voss]].
 - **Anthem twins**: [[Sephra Anthem]] is dead (killed by [[Roma]] this session). [[Lady Soefra Anthem]] is alive and at large, probably with some Anthem troops.
-- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[Gentle Giant Pirates]], whom Mira sent as backup. Update: closed.
+- **Brave Heart contact**: Malak's transponder and Mira's warning about Rias. Update ([[Session 017 — Agony of Choas|S17]]): Malak turns out to be on loan from Mira's crew to the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]], whom Mira sent as backup. Update: closed.
 - **Roma's Sulong**: triggered by Treble's serum and uncontrolled. Update ([[Session 017 — Agony of Choas|S17]]): still uncontrolled and full-moon only. Update ([[Session 024 — The Friendly Baron|S24]]): the full moon forces it again. Update ([[Session 034 — Linus' Hunch|S34]]): **Resolved**; [[Kara (Mink)|Kara]] trained Roma to full control.
-- **[[Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[Mugen Industries|Mugen]], which owned [[Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
+- **[[World/Factions/Mugen Industries/index|Mugen Industries]]**: the Soundless Five's 6/6 serum links them to [[World/Factions/Mugen Industries/index|Mugen]], which owned [[World/World Map/Grand Line/Callisto/index|Callisto]]. Update ([[Session 022 — The Missing Piece|S22]]): Voss's papers list more Mugen sites.
 - **Fenris and Dravos**: Dravos works with Fenris; "the captain" of S15. Update ([[Session 017 — Agony of Choas|S17]]): Fenris leads the Gentle Giant Pirates, a separate Blackhand unit from Mira's Braveheart Pirates and Baptiste's Lunarfolds. **Resolved** ([[Session 019 — The Walking Dead|S19]]): Dravos goes with the crew after the [[Davy Back Fight]].
 - **Resolved**: the crew's ship on Decibella (safe on the shore, per Malak).
 

@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 04 - Masquerade of the Stolen Keys]]"
 related_world:
-  - "[[Spirit Cliff]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
   - "[[The Black Ledger of Director Delroth Halward]]"
   - "[[🦾 Saplea D. Isla — “Dreadnaught”]]"
@@ -22,7 +22,7 @@ related_events:
 
 # Masquerade
 
-Casino phase of the [[World Government Bank]] job at [[Spirit Cliff]], following [[Timeline/Undated/[Event] Fated Encounter]].
+Casino phase of the [[World Government Bank]] job at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]], following [[Timeline/Undated/[Event] Fated Encounter]].
 
 ## Beats
 

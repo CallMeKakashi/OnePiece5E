@@ -10,7 +10,7 @@ edition: Special Edition
 status: draft
 sources:
 related_world:
-  - "[[Frosthaven]]"
+  - "[[World/World Map/North Blue/Frosthaven/index|Frosthaven]]"
 related_events:
   - "[[1478-03moon [Newspaper] Blackhand Shows True Colors — Ambercrest]]"
   - "[[1478-02moon [Newspaper] Plasmoid Turns Frostwind to Ashes]]"

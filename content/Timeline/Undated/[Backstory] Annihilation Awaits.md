@@ -12,7 +12,7 @@ related_world:
 
 # Annihilation Awaits
 
-Lore drop. On an unnamed island south of Drum Island, Marines under [[Horus]] destroy a [[Blackhand]] unit. The Marine Captain, [[Commander Leon|Leon]], kills its captain, [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]], and takes a monkey prisoner to lure the other Blackhand Pirates. No in-world date is given.
+Lore drop. On an unnamed island south of Drum Island, Marines under [[Horus]] destroy a [[World/Factions/Blackhand/index|Blackhand]] unit. The Marine Captain, [[Commander Leon|Leon]], kills its captain, [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris Wolfblood]], and takes a monkey prisoner to lure the other Blackhand Pirates. No in-world date is given.
 
 ---
 

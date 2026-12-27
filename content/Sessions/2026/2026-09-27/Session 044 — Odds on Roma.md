@@ -21,7 +21,7 @@ aliases:
 - [[Kyle Sollen|Kyle]] sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and there they learn that the fight is **to the death**. Baptiste puts **1,000,000 bellies on Roma**, at 10 to 1.
 - One of the crew's six morph balls turns Roma into a bloodhound for a while. Five are left.
 - A masked figure tells Jack that the crew has to leave before the lights go out, or die.
-- A [[Bramble & Brothers|Bramble]] takes on the ship: a full refit on credit, in two or three days. Its new name is **[[The First Ship|Haruki's Moon]]**.
+- A [[World/Factions/Bramble & Brothers/index|Bramble]] takes on the ship: a full refit on credit, in two or three days. Its new name is **[[The First Ship|Haruki's Moon]]**.
 - Roma buys a chalice and scales that kill, and a drinking horn that never runs dry. The plan is to get Tyrell drunk or poisoned before the fight.
 
 ## Cast
@@ -30,8 +30,8 @@ aliases:
 - With them on the island: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Ju Lee Caneheart|Julie]]
 - Staying with the ship: [[Linus Marrow|Linus]]. [[Tray]] and [[Thompson Caneheart|Thompson]] are too well known for the cover story
 - Asleep: [[Mira the Unbreakable|Mira]] and [[Goro]]
-- [[Meridian Island]]: [[Kyle Sollen|Kyle]], a journalist; [[Tyrell]]; a [[Bramble & Brothers|Bramble]], brother of the shipwrights the crew knows; Tony, a tiger who sells odd wares; a masked figure; the guards at the docks
-- Seen: Kanto of the [[Shadow Guild]], with his dragon
+- [[Meridian Island]]: [[Kyle Sollen|Kyle]], a journalist; [[Tyrell]]; a [[World/Factions/Bramble & Brothers/index|Bramble]], brother of the shipwrights the crew knows; Tony, a tiger who sells odd wares; a masked figure; the guards at the docks
+- Seen: Kanto of the [[World/Factions/Shadow Guild/index|Shadow Guild]], with his dragon
 - Only named: Andrew Crowe
 
 ## Where/When
@@ -41,12 +41,12 @@ At sea after the [[Calm Belt]], then on [[Meridian Island]]: the docks, the open
 ## Actual play outcomes
 
 1. **Land.** After the Calm Belt an island comes into sight, with high walls, a domed city and a giant statue of a man in a toga: Prometheus, the Giant with a flame, from an old legend. Roma is hurt that nobody shouted "land ho", and he and [[B.O.B]] discuss what the Giant has under the toga.
-2. **A look from above.** [[Baptiste]] flies up and circles over the walls to see how they are guarded. The ship is beyond repair without a shipwright, but [[Zim]] knows that there is a [[Bramble & Brothers|Bramble]] on the island.
+2. **A look from above.** [[Baptiste]] flies up and circles over the walls to see how they are guarded. The ship is beyond repair without a shipwright, but [[Zim]] knows that there is a [[World/Factions/Bramble & Brothers/index|Bramble]] on the island.
 3. **Zim's plan.** The island is strict about who gets in. Zim has a contact there, and for enough money the crew will be escorted in as nobles. Everybody has to pay in, and Roma alone gives 600,000 bellies: he has heard the word "escorts" and is looking forward to them.
 4. **Medical supplies.** [[Linus Marrow|Linus]] stays with the ship and asks for supplies. B.O.B wants him to have more of them, because he does not trust this crew to stay alive. Baptiste promises to bring them.
-5. **The noble lady.** [[Ju Lee Caneheart|Julie]] is woken up and dressed as a young lady from the area of the [[Juniper Islands]]. The others are her guards, and "Thomas" is her advisor. Their ship was attacked, which anyone can see, and they have to meet a journalist in the Dome City. [[Tray]] and [[Thompson Caneheart|Thompson]] are too well known to be part of it.
+5. **The noble lady.** [[Ju Lee Caneheart|Julie]] is woken up and dressed as a young lady from the area of the [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]]. The others are her guards, and "Thomas" is her advisor. Their ship was attacked, which anyone can see, and they have to meet a journalist in the Dome City. [[Tray]] and [[Thompson Caneheart|Thompson]] are too well known to be part of it.
 6. **The inspection.** The guards want to search the ship and suspect pirates. If they were pirates, why would they wait in line for this? The story holds, and they are let in. Docking costs 100,000 bellies a day.
-7. **Kanto.** B.O.B recognises a man who turns up at the docks: Kanto of the [[Shadow Guild]], whom he and [[Malphas]] have met before. His dragon can sniff out things like the [[Rings of Aegir|rings]], even when they are hidden. B.O.B warns Baptiste to keep well away from him.
+7. **Kanto.** B.O.B recognises a man who turns up at the docks: Kanto of the [[World/Factions/Shadow Guild/index|Shadow Guild]], whom he and [[Malphas]] have met before. His dragon can sniff out things like the [[Rings of Aegir|rings]], even when they are hidden. B.O.B warns Baptiste to keep well away from him.
 8. **Into the city.** They ride through the open city by carriage. The lights go out there and people run away. Nobody tells them why.
 9. **The Seaking Tooth.** They are here for a meeting, and Roma is not allowed to eat. The journalist they have come to see is [[Kyle Sollen|Kyle]]. Baptiste and [[Matthew -The Jack- Burgess|Jack]] talk business with him, and he sends them to a casino. On the way they agree that he cannot be trusted entirely: he has ties to the Crowes, and he goes where the money is.
 10. **Mr. Moose.** Meanwhile Roma has blocked the toilet and tells [[Tyrell]], a moose mink, not to go in there for a while. Tyrell wants him to clean it. Roma refuses and keeps calling him "Moose", and they trade blows. B.O.B apologises for him, without much effect.
@@ -61,7 +61,7 @@ At sea after the [[Calm Belt]], then on [[Meridian Island]]: the docks, the open
 19. **Advice in the night.** Before he goes to sleep, Baptiste asks what else they can do for Roma. The advice he gets is to have Tyrell drunk or poisoned.
 20. **The masked figure.** In the morning Jack tells the others about a visitor. A masked figure has told him that they have to get out before the lights go out, or he will kill them. All of them, as Jack understands it. With their ship in this state they cannot leave anyway.
 21. **Zim and the shopping.** The crew gives Zim 700,000 bellies for the shopping; the rest has to follow later. She is asked what the great favour is that Kyle owes her, and the talk does not end well. Roma lets the kitchen know what he thinks of the food.
-22. **Bramble's yard.** The Bramble here is a brother of the one who gave them the ship. They have met another brother on [[Freefield]] and bring up the credit that they got from him. He agrees to do the work on credit, in two or three days.
+22. **Bramble's yard.** The Bramble here is a brother of the one who gave them the ship. They have met another brother on [[World/World Map/Grand Line/Freefield/index|Freefield]] and bring up the credit that they got from him. He agrees to do the work on credit, in two or three days.
 23. **Haruki's Moon.** A new ship would be easier, but this one was there from the beginning. As a joke she was the "Shitshow Revival"; she deserves better. Baptiste picks the name **[[The First Ship|Haruki's Moon]]**. The figurehead will be a mermaid holding a moon.
 24. **The refit.** They order everything they can think of; the list is under Loot & changes. Flying is not possible: this Bramble cannot do it.
 25. **Tony the tiger.** Roma learns that he has already had his escorts: they escorted him in. If he has only nine hours to live, he will buy himself something. Tony sells him a chalice, a set of scales and a drinking horn for 140,000 bellies together.

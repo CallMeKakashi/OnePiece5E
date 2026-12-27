@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Guiseppi Family]]"
+faction: "[[World/Factions/Guiseppi Family/index|Guiseppi Family]]"
 status: draft
 publish: true
 sources:

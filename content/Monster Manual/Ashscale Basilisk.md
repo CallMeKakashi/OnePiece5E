@@ -39,7 +39,7 @@ Use as regional wilderness threats in Juniper ravine / beach encounters (CR 8).
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]] — current / recent fight
 - [[Ravine Scylla]] — natural predator
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:42 UTC*

@@ -17,4 +17,4 @@ Sea monster with huge tentacles.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

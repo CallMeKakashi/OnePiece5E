@@ -10,7 +10,7 @@ edition: Special Edition
 status: draft
 sources:
 related_world:
-  - "[[Ambercrest]]"
+  - "[[World/World Map/East Blue/Ambercrest/index|Ambercrest]]"
 related_events:
   - "[[1478-01moon [Newspaper] Navy Commander Slain — Frosthaven]]"
 ---

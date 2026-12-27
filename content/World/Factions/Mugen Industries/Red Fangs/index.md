@@ -2,11 +2,11 @@
 type: faction
 status: draft
 publish: true
-parent: "[[Mugen Industries]]"
+parent: "[[World/Factions/Mugen Industries/index|Mugen Industries]]"
 ---
 # Red Fangs
 
-Bounty-hunter division tied to [[Mugen Industries]] and the Lunafang / Lumafang serum trafficking.
+Bounty-hunter division tied to [[World/Factions/Mugen Industries/index|Mugen Industries]] and the Lunafang / Lumafang serum trafficking.
 
 ## Members
 

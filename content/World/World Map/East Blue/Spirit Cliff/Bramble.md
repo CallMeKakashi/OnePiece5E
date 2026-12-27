@@ -10,7 +10,7 @@ sources:
 
 # Bramble
 
-Shipwright at [[Spirit Cliff]] ([[Bramble & Brothers]] shipyard). [[Mira the Unbreakable|Mira]] tells [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] he may grant a Grand Line–capable vessel after errands — not easily.
+Shipwright at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[World/Factions/Bramble & Brothers/index|Bramble & Brothers]] shipyard). [[Mira the Unbreakable|Mira]] tells [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] he may grant a Grand Line–capable vessel after errands — not easily.
 
 ## Episode 3
 
@@ -23,9 +23,9 @@ Shipwright at [[Spirit Cliff]] ([[Bramble & Brothers]] shipyard). [[Mira the Unb
 
 ## Episode 20
 
-- Quotes the price of the ship's repairs at [[Freefield]]. [[Rashid al-Saffar]] offers to cover it in return for guarding his plantation; the crew instead turns in [[Joe -Mitchblade- Mitch|Mitch]]'s ฿100,000,000 bounty to Bramble, split 50/50, the crew's half going to repairs and upgrades to be chosen later ([[Session 020 — Price of Freedom Part 1|Episode 20]]).
+- Quotes the price of the ship's repairs at [[World/World Map/Grand Line/Freefield/index|Freefield]]. [[Rashid al-Saffar]] offers to cover it in return for guarding his plantation; the crew instead turns in [[Joe -Mitchblade- Mitch|Mitch]]'s ฿100,000,000 bounty to Bramble, split 50/50, the crew's half going to repairs and upgrades to be chosen later ([[Session 020 — Price of Freedom Part 1|Episode 20]]).
 
 ## Related
 
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]

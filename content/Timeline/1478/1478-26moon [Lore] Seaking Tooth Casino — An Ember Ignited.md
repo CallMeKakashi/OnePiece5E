@@ -14,7 +14,7 @@ related_world:
 
 # Seaking Tooth Casino — An Ember Ignited
 
-Lore drop. In a domed city run by Crowe Industries, Andrew Crowe and his bodyguard Mr. Hawthorne play cards at Kyle's casino. Kyle, who hid three pirates for [[Zim]], resolves to take revenge on Crowe and to win the [[Lunarfolds]]' trust.
+Lore drop. In a domed city run by Crowe Industries, Andrew Crowe and his bodyguard Mr. Hawthorne play cards at Kyle's casino. Kyle, who hid three pirates for [[Zim]], resolves to take revenge on Crowe and to win the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]' trust.
 
 ---
 

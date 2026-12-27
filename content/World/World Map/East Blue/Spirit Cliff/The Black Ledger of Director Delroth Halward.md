@@ -7,11 +7,11 @@ sources:
   - "Old Notes/The Black Ledger of Director Halward Lynne.md"
   - "[[Episode 04 - Masquerade of the Stolen Keys]]"
 related_world:
-  - "[[Spirit Cliff]]"
-  - "[[Sixfold]]"
-  - "[[Blackhand]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
+  - "[[World/Factions/Blackhand/index|Blackhand]]"
   - "[[Cline The Plague]]"
-  - "[[Driftroot Isle]]"
+  - "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]"
 related_events:
   - "[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]"
 ---
@@ -22,18 +22,18 @@ related_events:
 
 ## Status
 
-Lost: it was aboard the crew's first ship when that ship sailed off from [[Callisto]] ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
+Lost: it was aboard the crew's first ship when that ship sailed off from [[World/World Map/Grand Line/Callisto/index|Callisto]] ([[Session 008 — The Lunarfold Tournament Part 1|Episode 8]]).
 
 ## Related
 
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - [[Delroth Halward|Director Delroth Halward]]
 - [[World Government Bank]]
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]
 - [[Cline The Plague]]
-- [[Sixfold]]
-- [[Blackhand]]
-- [[Driftroot Isle]]
+- [[World/Factions/Sixfold/index|Sixfold]]
+- [[World/Factions/Blackhand/index|Blackhand]]
+- [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]
 - House Veriellies (TBD) · Germa Kingdom (TBD)
 
 ---

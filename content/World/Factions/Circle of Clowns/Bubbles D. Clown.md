@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Circle of Clowns]]"
+faction: "[[World/Factions/Circle of Clowns/index|Circle of Clowns]]"
 status: draft
 publish: true
 aliases:
@@ -13,7 +13,7 @@ sources:
 
 ## Description
 
-Heavyset ("the fat guy") handler of the Sea King [[Bessy Jr|Bessie Jr]] in the [[Circle of Clowns]]. The crew nicknames him **Bessie Senior**.
+Heavyset ("the fat guy") handler of the Sea King [[Bessy Jr|Bessie Jr]] in the [[World/Factions/Circle of Clowns/index|Circle of Clowns]]. The crew nicknames him **Bessie Senior**.
 
 ## Role
 

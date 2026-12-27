@@ -34,7 +34,7 @@ foundry_live_slug: "ravine-scylla"
 - [[Titan Ape]] — crazed bear-monster in the largest chamber (hibernating; party not met yet)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:42 UTC*

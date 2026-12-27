@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 sources:
@@ -25,7 +25,7 @@ Gaunt Germa-trained scientist: pale, sharp features, slicked-back white hair, he
 - **Germa 66** — Former lead experimenter; **[[Linus Marrow]]** worked under him; ran cruel trials on minks including **[[Pasha]]** ([[1476-01moon [Backstory] The Birth of the Motley Crew]]).
 - After Germa's fall — worked alone; on **Driftroot**, partnered with **Nyx Velencruz** to refine **[[LunaFang Serum]]** (hireling **[[Berserker]]** oversaw trials until a crazed **[[Saber-Toothed Tiger]]** killed him in the **Old City**).
 - Later joined **Commodore Briggs**'s **G-45** marine command.
-- **[[Mugen Industries]]** — Builds and tests whatever Briggs allows under the Mugen banner (G-45 / Callisto facilities, enforcer armour, amalgams).
+- **[[World/Factions/Mugen Industries/index|Mugen Industries]]** — Builds and tests whatever Briggs allows under the Mugen banner (G-45 / Callisto facilities, enforcer armour, amalgams).
 - Creates **[[RyeNera]]** (two-human fusion) and stronger **[[Monster Manual/Aberrant Abomination|Aberrant Abomination]]** (three-creature fusion) in pursuit of his Virellis ideal.
 - **Lunafang distribution** — Faulty fertilizer on **West Town** farms (e.g. **[[Hydra Goose]]** mutation); spreading the drug across the Blues for unknown ends.
 
@@ -52,7 +52,7 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 ## Episode 42
 
 - Is the voice from [[Io]]. Calls [[Obsidian]] his creation and says that once "the red ring" is finished he will raise him to godhood ([[Session 041 — Impossible Odds|Episode 42]]).
-- Orders "Protocol C": the armour suits in [[West Town]] blow up to hide [[Mugen Industries|Mugen]]'s part, and a beam pulls Obsidian back. Obsidian resists ([[Session 041 — Impossible Odds|Episode 42]]).
+- Orders "Protocol C": the armour suits in [[West Town]] blow up to hide [[World/Factions/Mugen Industries/index|Mugen]]'s part, and a beam pulls Obsidian back. Obsidian resists ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Episode threads
 
@@ -63,8 +63,8 @@ Nikolai fled or departed Germa when the kingdom fell, carrying the memory of a *
 
 ## Related
 
-- [[Mugen Industries]] · [[Hallow]] · [[RyeNera]]
+- [[World/Factions/Mugen Industries/index|Mugen Industries]] · [[Hallow]] · [[RyeNera]]
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]]
 - [[Berserker]] · [[Saber-Toothed Tiger]] · [[LunaFang Serum]]
 - [[Calder Voss]] · [[Drez Crown, Captain of G-45]]
-- [[Linus Marrow]] · [[Pasha]] · [[Motley Crew]]
+- [[Linus Marrow]] · [[Pasha]] · [[World/Factions/Motley Crew/index|Motley Crew]]

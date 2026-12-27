@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Motley Crew]]"
+faction: "[[World/Factions/Motley Crew/index|Motley Crew]]"
 status: draft
 publish: true
 sources:
@@ -8,11 +8,11 @@ sources:
 
 ## Description
 
-Founding member of the [[Motley Crew]]; full name **Rias Decibel**.
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]; full name **Rias Decibel**.
 
 ## Role
 
-Listed as missing / antagonist arc (prologue) in [[Sixfold]] records.
+Listed as missing / antagonist arc (prologue) in [[World/Factions/Sixfold/index|Sixfold]] records.
 
 Devil Fruit: [[Shire Shire no Mi]] (deceased; fruit with [[Cadence]]).
 

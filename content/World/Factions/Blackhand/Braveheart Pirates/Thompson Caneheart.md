@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 status: draft
 publish: true
 aliases:
@@ -17,7 +17,7 @@ foundry_live_slug: "thompson"
 
 ## Description
 
-**"Tempest" Thompson Caneheart** — vice captain of the [[Braveheart Pirates]].
+**"Tempest" Thompson Caneheart** — vice captain of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]].
 
 ## Role
 

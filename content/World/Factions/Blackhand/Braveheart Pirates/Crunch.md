@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 ---
 
 # Crunch

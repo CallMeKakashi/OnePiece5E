@@ -1,13 +1,13 @@
 ---
 type: faction
-parent: "[[Blackhand]]"
+parent: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 ---
 
 # Gentle Giant Pirates
 
-The **Gentle Giant Pirates** are a unit of the [[Blackhand]] crew. A small but capable squad, they bring scholarly insight and master craftsmanship to the Blackhand fleet.
+The **Gentle Giant Pirates** are a unit of the [[World/Factions/Blackhand/index|Blackhand]] crew. A small but capable squad, they bring scholarly insight and master craftsmanship to the Blackhand fleet.
 
 ## Members
 
@@ -28,5 +28,5 @@ The **Gentle Giant Pirates** are a unit of the [[Blackhand]] crew. A small but c
 
 ## Related
 
-- [[Blackhand]] — parent organization
+- [[World/Factions/Blackhand/index|Blackhand]] — parent organization
 - [[Blackhand Cane]] — captain of the Blackhand pirates

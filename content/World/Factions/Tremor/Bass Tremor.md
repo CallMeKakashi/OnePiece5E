@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Tremor]]"
+faction: "[[World/Factions/Tremor/index|Tremor]]"
 status: draft
 publish: true
 foundry_actor_id: "99YKvAqTmgBo8bd5"
@@ -11,7 +11,7 @@ foundry_live_slug: "bass-tremor"
 
 ## Description
 
-Heavily armored leader of House [[Tremor]]; fights with a warhammer and shield. Brother of [[Baron Woofer]].
+Heavily armored leader of House [[World/Factions/Tremor/index|Tremor]]; fights with a warhammer and shield. Brother of [[Baron Woofer]].
 
 ## Role
 
@@ -36,7 +36,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Tremor]]
+- [[World/Factions/Tremor/index|Tremor]]
 
 ## Live sheet (Foundry)
 

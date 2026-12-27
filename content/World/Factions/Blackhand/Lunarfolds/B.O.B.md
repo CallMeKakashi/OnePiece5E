@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 aliases:
@@ -23,11 +23,11 @@ foundry_live_slug: "b-o-b-old"
 
 ## Description
 
-**"Hex Machina" B.O.B** — scholar of the [[Lunarfolds]] (Lunarfold Pirates). Robotic / necrotic bell motifs in play (e.g. Toll the Dead protocol).
+**"Hex Machina" B.O.B** — scholar of the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] (Lunarfold Pirates). Robotic / necrotic bell motifs in play (e.g. Toll the Dead protocol).
 
 ## Role
 
-[[Lunarfolds]] PC — scholar.
+[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] PC — scholar.
 
 **Latest session:** Pack fight vs **[[Ashscale Basilisk|Ashscale Basilisks]]** (Brook Town ravine) with [[Matthew -The Jack- Burgess|Jack]] and [[Daniel]].
 
@@ -46,7 +46,7 @@ Nothing established in play.
 
 ## Session 005.5
 
-- Stows away with [[Malphas]] on a Germa merchant ship to Harpoon Cay, then joins the party on [[Callisto]] ([[Session 005.5 — Callisto]]).
+- Stows away with [[Malphas]] on a Germa merchant ship to Harpoon Cay, then joins the party on [[World/World Map/Grand Line/Callisto/index|Callisto]] ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
@@ -81,7 +81,7 @@ Nothing established in play.
 
 ## Episode 14
 
-- Guides the crew to the Decibella rebels via Merlin's eyes; casts comprehend languages to read the elder [[Sloan]]'s hand-signs. Kills a [[Mezzo Troop|Mezzo trooper]] with a shot to the head during the hideout raid. Shoots Toll the Dead at the Liberty Bell with Baptiste's nod, toppling it; the [[Soundless 5]] cut it in four ([[Session 014 — The Decibel Decree|Episode 14]]).
+- Guides the crew to the Decibella rebels via Merlin's eyes; casts comprehend languages to read the elder [[Sloan]]'s hand-signs. Kills a [[Mezzo Troop|Mezzo trooper]] with a shot to the head during the hideout raid. Shoots Toll the Dead at the Liberty Bell with Baptiste's nod, toppling it; the [[World/Factions/Soundless 5/index|Soundless 5]] cut it in four ([[Session 014 — The Decibel Decree|Episode 14]]).
 
 ## Episode 16
 
@@ -178,7 +178,7 @@ Nothing established in play.
 ## Episode 41
 
 - Has lost his armour, weapons and [[Hallow]]'s goggles. Takes the Armor of Sorrow and two hand axes, and is the first to see that there are people inside the suits ([[Session 040 — My Foe|Episode 41]]).
-- Recognises [[John (Blackhand)|John]], whom he met when [[Mira the Unbreakable|Mira]] hired him to decipher artifacts for [[Blackhand]]. Heals [[Brandy Guiseppi|Brandy]], who shoves him away ([[Session 040 — My Foe|Episode 41]]).
+- Recognises [[John (Blackhand)|John]], whom he met when [[Mira the Unbreakable|Mira]] hired him to decipher artifacts for [[World/Factions/Blackhand/index|Blackhand]]. Heals [[Brandy Guiseppi|Brandy]], who shoves him away ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 
@@ -199,13 +199,13 @@ Nothing established in play.
 
 ## Episode 45
 
-- Recognises Kanto of the [[Shadow Guild]] at the docks of [[Meridian Island]], and warns [[Baptiste]] that his dragon can sniff out the [[Rings of Aegir|rings]] ([[Session 044 — Odds on Roma|Episode 45]]).
+- Recognises Kanto of the [[World/Factions/Shadow Guild/index|Shadow Guild]] at the docks of [[Meridian Island]], and warns [[Baptiste]] that his dragon can sniff out the [[Rings of Aegir|rings]] ([[Session 044 — Odds on Roma|Episode 45]]).
 - Apologises to [[Tyrell]] for [[Roma]], then plans with Roma to bet on Tyrell and throw the fight. Asks to be put into other fights as well ([[Session 044 — Odds on Roma|Episode 45]]).
 - Spars with Roma in his bloodhound form and offers him his gauntlet. Is to take part in a drinking contest with Tyrell ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Episode 46
 
-- Haggles over a shield at [[Bramble & Brothers|Bramble]]'s armoury and leaves with a toy one that works as a frisbee ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Haggles over a shield at [[World/Factions/Bramble & Brothers/index|Bramble]]'s armoury and leaves with a toy one that works as a frisbee ([[Session 045 — Shatter the Dome|Episode 46]]).
 - Plays a blind man in front of Crowe's Elite Guards so that [[Baptiste]] can save [[Bessy Jr|Bessie]]. Gets a crossbow bolt through the leg ([[Session 045 — Shatter the Dome|Episode 46]]).
 - Carries the medical supplies for [[Zim]], gets the cuffs of [[Seastone and Seastone Items|seaprism stone]] that [[Tray]] was wearing, and slaps him awake ([[Session 045 — Shatter the Dome|Episode 46]]).
 
@@ -230,7 +230,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Lunarfolds]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]
 - [[Baptiste]]
 
 ## Live sheet (Foundry)

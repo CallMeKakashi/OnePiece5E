@@ -18,7 +18,7 @@ aliases:
 
 ### Summary
 
-- **Not the Episode 5 Spirit Cliff fight** on-screen — this recording follows the **Spider's Nest / industrial G-45 facility** arc (party: [[Malphas]], [[Roma]], [[Baptiste]] + [[Sixfold]]).
+- **Not the Episode 5 Spirit Cliff fight** on-screen — this recording follows the **Spider's Nest / industrial G-45 facility** arc (party: [[Malphas]], [[Roma]], [[Baptiste]] + [[World/Factions/Sixfold/index|Sixfold]]).
 - Cogwork Core: chimeras, **[[Hallow]]**'s machine; **Daniel**, **Ben**, **Chloe** (Spider's Nest) turn on party; **Ben** crashes in; party negotiates with Daniel to help destroy the facility.
 - **Rings** flare (linked to prior island destruction); party escapes to abandoned workshop; long rest; blueprints for island/armor.
 - Morning assault: fight **[[Hallow]]** (hammer + remote); facility on **G-45**; island destroyed via core **red button** (submerged).

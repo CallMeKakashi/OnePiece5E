@@ -8,12 +8,12 @@ sources:
 related_world:
   - "[[Linus Marrow]]"
   - "[[Liz]]"
-  - "[[Motley Crew]]"
-  - "[[Sixfold]]"
+  - "[[World/Factions/Motley Crew/index|Motley Crew]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "[[Blackhand Cane]]"
   - "[[Mira the Unbreakable]]"
   - "[[Vruvia]]"
-  - "[[Virellis Kingdom]]"
+  - "[[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis Kingdom]]"
 related_events:
   - "[[1476-01moon [Backstory] The Birth of the Motley Crew]]"
   - "[[[Backstory] Elizabeth Marrow — mortuary escape]]"
@@ -22,7 +22,7 @@ related_events:
 
 # Linus — The Motley Crew
 
-[[Linus Marrow]] tells the party (Mira, Thompson, Tray, Jack, Baptiste, Zim present) his story, prompted by Jack deciphering his old journal: slavery and Nikolai's MADS facility with his sister Elizabeth ([[Liz]]); the attack (by the crew Mira was with) that separated them; the Dead Spot mist and the impossible abandoned *Queen Anne's Revenge*; Pasha, [[Ronan]] and Astor; Horus at Grinjaw's contest; the [[Sixfold]] and reuniting with Liz; Vorro ([[Calder Voss]]) and Rias; the birth of [[Vireth]]; Blackhand's Marine past and the Trinity War (Virellis, [[Vruvia]], Starris); and the road to [[Virellis Kingdom]]. Written as a table monologue script.
+[[Linus Marrow]] tells the party (Mira, Thompson, Tray, Jack, Baptiste, Zim present) his story, prompted by Jack deciphering his old journal: slavery and Nikolai's MADS facility with his sister Elizabeth ([[Liz]]); the attack (by the crew Mira was with) that separated them; the Dead Spot mist and the impossible abandoned *Queen Anne's Revenge*; Pasha, [[Ronan]] and Astor; Horus at Grinjaw's contest; the [[World/Factions/Sixfold/index|Sixfold]] and reuniting with Liz; Vorro ([[Calder Voss]]) and Rias; the birth of [[Vireth]]; Blackhand's Marine past and the Trinity War (Virellis, [[Vruvia]], Starris); and the road to [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis Kingdom]]. Written as a table monologue script.
 
 ---
 
@@ -454,6 +454,6 @@ He looks around the room.
 
 ## See also
 
-- [[Linus Marrow]] · [[Liz]] · [[Motley Crew]] · [[Sixfold]]
+- [[Linus Marrow]] · [[Liz]] · [[World/Factions/Motley Crew/index|Motley Crew]] · [[World/Factions/Sixfold/index|Sixfold]]
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]

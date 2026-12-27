@@ -11,7 +11,7 @@ sources:
 
 # West Town Factory
 
-Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions. The [[Mugen Industries]] facility [[Ganymede]] lay underneath it. Both are destroyed ([[Session 039 — Paint it Black|Episode 40]]).
+Half-built factory in [[West Town]], marked by two large industrial chimneys. Steel gates open onto a narrow hallway of barrels, with a metal door to a wider corridor beyond. The people in charge of it dodged [[The Ace]]'s questions. The [[World/Factions/Mugen Industries/index|Mugen Industries]] facility [[Ganymede]] lay underneath it. Both are destroyed ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 37
 

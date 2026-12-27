@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 sources:
@@ -23,7 +23,7 @@ One of the Blackhand pirates, loyal and dependable in the heat of the mission.
 
 ## Role
 
-[[Blackhand]] crew member. Part of [[Mira the Unbreakable]]'s inner circle — "the Fleet" — alongside **Thompson**, **Celine**, and **Katherine**.
+[[World/Factions/Blackhand/index|Blackhand]] crew member. Part of [[Mira the Unbreakable]]'s inner circle — "the Fleet" — alongside **Thompson**, **Celine**, and **Katherine**.
 
 Devil Fruit: [[Foji Foji no Mi]].
 
@@ -88,7 +88,7 @@ As a boy, Tray was freed from a raider ship by Mira along with his cousin Shu an
 
 ## Episode 39
 
-- Faces [[The Ace]] in West Town, shouting that he is third in command of the [[Braveheart Pirates]]. She barely reacts ([[Session 038 — Ganymede Trials|Episode 39]]).
+- Faces [[The Ace]] in West Town, shouting that he is third in command of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]. She barely reacts ([[Session 038 — Ganymede Trials|Episode 39]]).
 
 ## Episode 40
 

@@ -3,7 +3,7 @@ type: actor
 aliases:
   - "Informant (Loguetown)"
   - "Sato"
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
@@ -28,7 +28,7 @@ Woman (~20) in black clothes, from **Loguetown**. Informant who "mostly deals wi
 
 ## Role
 
-Spy and informant for the [[Lunarfolds]]. [[Sixfold]]-associated operative. Previously held by Marines on **Noosehold** (freed in [[Session 022 — The Missing Piece|Episode 22]]).
+Spy and informant for the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]. [[World/Factions/Sixfold/index|Sixfold]]-associated operative. Previously held by Marines on **Noosehold** (freed in [[Session 022 — The Missing Piece|Episode 22]]).
 
 ## Personal Quests
 
@@ -51,7 +51,7 @@ Trial island target during Episode 21; party splits ops to free Zim alongside **
 
 ### Time skip — "Sato"
 
-After several others failed, she infiltrated [[Capone Family]]-occupied territory disguised as Sato, a woman supposedly fleeing Guiseppi enslavement, and gathered intel. Dropped the act on hearing of the crew's near death, waited at [[Linus Marrow|Linus]]'s clinic, and resolved to infiltrate the Capone stronghold in West Town. [[Rum Guiseppi|Rum]] distrusts her but tolerates her: she has [[Mira the Unbreakable|Mira]]'s protection ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+After several others failed, she infiltrated [[World/Factions/Capone Family/index|Capone Family]]-occupied territory disguised as Sato, a woman supposedly fleeing Guiseppi enslavement, and gathered intel. Dropped the act on hearing of the crew's near death, waited at [[Linus Marrow|Linus]]'s clinic, and resolved to infiltrate the Capone stronghold in West Town. [[Rum Guiseppi|Rum]] distrusts her but tolerates her: she has [[Mira the Unbreakable|Mira]]'s protection ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Open Questions
 
@@ -126,7 +126,7 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 ## Episode 40
 
-- Is tied up in the [[West Town]] bar with the [[Guiseppi Family|Giuseppes]], after the Capones noticed that they had a mole. Tells [[Baptiste]] that [[Mira the Unbreakable|Mira]] saved the hostages and that the ports have been taken back ([[Session 039 — Paint it Black|Episode 40]]).
+- Is tied up in the [[West Town]] bar with the [[World/Factions/Guiseppi Family/index|Giuseppes]], after the Capones noticed that they had a mole. Tells [[Baptiste]] that [[Mira the Unbreakable|Mira]] saved the hostages and that the ports have been taken back ([[Session 039 — Paint it Black|Episode 40]]).
 - [[Amareno Capone|Amareno]] cuts her loose and has her take the Giuseppes to safety ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 42
@@ -166,7 +166,7 @@ After several others failed, she infiltrated [[Capone Family]]-occupied territor
 
 - [[Linus Marrow]]
 - [[Calder Voss]]
-- [[Sixfold]]
+- [[World/Factions/Sixfold/index|Sixfold]]
 - [[Daniel]]
 - [[Chloe]]
 - [[1478-03sun [Newspaper] Grand Line Tribune — Midday]] (prisoner transport)

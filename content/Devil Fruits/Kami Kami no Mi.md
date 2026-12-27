@@ -15,7 +15,7 @@ attunement: none
 | | |
 | --- | --- |
 | **Owner** | [[Liz]] (Elizabeth Marrow) |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 

@@ -11,7 +11,7 @@ aliases:
 
 ## Description
 
-A brothel in the [[Noosehold]] red-light district.
+A brothel in the [[World/World Map/Grand Line/Noosehold/index|Noosehold]] red-light district.
 
 ## Sessions
 

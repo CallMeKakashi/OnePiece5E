@@ -7,7 +7,7 @@ publish: true
 
 ## Role
 
-Unnamed [[Yokai|yokai]]: a bound figure in a hat.
+Unnamed [[World/Factions/Spider Nest Pirates/Yokai/index|yokai]]: a bound figure in a hat.
 
 **Stat block:** not recorded.
 
@@ -17,4 +17,4 @@ Unnamed [[Yokai|yokai]]: a bound figure in a hat.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

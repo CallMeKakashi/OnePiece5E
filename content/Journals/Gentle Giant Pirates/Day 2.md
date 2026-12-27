@@ -1,9 +1,9 @@
 ---
 publish: true
 type: journal
-crew: "[[Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Day 2
-location: "[[Driftroot Isle]] — Driftwood, Grey Mire"
+location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — Driftwood, Grey Mire"
 created: 2025-12-21
 status: canon
 tags:

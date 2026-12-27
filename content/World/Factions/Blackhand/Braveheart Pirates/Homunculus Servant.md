@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 status: draft
 publish: true
 foundry_actor_id: "U6j5VTZqIUKuKZF8"
@@ -41,7 +41,7 @@ Built by OHM, the AI that powers [[Facade]].
 
 ## Related
 
-- [[Facade]] · [[Braveheart Pirates]] · [[Malak Samum]]
+- [[Facade]] · [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] · [[Malak Samum]]
 
 ## Live sheet (Foundry)
 

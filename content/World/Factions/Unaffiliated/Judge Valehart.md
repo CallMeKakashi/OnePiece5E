@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
@@ -11,11 +11,11 @@ sources:
 
 ## Description
 
-Judge of [[Lex Imperia]] who lives on [[Noosehold]]. Wears a judge's headpiece, a white moustache and a blue and silver garb. First name unknown. Father of [[Cassian Valehart]]. He is scheduled to hear [[Zim]]'s case alone, tomorrow.
+Judge of [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]] who lives on [[World/World Map/Grand Line/Noosehold/index|Noosehold]]. Wears a judge's headpiece, a white moustache and a blue and silver garb. First name unknown. Father of [[Cassian Valehart]]. He is scheduled to hear [[Zim]]'s case alone, tomorrow.
 
 ## Role
 
-Judge of [[Lex Imperia]].
+Judge of [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]].
 
 ## Personal Quests
 

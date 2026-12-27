@@ -34,7 +34,7 @@ Usually hibernating and laying low in deeper wall-burrows until the cycle turns 
 - [[Ashscale Basilisk]] · [[Crystalback Scorpion]] · [[Lamprey Horror]] · [[Carrion Vulture]] — same ravine ecology (less intelligent prey/competition)
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:33 UTC*

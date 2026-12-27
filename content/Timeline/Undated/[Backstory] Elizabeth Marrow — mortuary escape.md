@@ -5,7 +5,7 @@ status: draft
 sources:
   - "Old Notes/One Piece DND - Blood and Brine/Campaign 2/Baptiste.md"
 related_world:
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
 related_events:
   - "[[1476-01moon [Backstory] The Birth of the Motley Crew]]"
   - "[[[Backstory] Blackhand Cane — Raid Kingdom]]"

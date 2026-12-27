@@ -20,7 +20,7 @@ aliases:
 
 ## TL;DR
 
-- [[Roma]] and [[B.O.B|Bob]] recover at the [[Cassian Valehart|Valehart]] mansion while a den den mushi repeats a Marine distress call: the [[Droven Calligos|Droven]] transport is under attack by a flying figure. [[Aegir]] speaks to [[Baptiste]] through the rings. Cassian prepares a ship and [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], masked, takes Roma and Bob to the crew's ship.
+- [[Roma]] and [[B.O.B|Bob]] recover at the [[Cassian Valehart|Valehart]] mansion while a den den mushi repeats a Marine distress call: the [[Droven Calligos|Droven]] transport is under attack by a flying figure. [[World/Factions/Aegir/index|Aegir]] speaks to [[Baptiste]] through the rings. Cassian prepares a ship and [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], masked, takes Roma and Bob to the crew's ship.
 - The crew boards the escort fleet in a storm. [[Commander Leon]], a Flame Logia, nearly wipes out the party, and [[Alice]] ([[Malphas]]'s sister, who burned the Marine ship) ends the fight with a Conqueror's Haki burst that knocks out the whole ship. [[Linus Marrow|Linus]] and [[Dravos]] free Droven in the meantime.
 - Alice and Malphas reunite, but a drone and a mist controlled by [[Dr Nikolai Tesla|Nikolai]] (calling himself Anton) take Alice, Malphas and the captive [[Calder Voss|Voss]] off the ship.
 
@@ -29,13 +29,13 @@ aliases:
 - PCs: [[Baptiste]], [[Roma]], [[Malphas]], [[B.O.B]]
 - Crew and allies: [[Cade Tigor Cooper|Tigor]] (helm, stays out of the fight), [[Linus Marrow]], [[Dravos]], [[Zim]], [[Calder Voss]] (prisoner), [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]] (masked), [[Matthew -The Jack- Burgess|Jack]], Mikey ([[Morrow]], left behind), [[Luu]] the wolf cub
 - Hosts: [[Cassian Valehart]], [[Jefferson Talley]]
-- [[Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
+- [[World/Factions/Marines/index|Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
 - New or returning: [[Alice]], [[Droven Calligos]], [[Dr Nikolai Tesla]] (heard as "Anton"), an unknown [[Chained Wolf-Beast|wolf-beast]]
 - Voices: the Commodore ([[Commodore Briggs]]) on the den den mushi, [[Aegir (Control)|Aegir]] in the rings
 
 ## Where/When
 
-Starts in the [[Cassian Valehart|Valehart]] mansion on [[Lex Imperia]] (about 30 to 40 minutes after the S24 fight), then the crew's ship and the merchant ship that is really a Valehart vessel. The battle is at sea in a storm, on the Marine escort fleet carrying Droven (three warships: one burning and capsizing, one with energy cannons, and the middle one the crew cannot reach). The crew then sails away from the burned fleet. It is the morning after [[Session 024 — The Friendly Baron|Session 24]].
+Starts in the [[Cassian Valehart|Valehart]] mansion on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]] (about 30 to 40 minutes after the S24 fight), then the crew's ship and the merchant ship that is really a Valehart vessel. The battle is at sea in a storm, on the Marine escort fleet carrying Droven (three warships: one burning and capsizing, one with energy cannons, and the middle one the crew cannot reach). The crew then sails away from the burned fleet. It is the morning after [[Session 024 — The Friendly Baron|Session 24]].
 
 ## Actual play outcomes
 
@@ -60,7 +60,7 @@ Starts in the [[Cassian Valehart|Valehart]] mansion on [[Lex Imperia]] (about 30
 
 - Dravos and Linus step out of the white pipe into a burning Marine vessel with rising water. Dravos drills a hole to the lower level. Linus stays and meets a bipedal wolf (black and white fur, steel chains, red-glowing eyes, "RED… ON…") that slams him across the room and knocks him out.
 - Dravos finds a bound prisoner and asks if he is Droven. Droven, half out of it, thinks it must be a dream. Dravos crushes the cell door with pipes and they surface in the room where Linus lies with water rising and the beast approaching.
-- Dravos charges the beast with pipe volleys and says he is "Ser Dravos the Mole, the great knight of [[Driftroot Isle|Driftroot]]". Droven has taken keys from a fallen guard and is free. He stretches a green fist and hurls the wolf into the flood. Its arm reverts to human before it sinks.
+- Dravos charges the beast with pipe volleys and says he is "Ser Dravos the Mole, the great knight of [[World/World Map/East Blue/Driftroot Isle/index|Driftroot]]". Droven has taken keys from a fallen guard and is free. He stretches a green fist and hurls the wolf into the flood. Its arm reverts to human before it sinks.
 - The ship shakes and the deck floods. Dravos makes another pipe and they leave.
 - The wolf-beast and its origin are unknown.
 

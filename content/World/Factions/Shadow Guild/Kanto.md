@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Shadow Guild]]"
+faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 status: draft
 publish: true
 sources:
@@ -15,7 +15,7 @@ A bounty hunter with a dragon that can sniff out the [[Rings of Aegir|rings]]. *
 
 ## Role
 
-Bounty hunter of the [[Shadow Guild]].
+Bounty hunter of the [[World/Factions/Shadow Guild/index|Shadow Guild]].
 
 ## Personal Quests
 

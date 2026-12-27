@@ -22,7 +22,7 @@ Ring test subject pumped full of serum; burns out fast and explodes on death.
 ## Related
 
 - [[LunaFang Serum]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

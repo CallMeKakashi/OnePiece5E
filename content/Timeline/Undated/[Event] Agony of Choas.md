@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 17 - Agony of Choas]]"
 related_world:
-  - "[[Decibella Kingdom]]"
+  - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
   - "[[Roma]]"
   - "[[Baptiste]]"
@@ -19,11 +19,11 @@ related_events:
 
 # Agony of Choas
 
-Fight against [[Aegir]] in the tower; the **broadcast tower collapses**; recovery with the Gentle Giant Pirates (Episode 17).
+Fight against [[World/Factions/Aegir/index|Aegir]] in the tower; the **broadcast tower collapses**; recovery with the Gentle Giant Pirates (Episode 17).
 
 ## Beats
 
-1. **Inner dominion** — [[Aegir]] takes [[Baptiste]]'s body while Baptiste fights him inside; the crew floors the body and Aegir is contained "for now".
+1. **Inner dominion** — [[World/Factions/Aegir/index|Aegir]] takes [[Baptiste]]'s body while Baptiste fights him inside; the crew floors the body and Aegir is contained "for now".
 2. **Collapse** — the broadcast tower falls onto the Opera House; [[Cade Tigor Cooper|Tigor]] carries the crew to the ship.
 3. **Gentle Giants** — [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s crew tends them; [[B.O.B]] is rebuilt as a Necrotic Savant.
 4. **Calls** — [[Mira the Unbreakable|Mira]] tells Baptiste to form a crew; [[Calder Voss]] reports [[Zim]] captured and facing execution.

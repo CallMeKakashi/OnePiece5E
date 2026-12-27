@@ -24,5 +24,5 @@ aliases:
 - [[Kyle Sollen|Kyle]] sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and there they learn that the fight is **to the death**. Baptiste puts **1,000,000 bellies on Roma**, at 10 to 1.
 - One of the crew's six morph balls turns Roma into a bloodhound for a while. Five are left.
 - A masked figure tells Jack that the crew has to leave before the lights go out, or die.
-- A [[Bramble & Brothers|Bramble]] takes on the ship: a full refit on credit, in two or three days. Its new name is **[[The First Ship|Haruki's Moon]]**.
+- A [[World/Factions/Bramble & Brothers/index|Bramble]] takes on the ship: a full refit on credit, in two or three days. Its new name is **[[The First Ship|Haruki's Moon]]**.
 - Roma buys a chalice and scales that kill, and a drinking horn that never runs dry. The plan is to get Tyrell drunk or poisoned before the fight.

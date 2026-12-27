@@ -1,9 +1,9 @@
 ---
 publish: true
 type: journal
-crew: "[[Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Day 5
-location: "[[Driftroot Isle]]"
+location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]"
 created: 2025-12-21
 status: draft
 tags:
@@ -17,7 +17,7 @@ related_sessions:
 ## Setting
 
 - **When:** Between outpost days and the push toward Egg Bank / Old City
-- **Where:** [[Driftroot Isle]] — planning moves across the island
+- **Where:** [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — planning moves across the island
 - **Author:** Unnamed crew member (first person)
 
 ## Entry

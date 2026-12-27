@@ -1,7 +1,7 @@
 ---
 foundry_actor_id_sulong: "uQ0rUZwECpjnDh77"
 type: actor
-faction: "[[Lunarfolds]]"
+faction: "[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]"
 status: draft
 publish: true
 sources:
@@ -24,7 +24,7 @@ A round white wolf mink. Energetic, restless, incapable of sitting still. Warm-h
 
 ## Role
 
-Cook of the [[Lunarfolds]]. Trained in the Warrior Recipes of Zou's Moonlight Path Temple under Master Tsubaki. Devil Fruit: [[Yuki Yuki no Mi — Model Yeti]]. Frost powers not yet fully mastered.
+Cook of the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]. Trained in the Warrior Recipes of Zou's Moonlight Path Temple under Master Tsubaki. Devil Fruit: [[Yuki Yuki no Mi — Model Yeti]]. Frost powers not yet fully mastered.
 
 **Ravine collapse:** Buried when the ravine collapsed; unconscious for nearly three weeks at [[Linus Marrow|Linus]]'s clinic ([[Timeline/Undated/[Event] Capone Invasion — Time Skip|Capone Invasion — Time Skip]]).
 
@@ -365,13 +365,13 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Session 005.5
 
-- Arrives on [[Callisto]] via Reverse Mountain with [[Baptiste]], [[Veyl Corven]] and [[Serica Corven]] ([[Session 005.5 — Callisto]]).
+- Arrives on [[World/World Map/Grand Line/Callisto/index|Callisto]] via Reverse Mountain with [[Baptiste]], [[Veyl Corven]] and [[Serica Corven]] ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
 - Skillets [[Ben]] unconscious again, and persuades [[Daniel]] to take the crew north on the Spiders' ship.
 - Grabs Hallow's remote and swipes at a healing tendril of [[RyeNera]] but misses; keeps two tendrils and the fibre layer for [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]], and Hallow's office records for a reporter.
-- Takes Berserker at level 4. Presses the red button once they are safely at sea: the core collapses and [[Callisto]] sinks ([[Session 006 — Hallow's End|Episode 6]]).
+- Takes Berserker at level 4. Presses the red button once they are safely at sea: the core collapses and [[World/World Map/Grand Line/Callisto/index|Callisto]] sinks ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
 
@@ -388,9 +388,9 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 
 ## Episode 11
 
-- In the [[Spider Nest Pirates|Spider's Nest]] nightmare (a burning [[Virellis Kingdom|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and loses control; the lion-mink rushes him, [[Serica Corven|Serica]] blows off its arm, [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting [[Chloe]] in the head.
+- In the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare (a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square), a red-eyed lion-mink that looks like [[Pasha]] attacks; Roma transforms into a **Sulong form** triggered by the moon and loses control; the lion-mink rushes him, [[Serica Corven|Serica]] blows off its arm, [[Baptiste]] lands the finishing blow, and the party has to knock Roma out of the form. It reminds him of someone he can't place. He wakes everyone by hitting [[Chloe]] in the head.
 - The Sulong form carries over to the waking world: he can't control it yet and it triggers only on a full moon, unlocked by being near Pasha's nightmare form.
-- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bugor|Bore]] open to find "the Lord", rips the tail off Bore's costume, and starts the fight with the [[Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Revives [[B.O.B|Bob]] by pouring four chemical jars from Bob's journal into his core. At [[W.G.A.R.]] he haggles the entry fee from 6,000 to 600 berries, threatens to cut [[Bugor|Bore]] open to find "the Lord", rips the tail off Bore's costume, and starts the fight with the [[World/Factions/Circle of Clowns/index|Circle of Clowns]] after a clown throws a bowling pin at Baptiste ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Pounds [[Veyl Corven|Veyl]] down twice in his nightmare rampage ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 12
@@ -498,7 +498,7 @@ About a year before the present, travelling alone through Wano, Roma meets the L
 ## Episode 41
 
 - Has lost his pan and his spice jar and fights with a metal "Kura 3" rolling pin, which soaks up his cold in hybrid form. Throws a suit that is about to explode across the bar ([[Session 040 — My Foe|Episode 41]]).
-- Refuses to help [[The Ace|Ace]] until [[Baptiste]] talks him round, and wants full back tattoos for it. Recognises [[Heinz]] and [[Vinegar]] from [[Blackhand]]'s kitchens and is angrier than ever before ([[Session 040 — My Foe|Episode 41]]).
+- Refuses to help [[The Ace|Ace]] until [[Baptiste]] talks him round, and wants full back tattoos for it. Recognises [[Heinz]] and [[Vinegar]] from [[World/Factions/Blackhand/index|Blackhand]]'s kitchens and is angrier than ever before ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 

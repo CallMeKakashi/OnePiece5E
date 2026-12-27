@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 sources:
@@ -14,7 +14,7 @@ Woman in large robes and neck-medals that resonate when someone gets close. Figh
 
 ## Role
 
-One of the [[Soundless 5]], the Emperor's enforcers. Her room is an indoor jungle hung with mutilated bodies of transformed humans.
+One of the [[World/Factions/Soundless 5/index|Soundless 5]], the Emperor's enforcers. Her room is an indoor jungle hung with mutilated bodies of transformed humans.
 
 ## Personal Quests
 

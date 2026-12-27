@@ -20,5 +20,5 @@ aliases:
 ### Summary
 
 - The crew gets the guarded hostages, [[Kenny]] among them, off the West Town docks without killing anyone.
-- [[Salvatore]] smashes through [[Roma]]'s door and [[Bosco]] gets back up, until [[Simon The One Armed Tyrant|Simon]] drops from the sky with his [[Yokai|yokai]].
+- [[Salvatore]] smashes through [[Roma]]'s door and [[Bosco]] gets back up, until [[Simon The One Armed Tyrant|Simon]] drops from the sky with his [[World/Factions/Spider Nest Pirates/Yokai/index|yokai]].
 - Salvatore calls a truce, has his own men take the remaining hostages to safety, and Simon withdraws with both enforcers alive.

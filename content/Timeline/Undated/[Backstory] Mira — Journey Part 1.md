@@ -9,7 +9,7 @@ related_world:
   - "[[Blackhand Cane]]"
   - "[[Horus]]"
   - "[[Vruvia]]"
-  - "[[Marines]]"
+  - "[[World/Factions/Marines/index|Marines]]"
 related_events:
   - "[[[Backstory] Mira — Journey Part 2]]"
 ---

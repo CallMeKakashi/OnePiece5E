@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Aegir]]"
+faction: "[[World/Factions/Aegir/index|Aegir]]"
 status: draft
 publish: true
 foundry_actor_id: "qLu7B1XcgGIV5bXE"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Aegir]]
+- [[World/Factions/Aegir/index|Aegir]]
 
 ## Live sheet (Foundry)
 

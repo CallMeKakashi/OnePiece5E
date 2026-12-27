@@ -14,11 +14,11 @@ aliases:
 
 ## Extracted
 
-> Curated from transcript (speech-to-text). Names may be mistranscribed (Sarika → [[Serica Corven]], Whale/Wyll → [[Veyl Corven]], Spirit clips → [[Spirit Cliff]], Worgoman → [[World Government Bank]]).
+> Curated from transcript (speech-to-text). Names may be mistranscribed (Sarika → [[Serica Corven]], Whale/Wyll → [[Veyl Corven]], Spirit clips → [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]], Worgoman → [[World Government Bank]]).
 
 ### Summary
 
-- After [[Timeline/Undated/[Event] The Winged Ally|Episode 2]], party rests and sails into **[[Spirit Cliff]]** (Marine G-45 visible); docks at [[Bramble & Brothers]] shipyard (right-side docks).
+- After [[Timeline/Undated/[Event] The Winged Ally|Episode 2]], party rests and sails into **[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]** (Marine G-45 visible); docks at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]] shipyard (right-side docks).
 - **[[Bramble]]** offers a Grand Line ship in exchange for stealing a **small chest** from the **[[World Government Bank]]** branch director's cabin (blueprints provided; marine patrols; casino angle on director).
 - **[[Linus Marrow]]** studies the [[Rings of Aegir|black ring]] from [[Kirro King]]'s hideout; invites [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] to the [[Armada]] to discuss it.
 - Disguises from Bramble's workers (cloaks, masks); plan: casino / poker → keys → bank infiltration (bathroom stakeout, marine armor disguise).

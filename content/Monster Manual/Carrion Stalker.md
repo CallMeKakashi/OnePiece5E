@@ -31,8 +31,8 @@ Same **aberrant regeneration** line as the Abomination. Use as pack threats (CR 
 - [[Red Maw Beast]] — bat–human fusion in the same fight
 - [[Stitched Horror]] — human–pig rush bruiser in the same fight
 - [[B.O.B]] · [[Roma]] · [[Tray]]
-- [[Dr Nikolai Tesla]] · [[Mugen Industries]]
-- [[Monster Manual|Monster Manual]]
+- [[Dr Nikolai Tesla]] · [[World/Factions/Mugen Industries/index|Mugen Industries]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 05:42 UTC*

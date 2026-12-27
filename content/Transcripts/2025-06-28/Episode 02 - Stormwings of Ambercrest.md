@@ -20,9 +20,9 @@ aliases:
 
 - Morning on an **amber-tree dock settlement** (the "dogs"): loot from a tent (chain mail, bullets, leather), [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] integrates chain mail into the Dreadnaught suit; [[Red]] cooks (unbeknownst, crawfish/fish-man "Kira" in the meal).
 - Party reunites with **[[Linus Marrow]]** at the inn; shops (wood carvings, marine surplus); recruit **[[Baptiste]]** — the **winged ally** — at the docks.
-- Sail **southwest ~3 days** toward **[[Spirit Cliff]]**; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] drops her fake voice; begins learning navigation.
+- Sail **southwest ~3 days** toward **[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]**; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] drops her fake voice; begins learning navigation.
 - **Sea King** fight in a storm; [[Baptiste]] dive-bombs; [[Roma]] kills the beast; [[Linus Marrow|Linus]] cleans the gore (phase ability).
-- **Den Den Mushi** calls: **[[Mira the Unbreakable|Mira]]** warns about Marine base at Spirit Cliff, [[Baptiste]]'s wings, [[Linus Marrow|Linus]]/[[Sixfold]]; **[[Red]]** warned about Tusk's men near Spirit Cliff; route to **[[Bramble]]** for a Grand Line–capable ship (errands expected).
+- **Den Den Mushi** calls: **[[Mira the Unbreakable|Mira]]** warns about Marine base at Spirit Cliff, [[Baptiste]]'s wings, [[Linus Marrow|Linus]]/[[World/Factions/Sixfold/index|Sixfold]]; **[[Red]]** warned about Tusk's men near Spirit Cliff; route to **[[Bramble]]** for a Grand Line–capable ship (errands expected).
 
 ### People (links)
 

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Circle of Clowns]]"
+faction: "[[World/Factions/Circle of Clowns/index|Circle of Clowns]]"
 status: draft
 publish: true
 sources:
@@ -11,7 +11,7 @@ sources:
 
 ## Description
 
-Captain of the [[Circle of Clowns]]; wears a half porcelain mask. (Not the Foundry stub [[Giggles]] under [[Soundless 5]].)
+Captain of the [[World/Factions/Circle of Clowns/index|Circle of Clowns]]; wears a half porcelain mask. (Not the Foundry stub [[Giggles]] under [[World/Factions/Soundless 5/index|Soundless 5]].)
 
 ## Role
 

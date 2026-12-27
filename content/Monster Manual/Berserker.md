@@ -17,7 +17,7 @@ foundry_live_slug: "berserker"
 
 ## Role
 
-**Campaign instance** (not a generic random-encounter kit): a **hired goon** of **Nyx Velencruz** who oversaw **[[Dr Nikolai Tesla]]**'s field work to **perfect the [[LunaFang Serum]]** — animal and serum trials in the **Old City** slums of **[[Driftroot Isle]]** (East Blue).
+**Campaign instance** (not a generic random-encounter kit): a **hired goon** of **Nyx Velencruz** who oversaw **[[Dr Nikolai Tesla]]**'s field work to **perfect the [[LunaFang Serum]]** — animal and serum trials in the **Old City** slums of **[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]** (East Blue).
 
 **Fate:** Killed by a **crazed [[Saber-Toothed Tiger]]** that had been used as an experimental subject.
 
@@ -32,8 +32,8 @@ Use the Berserker stat block (CR 2) for similar muscle; this note tracks the Vel
 - **Nyx Velencruz** — employer ([[World/World Map/East Blue/Driftroot Isle/🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru Yamashita / House Velencruz]] backstory)
 - [[Dr Nikolai Tesla]] · [[LunaFang Serum]]
 - [[Saber-Toothed Tiger]] — killer (crazed test subject)
-- [[Driftroot Isle]]
-- [[Monster Manual|Monster Manual]]
+- [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:33 UTC*

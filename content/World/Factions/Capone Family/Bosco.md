@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Capone Family]]"
+faction: "[[World/Factions/Capone Family/index|Capone Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Capone Family enforcer.
 
 ## Role
 
-Enforcer of the [[Capone Family]]; part of the West Blue assault party.
+Enforcer of the [[World/Factions/Capone Family/index|Capone Family]]; part of the West Blue assault party.
 
 Workshop stat spec (build template, not the live sheet): Brawler (Sumo Wrestler) 10, CR 10; Glutton background, Master at Arms role — `op5e/dev/generate-foundry-actor/specs/bosco-spec.json`.
 
@@ -61,5 +61,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Capone Family]]
+- [[World/Factions/Capone Family/index|Capone Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

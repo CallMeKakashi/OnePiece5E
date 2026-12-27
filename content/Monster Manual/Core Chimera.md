@@ -17,4 +17,4 @@ Chimera that Hallow unleashed in the Core of the Callisto facility.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

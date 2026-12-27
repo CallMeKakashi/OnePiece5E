@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Royal Flush Gang]]"
+faction: "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
 status: draft
 publish: true
 sources:
@@ -22,11 +22,11 @@ foundry_live_slug: "matthew-the-jack-burgess"
 
 ## Description
 
-A grounded, observant and suspicious gunman of the [[Royal Flush Gang]].
+A grounded, observant and suspicious gunman of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]].
 
 ## Role
 
-Member of the [[Royal Flush Gang]]. Grounded, observant, and suspicious — often the investigation and underworld angle when the main crew splits up.
+Member of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]. Grounded, observant, and suspicious — often the investigation and underworld angle when the main crew splits up.
 
 **Latest session:** Fighting a pack of **[[Ashscale Basilisk|Ashscale Basilisks]]** in the Brook Town ravine with [[B.O.B]] and [[Daniel]].
 
@@ -39,7 +39,7 @@ Nothing established in play.
 ## Backstory
 
 - **Royal Flush Casino** — Sat in on the West Blue family heads' poker-table meeting; brought [[Graff Bolt]] and [[Melina Celeste]] up to [[King]] and later sparred Melina, spotting her potential. Has faced [[The Joker]]'s "wave of blades" ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
-- **Time skip** — Survived his fall into the ocean after the ravine collapse and raised the alarm with the [[Guiseppi Family]], reporting the [[Spider Nest Pirates]]' involvement ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
+- **Time skip** — Survived his fall into the ocean after the ravine collapse and raised the alarm with the [[World/Factions/Guiseppi Family/index|Guiseppi Family]], reporting the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]' involvement ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Episode 24
 
@@ -107,7 +107,7 @@ Nothing established in play.
 
 - Reads a page headed "Mist Frame" in the middle of the fight with [[Zara Tideborn|Zara]] and presses the button she dropped, which lets in a horde of monsters ([[Session 039 — Paint it Black|Episode 40]]).
 - Talks [[The Joker|Joker]] out of killing the crew by handing him the blueprints. Finds vials of serum 22 and 33 ([[Session 039 — Paint it Black|Episode 40]]).
-- Shows [[Amareno Capone|Amareno]] the recording of the attack on [[Lorenzo Capone]] and blames [[Simon The One Armed Tyrant|Simon]]. Amareno apologises to him for forcing the [[Royal Flush Gang]] into the war ([[Session 039 — Paint it Black|Episode 40]]).
+- Shows [[Amareno Capone|Amareno]] the recording of the attack on [[Lorenzo Capone]] and blames [[Simon The One Armed Tyrant|Simon]]. Amareno apologises to him for forcing the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] into the war ([[Session 039 — Paint it Black|Episode 40]]).
 
 ## Episode 41
 
@@ -124,7 +124,7 @@ Nothing established in play.
 
 - Dreams of a hooded woman in black who points at his eye: "Do you see your future?" Wakes with a new right arm of [[Seastone and Seastone Items|seaprism stone]], black with silver lines, which [[Linus Marrow|Linus]] took from a flying suit ([[Session 042 — A Somber Retreat|Episode 43]]).
 - Pats [[The Ace|Ace]]'s head with it, which switches her fruit off. Pretends to be asleep when [[Roma]] comes in. Roma sees a third eye on his forehead and takes it for tiredness ([[Session 042 — A Somber Retreat|Episode 43]]).
-- Is to travel with the [[Lunarfolds]]: Ace arranges it with [[Baptiste]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Is to travel with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]: Ace arranges it with [[Baptiste]] ([[Session 042 — A Somber Retreat|Episode 43]]).
 
 ## Episode 44
 
@@ -169,7 +169,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Royal Flush Gang]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]
 - [[King]] · [[Queen]] · [[The Ace]] (handler) · [[The Joker]]
 - [[Midori]] — rode with Jack to the West Town farm in [[Session 030 — Something Are A Miss|Session 30]]
 - [[Linus Marrow]]

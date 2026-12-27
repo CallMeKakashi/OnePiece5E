@@ -4,7 +4,7 @@ type: event
 status: draft
 sources:
 related_world:
-  - "[[Royal Flush Gang]]"
+  - "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
   - "[[King]]"
   - "[[Queen]]"
   - "[[Matthew -The Jack- Burgess]]"

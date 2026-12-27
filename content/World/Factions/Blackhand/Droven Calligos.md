@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 aliases:
@@ -46,6 +46,6 @@ Brother of [[Dravos]], and [[Goro]]'s right hand in the Second Fleet.
 
 ## Related
 
-- [[Blackhand]]
+- [[World/Factions/Blackhand/index|Blackhand]]
 - [[Alice]]
 - [[Dravos]]

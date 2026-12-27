@@ -6,7 +6,7 @@ publish: true
 
 # Tremor
 
-Faction tied to [[Soundless 5]] leadership.
+Faction tied to [[World/Factions/Soundless 5/index|Soundless 5]] leadership.
 
 ## Members
 

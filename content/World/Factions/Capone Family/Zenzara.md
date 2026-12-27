@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Capone Family]]"
+faction: "[[World/Factions/Capone Family/index|Capone Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Witch of the Capone Family.
 
 ## Role
 
-Witch of the [[Capone Family]]; part of the West Blue assault party.
+Witch of the [[World/Factions/Capone Family/index|Capone Family]]; part of the West Blue assault party.
 
 Workshop stat spec (build template, not the live sheet): Medic (Chemist) 14, CR 11; Scientist background, Doctor role — `op5e/dev/generate-foundry-actor/specs/zenzara-spec.json`.
 
@@ -55,5 +55,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Capone Family]]
+- [[World/Factions/Capone Family/index|Capone Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

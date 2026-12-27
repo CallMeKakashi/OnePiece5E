@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 sources:
@@ -37,7 +37,7 @@ Held at, or passed through, [[G-45]] before [[Droven Calligos]] rescued her.
 
 ## Leads
 
-- **G-45** ([[Episode 06 - Hallow's End]], ~00:51): when [[Malphas]] asks about his sister, the answer points to G-45, the Marine base at [[Spirit Cliff]] under [[Commodore Briggs]]. She was held at, or passed through, G-45.
+- **G-45** ([[Episode 06 - Hallow's End]], ~00:51): when [[Malphas]] asks about his sister, the answer points to G-45, the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] under [[Commodore Briggs]]. She was held at, or passed through, G-45.
 
 - **White-haired, red-eyed flyer** ([[Session 009 — The Lunarfold Tournament Part 2|Episode 9]]): [[Zim]] reports that when [[Droven Calligos]] attacked a North Blue Marine post, someone saw another flying devil fruit user with white hair and red eyes. [[Malphas]] believes it was Alice (a lead, not confirmed).
 

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Braveheart Pirates]]"
+faction: "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
 status: draft
 publish: true
 sources:
@@ -14,7 +14,7 @@ foundry_live_slug: "malak-samum"
 
 ## Description
 
-Doctor of the [[Braveheart Pirates]].
+Doctor of the [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]].
 
 ## Role
 

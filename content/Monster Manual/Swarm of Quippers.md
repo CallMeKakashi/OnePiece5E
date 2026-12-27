@@ -33,7 +33,7 @@ foundry_live_slug: "swarm-of-quippers"
 - [[Malphas]] · [[Shako]] — players sent on the trial
 - [[Giant Crab]] — suction-crab encounter 2 in the same sidequest (separate stat)
 - [[Giant Boar]] — baby sea cow boss reskin in the same sidequest
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:50 UTC*

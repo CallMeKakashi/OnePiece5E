@@ -20,7 +20,7 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Cline The Plague]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 
@@ -35,7 +35,7 @@ Campaign-registered **Paramecia** devil fruit (**Sick-Sick**). Current eater: [[
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass many paramecia defenses where noted in session.
 
 ## See also

@@ -9,8 +9,8 @@ related_world:
   - "[[Mira the Unbreakable]]"
   - "[[Tray]]"
   - "[[Ju Lee Caneheart]]"
-  - "[[Braveheart Pirates]]"
-  - "[[Blackwater Isle]]"
+  - "[[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]"
+  - "[[World/World Map/East Blue/Blackwater Isle/index|Blackwater Isle]]"
 related_events:
   - "[[[Backstory] Mira — Journey Part 1]]"
 ---
@@ -396,7 +396,7 @@ As we all flew, piercing through the air.
 ## See also
 
 - Previous: [[[Backstory] Mira — Journey Part 1]]
-- [[Mira the Unbreakable]] · [[Tray]] · [[Ju Lee Caneheart]] · [[Braveheart Pirates]] · [[Blackwater Isle]]
+- [[Mira the Unbreakable]] · [[Tray]] · [[Ju Lee Caneheart]] · [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]] · [[World/World Map/East Blue/Blackwater Isle/index|Blackwater Isle]]
 
 > [!note] Draft history
 > This is the second draft (Discord attachment). The earlier draft (`Sessions/Mira's Story Part 2.md`, removed) told the same story in rougher prose; the final adds, among other things, Shu glimpsing a memory through the blade ("A large figure holding the hand of a small and fragile girl basking in the desert sun"). No scene from the earlier draft is missing here.

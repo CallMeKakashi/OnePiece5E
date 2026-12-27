@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 sources:
@@ -11,7 +11,7 @@ sources:
 
 ## Description
 
-Head butler of the Valehart household on [[Lex Imperia]], and the only staff member left at the Valehart mansion when [[Cassian Valehart]] clears it to hide the crew. He has served the family for many years, does "whatever is needed" rather than only butlering, and keeps the house tidy after the wreckage of the car chase.
+Head butler of the Valehart household on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]], and the only staff member left at the Valehart mansion when [[Cassian Valehart]] clears it to hide the crew. He has served the family for many years, does "whatever is needed" rather than only butlering, and keeps the house tidy after the wreckage of the car chase.
 
 ## Role
 
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Episode 21
 
-- Head butler of [[Judge Valehart]]'s household on [[Noosehold]]; [[Roma]] wins him over ([[Session 021 — House of Justice|Episode 21]]).
+- Head butler of [[Judge Valehart]]'s household on [[World/World Map/Grand Line/Noosehold/index|Noosehold]]; [[Roma]] wins him over ([[Session 021 — House of Justice|Episode 21]]).
 
 ## Episode 24
 

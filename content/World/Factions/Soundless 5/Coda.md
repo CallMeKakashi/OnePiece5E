@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Soundless 5]]"
+faction: "[[World/Factions/Soundless 5/index|Soundless 5]]"
 status: draft
 publish: true
 foundry_actor_id: "TlGLB1hkQhVMNMWH"
@@ -11,11 +11,11 @@ foundry_live_slug: "coda"
 
 ## Description
 
-Leader of the [[Soundless 5]]; the role "was passed on to him". Distinct from [[Luna Coda]].
+Leader of the [[World/Factions/Soundless 5/index|Soundless 5]]; the role "was passed on to him". Distinct from [[Luna Coda]].
 
 ## Role
 
-Leader of the [[Soundless 5]].
+Leader of the [[World/Factions/Soundless 5/index|Soundless 5]].
 
 ## Personal Quests
 
@@ -42,7 +42,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Soundless 5]]
+- [[World/Factions/Soundless 5/index|Soundless 5]]
 - [[Luna Coda]]
 
 ## Live sheet (Foundry)

@@ -19,7 +19,7 @@ Swallows [[Baptiste]] and flees from his Conqueror's Haki.
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

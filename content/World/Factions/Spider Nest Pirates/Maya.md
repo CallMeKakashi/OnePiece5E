@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -15,7 +15,7 @@ sources:
 
 ## Description
 
-**Maya The Insidious** (legacy roster: "Third-Hand Trickster Maya") — saboteur of the [[Spider Nest Pirates]]. Tall, long reddish-orange hair with straight bangs, blue eyes, round glasses, long white double-breasted coat.
+**Maya The Insidious** (legacy roster: "Third-Hand Trickster Maya") — saboteur of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. Tall, long reddish-orange hair with straight bangs, blue eyes, round glasses, long white double-breasted coat.
 
 ## Role
 

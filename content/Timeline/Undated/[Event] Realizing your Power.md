@@ -13,7 +13,7 @@ related_world:
   - "[[Thompson Caneheart]]"
   - "[[Mira the Unbreakable]]"
   - "[[The Ace]]"
-  - "[[Gambino Family]]"
+  - "[[World/Factions/Gambino Family/index|Gambino Family]]"
 related_events:
   - "[[Timeline/Undated/[Event] A Conqueror's Will]]"
   - "[[Timeline/Undated/[Event] Something Are A Miss]]"
@@ -29,7 +29,7 @@ related_events:
 2. **Gambinos** — [[Tequila Guiseppi]] says the Gambinos are dead because of their dealings, and that their children live.
 3. **Training** — [[Thompson Caneheart]] admits he set the cave-in as a test and trains [[Matthew -The Jack- Burgess|Jack]] in Observation Haki; [[Mira the Unbreakable|Mira]] knocks out [[Roma]] and [[B.O.B]].
 4. **Ambush** — [[Gin Guiseppi]] calls off his men and apologises to [[Baptiste]].
-5. **Ace's call** — The [[Capone Family|Capones]] plan to take [[West Town]]; [[The Joker|Joker]] may be called in, and Jack is told to kill [[Crunch]].
+5. **Ace's call** — The [[World/Factions/Capone Family/index|Capones]] plan to take [[West Town]]; [[The Joker|Joker]] may be called in, and Jack is told to kill [[Crunch]].
 6. **Linus** — Mira punches Linus over stolen money; Jack copies his coded notes.
 
 ## Evidence

@@ -5,7 +5,7 @@ status: draft
 sources:
   - "Old Notes/One Piece DND - Blood and Brine/Campaign 2/Baptiste.md"
 related_world:
-  - "[[Blackhand]]"
+  - "[[World/Factions/Blackhand/index|Blackhand]]"
   - "[[Mira the Unbreakable]]"
 related_events:
   - "[[[Backstory] Elizabeth Marrow — mortuary escape]]"

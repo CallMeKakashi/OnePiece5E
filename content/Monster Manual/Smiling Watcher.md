@@ -34,7 +34,7 @@ Part of the **York Town abandoned mine** distraction (Juniper Islands) alongside
 - [[Thompson Caneheart]] · [[Matthew -The Jack- Burgess]] — slayers (both tiers)
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] · [[Carrion Stalker]] — parallel Nikolai distractions
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-05-31 06:40 UTC*

@@ -10,14 +10,14 @@ related_world:
   - "[[Baptiste]]"
   - "[[Veyl Corven]]"
   - "[[Serica Corven]]"
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
 related_events:
   - "[[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]]"
 ---
 
 # The Lunarfold Tournament (Part 1)
 
-Shipboard **crew-ranking tournament** after [[Callisto]] (Episode 8). [[Sixfold]] operatives [[Veyl Corven]] and [[Serica Corven]] treated as full crew; captain rank fixed — bracket determines pecking order below captain. Rules: **no killing**; otherwise unrestricted (including ally interference).
+Shipboard **crew-ranking tournament** after [[World/World Map/Grand Line/Callisto/index|Callisto]] (Episode 8). [[World/Factions/Sixfold/index|Sixfold]] operatives [[Veyl Corven]] and [[Serica Corven]] treated as full crew; captain rank fixed — bracket determines pecking order below captain. Rules: **no killing**; otherwise unrestricted (including ally interference).
 
 ## Beats
 

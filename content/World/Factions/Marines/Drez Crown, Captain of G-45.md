@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Marines]]"
+faction: "[[World/Factions/Marines/index|Marines]]"
 status: draft
 publish: true
 foundry_actor_id: "NtUR9omvnJnvCnkO"
@@ -11,11 +11,11 @@ foundry_live_slug: "drez-crown-captain-of-g-45"
 
 ## Description
 
-Marine Captain in the G-45 unit at [[Spirit Cliff]].
+Marine Captain in the G-45 unit at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]].
 
 ## Role
 
-**Marine Captain** in the **G-45** unit (the Marine base at [[Spirit Cliff]]) under [[Commodore Briggs]], alongside Captain [[Calder Voss]]. The Tribune credits "Captain Drez Crown of G-4.5" with saving numerous Marine lives during the Lunarfold ambush ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
+**Marine Captain** in the **G-45** unit (the Marine base at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]) under [[Commodore Briggs]], alongside Captain [[Calder Voss]]. The Tribune credits "Captain Drez Crown of G-4.5" with saving numerous Marine lives during the Lunarfold ambush ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 
 ## Personal Quests
 
@@ -31,7 +31,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Marines]]
+- [[World/Factions/Marines/index|Marines]]
 - [[Commodore Briggs]]
 
 ## Foundry build

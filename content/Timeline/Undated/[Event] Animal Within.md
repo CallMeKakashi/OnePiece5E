@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 15 - Animal Within]]"
 related_world:
-  - "[[Decibella Kingdom]]"
+  - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
   - "[[Baptiste]]"
   - "[[Cade Tigor Cooper]]"
@@ -21,7 +21,7 @@ related_events:
 
 # Animal Within
 
-The Broadcast Tower **1v1 gauntlet** begins: the PCs fight the [[Soundless 5]] in separate rooms (Episode 15).
+The Broadcast Tower **1v1 gauntlet** begins: the PCs fight the [[World/Factions/Soundless 5/index|Soundless 5]] in separate rooms (Episode 15).
 
 ## Beats
 

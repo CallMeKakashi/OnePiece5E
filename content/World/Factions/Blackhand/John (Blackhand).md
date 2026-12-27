@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 aliases:
@@ -11,11 +11,11 @@ sources:
 
 ## Description
 
-Alive but unresponsive, with a burnt and melted face and the [[Blackhand]] tattoo.
+Alive but unresponsive, with a burnt and melted face and the [[World/Factions/Blackhand/index|Blackhand]] tattoo.
 
 ## Role
 
-Member of [[Blackhand]]'s main crew.
+Member of [[World/Factions/Blackhand/index|Blackhand]]'s main crew.
 
 ## Personal Quests
 
@@ -31,5 +31,5 @@ One of the first people [[B.O.B]] met when [[Mira the Unbreakable|Mira]] hired B
 
 ## Related
 
-- [[Blackhand]]
+- [[World/Factions/Blackhand/index|Blackhand]]
 - [[White G-45 Armor]]

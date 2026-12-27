@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Blackhand]]"
+faction: "[[World/Factions/Blackhand/index|Blackhand]]"
 status: draft
 publish: true
 ---
@@ -11,7 +11,7 @@ An old fishman, scarred and aged. His body tells the story of a lifetime spent f
 
 ## Role
 
-[[Blackhand]] crew member and combat veteran. Trained [[Ronan]] in Fishman Karate, believing that true strength came from enduring pain.
+[[World/Factions/Blackhand/index|Blackhand]] crew member and combat veteran. Trained [[Ronan]] in Fishman Karate, believing that true strength came from enduring pain.
 
 ## Personal Quests
 

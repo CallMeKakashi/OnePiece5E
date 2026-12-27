@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/kaen-solaris.json"
@@ -12,7 +12,7 @@ foundry_live_slug: "kaen-solaris"
 
 ## Description
 
-The golden-sapphire armoured man at the centre of the five figures who defeated [[Aegir]]; speaks to [[Baptiste]] from the astral plane.
+The golden-sapphire armoured man at the centre of the five figures who defeated [[World/Factions/Aegir/index|Aegir]]; speaks to [[Baptiste]] from the astral plane.
 
 ## Role
 

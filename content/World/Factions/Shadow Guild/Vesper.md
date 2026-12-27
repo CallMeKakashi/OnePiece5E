@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Shadow Guild]]"
+faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 status: draft
 publish: true
 foundry_actor_id: "FCinsdm8iTSXhE9V"
@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Related
 
-- [[Shadow Guild]]
+- [[World/Factions/Shadow Guild/index|Shadow Guild]]
 
 ## Live sheet (Foundry)
 

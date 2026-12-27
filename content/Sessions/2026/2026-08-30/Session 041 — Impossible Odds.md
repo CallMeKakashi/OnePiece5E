@@ -17,7 +17,7 @@ aliases:
 ## TL;DR
 
 - The crew goes from house to house in [[West Town]] and brings the lost ones in: it stops [[Zenzara]], calms [[Ju Lee Caneheart|Julie]] down, and beats [[Rhum Guiseppi|Rhum]] and [[Gin Guiseppi|Gin]], who are under the black serum.
-- [[Chained Wolf-Beast|Greyhound]] breaks in. He is [[Goro]], the missing commander of [[Blackhand]]'s Second Fleet. [[Roma]] knocks him out in full Sulong form, and Julie takes him away.
+- [[Chained Wolf-Beast|Greyhound]] breaks in. He is [[Goro]], the missing commander of [[World/Factions/Blackhand/index|Blackhand]]'s Second Fleet. [[Roma]] knocks him out in full Sulong form, and Julie takes him away.
 - In the dance hall [[Limonte Russo|Limonte]] holds [[Amareno Capone|Amareno]] at gunpoint. [[Matthew -The Jack- Burgess|Jack]] kills Limonte, and Amareno gives up his war.
 - The storm falls. [[Obsidian]] has run [[Mira the Unbreakable|Mira]] through, and [[Baptiste]] recognises him by his powers: [[Blackhand Cane|Eulisis "Blackhand" Cane]]. [[Dr Nikolai Tesla|Nikolai]] claims him as his creation.
 - [[Heathcliff|Cole Heathcliff]] arrives to collect bounties. Jack steps in front of a slash meant for others and loses an arm. [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]] and [[Bessy Jr]] get everyone out by ship.
@@ -25,8 +25,8 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- [[Blackhand]] and friends: [[Thompson Caneheart|Thompson]], [[Tray]], [[Ju Lee Caneheart|Julie]] with [[Crunch]], [[Mira the Unbreakable|Mira]], [[Goro]]; at the end [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Luu|Lou]], [[Bessy Jr]] and [[Vodka Guiseppi|Vodka]]
-- [[Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
+- [[World/Factions/Blackhand/index|Blackhand]] and friends: [[Thompson Caneheart|Thompson]], [[Tray]], [[Ju Lee Caneheart|Julie]] with [[Crunch]], [[Mira the Unbreakable|Mira]], [[Goro]]; at the end [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Luu|Lou]], [[Bessy Jr]] and [[Vodka Guiseppi|Vodka]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
 - The West Blue families: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Cedro Moulan|Cedro]], [[Nerolo Donatelli|Nerolo]], [[Limonte Russo|Limonte]]
 - Under the black serum: [[Zenzara]], [[Rhum Guiseppi|Rhum]], [[Gin Guiseppi|Gin]]
 - Unconscious: [[Zim]], [[Tequila Guiseppi|Tequila]], [[Rum Guiseppi|Rum]] (wakes for one shot)
@@ -58,7 +58,7 @@ aliases:
 18. **The full moon.** At the second try Roma does what [[Kara (Mink)|Kara]] taught him: full Sulong form, with lightning in his fur and snow falling from it. He goes toe to toe with Goro. B.O.B cuts Goro's tendons, Baptiste pulls him down with his astral arms, and Roma knocks him out with the rolling pin. He is in control, and stays in this form for the night.
 19. **Julie and Goro.** Goro does not change back. As far as Baptiste knew, he never had such a power. Baptiste shouts for Julie, who comes up from below with Crunch. She lays her head on his: he is hurt, he is scared, he is looking for his friends. She wants to take him with her and gets angry when Baptiste hesitates. He lets her go. Crunch carries both of them off underground.
 20. **Salvatore leaves** with Bosco, Rhum and Gin. He asks the crew to get "the boss" out.
-21. **The dance hall.** Baptiste opens the door and puts his hands up. Limonte has a gun to Amareno's head. With that head his father would finally make him boss of the [[Russo Family]]. He knows nothing about [[Simon The One Armed Tyrant|Simon]] or the serum. [[Rum Guiseppi|Rum]] lies unconscious against the wall. Amareno silently mouths: talk to him, distract him.
+21. **The dance hall.** Baptiste opens the door and puts his hands up. Limonte has a gun to Amareno's head. With that head his father would finally make him boss of the [[World/Factions/Russo Family/index|Russo Family]]. He knows nothing about [[Simon The One Armed Tyrant|Simon]] or the serum. [[Rum Guiseppi|Rum]] lies unconscious against the wall. Amareno silently mouths: talk to him, distract him.
 22. **"You talk too much."** Baptiste yawns at Limonte and calls him a second-rate villain with daddy issues. Meanwhile Rum comes to, reaches for the gun on a dead suit, shoots Limonte in the hand and passes out again. Limonte's gun slides to Jack's feet. **Jack kills Limonte** with the black bullet, which leaves the gun in a curve and hits him in the middle of the head.
 23. **The end of a war.** Amareno will not write off Bege, who always had more of a knack for the business. He came here to kill Rum, and Rum saved him. He has caused too much pain for too little gain, and means to pay for it. He gives each of the others a gold coin with the Capone sigil (Jack already has one), invites Roma to his restaurant in the West Blue and carries Rum off.
 24. **Took you long enough, Captain.** Outside, the storm is dying down. Baptiste tells Thompson who is in there with Mira: Blackhand and Goro. Thompson does not take it in, because Mira's red hair appears in the sky. Then they see the blood. Obsidian is behind her and has run his blade through her chest. She shakes her head at Thompson: no. Obsidian flings her down like a rag, and Thompson catches her. It begins to rain.
@@ -68,7 +68,7 @@ aliases:
 28. **"That is my captain."** The voice from Io is back, and it is [[Dr Nikolai Tesla|Nikolai]]'s. Obsidian is his creation, made to be deadly to whoever is strongest. When "the red ring" is finished, Nikolai will raise him to godhood. Baptiste contradicts him. His Haki does not overpower Obsidian, and his banishment shatters. For a moment Obsidian reaches out, as if he wanted to go. Then he shoves Baptiste away.
 29. **[[Heathcliff|Cole Heathcliff]].** Obsidian turns and parries a slash from behind. A Marine stands on the roof. He has come "to collect some bounties" that his senior wants.
 30. **Six seconds.** Jack sees what is about to happen: the next slash goes through Thompson and Roma and kills both. He steps in front of Thompson. The slash takes **his arm off at the shoulder** and flies wide. These glimpses of the future are an advanced form of Observation Haki, awakened by the heritage of the Third Eye clan.
-31. **Protocol C.** Nikolai, furious, orders all evidence of [[Mugen Industries|Mugen]]'s part in this destroyed. The suits lying around blow up one after another. A beam starts to pull Obsidian up to Io, and he resists: there are gaps in his "absolute obedience". He and Heathcliff clash. The shockwave tears the clouds open, stops the rain and throws everyone back.
+31. **Protocol C.** Nikolai, furious, orders all evidence of [[World/Factions/Mugen Industries/index|Mugen]]'s part in this destroyed. The suits lying around blow up one after another. A beam starts to pull Obsidian up to Io, and he resists: there are gaps in his "absolute obedience". He and Heathcliff clash. The shockwave tears the clouds open, stops the rain and throws everyone back.
 32. **The ship on land.** [[Bessy Jr]] charges in with the crew's ship in her claws, [[Cade Tigor Cooper|Cade]] and [[Linus Marrow|Linus]] on board and [[Vodka Guiseppi|Vodka]] invisible behind them. [[Luu|Lou]] jumps down, grows as big as Bessy, tears the last flying suits apart and drops back into Baptiste's arms, small again. Linus lays his hands on Mira to stabilise her.
 33. **Away.** King comes round and moves everyone onto the deck with his cards, except Obsidian and Heathcliff. Another slash flies after them. Linus and Vodka raise their hands, a bubble closes around ship and crab, and the slash passes through without harm. Bessy runs sideways across the farm and into the forest. Behind them Obsidian is lifted off the ground, still fighting.
 34. **On deck.** Only now is Jack's arm noticed. He collapses in his own blood (0 HP). **The session ends here.** On board are the four PCs, Mira, Thompson, Tray, Ace, King, Queen, Joker, Linus, Cade, Vodka, Lou and Bessy.
@@ -93,7 +93,7 @@ aliases:
 ## Loot & changes
 
 - **Jack:** loses an arm at the shoulder (which one was not said). Has two revolvers, J.U.D.G.E. (its black bullet is spent) and Limonte's other gun, J.U.R.Y., the black dart, and from Limonte's body about 250,000 bellies, a heavy coat lined with a rare metal, an ornate cane, dark glasses and ordinary bullets.
-- **Baptiste, B.O.B and Roma:** a gold coin of the [[Capone Family]] each.
+- **Baptiste, B.O.B and Roma:** a gold coin of the [[World/Factions/Capone Family/index|Capone Family]] each.
 - **Baptiste:** gave Thompson his sword and used up the vial of red ink on him. Has the brass knuckles back from Bosco.
 - **Roma:** full Sulong form under control. The rolling pin now carries lightning as well as cold. Used Limonte's med kit.
 - **Dead:** [[Limonte Russo]].

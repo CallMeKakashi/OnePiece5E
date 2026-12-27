@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Royal Flush Gang]]"
+faction: "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
 status: draft
 publish: true
 aliases:
@@ -16,11 +16,11 @@ sources:
 
 ## Description
 
-"Brain of the [[Royal Flush Gang]]." Female. Status: alive.
+"Brain of the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]." Female. Status: alive.
 
 ## Role
 
-Intelligence hub of the Royal Flush Gang. Handles [[Matthew -The Jack- Burgess|Jack]] by Den Den Mushi: in [[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]] she briefed him on the hit on [[Lorenzo Capone]] and the coming gang war, relayed [[Queen]]'s and [[The Joker]]'s messages, assigned him to ally with the [[Lunarfolds]] as a man on the inside, and gave him background checks on the crew ("Hardest to find any information on. But I am me.").
+Intelligence hub of the Royal Flush Gang. Handles [[Matthew -The Jack- Burgess|Jack]] by Den Den Mushi: in [[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]] she briefed him on the hit on [[Lorenzo Capone]] and the coming gang war, relayed [[Queen]]'s and [[The Joker]]'s messages, assigned him to ally with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] as a man on the inside, and gave him background checks on the crew ("Hardest to find any information on. But I am me.").
 
 Workshop stat spec (build template, not the live sheet): Rogue (Mastermind) 5, CR 5; Scholar/Librarian; Smart Smart no Mi (paramecia) — `op5e/dev/generate-foundry-actor/specs/ace-spec.json`.
 
@@ -35,7 +35,7 @@ Nothing established in play.
 
 ## Episode 24
 
-- In the Session 24.5 scenes, calls Jack, tells him to ally with the [[Lunarfolds]] and shares a file on [[Baptiste]] ([[Session 024.5 — Interstitial RP|24.5]]).
+- In the Session 24.5 scenes, calls Jack, tells him to ally with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] and shares a file on [[Baptiste]] ([[Session 024.5 — Interstitial RP|24.5]]).
 
 ## Episode 29
 
@@ -71,7 +71,7 @@ Nothing established in play.
 ## Episode 41
 
 - Fights the suits of armour beside [[Tray]] with a wounded leg. Her eyes turn blue, with letters running through them, when she tells [[Baptiste]] where to strike ([[Session 040 — My Foe|Episode 41]]).
-- Apologises to the crew and offers a deal: they bring everyone in, and the [[Royal Flush Gang]] helps get [[Mira the Unbreakable|Mira]] out. Finds out how to shut the suits down. Keeps Tray with her and waits in the bar ([[Session 040 — My Foe|Episode 41]]).
+- Apologises to the crew and offers a deal: they bring everyone in, and the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] helps get [[Mira the Unbreakable|Mira]] out. Finds out how to shut the suits down. Keeps Tray with her and waits in the bar ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 
@@ -88,4 +88,4 @@ Nothing established in play.
 
 ## Related
 
-- [[Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]
+- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] · [[King]] · [[Queen]] · [[Matthew -The Jack- Burgess]] · [[The Joker]]

@@ -20,13 +20,13 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Dravos]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/toneru-toneru-no-mi.png|registry-image]]
 
 ## Description
 
-Campaign-registered **special Paramecia** devil fruit (**Tunnel-Tunnel**)—unusually potent from the first bite, with a ceiling that scales sharply with the eater's own skill and imagination. Current eater: [[Dravos]] ("The Mole"), navigator for the [[Gentle Giant Pirates]]; a conjuration-trained wizard who expresses the fruit through **PVC pipe** tunnels, portals, and utility work (see his Live sheet). What he can pull from the fruit at table is only partly listed here; non-fruit class features stay on [[Dravos]].
+Campaign-registered **special Paramecia** devil fruit (**Tunnel-Tunnel**)—unusually potent from the first bite, with a ceiling that scales sharply with the eater's own skill and imagination. Current eater: [[Dravos]] ("The Mole"), navigator for the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]; a conjuration-trained wizard who expresses the fruit through **PVC pipe** tunnels, portals, and utility work (see his Live sheet). What he can pull from the fruit at table is only partly listed here; non-fruit class features stay on [[Dravos]].
 
 ## Powers
 
@@ -50,7 +50,7 @@ Campaign-registered **special Paramecia** devil fruit (**Tunnel-Tunnel**)—unus
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass many paramecia defenses where noted in session.
 - **Eater-bound** — range, precision, and which techniques are available in play depend on the user's training and cleverness; the fruit supplies the tunnel vocabulary, not mastery for free.
 

@@ -20,7 +20,7 @@ aliases:
 ## TL;DR
 
 - Three days of downtime at sea after [[Session 005.5 — Callisto|Callisto]] and [[Session 006 — Hallow's End|Hallow's End]]: the crew recovers, trains, and talks about what they want next.
-- Captain [[Baptiste]] declares the [[Lunarfolds]] officially a crew, with [[Veyl Corven]] and [[Serica Corven]] counted in, and calls a **ranking tournament** for everyone below the captain. The only rule is no killing.
+- Captain [[Baptiste]] declares the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] officially a crew, with [[Veyl Corven]] and [[Serica Corven]] counted in, and calls a **ranking tournament** for everyone below the captain. The only rule is no killing.
 - [[Veyl Corven|Veyl]] beats [[B.O.B|Bob]], [[Serica Corven|Serica]] beats [[Roma]] on the captain's ruling, and [[Malphas]] beats Serica. The finals carry into [[Session 009 — The Lunarfold Tournament Part 2|Part 2]].
 
 ## Cast
@@ -34,16 +34,16 @@ aliases:
 
 ### Allies
 
-- [[Veyl Corven]] ([[Sixfold]])
+- [[Veyl Corven]] ([[World/Factions/Sixfold/index|Sixfold]])
 - [[Serica Corven]] (Sixfold)
 
 ### Spider's Nest (aboard their own ship)
 
-- [[Chloe]] · [[Daniel]] · [[Ben]] ([[Spider Nest Pirates]])
+- [[Chloe]] · [[Daniel]] · [[Ben]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ## Where/When
 
-- **Location**: at sea aboard the Spider's Nest ship (the Lunarfolds' first ship sailed off at [[Callisto]]), after leaving [[Callisto]].
+- **Location**: at sea aboard the Spider's Nest ship (the Lunarfolds' first ship sailed off at [[World/World Map/Grand Line/Callisto/index|Callisto]]), after leaving [[World/World Map/Grand Line/Callisto/index|Callisto]].
 - **In-world date**: three days after [[Timeline/Undated/[Event] Hallow's End]]. Follows the downtime write-up [[Timeline/Undated/[Event] Interlude — Queen Anne's Revenge and Frosthaven]].
 
 ## Actual play outcomes

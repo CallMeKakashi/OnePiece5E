@@ -20,13 +20,13 @@ related_source:
 | | |
 | --- | --- |
 | **Owner** | [[Malphas]] |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/toritorinomi-raicho.png|registry-image]]
 
 ## Description
 
-Campaign-registered **mythical Zoan** devil fruit (**Raichō** — Japanese *thunderbird*). Current eater: [[Malphas]] ("The Waning Fist"), [[Lunarfolds]] navigator. The fruit was fed to him on a storm-locked plateau as he lay dying; lightning crawled across the rind and his feathers have sparked ever since. Foundry exports only generic **Hybrid Form** / **Full Beast Form** traits on [[Malphas]]—no named fruit techniques on the Live sheet yet; table specifics may live in Foundry activities. Lunarian flight and flame investiture are racial, not this fruit.
+Campaign-registered **mythical Zoan** devil fruit (**Raichō** — Japanese *thunderbird*). Current eater: [[Malphas]] ("The Waning Fist"), [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] navigator. The fruit was fed to him on a storm-locked plateau as he lay dying; lightning crawled across the rind and his feathers have sparked ever since. Foundry exports only generic **Hybrid Form** / **Full Beast Form** traits on [[Malphas]]—no named fruit techniques on the Live sheet yet; table specifics may live in Foundry activities. Lunarian flight and flame investiture are racial, not this fruit.
 
 ## Powers
 
@@ -45,13 +45,13 @@ Unlocked in play during the Soundless Five arc ([[Session 017 — Agony of Choas
 
 ## Drawbacks
 
-- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[What Are Devil Fruits]].
+- **Ocean's Scorn** — the eater cannot swim; running water and seastone apply as in [[Sourcebook/Chapter 6 Devil Fruits/What Are Devil Fruits/index|What Are Devil Fruits]].
 - **Haki** — armament haki can bypass zoan durability and natural defenses where noted in session.
 - **Seastone** — cuffs or dust-laced bars shut down transformation and lightning until contact breaks (auction capture).
 
 ## See also
 
 - [[Sourcebook/Chapter 6 Devil Fruits/Chapter 6 Devil Fruits|Chapter 6 Devil Fruits]]
-- [[Zoan Type]]
+- [[Sourcebook/Chapter 6 Devil Fruits/Zoan Type/index|Zoan Type]]
 - Owner: [[Malphas]]
 - [[Malphas]]

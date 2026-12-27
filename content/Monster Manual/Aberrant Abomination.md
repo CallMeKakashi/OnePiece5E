@@ -17,7 +17,7 @@ foundry_live_slug: "aberrant-abomination"
 
 ## Role
 
-**Dr. Nikolai Tesla**'s most successful forced fusion to date: a **three-creature amalgam** (stronger than his two-subject prototype **[[RyeNera]]**). Built under **[[Mugen Industries]]** patronage after Nikolai left **Germa 66** and joined **Commodore Briggs**'s **G-45** command, where Mugen operates in the background.
+**Dr. Nikolai Tesla**'s most successful forced fusion to date: a **three-creature amalgam** (stronger than his two-subject prototype **[[RyeNera]]**). Built under **[[World/Factions/Mugen Industries/index|Mugen Industries]]** patronage after Nikolai left **Germa 66** and joined **Commodore Briggs**'s **G-45** command, where Mugen operates in the background.
 
 Nikolai's obsession is replicating what he witnessed at **Virellis** just before Germa's fall — the creation of the **perfect being**. The Aberrant Abomination is a late-stage step in that line of work, not a field-stable soldier.
 
@@ -37,9 +37,9 @@ Use as a **solo boss-tier** aberration (CR 10) when Nikolai deploys his heaviest
 - [[B.O.B]] · [[Roma]] · [[Tray]] — defeated this creature
 - [[Dr Nikolai Tesla]] — creator
 - [[RyeNera]] — earlier two-human amalgam (prototype)
-- [[Mugen Industries]]
+- [[World/Factions/Mugen Industries/index|Mugen Industries]]
 - [[Hallow]] — Callisto facility; Nikolai's work also tied to that site
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 - [[Timeline/1478/1478-12moon [Newspaper] Grand Line Tribune — Morning|Callisto collapse press]] (facility context)
 ## Live sheet (Foundry)
 

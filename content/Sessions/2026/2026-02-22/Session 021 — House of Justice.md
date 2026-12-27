@@ -18,8 +18,8 @@ aliases:
 
 ## TL;DR
 
-- [[Dravos]] opens a Thousand-Mile Tunnel and the crew crashes out of it onto **[[Noosehold]]**, the island of judges and gallows, instead of arriving quietly near **[[Lex Imperia]]**. The ship is hidden in a cave dock.
-- [[Roma]] talks his way into [[Judge Valehart]]'s household as a chef, learns [[Zim]]'s hearing is tomorrow and [[Droven Calligos|Droven]]'s execution is within weeks, then gets fired by the judge's son. A radio call from [[Calder Voss]] makes clear the [[Marines]] expect them.
+- [[Dravos]] opens a Thousand-Mile Tunnel and the crew crashes out of it onto **[[World/World Map/Grand Line/Noosehold/index|Noosehold]]**, the island of judges and gallows, instead of arriving quietly near **[[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]]**. The ship is hidden in a cave dock.
+- [[Roma]] talks his way into [[Judge Valehart]]'s household as a chef, learns [[Zim]]'s hearing is tomorrow and [[Droven Calligos|Droven]]'s execution is within weeks, then gets fired by the judge's son. A radio call from [[Calder Voss]] makes clear the [[World/Factions/Marines/index|Marines]] expect them.
 - In the afternoon [[Baptiste]] burns two Marines in the cathedral, Roma opens every cell in the basement and sets off a prison riot, and the Marines shoot into the crowd.
 - Armored Marines fall on the island. The session ends mid-fight: Baptiste against a new white [[G-45]] armor, [[Malphas]] against Voss, and Roma pulled through the floor by [[Linus Marrow]].
 
@@ -33,7 +33,7 @@ aliases:
 
 ## Where/When
 
-Morning after leaving [[Freefield]]. [[Noosehold]], the execution island, and the cathedral, the judges' mansion quarter and [[Lex Imperia]] across the bridge. The day before Zim's hearing.
+Morning after leaving [[World/World Map/Grand Line/Freefield/index|Freefield]]. [[World/World Map/Grand Line/Noosehold/index|Noosehold]], the execution island, and the cathedral, the judges' mansion quarter and [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]] across the bridge. The day before Zim's hearing.
 
 ## Actual play outcomes
 
@@ -65,7 +65,7 @@ Cross-session ledger: [[Open Threads]].
 
 ## Loot & changes
 
-- **Crew**: 50 million in store credit at [[Bramble & Brothers]] (from the Freefield repairs).
+- **Crew**: 50 million in store credit at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]] (from the Freefield repairs).
 - **Ship**: took 30 damage in the fall; Bramble's reinforcements held.
 - **Roma**: took the guard's keys and ID; the helmet was thrown. His treats grant an extra d8 HP on a short rest.
 - **Bounties**: Red (human form) 25M is new; the crew's bounties are posted across Noosehold.

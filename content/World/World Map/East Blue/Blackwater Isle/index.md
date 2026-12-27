@@ -8,13 +8,13 @@ sources:
 
 # Blackwater Isle
 
-East Blue island west of [[Ambercrest]]. A fruit-farming island and **safe haven** under the protection of the [[Blackhand]] pirates.
+East Blue island west of [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]. A fruit-farming island and **safe haven** under the protection of the [[World/Factions/Blackhand/index|Blackhand]] pirates.
 
 ## Overview
 
 - **Vibe**: fertile orchards and farmsteads anchored by a quietly-busy port town; “safe water” by Blackhand reputation.
 - **Tone**: pragmatic, coastal-island life with a protective pirate shadow—locals benefit from the trade and help when Blackhand returns.
-- **Campaign use**: Blackhand-friendly staging ground before runs toward [[Ambercrest]] and [[Spirit Cliff]].
+- **Campaign use**: Blackhand-friendly staging ground before runs toward [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] and [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]].
 
 ## Geography & climate
 
@@ -37,7 +37,7 @@ East Blue island west of [[Ambercrest]]. A fruit-farming island and **safe haven
 
 ## Factions & power players
 
-- **[[Blackhand]] presence**: the island is under Blackhand protection; they treat it as a **safe haven** and (when present) help the island’s people and spend money locally.
+- **[[World/Factions/Blackhand/index|Blackhand]] presence**: the island is under Blackhand protection; they treat it as a **safe haven** and (when present) help the island’s people and spend money locally.
 - **Local authority**: **no Marine presence** (Blackhand protection effectively replaces state authority).
 - **Other interest groups**: TODO: Any guilds (dockworkers, fishers, salvage), cults, or noble holdings?
 
@@ -61,20 +61,20 @@ East Blue island west of [[Ambercrest]]. A fruit-farming island and **safe haven
 
 ## Travel connections
 
-- **[[Ambercrest]]**: Ambercrest is described as **east of Blackwater Isle** (dock-to-dock routes used for “legitimate” lumber runs and less-legitimate cargo).
-- **[[Spirit Cliff]]**: reachable by sea routes used by crews moving toward the bank and Marine presence there. TODO: Typical travel time and direction from Blackwater.
+- **[[World/World Map/East Blue/Ambercrest/index|Ambercrest]]**: Ambercrest is described as **east of Blackwater Isle** (dock-to-dock routes used for “legitimate” lumber runs and less-legitimate cargo).
+- **[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]**: reachable by sea routes used by crews moving toward the bank and Marine presence there. TODO: Typical travel time and direction from Blackwater.
 - **Sea lanes**: TODO: Is Blackwater on a log pose route, an off-route smuggler loop, or a seasonal current?
 
 ## Adventure hooks
 
 - **Safe house burns**: a Blackhand safe house goes dark; the party must extract someone before Marines/locals close in.
-- **Cargo with a name**: a crate marked for [[Ambercrest]] contains something that will start a war if it arrives.
+- **Cargo with a name**: a crate marked for [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] contains something that will start a war if it arrives.
 - **The fog debt**: a pilot who “knows the Flats” demands repayment—right now—during a storm approach.
 - **Wreck dive**: salvage a specific item from an exposed wreck before the tide (and rivals) return.
 
 ## Related
 
-- [[Ambercrest]]
-- [[Spirit Cliff]]
-- [[Blackhand]]
+- [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
+- [[World/Factions/Blackhand/index|Blackhand]]
 - [[Session 002 — Stormwings of Ambercrest]]

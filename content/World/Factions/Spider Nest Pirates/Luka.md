@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -15,7 +15,7 @@ sources:
 
 ## Description
 
-**Luka The Maniac** (legacy roster: "Long-Arm Reaper Luka") — strategist of the [[Spider Nest Pirates]]. Tall and lean with silver-white hair in a high ponytail, a mechanical right arm, and a cigarette.
+**Luka The Maniac** (legacy roster: "Long-Arm Reaper Luka") — strategist of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. Tall and lean with silver-white hair in a high ponytail, a mechanical right arm, and a cigarette.
 
 ## Role
 

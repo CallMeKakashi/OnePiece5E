@@ -16,7 +16,7 @@ related_events:
 
 # Price of Freedom (Part 1)
 
-The crew leaves Decibella and puts in at [[Freefield]] for repairs and supplies (Episode 20 part 1).
+The crew leaves Decibella and puts in at [[World/World Map/Grand Line/Freefield/index|Freefield]] for repairs and supplies (Episode 20 part 1).
 
 ## Beats
 

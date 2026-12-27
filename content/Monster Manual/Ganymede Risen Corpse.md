@@ -17,4 +17,4 @@ Dead body that gets up drooling green liquid, collapses when hit, and lets its b
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]

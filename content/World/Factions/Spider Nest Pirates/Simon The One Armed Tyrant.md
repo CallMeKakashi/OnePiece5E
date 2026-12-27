@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -19,9 +19,9 @@ foundry_live_slug: "simon-tideborn"
 
 ## Role
 
-Captain of the Spider's Nest ([[Spider Nest Pirates]]). Founding member of [[Motley Crew]]. Status: Alive (character-art, 2026-07-27).
+Captain of the Spider's Nest ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]). Founding member of [[World/Factions/Motley Crew/index|Motley Crew]]. Status: Alive (character-art, 2026-07-27).
 
-Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[Yokai]].
+Devil Fruit: [[Yokai Yokai no Mi]] — commands the [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]].
 
 ## Personal Quests
 
@@ -29,13 +29,13 @@ Nothing established in play.
 
 ## Backstory
 
-**Silas**, the old Tyrant of the Spider's Nest, is dead, killed by "our boss" Simon ([[Daniel]] to [[Veyl Corven]], [[Episode 06 - Hallow's End]] ~00:14). Simon inherited the Tyrant moniker and took command of the [[Spider Nest Pirates]].
+**Silas**, the old Tyrant of the Spider's Nest, is dead, killed by "our boss" Simon ([[Daniel]] to [[Veyl Corven]], [[Episode 06 - Hallow's End]] ~00:14). Simon inherited the Tyrant moniker and took command of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]].
 
 **Juniper arc:** With [[Zara Tideborn]], killed the parents at the **West Town** farm during the **[[Hydra Goose]]** / Lunafang-fertilizer incident — cover-up while the family hid in the barn basement (children later rescued by the crew).
 
 **Nine little spiders:** In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the spider fairy tale]], Simon is the **second** spider — the frightened one who wrapped himself around the younger ones. [[Zara Tideborn]] is third. Fuller telling: [[[Backstory] Simon — The Spider's Nest]].
 
-**Planned (DM prep, [[Session 19-09-26]] — not yet confirmed at the table):** Appears on the party's deck, gives them a four-month warning before Virellis Kingdom "will be wiped off the map" (final stage of Red Ring), pins a bounty poster of Red to the mast, and leaves on a massive black-sailed ship in the clouds (art matches the *Aracna Zero* — see [[Spider Nest Pirates#Ships]]).
+**Planned (DM prep, [[Session 19-09-26]] — not yet confirmed at the table):** Appears on the party's deck, gives them a four-month warning before Virellis Kingdom "will be wiped off the map" (final stage of Red Ring), pins a bounty poster of Red to the mast, and leaves on a massive black-sailed ship in the clouds (art matches the *Aracna Zero* — see [[World/Factions/Spider Nest Pirates/index#Ships|Spider Nest Pirates]]).
 
 ## Episode 30
 

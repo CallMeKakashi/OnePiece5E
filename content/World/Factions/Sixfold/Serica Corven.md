@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sixfold]]"
+faction: "[[World/Factions/Sixfold/index|Sixfold]]"
 status: draft
 publish: true
 sources:
@@ -18,11 +18,11 @@ foundry_live_slug: "serica-corven"
 
 ## Description
 
-Sixfold operative at [[Spirit Cliff]] (transcript: "Sarika"). Sibling of [[Veyl Corven]]. Hot-headed; hands can warp into pistols (transcript). Bounty **redacted** on local posters.
+Sixfold operative at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (transcript: "Sarika"). Sibling of [[Veyl Corven]]. Hot-headed; hands can warp into pistols (transcript). Bounty **redacted** on local posters.
 
 ## Role
 
-[[Sixfold]] operative. Founding member of the [[Motley Crew]]. Ranked **4th** on crew ladder after tournament.
+[[World/Factions/Sixfold/index|Sixfold]] operative. Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Ranked **4th** on crew ladder after tournament.
 
 Devil Fruit: [[Buki Buki no Mi]].
 
@@ -32,7 +32,7 @@ Nothing established in play.
 
 ## Backstory
 
-Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative alongside sibling [[Veyl Corven]].
+Founding member of the [[World/Factions/Motley Crew/index|Motley Crew]], now serving as a [[World/Factions/Sixfold/index|Sixfold]] operative alongside sibling [[Veyl Corven]].
 
 ## Episode 3
 
@@ -50,11 +50,11 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Session 005.5
 
-- Meets the party on [[Callisto]] with [[Veyl Corven]]; cut off in the Spider ambush and fights [[Ben]], then crashes into the Core from above with him beaten ([[Session 005.5 — Callisto]]).
+- Meets the party on [[World/World Map/Grand Line/Callisto/index|Callisto]] with [[Veyl Corven]]; cut off in the Spider ambush and fights [[Ben]], then crashes into the Core from above with him beaten ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 
-- [[Callisto]] facility: intimidates [[Daniel]]; helps evacuate civilians with [[Veyl Corven]]; island destruction aftermath.
+- [[World/World Map/Grand Line/Callisto/index|Callisto]] facility: intimidates [[Daniel]]; helps evacuate civilians with [[Veyl Corven]]; island destruction aftermath.
 - Something she did opened the first ship's sails ([[Session 006 — Hallow's End|Episode 6]]).
 
 ## Episode 8
@@ -68,11 +68,11 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Episode 10
 
-- Trapped with [[Veyl Corven|Veyl]] in a ring nightmare of the [[Virellis Kingdom|Virellis]] throne room: one arm torn off, despairing ("He killed [[Vireth]]"). [[B.O.B|Bob]] rouses her to fight; she fires a rocket-launcher arm at the patron and is killed by its Circle of Death. On waking: "We killed him… it wasn't the king. It was the king's youngest son that took over" ([[Session 010 — Sea of Nightmares|Episode 10]]).
+- Trapped with [[Veyl Corven|Veyl]] in a ring nightmare of the [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] throne room: one arm torn off, despairing ("He killed [[Vireth]]"). [[B.O.B|Bob]] rouses her to fight; she fires a rocket-launcher arm at the patron and is killed by its Circle of Death. On waking: "We killed him… it wasn't the king. It was the king's youngest son that took over" ([[Session 010 — Sea of Nightmares|Episode 10]]).
 
 ## Episode 11
 
-- Joins the crew in the [[Spider Nest Pirates|Spider's Nest]] nightmare, a burning [[Virellis Kingdom|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Joins the crew in the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare, a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Blows off the nightmare lion-mink's arm as it rushes [[Roma]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 13
@@ -85,8 +85,8 @@ Founding member of the [[Motley Crew]], now serving as a [[Sixfold]] operative a
 
 ## Related
 
-- [[Sixfold]]
-- [[Motley Crew]]
+- [[World/Factions/Sixfold/index|Sixfold]]
+- [[World/Factions/Motley Crew/index|Motley Crew]]
 - [[Veyl Corven]]
 ## Foundry build (bb-rehearsal)
 

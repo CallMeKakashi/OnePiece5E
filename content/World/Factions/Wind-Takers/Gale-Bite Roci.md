@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Wind-Takers]]"
+faction: "[[World/Factions/Wind-Takers/index|Wind-Takers]]"
 status: draft
 publish: true
 ---
@@ -13,7 +13,7 @@ Wind-Takers leader. Agile compressed-air martial artist; mini-boss for the Galeh
 
 ## Role
 
-Leader of the [[Wind-Takers]].
+Leader of the [[World/Factions/Wind-Takers/index|Wind-Takers]].
 
 ## Personal Quests
 

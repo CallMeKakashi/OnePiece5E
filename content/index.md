@@ -20,7 +20,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Bessy Jr]]
 - [[Cade Tigor Cooper]]
 - [[Jazmine]]
-- [[Lunarfolds]]
+- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]
 - [[Luu]]
 - [[Malphas]]
 - [[Merlin]]
@@ -36,7 +36,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Akira]]
 - [[Alice]]
-- [[Blackhand]]
+- [[World/Factions/Blackhand/index|Blackhand]]
 - [[Blackhand (Cyber)]]
 - [[Blackhand Cane]]
 - [[Droven Calligos]]
@@ -56,7 +56,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 #### Gentle Giant Pirates
 
 - [[Dravos]]
-- [[Gentle Giant Pirates]]
+- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]
 - [[Kalla of Shandia]]
 - [[Shako]]
 - [[Vex]]
@@ -70,7 +70,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Elise]]
 - [[Liz]]
 - [[Serica Corven]]
-- [[Sixfold]]
+- [[World/Factions/Sixfold/index|Sixfold]]
 - [[Veyl Corven]]
 - [[Vireth]]
 
@@ -90,7 +90,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Horus]]
 - [[Ligeia Marsh]]
 - [[Marine Ensign (Armor Mk III)]]
-- [[Marines]]
+- [[World/Factions/Marines/index|Marines]]
 - [[Melina Celeste]]
 - [[Obsidian]]
 - [[Petty Officer Marine]]
@@ -104,7 +104,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Aralia]]
 - [[Astor]]
 - [[Linus Marrow]]
-- [[Motley Crew]]
+- [[World/Factions/Motley Crew/index|Motley Crew]]
 - [[Pasha]]
 - [[Rias Decibel]]
 - [[Ronan]]
@@ -113,7 +113,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Decibella Revolutionary
 
 - [[Cadence]]
-- [[Decibella Revolutionary]]
+- [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]
 - [[Riff Sin]]
 - [[Sloan]]
 
@@ -136,8 +136,8 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Senju Gaki]]
 - [[Shirō Hone-Oni]]
 - [[Simon The One Armed Tyrant]]
-- [[Spider Nest Pirates]]
-- [[Yokai]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/Factions/Spider Nest Pirates/Yokai/index|Yokai]]
 - [[Zara Tideborn]]
 
 
@@ -155,7 +155,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Rhythm Echo]]
 - [[Sephra Anthem]]
 - [[Snickers]]
-- [[Soundless 5]]
+- [[World/Factions/Soundless 5/index|Soundless 5]]
 - [[Synth]]
 - [[Treble]]
 - [[Wheeze]]
@@ -164,22 +164,22 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Mugen Industries
 
 - [[Hallow]]
-- [[Mugen Industries]]
-- [[Red Fangs]]
+- [[World/Factions/Mugen Industries/index|Mugen Industries]]
+- [[World/Factions/Mugen Industries/Red Fangs/index|Red Fangs]]
 - [[Red Fangs Bounty Hunters]]
 - [[RyeNera]]
 
 
 ### High Roost Pirates
 
-- [[High Roost Pirates]]
+- [[World/Factions/High Roost Pirates/index|High Roost Pirates]]
 - [[Jack S. Parrow]]
 - [[Tusk]]
 
 
 ### Braveheart Pirates
 
-- [[Braveheart Pirates]]
+- [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]
 - [[Crunch]]
 - [[Facade]]
 - [[Homunculus Servant]]
@@ -192,7 +192,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Brandy Guiseppi]]
 - [[Gin Guiseppi]]
-- [[Guiseppi Family]]
+- [[World/Factions/Guiseppi Family/index|Guiseppi Family]]
 - [[Midori]]
 - [[Rhum Guiseppi]]
 - [[Rum Guiseppi]]
@@ -234,7 +234,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Silas]]
 - [[Sora]]
 - [[Tyrell]]
-- [[Unaffiliated]]
+- [[World/Factions/Unaffiliated/index|Unaffiliated]]
 - [[Vera]]
 
 
@@ -242,7 +242,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ## Monster Manual
 
-**Campaign creatures and NPC stat blocks** — live Foundry sheets via [[Monster Manual|Monster Manual index]].
+**Campaign creatures and NPC stat blocks** — live Foundry sheets via [[Monster Manual/index|Monster Manual index]].
 
 - [[Aberrant Abomination]]
 - [[Arena Lion]]
@@ -278,7 +278,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Mafia Grunt]]
 - [[Mechanical Copy]]
 - [[Mechanical Factory Arm]]
-- [[Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 - [[Palm-Covered Creature]]
 - [[Panther]]
 - [[Pump-Up Pirate]]
@@ -306,7 +306,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ## Devil Fruits
 
-**Campaign devil fruit registry** — image, power, and current owner. Index: [[Devil Fruits|Devil Fruits]].
+**Campaign devil fruit registry** — image, power, and current owner. Index: [[Devil Fruits/index|Devil Fruits]].
 
 | Note | owner | status |
 | --- | --- | --- |
@@ -359,20 +359,20 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **Islands, regions, and locations**
 
-- [[World]]
+- [[World/index|World]]
 
 
 ---
 
 ## Timeline
 
-**In-world chronology** (events, newspapers, and backstory). Full index: [[Timeline|Timeline]].
+**In-world chronology** (events, newspapers, and backstory). Full index: [[Timeline/index|Timeline]].
 
 ---
 
 ## Newspapers
 
-**In-fiction headlines and editions.** Full chronology: [[Timeline|Timeline]].
+**In-fiction headlines and editions.** Full chronology: [[Timeline/index|Timeline]].
 
 | Note | in_world_label | publication | status |
 | --- | --- | --- | --- |
@@ -393,7 +393,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 **One Piece D&D reference** (DM Guide + Player's Guide, converted from PDFs)
 
-- [[Sourcebook]]
+- [[Sourcebook/index|Sourcebook]]
 
 
 ---
@@ -465,10 +465,10 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ## Transcripts
 
-**Episode transcripts** (broadcast/recording unit). Index: [[Transcripts|Transcripts]].
+**Episode transcripts** (broadcast/recording unit). Index: [[Transcripts/index|Transcripts]].
 
 ---
 
 ## Journals
 
-**In-character or between-session journal entries.** Index: [[Journals|Journals]].
+**In-character or between-session journal entries.** Index: [[Journals/index|Journals]].

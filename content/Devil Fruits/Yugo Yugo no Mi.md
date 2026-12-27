@@ -15,7 +15,7 @@ attunement: none
 | | |
 | --- | --- |
 | **Owner** | [[Ronan]] (now part of [[Vireth]]) |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 

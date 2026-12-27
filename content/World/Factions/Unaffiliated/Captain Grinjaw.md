@@ -2,7 +2,7 @@
 publish: true
 tags: [actor, pirate]
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 status: draft
 ---
 

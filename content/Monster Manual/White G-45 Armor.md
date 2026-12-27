@@ -17,13 +17,13 @@ Tall armour with blue eyes and a faceless pilot who is not a normal person. Wrec
 
 - [[Session 021 — House of Justice|Session 21]]
 - [[Session 022 — The Missing Piece|Session 22]]
-- [[Session 040 — My Foe|Session 40]] — a similar model drops on [[West Town]] in pods, in numbers. It flies, punches and fires beams, and a badly damaged one beeps, turns red and implodes. Pulling the power cell shuts it down. Inside are missing [[Blackhand]] crew with burnt, melted faces: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others.
+- [[Session 040 — My Foe|Session 40]] — a similar model drops on [[West Town]] in pods, in numbers. It flies, punches and fires beams, and a badly damaged one beeps, turns red and implodes. Pulling the power cell shuts it down. Inside are missing [[World/Factions/Blackhand/index|Blackhand]] crew with burnt, melted faces: [[Heinz]], [[Vinegar]], [[John (Blackhand)|John]] and others.
 - [[Session 041 — Impossible Odds|Session 41]] — one shoots a dart of black liquid at [[Ju Lee Caneheart|Julie]]. On [[Dr Nikolai Tesla|Nikolai]]'s order ("Protocol C") the suits in [[West Town]] blow up without a trace; [[Luu|Lou]] destroys the last ones in the air.
 - [[Session 042 — A Somber Retreat|Session 42]] — an arm that fell on the crew's deck becomes [[Matthew -The Jack- Burgess|Jack]]'s new right arm. It is made of [[Seastone and Seastone Items|seaprism stone]].
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

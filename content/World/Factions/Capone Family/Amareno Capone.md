@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Capone Family]]"
+faction: "[[World/Factions/Capone Family/index|Capone Family]]"
 status: draft
 publish: true
 sources:
@@ -16,7 +16,7 @@ Current boss of the Capone Family, and a cook.
 
 ## Role
 
-Current boss of the [[Capone Family]]; part of the West Blue assault party.
+Current boss of the [[World/Factions/Capone Family/index|Capone Family]]; part of the West Blue assault party.
 
 Workshop stat spec (build template, not the live sheet): Brawler (Sword Sage) 15, CR 12; Cook background — `op5e/dev/generate-foundry-actor/specs/amareno-spec.json`.
 
@@ -38,7 +38,7 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 
 ## Episode 40
 
-- [[Lorenzo Capone]]'s son. Cooks behind the bar in [[West Town]] with scars all over his arms and means to execute the [[Guiseppi Family|Giuseppes]] after their meal. Never wanted the family business or bloodshed, says [[Salvatore]] ([[Session 039 — Paint it Black|Episode 40]]).
+- [[Lorenzo Capone]]'s son. Cooks behind the bar in [[West Town]] with scars all over his arms and means to execute the [[World/Factions/Guiseppi Family/index|Giuseppes]] after their meal. Never wanted the family business or bloodshed, says [[Salvatore]] ([[Session 039 — Paint it Black|Episode 40]]).
 - Sees the recording and insists that [[Rhum Guiseppi|Rhum]] must die, controlled or not, but has the crew healed and hears more about [[Simon The One Armed Tyrant|Simon]] ([[Session 039 — Paint it Black|Episode 40]]).
 - When [[Io]] arrives he cuts [[Zim]] loose, lets the Giuseppes go and apologises to the crew and to [[Matthew -The Jack- Burgess|Jack]]. Says this is the Capones' fight, and wants someone's head ([[Session 039 — Paint it Black|Episode 40]]).
 
@@ -57,5 +57,5 @@ Took over after [[Lorenzo Capone]] was attacked ([[Session 034 — Linus' Hunch|
 
 ## Related
 
-- [[Capone Family]]
+- [[World/Factions/Capone Family/index|Capone Family]]
 - [[Timeline/Undated/[Event] Capone Invasion — Time Skip]]

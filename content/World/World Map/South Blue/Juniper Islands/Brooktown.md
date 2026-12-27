@@ -8,7 +8,7 @@ sources:
 
 # Brooktown
 
-Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, with torches and mining tools but no one inside, sent [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]] there; see [[Brooktown Cave]].
+Island in the [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]] to the north. A newly found cave at its edge, with torches and mining tools but no one inside, sent [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]] there; see [[Brooktown Cave]].
 
 ## Episode 27
 

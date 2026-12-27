@@ -21,7 +21,7 @@ aliases:
 
 - [[Kyle Sollen|Kyle]]'s riddles were a code: **belief, promise, trust**. Nobody understands it until he shouts it out.
 - [[Andrew Crowe]] has hired one more bodyguard, [[Jin Arashida|Jin]]. When the fight reaches his box, Crowe gives the order to **"unleash the beast"**.
-- A dragon with crystals on its back breaks out of the arena floor. It wants the [[Rings of Aegir|rings]]. Under the crystals, grown into its chest, is [[Kanto]] of the [[Shadow Guild]].
+- A dragon with crystals on its back breaks out of the arena floor. It wants the [[Rings of Aegir|rings]]. Under the crystals, grown into its chest, is [[Kanto]] of the [[World/Factions/Shadow Guild/index|Shadow Guild]].
 - [[Baptiste]] tears Kanto out of the dragon and pushes it down its own hole before it explodes. **Kanto is dead**, killed by Baptiste.
 - **Andrew Crowe is dead**, buried under the rubble.
 - Kyle owes the crew 100 million from the bet and cannot pay. [[Delroth Halward]] says that Crowe's money comes back the next day, on a ship with a battalion of Marines.

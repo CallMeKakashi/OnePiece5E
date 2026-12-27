@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -10,7 +10,7 @@ sources:
 
 ## Description
 
-**Four-Armed Crusher Jahera** — first mate of the [[Spider Nest Pirates]].
+**Four-Armed Crusher Jahera** — first mate of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]].
 
 ## Role
 

@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Sand Rats]]"
+faction: "[[World/Factions/Sand Rats/index|Sand Rats]]"
 status: draft
 publish: true
 aliases:
@@ -18,7 +18,7 @@ Human (Alabastan), male, late 30s, neutral good (reformed). Tall and lean with s
 
 ## Role
 
-Leader of the [[Sand Rats]], who free slaves smuggled out of Alabasta. Mentor to [[Tariq Solen]].
+Leader of the [[World/Factions/Sand Rats/index|Sand Rats]], who free slaves smuggled out of Alabasta. Mentor to [[Tariq Solen]].
 
 ## Personal Quests
 
@@ -30,14 +30,14 @@ Khael guarded Alabasta's royal caravans, then smuggled slaves to foreign merchan
 
 ## Episode 20
 
-- Raids the chili plantations on [[Freefield]], which hide smuggled slaves behind a spice trade. The crew, guarding [[Rashid al-Saffar]]'s plantation, first moves against him, then learns from the captives that Rashid is a slave trader ([[Session 020 — Price of Freedom Part 1|Part 1]]).
-- Fights the [[Sharkfin Pirates]] alongside the crew, then takes the freed captives away. The crew takes no bounty; no favour is owed ([[Session 020 — Price of Freedom Part 2|Part 2]]).
+- Raids the chili plantations on [[World/World Map/Grand Line/Freefield/index|Freefield]], which hide smuggled slaves behind a spice trade. The crew, guarding [[Rashid al-Saffar]]'s plantation, first moves against him, then learns from the captives that Rashid is a slave trader ([[Session 020 — Price of Freedom Part 1|Part 1]]).
+- Fights the [[World/Factions/Sharkfin Pirates/index|Sharkfin Pirates]] alongside the crew, then takes the freed captives away. The crew takes no bounty; no favour is owed ([[Session 020 — Price of Freedom Part 2|Part 2]]).
 - Talked round by the crew, who offer help and agree to get the captives off the island; he stabs Joe Mitch in the back as Baptiste kills him ([[Session 020 — Price of Freedom Part 2|Episode 20]]).
 
 ## Related
 
-- [[Sand Rats]]
-- [[Freefield]]
+- [[World/Factions/Sand Rats/index|Sand Rats]]
+- [[World/World Map/Grand Line/Freefield/index|Freefield]]
 
 ## Foundry build (bb-rehearsal, 2026-10-10)
 

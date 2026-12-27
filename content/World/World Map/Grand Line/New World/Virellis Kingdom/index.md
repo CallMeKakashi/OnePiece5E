@@ -5,11 +5,11 @@ sources:
   - "World/World Map/Islands.md"
   - "Timeline/1476/1476-01moon [Backstory] The Birth of the Motley Crew.md"
 related_world:
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "Aralia Cindross"
   - "Captain Briggs"
   - "[[Dr Nikolai Tesla]]"
-  - "[[Mugen Industries]]"
+  - "[[World/Factions/Mugen Industries/index|Mugen Industries]]"
 ---
 
 # Virellis Kingdom
@@ -29,7 +29,7 @@ related_world:
 
 - Known: Aralia Cindross is/was a princess; the kingdom was usurped by her younger brother (1476 era).
 - **Current ruler**: **Micheal Cindross**.
-- **Usurping younger brother**: **Cecil Cindross**. Possessed through a single [[Rings of Aegir|Ring of Aegir]] by the rings' patron (Aegir). The [[Sixfold]] believe they killed him; Serica: "the king just had that ring and then he started acting differently… it wasn't the king, it was the king's youngest son that took over." His throne room replayed as [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]]'s nightmare in [[Session 010 — Sea of Nightmares|Episode 10]].
+- **Usurping younger brother**: **Cecil Cindross**. Possessed through a single [[Rings of Aegir|Ring of Aegir]] by the rings' patron (Aegir). The [[World/Factions/Sixfold/index|Sixfold]] believe they killed him; Serica: "the king just had that ring and then he started acting differently… it wasn't the king, it was the king's youngest son that took over." His throne room replayed as [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]]'s nightmare in [[Session 010 — Sea of Nightmares|Episode 10]].
 - **Resistance leader (elder brother)**: **Micheal Cindross**.
 
 ## Culture
@@ -44,7 +44,7 @@ related_world:
 
 - **Cindross dynasty**: split loyalties between the ruling court and the usurper/resistance conflict.
 - Related threads:
-  - [[Sixfold]] involvement in the “Virellis incident” (see [[Timeline/Dates]]).
+  - [[World/Factions/Sixfold/index|Sixfold]] involvement in the “Virellis incident” (see [[Timeline/Dates]]).
   - Sixfold were on Virellis because it is the home island of one of their crew members.
 
 ## Hazards

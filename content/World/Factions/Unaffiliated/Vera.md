@@ -15,7 +15,7 @@ One of the [[Omen Sisters]]. Resembles Kira, a girl [[Baptiste]] and Kalla met o
 
 ## Role
 
-Appeared briefly to [[Baptiste]] on [[Decibella Kingdom]], seemed to know him, and vanished in front of him. The crew freed her when guards were dragging her through the dirt; she left. Her purpose there is unknown.
+Appeared briefly to [[Baptiste]] on [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]], seemed to know him, and vanished in front of him. The crew freed her when guards were dragging her through the dirt; she left. Her purpose there is unknown.
 
 ## Personal Quests
 
@@ -33,4 +33,4 @@ Nothing established in play.
 ## Related
 
 - [[Omen Sisters]]
-- [[Decibella Revolutionary]]
+- [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]

@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[[Backstory] Simon — The Spider's Nest]]"
 related_world:
-  - "[[Spider Nest Pirates]]"
+  - "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
   - "[[Simon The One Armed Tyrant]]"
   - "[[Zara Tideborn]]"
   - "[[Ben]]"

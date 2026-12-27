@@ -15,7 +15,7 @@ attunement: none
 | | |
 | --- | --- |
 | **Owner** | [[Liz]] (from [[Elise|Sister Elise]]) |
-| **Registry** | [[Devil Fruits]] |
+| **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ## Description
 

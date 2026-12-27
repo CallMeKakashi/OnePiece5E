@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 05 - Midnight Chainbreak]]"
 related_world:
-  - "[[Spirit Cliff]]"
+  - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World Government Bank]]"
   - "[[The Black Ledger of Director Delroth Halward]]"
   - "[[🦾 Saplea D. Isla — “Dreadnaught”]]"
@@ -16,7 +16,7 @@ related_world:
   - "[[Bramble]]"
   - "[[Serica Corven]]"
   - "[[Veyl Corven]]"
-  - "[[Sixfold]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
   - "[[Calder Voss]]"
   - "[[Delroth Halward]]"
 related_events:
@@ -27,7 +27,7 @@ related_events:
 
 # Shackles Broken
 
-Midnight **[[World Government Bank]]** raid and street battle at [[Spirit Cliff]] (Episode 5). Continues from [[Timeline/Undated/[Event] Masquerade]].
+Midnight **[[World Government Bank]]** raid and street battle at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (Episode 5). Continues from [[Timeline/Undated/[Event] Masquerade]].
 
 ## Beats
 

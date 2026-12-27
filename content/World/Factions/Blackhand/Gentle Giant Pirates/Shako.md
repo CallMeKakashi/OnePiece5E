@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Gentle Giant Pirates]]"
+faction: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 status: draft
 publish: true
 sources:
@@ -19,7 +19,7 @@ A mantis shrimp fishman — brilliant multicolored carapace inherited from his m
 
 ## Role
 
-Shipwright of the [[Gentle Giant Pirates]], a unit of the [[Blackhand]]. Recruited by [[Renzo]] from underground fighting pits and freed from his contract with the promoter **Boro**. Builds and maintains ships for the crew; carries ship tools at his side and fists that could shatter steel.
+Shipwright of the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]], a unit of the [[World/Factions/Blackhand/index|Blackhand]]. Recruited by [[Renzo]] from underground fighting pits and freed from his contract with the promoter **Boro**. Builds and maintains ships for the crew; carries ship tools at his side and fists that could shatter steel.
 
 ## Personal Quests
 

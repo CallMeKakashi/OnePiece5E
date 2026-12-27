@@ -7,7 +7,7 @@ sources:
 
 # Russo Family
 
-One of the five mafia families of the West Blue; part of the assault party alongside the [[Capone Family]].
+One of the five mafia families of the West Blue; part of the assault party alongside the [[World/Factions/Capone Family/index|Capone Family]].
 
 ## Members
 
@@ -15,4 +15,4 @@ One of the five mafia families of the West Blue; part of the assault party along
 
 ## Related
 
-- [[Capone Family]] · [[Donatelli Family]] · [[Marlon Family]] · [[Moulan Family]]
+- [[World/Factions/Capone Family/index|Capone Family]] · [[World/Factions/Donatelli Family/index|Donatelli Family]] · [[World/Factions/Marlon Family/index|Marlon Family]] · [[World/Factions/Moulan Family/index|Moulan Family]]

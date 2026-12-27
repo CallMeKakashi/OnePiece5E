@@ -6,16 +6,16 @@ sources:
   - "Joker Intro.md (root story file, filed here)"
 related_world:
   - "[[The Joker]]"
-  - "[[Shadow Guild]]"
-  - "[[Sixfold]]"
-  - "[[Royal Flush Gang]]"
+  - "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
+  - "[[World/Factions/Sixfold/index|Sixfold]]"
+  - "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
 related_events:
   - "[[Timeline/Undated/[Event] Capone Invasion — Time Skip]]"
 ---
 
 # Joker — Man in Red
 
-[[The Joker]], as "Number One" of the [[Shadow Guild]], hears that the [[Sixfold]] gutted one of the guild's bases, massacres a South Blue arms market, and recruits freed tribesmen to sail him to the Juniper Islands. Originally the root note `Joker Intro.md`.
+[[The Joker]], as "Number One" of the [[World/Factions/Shadow Guild/index|Shadow Guild]], hears that the [[World/Factions/Sixfold/index|Sixfold]] gutted one of the guild's bases, massacres a South Blue arms market, and recruits freed tribesmen to sail him to the Juniper Islands. Originally the root note `Joker Intro.md`.
 
 ---
 

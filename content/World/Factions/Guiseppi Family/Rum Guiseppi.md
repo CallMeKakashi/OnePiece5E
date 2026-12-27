@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Guiseppi Family]]"
+faction: "[[World/Factions/Guiseppi Family/index|Guiseppi Family]]"
 status: draft
 publish: true
 sources:
@@ -14,7 +14,7 @@ Head of the Guiseppi Family, who wears a fur coat and purple jacket.
 
 ## Role
 
-Current boss of the [[Guiseppi Family]].
+Current boss of the [[World/Factions/Guiseppi Family/index|Guiseppi Family]].
 
 During the Capone invasion he openly distrusted [[Zim]] ("Sato"), but set old grievances aside because the family could not afford to lose another ally while [[Mira the Unbreakable|Mira]] held York Town ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 

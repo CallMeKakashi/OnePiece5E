@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Spider Nest Pirates]]"
+faction: "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
 status: draft
 publish: true
 sources:
@@ -21,7 +21,7 @@ foundry_live_slug: "mikey"
 
 ## Role
 
-Muscle of the [[Spider Nest Pirates]]. Follows [[Daniel]] loyally.
+Muscle of the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]. Follows [[Daniel]] loyally.
 
 ## Personal Quests
 
@@ -33,7 +33,7 @@ In [[Timeline/Undated/[Backstory] Spider Nest — The Nine Little Spiders|the sp
 
 ## Session 005.5
 
-- Part of the Spider ambush on [[Callisto]]; fights [[Veyl Corven]] and [[Serica Corven]] and is beaten ([[Session 005.5 — Callisto]]).
+- Part of the Spider ambush on [[World/World Map/Grand Line/Callisto/index|Callisto]]; fights [[Veyl Corven]] and [[Serica Corven]] and is beaten ([[Session 005.5 — Callisto]]).
 
 ## Episode 6
 

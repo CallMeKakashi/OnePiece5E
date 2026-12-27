@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Gentle Giant Pirates]]"
+faction: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 status: draft
 publish: true
 aliases:
@@ -16,7 +16,7 @@ foundry_live_slug: "dravos"
 
 ## Description
 
-**Dravos "The Mole"** — navigator for the [[Gentle Giant Pirates]]; later sails with the [[Lunarfolds]].
+**Dravos "The Mole"** — navigator for the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]; later sails with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]].
 
 ## Role
 
@@ -75,7 +75,7 @@ Brother of [[Droven Calligos]].
 
 ## Related
 
-- [[Gentle Giant Pirates]]
+- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]
 - [[Droven Calligos]]
 - [[Linus Marrow]]
 

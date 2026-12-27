@@ -2,14 +2,14 @@
 type: actor
 status: draft
 publish: true
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 ---
 
 # Lenny
 
 ## Description
 
-The [[West Town]] sheriff and brother of [[Kenny]]. Freed by the crew from the [[Capone Family|Capones]]' hostage boat, Lenny asks them to save his brother.
+The [[West Town]] sheriff and brother of [[Kenny]]. Freed by the crew from the [[World/Factions/Capone Family/index|Capones]]' hostage boat, Lenny asks them to save his brother.
 
 ## Role
 

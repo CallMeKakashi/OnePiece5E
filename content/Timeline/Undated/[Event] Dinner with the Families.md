@@ -24,7 +24,7 @@ related_world:
   - "[[Bessy Jr]]"
   - "[[Cade Tigor Cooper]]"
   - "[[Zim]]"
-  - "[[Royal Flush Gang]]"
+  - "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
   - "[[Nerolo Donatelli]]"
   - "[[Ribes Donatelli]]"
   - "[[Cedro Moulan]]"
@@ -46,7 +46,7 @@ related_events:
 
 1. **Two deadlines** — Simon gives the crew four months to gather its allies and one month to reach [[Krake's Maw]] for [[🎶 Red — “The Songbird of the Black Comet”|Red]]. The [[Rings of Aegir|rings]] pull [[Baptiste]] down. Simon leaves on a ship that disappears, with [[Zara Tideborn|Zara]] and [[Chloe]].
 2. **Deathlike sleep** — The child who travels with [[Cline The Plague|Cline]] puts [[Mira the Unbreakable|Mira]] and [[Goro]] to sleep, without breath or pulse.
-3. **The *Omerta*** — [[Zim]], the [[Royal Flush Gang]] and the mafia families arrive. Baptiste breaks up their quarrel.
+3. **The *Omerta*** — [[Zim]], the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]] and the mafia families arrive. Baptiste breaks up their quarrel.
 4. **Dinner** — [[Roma]] cooks for everybody. [[Cedro Moulan|Cedro]] asks Baptiste a favour, [[Nerolo Donatelli|Nerolo]] gives [[B.O.B]] a polearm handle and a glove, and [[Matthew -The Jack- Burgess|Jack]] gets Graf's cloak.
 5. **Sea monster** — The crew kills it together.
 

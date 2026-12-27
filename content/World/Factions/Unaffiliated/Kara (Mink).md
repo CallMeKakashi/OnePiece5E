@@ -4,7 +4,7 @@ status: draft
 publish: true
 sources:
   - "[[Episode 31 - A walk through the town]]"
-faction: "[[Unaffiliated]]"
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 ---
 
 # Kara (Mink)

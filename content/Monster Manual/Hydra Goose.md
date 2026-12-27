@@ -40,7 +40,7 @@ Multi-headed goose horror (session outline: "White Maw Hydra-Goose"). CR 5 contr
 - [[FarmBull]] · [[FarmPig]] — same West Town fight
 - [[Ashscale Basilisk]] · [[Carrion Vulture]] · [[Cave Render]] — other Juniper threats
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)
 
 *Last synced: 2026-06-02 07:50 UTC*

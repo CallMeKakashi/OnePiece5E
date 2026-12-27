@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unknown]]"
+faction: "[[World/Factions/Unknown/index|Unknown]]"
 status: draft
 publish: true
 sources:
@@ -38,5 +38,5 @@ Nothing established in play.
 
 ## Related
 
-- [[Cline The Plague]] · [[Unknown]]
+- [[Cline The Plague]] · [[World/Factions/Unknown/index|Unknown]]
 - Separate existing notes: [[Luna Bass]], [[Luna Coda]] (Foundry statblocks; any relation to this Luna is unknown).

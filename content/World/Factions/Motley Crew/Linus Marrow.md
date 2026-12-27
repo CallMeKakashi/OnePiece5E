@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Motley Crew]]"
+faction: "[[World/Factions/Motley Crew/index|Motley Crew]]"
 status: draft
 publish: true
 aliases:
@@ -28,17 +28,17 @@ Doctor with a phase ability (can pass through solid matter). Travels with the cr
 
 ## Role
 
-Doctor and founding member of the [[Motley Crew]]. Former [[Sixfold]] member. Sent [[Veyl Corven]] and [[Serica Corven]] to observe the crew at Spirit Cliff. Devil Fruit: [[Phezu Phezu no Mi]].
+Doctor and founding member of the [[World/Factions/Motley Crew/index|Motley Crew]]. Former [[World/Factions/Sixfold/index|Sixfold]] member. Sent [[Veyl Corven]] and [[Serica Corven]] to observe the crew at Spirit Cliff. Devil Fruit: [[Phezu Phezu no Mi]].
 
 ## Personal Quests
 
-- Navigating loyalties between the crew and [[Sixfold]]
+- Navigating loyalties between the crew and [[World/Factions/Sixfold/index|Sixfold]]
 - Connection to [[Mira the Unbreakable|Mira]] and the Armada
 - Involvement in the Zim rescue and serum intel threads
 
 ## Backstory
 
-Former **Germa 66** understudy under **[[Dr Nikolai Tesla]]** (before Nikolai joined Briggs / Mugen). Former member of the [[Sixfold]]; tied to the organization's leadership through [[Mira the Unbreakable|Mira]]. Now traveling with the crew as their doctor, ordered by Mira to stay away from Sixfold business at [[Spirit Cliff]].
+Former **Germa 66** understudy under **[[Dr Nikolai Tesla]]** (before Nikolai joined Briggs / Mugen). Former member of the [[World/Factions/Sixfold/index|Sixfold]]; tied to the organization's leadership through [[Mira the Unbreakable|Mira]]. Now traveling with the crew as their doctor, ordered by Mira to stay away from Sixfold business at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]].
 
 His own telling of the founding crew: [[[Backstory] Linus — The Motley Crew]].
 
@@ -50,7 +50,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episode 2
 
-- Met at the inn on [[Ambercrest]]; boards the ship.
+- Met at the inn on [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]; boards the ship.
 - Combat support (healing); cleans sea-king gore from the deck via phase ability.
 - Den Den Mushi: Mira warns him off involving the crew in Sixfold affairs.
 - Takes a Sea King blood sample to test for poison; result pending ([[Session 002 — Stormwings of Ambercrest|Episode 2]]).
@@ -65,11 +65,11 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Episode 4
 
 - Examines the [[Rings of Aegir|black ring]] from [[Kirro King]]'s hideout; shares partial lore (scriptures, a Blackhand contact) and raises questions about Kirro's missing ship and crew ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
-- Warns that hybrids at worst "die at birth"; the armour belonged to his friend, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s father. Sent [[Blackhand]] a copy of the ring scriptures [[Vireth]] and [[Liz]] found, asks Saplea to hold the ring, and is at odds with [[Veyl Corven|Veyl]] over trusting the crew with it ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Warns that hybrids at worst "die at birth"; the armour belonged to his friend, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s father. Sent [[World/Factions/Blackhand/index|Blackhand]] a copy of the ring scriptures [[Vireth]] and [[Liz]] found, asks Saplea to hold the ring, and is at odds with [[Veyl Corven|Veyl]] over trusting the crew with it ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
-- Steps into the street/rooftop clash at [[Spirit Cliff]] and burns the deed cache in the [[World Government Bank]], changing what everyone is fighting for ([[Session 005 — Midnight Chainbreak|Episode 5]]).
+- Steps into the street/rooftop clash at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] and burns the deed cache in the [[World Government Bank]], changing what everyone is fighting for ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 - Is confronted by [[Delroth Halward|Halward]] over the burned deeds ([[Session 005 — Midnight Chainbreak|Episode 5]]).
 
 ## Episode 9
@@ -142,7 +142,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episode 46
 
-- Puts cuffs of [[Seastone and Seastone Items|seaprism stone]] on [[Cline The Plague|Cline]]. Hears from [[Baptiste]] that Cline is the vessel, and tells him about [[Cecil Cindross]] and the one ring on [[Virellis Kingdom|Virellis]]. Will look into [[Kaen Solaris]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Puts cuffs of [[Seastone and Seastone Items|seaprism stone]] on [[Cline The Plague|Cline]]. Hears from [[Baptiste]] that Cline is the vessel, and tells him about [[Cecil Cindross]] and the one ring on [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]]. Will look into [[Kaen Solaris]] ([[Session 045 — Shatter the Dome|Episode 46]]).
 - Finds Sea King venom in the fluid from [[Ju Lee Caneheart|Julie]]'s wound. Is to protect the ship with [[Cade Tigor Cooper|Cade]] and watch for a flame in the sky ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Episode 49
@@ -152,9 +152,9 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Related
 
 - [[Dr Nikolai Tesla]]
-- [[Sixfold]]
+- [[World/Factions/Sixfold/index|Sixfold]]
 - [[🦾 Saplea D. Isla — “Dreadnaught”]]
-- [[Spirit Cliff]]
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 
 ## Live sheet (Foundry)
 

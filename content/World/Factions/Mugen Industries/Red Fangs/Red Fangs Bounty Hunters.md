@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Red Fangs]]"
+faction: "[[World/Factions/Mugen Industries/Red Fangs/index|Red Fangs]]"
 status: draft
 publish: true
 ---

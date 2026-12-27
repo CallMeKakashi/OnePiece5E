@@ -33,7 +33,7 @@ Ecology tier above **[[Ravine Scylla|Ravine Scyllas]]** and **[[River Serpent|Ri
 - [[Ravine Scylla]] · [[Ashscale Basilisk]] · [[Lamprey Horror]] · [[Crystalback Scorpion]] · [[Carrion Vulture]] — Brook Town ravine ecology
 - [[Matthew -The Jack- Burgess]] · [[B.O.B]] · [[Daniel]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session Prep - The Light Beyond the Horizon|Session 28]]
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Adult
 

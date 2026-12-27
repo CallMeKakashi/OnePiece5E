@@ -15,7 +15,7 @@ related_events:
 
 # Price of Freedom (Part 2)
 
-The Sharkfin Pirates kill Rashid al-Saffar on [[Freefield]] and the crew and [[Khael Dhamar]] fight them (Episode 20 part 2).
+The Sharkfin Pirates kill Rashid al-Saffar on [[World/World Map/Grand Line/Freefield/index|Freefield]] and the crew and [[Khael Dhamar]] fight them (Episode 20 part 2).
 
 ## Beats
 

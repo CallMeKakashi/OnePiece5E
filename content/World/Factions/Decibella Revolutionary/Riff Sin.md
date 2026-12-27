@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Decibella Revolutionary]]"
+faction: "[[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]"
 status: draft
 publish: true
 sources:
@@ -20,7 +20,7 @@ A young man with red messy hair, leather vest, and a red scarf. He holds a guita
 
 ## Role
 
-Rebel fighter in the [[Decibella Revolutionary]], leads the [[Cadence]] cell. Cousin of [[Synth]], a member of the [[Soundless 5]].
+Rebel fighter in the [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]], leads the [[Cadence]] cell. Cousin of [[Synth]], a member of the [[World/Factions/Soundless 5/index|Soundless 5]].
 
 ## Personal Quests
 

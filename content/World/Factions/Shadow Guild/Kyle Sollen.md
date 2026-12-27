@@ -2,7 +2,7 @@
 publish: true
 tags: [actor]
 type: actor
-faction: "[[Shadow Guild]]"
+faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 status: draft
 ---
 

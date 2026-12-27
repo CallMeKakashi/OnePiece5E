@@ -24,7 +24,7 @@ Possibly the same creature as the [[Ashscale Basilisk]] (same caves, same fight;
 
 ## Related
 
-- [[Monster Manual|Monster Manual]]
+- [[Monster Manual/index|Monster Manual]]
 
 ## Stat block
 

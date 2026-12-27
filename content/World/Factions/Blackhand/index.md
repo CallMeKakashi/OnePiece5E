@@ -30,7 +30,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 
 ## Lunarfolds
 
-→ *Main article: [[Lunarfolds]]*
+→ *Main article: [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]*
 
 - [[Roma]] — cook, wolf mink
 - [[Baptiste]] — Lunarian fighter
@@ -41,7 +41,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 
 ## Braveheart Pirates (4th Fleet sub-crew)
 
-→ *Main article: [[Braveheart Pirates]]*
+→ *Main article: [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]*
 
 - [[Mira the Unbreakable]] — captain / 4th Fleet commander
 - [[Tray]], [[Thompson Caneheart]], [[Ju Lee Caneheart]], [[Malak Samum]], [[Facade]]
@@ -54,7 +54,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 
 ## Gentle Giant Pirates (unit)
 
-→ *Main article: [[Gentle Giant Pirates]]*
+→ *Main article: [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]*
 
 - [[Kalla of Shandia]] — scholar, Skypiean
 - [[Shako]] — mantis shrimp fishman, shipwright
@@ -68,7 +68,7 @@ Pirate organization led by **[[Blackhand Cane]]** — see [[Blackhand (Cyber)]] 
 
 ## Related
 
-- [[Sixfold]] — Spirit Cliff collusion
-- [[Spirit Cliff]] — treasury raid
-- [[Ambercrest]] — early East Blue incident
+- [[World/Factions/Sixfold/index|Sixfold]] — Spirit Cliff collusion
+- [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] — treasury raid
+- [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] — early East Blue incident
 - Split backstory (Old Notes `Baptiste.md`): [[[Backstory] Elizabeth Marrow — mortuary escape]], [[[Backstory] Blackhand Cane — Raid Kingdom]]; PC arc in [[World/Factions/Blackhand/Lunarfolds/Baptiste|Baptiste]]

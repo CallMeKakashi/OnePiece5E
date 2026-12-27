@@ -5,7 +5,7 @@ status: draft
 sources:
   - "[[Episode 18 - Gentle Giant Pirates]]"
 related_world:
-  - "[[Decibella Kingdom]]"
+  - "[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]"
   - "[[Malphas]]"
   - "[[Roma]]"
   - "[[Baptiste]]"

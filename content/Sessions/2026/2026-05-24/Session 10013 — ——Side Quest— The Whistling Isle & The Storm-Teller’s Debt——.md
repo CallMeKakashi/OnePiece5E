@@ -18,7 +18,7 @@ aliases:
 ## Cast
 
 - PCs: [[Shako]], [[Kalla of Shandia|Kalla]]
-- [[Wind-Takers]]: [[Gale-Bite Roci]]
+- [[World/Factions/Wind-Takers/index|Wind-Takers]]: [[Gale-Bite Roci]]
 - The Wind Oracle
 
 ## Where/When

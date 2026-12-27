@@ -8,7 +8,7 @@ sources:
 
 # Noosehold
 
-Execution island twinned with [[Lex Imperia]], joined by a bridge (Marine warships line the bridge and the right-hand dock). Cases decided on Lex Imperia end here ("people get hanged here"). Civilian and fishing boats use the left-hand docks. A cathedral stands at the centre of a fountain square, ringed by the mansions of the judges. The Marines are building a gallows platform inside the cathedral for [[Droven Calligos|Droven]]'s execution.
+Execution island twinned with [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]], joined by a bridge (Marine warships line the bridge and the right-hand dock). Cases decided on Lex Imperia end here ("people get hanged here"). Civilian and fishing boats use the left-hand docks. A cathedral stands at the centre of a fountain square, ringed by the mansions of the judges. The Marines are building a gallows platform inside the cathedral for [[Droven Calligos|Droven]]'s execution.
 
 ## Episode 21
 
