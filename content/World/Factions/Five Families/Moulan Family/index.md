@@ -7,7 +7,7 @@ sources:
 
 # Moulan Family
 
-One of the five mafia families of the West Blue; part of the assault party alongside the [[World/Factions/Five Families/Capone Family/index|Capone Family]]. Boss Cedro sat at the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting in the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
+One of the five mafia families of the West Blue; part of the assault party alongside the [[World/Factions/Five Families/Capone Family/index|Capone Family]]. Boss Cedro sat at the [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting in the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 
 ## Members
 

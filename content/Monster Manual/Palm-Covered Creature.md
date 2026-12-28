@@ -11,7 +11,7 @@ publish: true
 
 ## Role
 
-Palm-covered creature with a hollow in its chest; drags [[Thompson Caneheart|Thompson]] off and hangs him in green slime, claws to his neck. Intelligent.
+Palm-covered creature with a hollow in its chest; drags [[Thompson Canehart|Thompson]] off and hangs him in green slime, claws to his neck. Intelligent.
 
 ## Appearances
 

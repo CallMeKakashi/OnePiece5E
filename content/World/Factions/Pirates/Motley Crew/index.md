@@ -20,7 +20,7 @@ Historical pirate crew — the founding group from which several current faction
 - [[Aralia]]
 - [[Cline The Plague]] — now [[World/Factions/Sixfold/index|Sixfold]]
 - [[Calder Voss]] — now [[World/Factions/World Government/Marines/index|Marines]]
-- [[Simon The One Armed Tyrant]] — now [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]] captain
+- [[Simon The One Armed Tyrant]] — now [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]] captain
 - [[Rias Decibel]]
 
 ## Related
@@ -28,4 +28,4 @@ Historical pirate crew — the founding group from which several current faction
 - [[1476-01moon [Backstory] The Birth of the Motley Crew]]
 - [[World/Factions/Sixfold/index|Sixfold]]
 - [[World/Factions/World Government/Marines/index|Marines]]
-- [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]

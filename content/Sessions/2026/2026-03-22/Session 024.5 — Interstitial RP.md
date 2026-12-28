@@ -18,11 +18,11 @@ aliases:
 
 ## TL;DR
 
-- Scenes straight after [[Session 024 — The Friendly Baron|Session 24]]: [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]], [[Thompson Caneheart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
+- Scenes straight after [[Session 024 — The Friendly Baron|Session 24]]: [[The Ace|Ace]] (a woman) briefs [[Matthew -The Jack- Burgess|Jack]] and tells him to ally with the [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]], [[Thompson Canehart|Thompson]] calls [[Baptiste]] for help, and [[Linus Marrow|Linus]] announces he and [[Dravos]] will leave at the next island.
 
 ## Cast
 
-- [[Matthew -The Jack- Burgess|Jack]], [[The Ace]], [[Thompson Caneheart]], [[Mira the Unbreakable|Mira]] (heard), [[Tray]] (heard), [[Linus Marrow]], [[Dravos]], [[Roma]], [[Zim]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]], [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], [[Cassian Valehart]]
+- [[Matthew -The Jack- Burgess|Jack]], [[The Ace]], [[Thompson Canehart]], [[Mira the Unbreakable|Mira]] (heard), [[Tray]] (heard), [[Linus Marrow]], [[Dravos]], [[Roma]], [[Zim]], [[B.O.B]], [[Cade Tigor Cooper|Tigor]], [[🗡️ Goru Yamashita (formerly Goru Valencruz)|Goru]], [[Cassian Valehart]]
 
 ## Where/When
 
@@ -75,7 +75,7 @@ _A few minutes later._
 
 “Starting with the mink, Roma. Not much is known about him. He’s from [[Zou]], the Mink Island.”
 
-“He likes food and cooking. He was a wandering chef for a while, and apparently [[World/Factions/Blackhand/index|Blackhand]] picked him because he liked his food.”
+“He likes food and cooking. He was a wandering chef for a while, and apparently [[World/Factions/Blackhand Pirates/index|Blackhand]] picked him because he liked his food.”
 
 “He has a Human-Human Fruit, model Yeti. He’s been sighted and flagged by the [[World/Factions/World Government/Marines/index|Marines]] a lot, even before he joined the Blackhand Pirates.”
 

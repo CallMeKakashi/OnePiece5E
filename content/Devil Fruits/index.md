@@ -10,7 +10,7 @@ status: draft
 
 - [[Phezu Phezu no Mi]] — Linus Marrow
 - [[Soku Soku no Mi]] — Veyl Corven
-- [[Yuki Yuki no Mi — Model Yeti]] — Roma
+- [[Hito Hito no Mi — Model Yeti]] — Roma
 - [[Uchu Uchu no Mi]] — Baptiste
 - [[Ame Ame no Mi]] — Sora
 - [[Voice Voice Fruit]] — Emperor of Decibella
@@ -30,7 +30,7 @@ status: draft
 - [[Foji Foji no Mi]] — Tray
 - [[Kobu Kobu no Mi]] — Gin Guiseppi
 - [[Kamo Kamo no Mi]] — Vodka Guiseppi
-- [[Peto Peto no Mi]] — Ju Lee Caneheart
+- [[Peto Peto no Mi]] — Ju Lee Canehart
 - [[Shire Shire no Mi]] — Cadence
 - [[Dabu Dabu no Mi]] — Irik Fen
 - [[Fura Fura no Mi]] — Rhythm Echo
@@ -54,6 +54,7 @@ Inventions (non-fruits): Inventions folder.
 | [[Foji Foji no Mi]] | [[Tray]] | canon |
 | [[Fura Fura no Mi]] | [[Rhythm Echo]] | canon |
 | [[Hai Hai no Mi]] | [[Malak Samum]] | canon |
+| [[Hito Hito no Mi — Model Yeti]] | [[Roma]] | canon |
 | [[Ink Ink no Mi]] | [[Rhum Guiseppi]] | canon |
 | [[Kami Kami no Mi]] | Liz | draft |
 | [[Kamo Kamo no Mi]] | [[Vodka Guiseppi]] | canon |
@@ -62,7 +63,7 @@ Inventions (non-fruits): Inventions folder.
 | [[Koru Koru no Mi]] | [[Daniel]] | canon |
 | [[Mera Mera no Mi]] | [[Commander Leon]] | canon |
 | [[Meshi Meshi no Mi]] | [[Blackhand Cane]] | canon |
-| [[Peto Peto no Mi]] | [[Ju Lee Caneheart]] | canon |
+| [[Peto Peto no Mi]] | [[Ju Lee Canehart]] | canon |
 | [[Phezu Phezu no Mi]] | [[Linus Marrow]] | canon |
 | [[Shire Shire no Mi]] | [[Cadence]] | canon |
 | [[Soku Soku no Mi]] | [[Veyl Corven]] | canon |
@@ -75,5 +76,4 @@ Inventions (non-fruits): Inventions folder.
 | [[Voice Voice Fruit]] | Emperor of Decibella (name TBD) | draft |
 | [[Yokai Yokai no Mi]] | [[Simon The One Armed Tyrant]] | canon |
 | [[Yugo Yugo no Mi]] | Ronan | draft |
-| [[Yuki Yuki no Mi — Model Yeti]] | [[Roma]] | canon |
 | [[Zushi Zushi no Mi]] | Astor | draft |

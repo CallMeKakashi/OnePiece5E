@@ -8,7 +8,7 @@ sources:
 related_world:
   - "[[Baptiste]]"
   - "[[Blackhand Cane]]"
-  - "[[World/Factions/Blackhand/index|Blackhand]]"
+  - "[[World/Factions/Blackhand Pirates/index|Blackhand]]"
 related_events:
   - "[[Timeline/Undated/[Event] The Decibel Decree]]"
 ---

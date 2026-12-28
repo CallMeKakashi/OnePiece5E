@@ -8,7 +8,7 @@ publish: true
 
 ## Description
 
-Youngest son of [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] who usurped the throne while [[World/Factions/Aegir/index|Aegir]] possessed him through one of the [[Rings of Aegir]].
+Youngest son of [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] who usurped the throne while [[World/Factions/Aegir/index|Aegir]] possessed him through one of the [[Rings of Aegir]].[REDACTED] He killed Queen [[Aralia]], who had been adopted into the family and trained to rule.
 
 ## Sessions
 

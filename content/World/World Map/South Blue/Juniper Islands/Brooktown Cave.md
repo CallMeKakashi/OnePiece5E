@@ -12,4 +12,4 @@ Cave at the edge of [[Brooktown]], reached by rowboat from [[Yorktown]]. Narrow 
 
 ## Episode 27
 
-- [[Matthew -The Jack- Burgess|Jack]] kills about nine of the crawlers; [[Thompson Caneheart]] is dragged off by the palm-covered creature, hung in slime and freed. Thompson collapses part of the cave to get out ([[Session 027 — Testing Tempers|Episode 27]]).
+- [[Matthew -The Jack- Burgess|Jack]] kills about nine of the crawlers; [[Thompson Canehart]] is dragged off by the palm-covered creature, hung in slime and freed. Thompson collapses part of the cave to get out ([[Session 027 — Testing Tempers|Episode 27]]).

@@ -8,6 +8,10 @@ status: draft
 
 # Captain Grinjaw
 
+## Visuals
+
+![[Attachments/captain_grinjaw-portrait.jpg|Portrait]]
+
 ## Description
 
 A huge, cheerful human with a wide toothy grin, a heavy jaw and a ragged fur-collared coat. He laughs politely and booms. Teeth are painted along the bow of his ship.

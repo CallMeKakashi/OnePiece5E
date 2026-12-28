@@ -9,6 +9,10 @@ sources:
 
 # Judith
 
+## Visuals
+
+![[Attachments/judith-portrait.png|Portrait]]
+
 ## Description
 
 An old woman in white, in armour, with a gun, a shield and a katana.

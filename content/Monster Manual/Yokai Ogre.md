@@ -7,7 +7,7 @@ publish: true
 
 ## Role
 
-Unnamed [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|yokai]]: an ogre with an arm made of arms. Visible only to [[Baptiste]].
+Unnamed [[Monster Manual/Yokai/index|yokai]]: an ogre with an arm made of arms. Visible only to [[Baptiste]].
 
 **Stat block:** not recorded.
 

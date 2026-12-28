@@ -23,4 +23,4 @@ East Blue island: a World Government bank branch and **Marine Base G-45**, comma
 - [[Calder Voss]]
 - [[Commodore Briggs]]
 - [[World/Factions/Sixfold/index|Sixfold]]
-- [[World/Factions/Blackhand/index|Blackhand]]
+- [[World/Factions/Blackhand Pirates/index|Blackhand]]

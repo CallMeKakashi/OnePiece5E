@@ -27,7 +27,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Bessy Jr]]
 - [[Cade Tigor Cooper]]
 - [[Jazmine]]
-- [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]
+- [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]]
 - [[Luu]]
 - [[Malphas]]
 - [[Merlin]]
@@ -35,38 +35,38 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Roma]]
 - [[The First Ship]]
 - [[Zim]]
+- [[🎶 Red — “The Songbird of the Black Comet”]]
+- [[🦾 Saplea D. Isla — “Dreadnaught”]]
 
 
 ### Blackhand
 
 **Pirate organization and associated fleet units.**
 
-- [[Akira]]
-- [[Alice]]
-- [[World/Factions/Blackhand/index|Blackhand]]
-- [[Blackhand (Cyber)]]
 - [[Blackhand Cane]]
-- [[Droven Calligos]]
-- [[Goro]]
+- [[World/Factions/Blackhand Pirates/index|Blackhand Pirates]]
 - [[Heinz]]
 - [[John (Blackhand)]]
-- [[Mira the Unbreakable]]
 - [[Morley]]
 - [[Renzo]]
-- [[Tray]]
 - [[Vinegar]]
-- [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]
-- [[🎶 Red — “The Songbird of the Black Comet”]]
-- [[🦾 Saplea D. Isla — “Dreadnaught”]]
+
+
+#### Red Maw Pirates
+
+- [[Droven Calligos]]
+- [[Goro]]
+- [[World/Factions/Blackhand Pirates/Red Maw Pirates/index|Red Maw Pirates]]
 
 
 #### Gentle Giant Pirates
 
 - [[Dravos]]
-- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]
+- [[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]
 - [[Kalla of Shandia]]
 - [[Shako]]
 - [[Vex]]
+- [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”]]
 
 
 ### Sixfold
@@ -120,31 +120,23 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Decibella Revolutionary
 
 - [[Cadence]]
-- [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]
+- [[World/Factions/Decibella/Decibella Revolutionary/index|Decibella Revolutionary]]
 - [[Riff Sin]]
 - [[Sloan]]
 
 
 ### Spider Nest Pirates
 
-- [[Aburasen]]
 - [[Ben]]
-- [[Byakkōmaru]]
 - [[Chloe]]
 - [[Daniel]]
 - [[Jahera]]
-- [[Kagemegan]]
-- [[Kurohime]]
-- [[Kyōkan]]
 - [[Luka]]
 - [[Maria]]
 - [[Maya]]
 - [[Sarah]]
-- [[Senju Gaki]]
-- [[Shirō Hone-Oni]]
 - [[Simon The One Armed Tyrant]]
-- [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]
-- [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|Yokai]]
+- [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]
 - [[Zara Tideborn]]
 
 
@@ -162,7 +154,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Rhythm Echo]]
 - [[Sephra Anthem]]
 - [[Snickers]]
-- [[World/Factions/Soundless 5/index|Soundless 5]]
+- [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]]
 - [[Synth]]
 - [[Treble]]
 - [[Wheeze]]
@@ -172,9 +164,13 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Hallow]]
 - [[World/Factions/Mugen Industries/index|Mugen Industries]]
-- [[World/Factions/Mugen Industries/Red Fangs/index|Red Fangs]]
-- [[Red Fangs Bounty Hunters]]
 - [[RyeNera]]
+
+
+### Lunarians
+
+- [[Alice]]
+- [[World/Factions/Lunarians/index|Lunarians]]
 
 
 ### High Roost Pirates
@@ -183,15 +179,17 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Jack S. Parrow]]
 
 
-### Braveheart Pirates
+### Bravehart Pirates
 
-- [[World/Factions/Blackhand/Braveheart Pirates/index|Braveheart Pirates]]
+- [[Akira]]
+- [[World/Factions/Blackhand Pirates/Bravehart Pirates/index|Bravehart Pirates]]
 - [[Crunch]]
 - [[Facade]]
-- [[Homunculus Servant]]
-- [[Ju Lee Caneheart]]
+- [[Ju Lee Canehart]]
 - [[Malak Samum]]
-- [[Thompson Caneheart]]
+- [[Mira the Unbreakable]]
+- [[Thompson Canehart]]
+- [[Tray]]
 
 
 ### Guiseppi Family
@@ -210,13 +208,11 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Aegir
 
 - [[World/Factions/Aegir/index|Aegir]]
-- [[Aegir (Control)]]
-- [[Aegir (Dominian)]]
 
 
 ### Bramble & Brothers
 
-- [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]]
+- [[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]]
 
 
 ### Capone Family
@@ -239,9 +235,26 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ### Decibella Houses
 
+- [[Baron Woofer]]
+- [[Bass Tremor]]
+- [[Chuckles]]
+- [[Coda]]
+- [[World/Factions/Decibella/Decibella Houses/index|Decibella Houses]]
+- [[Echo Spy]]
+- [[Giggles]]
 - [[House Anthem]]
 - [[House Echo]]
 - [[House Sin]]
+- [[Lady Soefra Anthem]]
+- [[Mezzo Troop]]
+- [[Rhythm Echo]]
+- [[Sephra Anthem]]
+- [[Snickers]]
+- [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]]
+- [[Synth]]
+- [[Treble]]
+- [[World/Factions/Decibella/Decibella Houses/Tremor/index|Tremor]]
+- [[Wheeze]]
 
 
 ### Donatelli Family
@@ -280,7 +293,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[King]]
 - [[Matthew -The Jack- Burgess]]
 - [[Queen]]
-- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]
+- [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]
 - [[The Ace]]
 - [[The Joker]]
 
@@ -325,12 +338,12 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### Tremor
 
 - [[Bass Tremor]]
-- [[World/Factions/Tremor/index|Tremor]]
+- [[World/Factions/Decibella/Decibella Houses/Tremor/index|Tremor]]
 
 
 ### Underground Fighting Champions
 
-- [[World/Factions/Underground Fighting Champions/index|Underground Fighting Champions]]
+- [[World/Factions/Underworld/Underground Fighting Champions/index|Underground Fighting Champions]]
 - [[Zeff]]
 
 
@@ -344,17 +357,16 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ### Velencruz
 
-- [[Cassian Valehart]]
 - [[Jefferson Talley]]
 - [[Morrow]]
-- [[World/Factions/Velencruz/index|Velencruz]]
+- [[World/Factions/World Noble Families/Velencruz/index|Velencruz]]
 
 
 ### Wind-Takers
 
 - [[Gale-Bite Roci]]
 - [[Wind-Taker Scout]]
-- [[World/Factions/Wind-Takers/index|Wind-Takers]]
+- [[World/Sidequests/Wind-Takers/index|Wind-Takers]]
 
 
 ### W.G. Animal Reserve
@@ -388,6 +400,50 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[World/Factions/Grinjaw Pirates/index|Grinjaw Pirates]]
 
 
+### Decibella
+
+- [[Baron Woofer]]
+- [[Bass Tremor]]
+- [[Cadence]]
+- [[Chuckles]]
+- [[Coda]]
+- [[World/Factions/Decibella/index|Decibella]]
+- [[World/Factions/Decibella/Decibella Houses/index|Decibella Houses]]
+- [[World/Factions/Decibella/Decibella Revolutionary/index|Decibella Revolutionary]]
+- [[Echo Spy]]
+- [[Giggles]]
+- [[House Anthem]]
+- [[House Echo]]
+- [[House Sin]]
+- [[Lady Soefra Anthem]]
+- [[Mezzo Troop]]
+- [[Rhythm Echo]]
+- [[Riff Sin]]
+- [[Sephra Anthem]]
+- [[Sloan]]
+- [[Snickers]]
+- [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]]
+- [[Synth]]
+- [[Treble]]
+- [[World/Factions/Decibella/Decibella Houses/Tremor/index|Tremor]]
+- [[Wheeze]]
+
+
+### Valehart Family
+
+- [[Cassian Valehart]]
+- [[Jean]]
+- [[Judge Valehart]]
+- [[World/Factions/World Noble Families/Valehart Family/index|Valehart Family]]
+
+
+### Underworld
+
+- [[World/Factions/Underworld/Underground Fighting Champions/index|Underground Fighting Champions]]
+- [[World/Factions/Underworld/index|Underworld]]
+- [[Zeff]]
+
+
 ### Unaffiliated
 
 - [[Angelica]]
@@ -396,9 +452,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Jackson Family]]
 - [[Jamie]]
 - [[Jay and May]]
-- [[Jean]]
 - [[Jin Arashida]]
-- [[Judge Valehart]]
 - [[Judith]]
 - [[Kara (Mink)]]
 - [[Kara -Many-Eyes- Kagemi]]
@@ -427,10 +481,12 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 **Campaign creatures and NPC stat blocks** — live Foundry sheets via [[Monster Manual/index|Monster Manual index]].
 
 - [[Aberrant Abomination]]
+- [[Aburasen]]
 - [[Arena Lion]]
 - [[Ashscale Basilisk]]
 - [[Bandit]]
 - [[Berserker]]
+- [[Byakkōmaru]]
 - [[Carrion Stalker]]
 - [[Carrion Vulture]]
 - [[Cave Crawler]]
@@ -454,6 +510,9 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Guard]]
 - [[Hydra Goose]]
 - [[Jumping Cave Fish]]
+- [[Kagemegan]]
+- [[Kurohime]]
+- [[Kyōkan]]
 - [[Lake Tentacle]]
 - [[Lamprey Horror]]
 - [[Lumafang-Dosed Fighter]]
@@ -471,8 +530,10 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[River Serpent]]
 - [[Saber-Toothed Tiger]]
 - [[Sea King]]
+- [[Senju Gaki]]
 - [[Serum Enforcer]]
 - [[Shelled Sea Beast]]
+- [[Shirō Hone-Oni]]
 - [[Smiling Watcher]]
 - [[Stitched Horror]]
 - [[Swarm of Quippers]]
@@ -480,6 +541,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 - [[Westtown Burrower]]
 - [[White G-45 Armor]]
 - [[Wolf]]
+- [[Monster Manual/Yokai/index|Yokai]]
 - [[Yokai Bound Figure]]
 - [[Yokai Ogre]]
 
@@ -501,6 +563,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | [[Foji Foji no Mi]] | [[Tray]] | canon |
 | [[Fura Fura no Mi]] | [[Rhythm Echo]] | canon |
 | [[Hai Hai no Mi]] | [[Malak Samum]] | canon |
+| [[Hito Hito no Mi — Model Yeti]] | [[Roma]] | canon |
 | [[Ink Ink no Mi]] | [[Rhum Guiseppi]] | canon |
 | [[Kami Kami no Mi]] | Liz | draft |
 | [[Kamo Kamo no Mi]] | [[Vodka Guiseppi]] | canon |
@@ -509,7 +572,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | [[Koru Koru no Mi]] | [[Daniel]] | canon |
 | [[Mera Mera no Mi]] | [[Commander Leon]] | canon |
 | [[Meshi Meshi no Mi]] | [[Blackhand Cane]] | canon |
-| [[Peto Peto no Mi]] | [[Ju Lee Caneheart]] | canon |
+| [[Peto Peto no Mi]] | [[Ju Lee Canehart]] | canon |
 | [[Phezu Phezu no Mi]] | [[Linus Marrow]] | canon |
 | [[Shire Shire no Mi]] | [[Cadence]] | canon |
 | [[Soku Soku no Mi]] | [[Veyl Corven]] | canon |
@@ -522,7 +585,6 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 | [[Voice Voice Fruit]] | Emperor of Decibella (name TBD) | draft |
 | [[Yokai Yokai no Mi]] | [[Simon The One Armed Tyrant]] | canon |
 | [[Yugo Yugo no Mi]] | Ronan | draft |
-| [[Yuki Yuki no Mi — Model Yeti]] | [[Roma]] | canon |
 | [[Zushi Zushi no Mi]] | Astor | draft |
 
 
@@ -547,11 +609,9 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 ### World Map
 
 - [[Calm Belt]]
-- [[Crowe's Manor]]
 - [[Islands]]
 - [[Krake's Maw]]
 - [[Marine Base G-5-5]]
-- [[Meridian Island]]
 - [[Reverse Mountain]]
 - [[Vruvia]]
 - [[W.G.A.R.]]
@@ -605,11 +665,14 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 - [[Brooktown]]
 - [[Brooktown Cave]]
+- [[Crowe's Manor]]
 - [[Ganymede]]
 - [[Jackson Farm]]
 - [[World/World Map/South Blue/Juniper Islands/index|Juniper Islands]]
 - [[Magical Goods]]
+- [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]
 - [[Risky Choice]]
+- [[Shatter Reef]]
 - [[West Town]]
 - [[West Town Factory]]
 - [[Westtown Crash Site]]

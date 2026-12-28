@@ -1,4 +1,5 @@
 ---
+faction: "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
 type: faction
 status: draft
 publish: true

@@ -43,7 +43,7 @@ Minks can use their natural static as an attack. If you chose a mink race you ma
 
 ## Episode 11
 
-- **Nightmare only**: a red-eyed, blood-spattered lion-mink looking like Pasha attacks the crew in the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] nightmare. Its roar forces Wisdom saves (frightened); it bites off [[Daniel]]'s arm and Ben dies. [[Roma]] fights it in a Sulong form triggered by the moon and [[Baptiste]] kills it; it reminds Roma of someone he can't place.
+- **Nightmare only**: a red-eyed, blood-spattered lion-mink looking like Pasha attacks the crew in the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare. Its roar forces Wisdom saves (frightened); it bites off [[Daniel]]'s arm and Ben dies. [[Roma]] fights it in a Sulong form triggered by the moon and [[Baptiste]] kills it; it reminds Roma of someone he can't place.
 - The real Pasha is alive and has left [[World/Factions/Sixfold/index|Sixfold]]; only one Sixfold member died at Virellis ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 22

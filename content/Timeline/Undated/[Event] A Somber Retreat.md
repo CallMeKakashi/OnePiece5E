@@ -12,9 +12,9 @@ related_world:
   - "[[Cade Tigor Cooper]]"
   - "[[Linus Marrow]]"
   - "[[Mira the Unbreakable]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Tray]]"
-  - "[[Ju Lee Caneheart]]"
+  - "[[Ju Lee Canehart]]"
   - "[[Crunch]]"
   - "[[Goro]]"
   - "[[The Ace]]"
@@ -38,8 +38,8 @@ The crew sails west from the [[World/World Map/South Blue/Juniper Islands/index|
 
 ## Beats
 
-1. **The wounded** — [[Linus Marrow|Linus]] operates with [[The Ace|Ace]] and [[Thompson Caneheart|Thompson]]. [[Mira the Unbreakable|Mira]] is alive, but her organs are failing. [[Goro]] and [[Ju Lee Caneheart|Julie]] are asleep.
-2. **Cade's report** — Marines near [[Yorktown]] were after the mafia families. A man on a den den mushi has come to eliminate the remnants of the [[World/Factions/Blackhand/index|Blackhand]] pirates.
+1. **The wounded** — [[Linus Marrow|Linus]] operates with [[The Ace|Ace]] and [[Thompson Canehart|Thompson]]. [[Mira the Unbreakable|Mira]] is alive, but her organs are failing. [[Goro]] and [[Ju Lee Canehart|Julie]] are asleep.
+2. **Cade's report** — Marines near [[Yorktown]] were after the mafia families. A man on a den den mushi has come to eliminate the remnants of the [[World/Factions/Blackhand Pirates/index|Blackhand]] pirates.
 3. **A new arm** — [[Matthew -The Jack- Burgess|Jack]] dreams of a hooded woman and wakes with a right arm of [[Seastone and Seastone Items|seaprism stone]]. [[Roma]] sees a third eye on his forehead and does not believe it.
 4. **Ace's deal** — [[Baptiste]] takes Jack along and gets a line to Ace.
 5. **The stowaways** — Linus shows the crew [[Cline The Plague|Cline]], whose radiation he cannot seal, and an unnamed child.

@@ -26,7 +26,7 @@ related_source:
 
 ## Description
 
-Campaign-registered **special Paramecia** devil fruit (**Tunnel-Tunnel**)—unusually potent from the first bite, with a ceiling that scales sharply with the eater's own skill and imagination. Current eater: [[Dravos]] ("The Mole"), navigator for the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]; a conjuration-trained wizard who expresses the fruit through **PVC pipe** tunnels, portals, and utility work (see his Live sheet). What he can pull from the fruit at table is only partly listed here; non-fruit class features stay on [[Dravos]].
+Campaign-registered **special Paramecia** devil fruit (**Tunnel-Tunnel**)—unusually potent from the first bite, with a ceiling that scales sharply with the eater's own skill and imagination. Current eater: [[Dravos]] ("The Mole"), navigator for the [[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]; a conjuration-trained wizard who expresses the fruit through **PVC pipe** tunnels, portals, and utility work (see his Live sheet). What he can pull from the fruit at table is only partly listed here; non-fruit class features stay on [[Dravos]].
 
 ## Powers
 

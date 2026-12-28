@@ -11,7 +11,7 @@ aliases:
 
 ## Description
 
-Egg of the sea king turtle [[Baptiste]] killed; [[Ju Lee Caneheart|Julie]] gets it.
+Egg of the sea king turtle [[Baptiste]] killed; [[Ju Lee Canehart|Julie]] gets it.
 
 ## Sessions
 

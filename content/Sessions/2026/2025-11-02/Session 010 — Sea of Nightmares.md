@@ -20,7 +20,7 @@ aliases:
 
 - The two [[Rings of Aegir]] in [[Veyl Corven|Veyl]]'s box pull everyone aboard into **shared nightmares**. The crew's nightmare (a Marine ambush with [[Daniel]] betraying them) is broken by [[B.O.B|Bob]] and [[Baptiste]].
 - Awake at midnight, Bob traces the rings' energy. Baptiste **puts both rings on** (they latch and won't come off) so the crew can enter Veyl and [[Serica Corven|Serica]]'s nightmare: the [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] throne room.
-- There the rings' **patron** demands Baptiste find its vessel and revive it. Baptiste refuses; the patron vows to haunt him. Veyl and Serica wake. The [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] crew are still trapped.
+- There the rings' **patron** demands Baptiste find its vessel and revive it. Baptiste refuses; the patron vows to haunt him. Veyl and Serica wake. The [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] crew are still trapped.
 
 ## Cast
 

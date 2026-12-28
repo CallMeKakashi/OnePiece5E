@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
+faction: "[[World/Factions/World Government/Marines/index|Marines]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/marine-ensign.json"

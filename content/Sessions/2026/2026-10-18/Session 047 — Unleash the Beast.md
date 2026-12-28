@@ -27,14 +27,14 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- With them: [[Zim]], [[Hawthorne]]; later [[Thompson Caneheart|Thompson]] and [[Tray]]
+- With them: [[Zim]], [[Hawthorne]]; later [[Thompson Canehart|Thompson]] and [[Tray]]
 - Against them at first: [[Kyle Sollen|Kyle]], [[Tyrell]] and [[Jin Arashida|Jin]]
 - At [[Crowe's Manor]]: [[Andrew Crowe]]; [[Judith]]; [[Kutcher]], Crowe's butler; [[Kanto]] and his dragon; [[Delroth Halward]]
-- Only named or mentioned: [[Shin]], [[Jay and May|Jay]], [[Jay and May|May]], [[Cade Tigor Cooper|Cade]], [[World/Factions/Bramble & Brothers/index|Bramble]]
+- Only named or mentioned: [[Shin]], [[Jay and May|Jay]], [[Jay and May|May]], [[Cade Tigor Cooper|Cade]], [[World/Shops and Merchants/Bramble & Brothers/index|Bramble]]
 
 ## Where/When
 
-On [[Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the cages below, then Kyle's place in the evening. The same day as [[Session 046 — Into the Lion's Den|Session 46]], until the night. Played 2026-10-18.
+On [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the cages below, then Kyle's place in the evening. The same day as [[Session 046 — Into the Lion's Den|Session 46]], until the night. Played 2026-10-18.
 
 ## Actual play outcomes
 
@@ -81,7 +81,7 @@ On [[Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the
 30. **[[Delroth Halward]].** Hawthorne throws him into the room. He has no access to Crowe's money, but he knows where it is: on a ship. Crowe sent it away right after the crew's attack, to a Marine base. It is to come back **the next day, with a battalion of Marines** to take the crew. In his office he has the papers about the faked dome. He stays with the crew until the money is there, and Hawthorne keeps an eye on him.
 31. **Collateral.** Roma wants Tyrell until the debt is paid, or else the deed to Kyle's bar. He could take the bar, says Kyle, but Tyrell is not going anywhere. Thompson reminds Roma of his training: breathe in, breathe out.
 32. **The way back.** The guards have seen the dragon and leave the crew alone. Thompson says that one day he and Tray will take the heads and the blade and be done with their family. He has to bring them to a very specific place. Baptiste tells Roma to give Kyle until tomorrow. Tyrell will not come of his own free will, and Kyle will not give him up.
-33. **Night at Kyle's place.** Roma cooks for everyone. B.O.B asks Kyle for a shield that costs less than [[World/Factions/Bramble & Brothers/index|Bramble]]'s, and gets no help.
+33. **Night at Kyle's place.** Roma cooks for everyone. B.O.B asks Kyle for a shield that costs less than [[World/Shops and Merchants/Bramble & Brothers/index|Bramble]]'s, and gets no help.
 34. **A birthday.** They have missed [[Cade Tigor Cooper|Cade]]'s. Baptiste tells the others that there will be a surprise party on the ship, and that everybody has to find a present. Roma is to bake a cake. B.O.B wants to look for pets in the forest. In the morning they mean to see to Halward and the money, and then to the ship. **The session ends here.**
 
 ## Open threads
@@ -90,7 +90,7 @@ On [[Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the
 - **Crowe's ship**: brings his money back the next day, with a battalion of Marines, says [[Delroth Halward]].
 - **The proof**: Halward's papers about the dome are in his office. The islanders still think that the crew destroyed it.
 - **[[Roma]] against [[Tyrell]]**: never decided. Roma wants him or the bar as collateral.
-- **The heads**: [[Thompson Caneheart|Thompson]] has to take them, and the blade, to a very specific place. Where is not said.
+- **The heads**: [[Thompson Canehart|Thompson]] has to take them, and the blade, to a very specific place. Where is not said.
 - **[[Jin Arashida|Jin]]**: is to come along to the Grand Line. Update ([[Session 048 — Not Recorded|S48]]): settled: he does not join the crew.
 - **[[Judith]]**: knocked out. She may know something about Crowe.
 - **The cages under the arena**: empty. Where the monsters are is not said.

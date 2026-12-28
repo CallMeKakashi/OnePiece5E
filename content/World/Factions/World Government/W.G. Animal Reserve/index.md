@@ -11,3 +11,4 @@ Staff of the [[W.G.A.R.|World Government Animal Reserve]].
 ## Members
 
 - [[Bugor]]
+- [[Bugor]]

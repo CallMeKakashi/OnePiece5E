@@ -14,7 +14,7 @@ sources:
 
 ## Description
 
-The owner of a stall in the market of [[Meridian Island]], near Kyle's place, and his little boy.
+The owner of a stall in the market of [[World/World Map/South Blue/Meridian Island/index|Meridian Island]], near Kyle's place, and his little boy.
 
 ## Role
 

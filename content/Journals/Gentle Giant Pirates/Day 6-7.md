@@ -2,7 +2,7 @@
 publish: true
 type: journal
 journal_style: chronicle
-crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Days 6–7
 location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] → South Blue"
 created: 2025-12-21
@@ -65,7 +65,7 @@ Leon left at dawn to hunt Drez, saluting like a man, not a Marine. Goru took the
 
 When [[Dravos]] grinned about a **Thousand Mile Tunnel**, Malik refused on principle; Shako insisted physics was crying. The **Rustwing** screamed up the Red Line and fell into the South Blue with the crew laughing and screaming alive.
 
-The **[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]** were born—not from fear, but from choosing each other anyway.
+The **[[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]** were born—not from fear, but from choosing each other anyway.
 
 ## Loose threads
 

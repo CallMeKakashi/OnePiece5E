@@ -8,6 +8,10 @@ foundry_actor_id: "Fi6ZXF5hDvdMUaE5"
 foundry_live_slug: "tequila"
 ---
 
+## Visuals
+
+![[Attachments/tequila_guiseppi-portrait.jpg|Portrait]]
+
 ## Description
 
 Middle son of the Guiseppi Family, who wears a raincoat.

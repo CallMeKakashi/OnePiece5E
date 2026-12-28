@@ -9,7 +9,7 @@ publish: true
 - It ended with [[Kyle Sollen|Kyle]] calling the party to discuss something. Kyle and the merchants of the island they are on are planning to **hijack a Navy ship** and rebuild the island, bringing it back to how it was before the dome fell.
   - They cannot be involved themselves: the stolen money will be divided among them.
   - They asked the party for help and asked it to pick **one more person** besides the core four (Baptiste, Roma, Bob, Jack) to go with them.
-  - They will use an **unmarked ship lent by [[Bramble]]**, owner of the shipwright company ([[World/Factions/Bramble & Brothers/index|Bramble & Brothers]]) that is building the party's ship right now.
+  - They will use an **unmarked ship lent by [[Bramble]]**, owner of the shipwright company ([[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]]) that is building the party's ship right now.
   - A man on the inside, brought by Kyle, says the ship is led by **only a lieutenant**: the Marines have no higher-ranking officer free to escort the money back to its owner.
 
 ## Today's plan (draft, planned, not canon)

@@ -17,3 +17,13 @@ The judiciary island across the bridge from [[World/World Map/Grand Line/Nooseho
 ## Episode 22
 
 - The warships docked here hold special high-value prisoners, apart from those in the court basement; Zim was kept in a seastone cell on Voss's ship ([[Session 022 — The Missing Piece|Episode 22]]).
+
+## Battlemaps
+
+### Lex imperia cells
+
+![[map-lex-imperia-lex-imperia-cells.jpg]]
+
+### Lex Imperial Court
+
+![[map-lex-imperia-lex-imperial-court.jpg]]

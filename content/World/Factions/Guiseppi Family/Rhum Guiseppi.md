@@ -10,7 +10,7 @@ foundry_live_slug: "rhum"
 
 ## Visuals
 
-*Portrait pending re-download —  (`rhum_Guiseppi.jpg`)*
+![[Attachments/rhum_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

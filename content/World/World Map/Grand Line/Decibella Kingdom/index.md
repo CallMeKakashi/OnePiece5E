@@ -83,7 +83,7 @@ In [[Session 016 — Broken Promises|Episode 16]] the trials continue: floor 2 i
 - **Royal Opera House (Upper City)**: where [[Lady Soefra Anthem]] and [[Sephra Anthem]] held [[Cadence]] ([[Session 014 — The Decibel Decree|S14]]).
 - **Liberty Bell**: 500 years old; toppled by Bob in S14 and sliced into four by the Soundless Five.
 - **Noble's District**: seen from the hole in floor 3's wall, with buildings torn apart by Roma's howl ([[Session 016 — Broken Promises|S16]]).
-- **Shore**: where the crew's ship is moored, guarded by the Brave Hearts.
+- **Shore**: where the crew's ship is moored, guarded by the Braveharts.
 
 
 > [!NOTE]- Quick Calculator  
@@ -120,3 +120,45 @@ darkmode: false ### marker
 - A noble named Soprano and a couple of other noble leaders are missing; everyone else is imprisoned, with few casualties ([[Session 017 — Agony of Choas|Episode 17]]).
 - [[Sephra Anthem]] is dead; [[Lady Soefra Anthem]] is at large.
 - The jaw-locks explode if the wearer goes too far away ([[Session 014 — The Decibel Decree|Episode 14]]).
+
+## Battlemaps
+
+### 2nd Floor
+
+![[map-broadcast-tower-2nd-floor.jpg]]
+
+### 3rd Floor
+
+![[map-broadcast-tower-3rd-floor.jpg]]
+
+### 4th Floor
+
+![[map-broadcast-tower-4th-floor.jpg]]
+
+### 5th Floor
+
+![[map-broadcast-tower-5th-floor.jpg]]
+
+### King's Chamber
+
+![[map-broadcast-tower-king-s-chamber.jpg]]
+
+### Opera House
+
+![[map-noble-district-opera-house.jpg]]
+
+### Tower
+
+![[map-noble-district-tower.jpg]]
+
+### Rebellion Base
+
+![[map-silent-district-rebellion-base.jpg]]
+
+### Slum Alleys
+
+![[map-silent-district-slum-alleys.jpg]]
+
+### Greybanner Colosseum
+
+![[map-decibella-greybanner-colosseum.jpg]]

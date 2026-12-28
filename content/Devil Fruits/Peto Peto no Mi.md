@@ -3,7 +3,7 @@ type: devil-fruit
 fruit_type: Paramecia
 publish: true
 status: canon
-owner: "[[Ju Lee Caneheart]]"
+owner: "[[Ju Lee Canehart]]"
 rarity: unique
 attunement: none
 sources:
@@ -19,14 +19,14 @@ related_source:
 
 | | |
 | --- | --- |
-| **Owner** | [[Ju Lee Caneheart]] |
+| **Owner** | [[Ju Lee Canehart]] |
 | **Registry** | [[Devil Fruits/index|Devil Fruits]] |
 
 ![[Attachments/peto-peto-no-mi.png|registry-image]]
 
 ## Description
 
-Campaign-registered **Paramecia** devil fruit (**Pet-Pet**). Current eater: [[Ju Lee Caneheart]].
+Campaign-registered **Paramecia** devil fruit (**Pet-Pet**). Current eater: [[Ju Lee Canehart]].
 
 ## Powers
 
@@ -43,5 +43,5 @@ Campaign-registered **Paramecia** devil fruit (**Pet-Pet**). Current eater: [[Ju
 ## See also
 
 - [[Sourcebook/Chapter 6 Devil Fruits/index|Chapter 6 Devil Fruits]]
-- Owner: [[Ju Lee Caneheart]]
-- [[Ju Lee Caneheart]]
+- Owner: [[Ju Lee Canehart]]
+- [[Ju Lee Canehart]]

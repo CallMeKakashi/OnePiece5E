@@ -22,9 +22,8 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[World
 
 - **Commander of G-45.** Officers serving under him include Captain [[Calder Voss]] (Motley-era alias **Vorro**) and Captain [[Drez Crown, Captain of G-45|Drez Crown]].
 - **[[World/Factions/Mugen Industries/index|Mugen Industries]]**: owner and major shareholder. Patron of [[Dr Nikolai Tesla]]'s experiments (the [[World/World Map/Grand Line/Callisto/index|Callisto]] facility, [[RyeNera]], the [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] line). After the Callisto collapse he claimed the Enforcer-Armour malfunctions were pirate sabotage ([[1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
-- **Arms Initiative**: approved it with Mugen in response to the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
+- **Arms Initiative**: approved it with Mugen in response to the [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]] ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 - **[[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]]**: took personal command of the investigation into the coup ([[1478-09sun [Newspaper] Grand Line Tribune — Morning]]). He later arranged the peace conference where [[Riff Sin]] was killed; Marine reports call it self-defence ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
-- [[Blackhand (Cyber)]] serves as an enforcer of Lord Halric and Commodore Briggs.
 
 ## Personal Quests
 

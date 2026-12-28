@@ -19,7 +19,7 @@ A bodyguard who fights with a longbow and with his fists. By his own account he 
 
 ## Role
 
-Freelance bodyguard, hired by [[Andrew Crowe]] on [[Meridian Island]]. Belongs to no organisation.
+Freelance bodyguard, hired by [[Andrew Crowe]] on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. Belongs to no organisation.
 
 ## Personal Quests
 

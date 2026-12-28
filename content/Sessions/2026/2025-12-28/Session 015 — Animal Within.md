@@ -20,8 +20,8 @@ aliases:
 ## TL;DR
 
 - In the tower trials, [[Cade Tigor Cooper|Cade]] and [[Riff Sin]] beat his cousin [[Synth]], who injects a [[6-6 Serum|"6/6" serum]] and turns into a feral llama-beast; [[Dravos]] arrives through PVC pipes and heals Cade, and Synth is finally shot dead.
-- [[Malphas]] fights [[Bass Tremor]] (armored hammer-and-shield leader of [[World/Factions/Tremor/index|Tremor]]) and is hammered down.
-- [[Baptiste]] fights [[Coda]], the new leader of the [[World/Factions/Soundless 5/index|Soundless 5]], who imitates techniques he has personally seen ([[Horus]]'s void, [[World/Factions/Blackhand/index|Blackhand]]'s black blade), takes about 84 damage, and stabs Baptiste through the heart.
+- [[Malphas]] fights [[Bass Tremor]] (armored hammer-and-shield leader of [[World/Factions/Decibella/Decibella Houses/Tremor/index|Tremor]]) and is hammered down.
+- [[Baptiste]] fights [[Coda]], the new leader of the [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]], who imitates techniques he has personally seen ([[Horus]]'s void, [[World/Factions/Blackhand Pirates/index|Blackhand]]'s black blade), takes about 84 damage, and stabs Baptiste through the heart.
 - Both fights end unresolved; the rescues follow in the next session, as do [[Roma]] and [[B.O.B]]'s fights.
 
 ## Cast
@@ -36,9 +36,9 @@ aliases:
 
 ### Opponents and allies
 
-- [[Synth]] ([[World/Factions/Soundless 5/index|Soundless 5]], Riff's cousin): killed
-- [[Bass Tremor]] ([[World/Factions/Tremor/index|Tremor]]): fights Malphas
-- [[Coda]] ([[World/Factions/Soundless 5/index|Soundless 5]] leader): fights Baptiste
+- [[Synth]] ([[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]], Riff's cousin): killed
+- [[Bass Tremor]] ([[World/Factions/Decibella/Decibella Houses/Tremor/index|Tremor]]): fights Malphas
+- [[Coda]] ([[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]] leader): fights Baptiste
 - [[Dravos]]: heals and aids Cade
 - Not seen: Rhythm and [[Treble]]
 
@@ -68,7 +68,7 @@ aliases:
 
 ### Baptiste vs Coda
 
-1. [[Coda]], the leader of the [[World/Factions/Soundless 5/index|Soundless 5]], says the role was passed on to him. He shows Unity War footage (chunks of the battlefield erased) and says the Emperor's power given to him is mimicry. He fires a void-erase attack from a ring of his fingers that deletes a circle of the back wall. This is [[Horus]]'s technique ([[Devour Devour Fruit]]); Coda copies only what he has personally seen.
+1. [[Coda]], the leader of the [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]], says the role was passed on to him. He shows Unity War footage (chunks of the battlefield erased) and says the Emperor's power given to him is mimicry. He fires a void-erase attack from a ring of his fingers that deletes a circle of the back wall. This is [[Horus]]'s technique ([[Devour Devour Fruit]]); Coda copies only what he has personally seen.
 2. Baptiste opens with God's Speed and a punch. Coda opens the shutters on the old bells ("every rebellion started with destroying the bell… we erased their memories") and casts Hideous Laughter. He pulls a rapier from a pocket-space, then a black-covered blade, the Blackhand technique, which misses and cuts half the tower so it starts to collapse.
 3. Coda goes invisible, voices him off the ledge (Baptiste resists), and punches a hole through Baptiste's liver with the same void-erase attack. Baptiste hastes himself and, with an inspiration die, converges all his spectral arms into one fist; about 84 damage total throws Coda into the back wall. Armament adds +3.
 4. The fight pauses. When it resumes, Coda is still up; as Baptiste, with a hole in his body, reaches for the key, Coda grabs his wrist and stabs him through the heart with a dagger. He raises a second dagger at his head.

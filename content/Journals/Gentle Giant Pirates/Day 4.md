@@ -1,7 +1,7 @@
 ---
 publish: true
 type: journal
-crew: "[[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
+crew: "[[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]"
 in_world_day: Day 4
 location: "[[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — bandit outpost"
 created: 2025-12-21
@@ -24,7 +24,7 @@ related_sessions:
 
 The crew gathered at the bandit outpost, tense but restless, waiting for Nyx to wake. Fenris called us together—said we'd had an urgent call while we stood watch over our prisoner.
 
-A Den Den Mushi rang. **[[Mira the Unbreakable|Mira]]**—Fourth Fleet Commander, [[World/Factions/Blackhand/index|Blackhand]]—voice tight with urgency. The old man had gone missing; they'd lost contact. She needed **Akira** immediately. No debate in her tone.
+A Den Den Mushi rang. **[[Mira the Unbreakable|Mira]]**—Fourth Fleet Commander, [[World/Factions/Blackhand Pirates/index|Blackhand]]—voice tight with urgency. The old man had gone missing; they'd lost contact. She needed **Akira** immediately. No debate in her tone.
 
 Akira took the shell, listened, and nodded once. "I'm on it. I'll leave now to investigate. The crew continues without me for now." He thanked us, shouldered his pack, and was gone before the dust settled.
 

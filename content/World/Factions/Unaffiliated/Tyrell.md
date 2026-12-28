@@ -9,9 +9,13 @@ sources:
 
 # Tyrell
 
+## Visuals
+
+![[Attachments/tyrell-portrait.png|Portrait]]
+
 ## Description
 
-A moose mink at the Seaking Tooth on [[Meridian Island]]. He does not like to be called "Moose". [[Baptiste]] judges him to be as strong as some of the hardest opponents the crew has fought.
+A moose mink at the Seaking Tooth on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. He does not like to be called "Moose". [[Baptiste]] judges him to be as strong as some of the hardest opponents the crew has fought.
 
 ## Role
 

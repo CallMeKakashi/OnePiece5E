@@ -19,7 +19,7 @@ aliases:
 ## TL;DR
 
 - A second week of downtime on [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]]: [[B.O.B|Bob]] trains in his rebuilt Necrotic Savant body, [[Roma]] looks after the animals [[Riff Sin|Riff]] gave the crew (bound for [[Cade Tigor Cooper|Tigor]]'s [[W.G.A.R.]] reserve), and [[Baptiste]] tests his bell fragment with [[Kalla of Shandia|Kalla]]'s.
-- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to [[Zim]]. Fenris will not give him up for free (finding [[Cline The Plague|Cline]] is hard and the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giants]] have no reason to fight the [[World/Factions/Sixfold/index|Sixfold]]) and proposes a [[Davy Back Fight]] with Dravos as the stake.
+- Baptiste asks [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]] for [[Dravos]] to guide the crew to [[Zim]]. Fenris will not give him up for free (finding [[Cline The Plague|Cline]] is hard and the [[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giants]] have no reason to fight the [[World/Factions/Sixfold/index|Sixfold]]) and proposes a [[Davy Back Fight]] with Dravos as the stake.
 - Three games (a three-on-three fight, the Battle of Beasts, the captains); no devil fruit powers in the first. Game 1 is an elimination fight: [[B.O.B]] beats [[Facade]] in its first bout. The contest continues in [[Session 019 — The Walking Dead|S19]].
 
 ## Cast

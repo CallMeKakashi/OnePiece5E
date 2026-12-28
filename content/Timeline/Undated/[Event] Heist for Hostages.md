@@ -30,7 +30,7 @@ The same night, the crew frees the last hostages at the [[West Town]] docks and 
 
 1. **Rescue** — [[Baptiste]] drops the gunmen with Conqueror's Haki while [[Roma]] holds the door and [[B.O.B]] gets the hostages, [[Kenny]] among them, to [[Cade Tigor Cooper|Cade]]'s boat.
 2. **Enforcers** — [[Salvatore]] breaks through and [[Bosco]] returns.
-3. **Simon** — [[Simon The One Armed Tyrant|Simon]] arrives with his [[World/Factions/Pirates/Spider Nest Pirates/Yokai/index|yokai]]. Salvatore calls a truce and his men take the hostages to safety.
+3. **Simon** — [[Simon The One Armed Tyrant|Simon]] arrives with his [[Monster Manual/Yokai/index|yokai]]. Salvatore calls a truce and his men take the hostages to safety.
 4. **Withdrawal** — Baptiste burns away [[Aburasen]], and Simon leaves with both enforcers still alive. No one is killed.
 
 ## Evidence

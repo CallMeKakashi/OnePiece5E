@@ -13,3 +13,4 @@ Traders of [[World/World Map/Grand Line/Freefield/index|Freefield]].
 ## Members
 
 - [[Rashid al-Saffar]]
+- [[Rashid al-Saffar]]

@@ -26,7 +26,7 @@ related_source:
 
 ## Description
 
-Campaign-registered **mythical Zoan** devil fruit (**Raichō** — Japanese *thunderbird*). Current eater: [[Malphas]] ("The Waning Fist"), [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] navigator. The fruit was fed to him on a storm-locked plateau as he lay dying; lightning crawled across the rind and his feathers have sparked ever since. Foundry exports only generic **Hybrid Form** / **Full Beast Form** traits on [[Malphas]]—no named fruit techniques on the Live sheet yet; table specifics may live in Foundry activities. Lunarian flight and flame investiture are racial, not this fruit.
+Campaign-registered **mythical Zoan** devil fruit (**Raichō** — Japanese *thunderbird*). Current eater: [[Malphas]] ("The Waning Fist"), [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]] navigator. The fruit was fed to him on a storm-locked plateau as he lay dying; lightning crawled across the rind and his feathers have sparked ever since. Foundry exports only generic **Hybrid Form** / **Full Beast Form** traits on [[Malphas]]—no named fruit techniques on the Live sheet yet; table specifics may live in Foundry activities. Lunarian flight and flame investiture are racial, not this fruit.
 
 ## Powers
 

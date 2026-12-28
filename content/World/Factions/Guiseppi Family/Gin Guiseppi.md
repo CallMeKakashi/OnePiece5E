@@ -10,7 +10,7 @@ foundry_live_slug: "gin"
 
 ## Visuals
 
-*Portrait pending re-download —  (`Gin_Guiseppi.jpg`)*
+![[Attachments/gin_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

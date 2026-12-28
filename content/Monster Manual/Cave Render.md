@@ -25,14 +25,14 @@ Found in an **abandoned mine** near **York Town** (Juniper Islands).
 
 ## Appearances
 
-- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Slain by [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]].
+- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Slain by [[Thompson Canehart]] and [[Matthew -The Jack- Burgess|Jack]].
 
 ## Related
 
 - [[Dr Nikolai Tesla]] — creator; distraction ops
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] · [[Carrion Stalker]] — paired airship distraction
 - [[Smiling Watcher]] — evolved aberration line (CR 3; strategizes; same mine, slain by Jack + Thompson)
-- [[Thompson Caneheart]] · [[Matthew -The Jack- Burgess]]
+- [[Thompson Canehart]] · [[Matthew -The Jack- Burgess]]
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session 028 — A Conqueror's Will|Session 28]]
 - [[Monster Manual/index|Monster Manual]]
 ## Live sheet (Foundry)

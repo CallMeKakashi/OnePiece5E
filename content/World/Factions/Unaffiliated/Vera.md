@@ -33,4 +33,4 @@ Nothing established in play.
 ## Related
 
 - [[Omen Sisters]]
-- [[World/Factions/Decibella Revolutionary/index|Decibella Revolutionary]]
+- [[World/Factions/Decibella/Decibella Revolutionary/index|Decibella Revolutionary]]

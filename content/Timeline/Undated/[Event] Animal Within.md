@@ -21,7 +21,7 @@ related_events:
 
 # Animal Within
 
-The Broadcast Tower **1v1 gauntlet** begins: the PCs fight the [[World/Factions/Soundless 5/index|Soundless 5]] in separate rooms (Episode 15).
+The Broadcast Tower **1v1 gauntlet** begins: the PCs fight the [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]] in separate rooms (Episode 15).
 
 ## Beats
 

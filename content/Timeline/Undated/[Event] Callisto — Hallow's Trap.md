@@ -16,7 +16,7 @@ related_world:
   - "[[Veyl Corven]]"
   - "[[Serica Corven]]"
   - "[[World/Factions/Sixfold/index|Sixfold]]"
-  - "[[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]]"
+  - "[[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]]"
   - "[[Daniel]]"
   - "[[Ben]]"
   - "[[Chloe]]"
@@ -33,7 +33,7 @@ On [[World/World Map/Grand Line/Callisto/index|Callisto]]; see [[Session 005.5 â
 
 1. **Reunion**: both parties plus [[Veyl Corven]] and [[Serica Corven]] meet on Callisto and see workers, including children, labouring day and night.
 2. **Lure**: [[Hallow]] (a lineman) points them to a large building, promising a clue about Vireth.
-3. **Ambush**: the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]], who hold a grudge against Veyl and Serica, attack. Veyl and Serica are split off to fight [[Ben]].
+3. **Ambush**: the [[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]], who hold a grudge against Veyl and Serica, attack. Veyl and Serica are split off to fight [[Ben]].
 4. **Garbage chute**: the party falls down a chute and fights [[Daniel]] and [[Chloe]] while Hallow tries to crush them with trash compactors. Daniel and Chloe are tied up.
 5. **Facility run**: they chase Hallow past empty Mugen armours and mechanical factory arms.
 6. **Core**: Hallow unleashes chimeras. Veyl and Serica crash down from above with a defeated Ben.

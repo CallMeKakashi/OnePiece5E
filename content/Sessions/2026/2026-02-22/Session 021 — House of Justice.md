@@ -65,7 +65,7 @@ Cross-session ledger: [[Open Threads]].
 
 ## Loot & changes
 
-- **Crew**: 50 million in store credit at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]] (from the Freefield repairs).
+- **Crew**: 50 million in store credit at [[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]] (from the Freefield repairs).
 - **Ship**: took 30 damage in the fall; Bramble's reinforcements held.
 - **Roma**: took the guard's keys and ID; the helmet was thrown. His treats grant an extra d8 HP on a short rest.
 - **Bounties**: Red (human form) 25M is new; the crew's bounties are posted across Noosehold.

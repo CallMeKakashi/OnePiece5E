@@ -8,6 +8,10 @@ status: draft
 
 # Corwin Tally
 
+## Visuals
+
+![[Attachments/corwin_tally-portrait.jpg|Portrait]]
+
 ## Description
 
 A thin, nervous man in his forties with a white powdered wig, blue-tinted spectacles and a blue cloak with a gem clasp.

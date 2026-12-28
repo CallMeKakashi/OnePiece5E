@@ -13,9 +13,9 @@ related_world:
   - "[[Linus Marrow]]"
   - "[[Cline The Plague]]"
   - "[[Luna]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Tray]]"
-  - "[[Ju Lee Caneheart]]"
+  - "[[Ju Lee Canehart]]"
   - "[[Bessy Jr]]"
   - "[[Delroth Halward]]"
   - "[[Kyle Sollen]]"
@@ -23,14 +23,14 @@ related_world:
   - "[[Jay and May]]"
   - "[[Rings of Aegir]]"
   - "[[The First Ship]]"
-  - "[[Meridian Island]]"
+  - "[[World/World Map/South Blue/Meridian Island/index|Meridian Island]]"
 related_events:
   - "[[Timeline/Undated/[Event] Odds on Roma]]"
 ---
 
 # Shatter the Dome
 
-[[Baptiste]] breaks the dome of [[Meridian Island]] with [[Bessy Jr|Bessie]], and the crew has to hide (Episode 46).
+[[Baptiste]] breaks the dome of [[World/World Map/South Blue/Meridian Island/index|Meridian Island]] with [[Bessy Jr|Bessie]], and the crew has to hide (Episode 46).
 
 ## Beats
 
@@ -40,8 +40,8 @@ related_events:
 4. **Not seaprism** — [[Matthew -The Jack- Burgess|Jack]] scratches the dome and finds out that it is a fake.
 5. **[[Bessy Jr|Bessie]]** — She is tied up and shelled. Jack shoots two Elite Guards dead, and Baptiste flies her into the dome. It shatters over the city.
 6. **Out of sight** — [[Kyle Sollen|Kyle]] sends the crew into hiding. Roma still has to fight, now in Crowe's mansion.
-7. **The dojo** — [[Jay and May]] have beaten [[Thompson Caneheart|Thompson]] and [[Tray]]. Roma breaks Jay's legs, and Baptiste stops him.
-8. **The venom** — [[Luna]] heals [[Ju Lee Caneheart|Julie]].
+7. **The dojo** — [[Jay and May]] have beaten [[Thompson Canehart|Thompson]] and [[Tray]]. Roma breaks Jay's legs, and Baptiste stops him.
+8. **The venom** — [[Luna]] heals [[Ju Lee Canehart|Julie]].
 9. **The masked vigilante** — He fights Baptiste at night, and then asks him to a meeting at midnight.
 
 ## Evidence

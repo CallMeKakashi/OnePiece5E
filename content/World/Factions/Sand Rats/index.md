@@ -16,3 +16,4 @@ Liberation army. A covert network that frees slaves smuggled out of Alabasta, le
 
 - [[Khael Dhamar]] — leader
 - [[Tariq Solen]]
+- [[Cecilia Moore]]

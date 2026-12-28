@@ -36,7 +36,7 @@ sources: [
 ### Major NPCs
 
 - [[Linus Marrow]] (doctor / passenger)
-- [[Mira the Unbreakable|Mira]] (Den Den Mushi contact; [[World/Factions/Blackhand/index|Blackhand]])
+- [[Mira the Unbreakable|Mira]] (Den Den Mushi contact; [[World/Factions/Blackhand Pirates/index|Blackhand]])
 - [[Kirro King]] (“Kirro”; referenced via the meal incident)
 - [[Bramble]] (mentioned; next-step shipwright/contact)
 
@@ -56,7 +56,7 @@ sources: [
 - **Ambercrest context**: [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] is an East Blue lumber island east of [[World/World Map/East Blue/Blackwater Isle/index|Blackwater Isle]]. Before departure, the crew had an encounter with [[Kirro King|Kirro]] near his forest stronghold, backed by hired bandits.
 - **Kirro**: [[Roma]] killed [[Kirro King]] in Episode 1; only Roma and [[🎶 Red — “The Songbird of the Black Comet”|Red]] ate the body.
 - **Sora leaves**: [[Sora]] leaves the crew, leaving [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] the map and navigation supplies.
-- **No answer from [[World/Factions/Blackhand/index|Blackhand]]**: the First Fleet does not respond, and [[Mira the Unbreakable|Mira]] has had no reply from [[World/Factions/Blackhand/index|Blackhand]] either.
+- **No answer from [[World/Factions/Blackhand Pirates/index|Blackhand]]**: the First Fleet does not respond, and [[Mira the Unbreakable|Mira]] has had no reply from [[World/Factions/Blackhand Pirates/index|Blackhand]] either.
 - **Backup**: Mira asks for backup and gives the route through [[Reverse Mountain]] and the [[Calm Belt]].
 - **Sea King**: [[Linus Marrow|Linus]] takes a blood sample to test for poison; no result yet.
 

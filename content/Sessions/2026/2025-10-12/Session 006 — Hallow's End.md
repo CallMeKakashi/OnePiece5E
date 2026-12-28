@@ -20,7 +20,7 @@ aliases:
 - This picks up in the Core on [[World/World Map/Grand Line/Callisto/index|Callisto]], straight after the unrecorded [[Session 005.5 — Callisto]]. [[Roma]] keeps [[Ben]] down while [[Daniel]] agrees to help destroy the facility.
 - [[Veyl Corven|Veyl]]'s ring box flares. The party escapes to [[Hallow]]'s old workshop, reads his journal (which names "the Doctor", [[Dr Nikolai Tesla]]), loots the place and takes a long rest.
 - In the morning they face Hallow in the graveyard. His amalgam [[RyeNera]] kills him, and Ben lands the killing blow on the amalgam. Veyl and [[Serica Corven|Serica]] evacuate the workers, most of them children.
-- Their ship has sailed off by itself. They get passage north on the Spiders' ship, name the crew the **[[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]]**, reach level 4, and sink Callisto with Hallow's red button.
+- Their ship has sailed off by itself. They get passage north on the Spiders' ship, name the crew the **[[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]]**, reach level 4, and sink Callisto with Hallow's red button.
 
 ## Cast
 
@@ -38,7 +38,7 @@ aliases:
 
 ### Other actors
 
-- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Pirates/Spider Nest Pirates/index|Spider Nest Pirates]])
+- [[Daniel]] · [[Ben]] · [[Chloe]] ([[World/Factions/Spider Nest Pirates/index|Spider Nest Pirates]])
 
 ### Antagonists
 
@@ -72,7 +72,7 @@ aliases:
   - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). It has a **Klabautermann** that went looking for its old crew.
   - They search Hallow's body and his office. Daniel and Ben burn the bodies.
   - The other buildings are sealed and need ID cards, and breaking the doors fails.
-- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[World/Factions/Blackhand/index|Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
+- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[World/Factions/Blackhand Pirates/index|Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
 - **Level 4 (03:02–03:35)**: Roma takes Berserker. Malphas takes the Mobile feat. B.O.B. takes Fey Touched (Misty Step, Silvery Barbs).
 - **Island destroyed (03:36)**: once they're safely at sea, Roma presses the red button. The core collapses inward and Callisto sinks completely.
 - **Sixfold and the Spiders**: [[Vireth]] had sent the [[World/Factions/Sixfold/index|Sixfold]] after the eight original Spiders.

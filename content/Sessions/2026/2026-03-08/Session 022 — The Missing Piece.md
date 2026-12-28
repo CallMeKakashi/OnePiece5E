@@ -66,7 +66,7 @@ Cross-session ledger: [[Open Threads]].
 - **Saplea**: Nikolai's subject, kept alive by Linus; [[Pasha]] at Zou looks after her. Linus's lead is the New World.
 - **Zim's lost friend**: unrevealed; she is injured and despairing.
 - **Malphas**: unsure whether to stay in the North to search for [[Alice]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Malphas finds Alice and both are taken by the mist.
-- **The white armor's faceless pilot**: an artificial person built by the Marines to fly it. Update ([[Session 040 — My Foe|S40]]): similar suits drop on [[West Town]] with missing [[World/Factions/Blackhand/index|Blackhand]] crew inside.
+- **The white armor's faceless pilot**: an artificial person built by the Marines to fly it. Update ([[Session 040 — My Foe|S40]]): similar suits drop on [[West Town]] with missing [[World/Factions/Blackhand Pirates/index|Blackhand]] crew inside.
 - **Cassian Valehart**: the lawyer is also a baton fighter (about 91 HP) who attacked them at the mansion; he is still on Noosehold. Update ([[Session 024 — The Friendly Baron|S24]]): Cassian hides the crew at the mansion.
 
 ## Loot & changes

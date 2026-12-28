@@ -19,7 +19,7 @@ sources: [
 
 ## TL;DR
 
-- The crew arrives at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (Marine presence visible: **[[G-45]]**) and meets [[Bramble]] at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]], who offers a **Grand Line–capable ship** for a job: steal a **small chest** from the [[World Government Bank]] director’s cabin.
+- The crew arrives at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] (Marine presence visible: **[[G-45]]**) and meets [[Bramble]] at [[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]], who offers a **Grand Line–capable ship** for a job: steal a **small chest** from the [[World Government Bank]] director’s cabin.
 - The party builds a heist plan around the **casino** (director is a regular): win through early tables to reach poker, get the director drunk, and lift his keys; Bramble provides **blueprints** and his workers supply **disguises**.
 - [[Linus Marrow]] begins examining the [[Rings of Aegir|black ring]] recovered from [[Kirro King]]’s hideout and invites [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] to [[Armada|the Armada]] to discuss it.
 - A market run turns violent when marines recognize Saplea’s bounty; the crew wins a quick scuffle, stashes bodies, and loots **marine gear** plus a **Den Den Mushi** “info phone” and radio; [[Veyl Corven|Veyl]] later crushes the info phone.

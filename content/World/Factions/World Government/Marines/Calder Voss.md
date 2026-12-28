@@ -11,7 +11,7 @@ sources:
   - "Episode 25 - Fire Storm"
   - "[[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]"
 foundry_template_json: "Foundry/actors-json/vorro.json"
-foundry_actor_id: "Ir84x3cJH8bAEbNe"
+foundry_actor_id: "oismUoMqRAxahOMD"
 foundry_live_slug: "calder-voss"
 ---
 

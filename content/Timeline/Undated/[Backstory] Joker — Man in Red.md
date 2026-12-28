@@ -8,7 +8,7 @@ related_world:
   - "[[The Joker]]"
   - "[[World/Factions/Shadow Guild/index|Shadow Guild]]"
   - "[[World/Factions/Sixfold/index|Sixfold]]"
-  - "[[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]"
+  - "[[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]"
 related_events:
   - "[[Timeline/Undated/[Event] Capone Invasion — Time Skip]]"
 ---

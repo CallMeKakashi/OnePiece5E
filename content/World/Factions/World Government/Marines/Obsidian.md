@@ -8,7 +8,7 @@ sources:
 
 ## Visuals
 
-*Portrait/bounty pending re-download —  (`SPOILER_Obsidian.png`),  (`Obsidian.png`)*
+![[Attachments/obsidian-portrait.png|Portrait]]
 
 ## Description
 

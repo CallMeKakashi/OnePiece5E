@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Episode 45
 
-- Turns up at the docks of [[Meridian Island]] with his dragon. [[B.O.B]] recognises him and warns [[Baptiste]] ([[Session 044 — Odds on Roma|Episode 45]]).
+- Turns up at the docks of [[World/World Map/South Blue/Meridian Island/index|Meridian Island]] with his dragon. [[B.O.B]] recognises him and warns [[Baptiste]] ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Episode 48
 

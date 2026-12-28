@@ -8,7 +8,7 @@ sources:
 
 # Blackwater Isle
 
-East Blue island west of [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]. A fruit-farming island and **safe haven** under the protection of the [[World/Factions/Blackhand/index|Blackhand]] pirates.
+East Blue island west of [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]. A fruit-farming island and **safe haven** under the protection of the [[World/Factions/Blackhand Pirates/index|Blackhand]] pirates.
 
 ## Overview
 
@@ -37,7 +37,7 @@ East Blue island west of [[World/World Map/East Blue/Ambercrest/index|Ambercrest
 
 ## Factions & power players
 
-- **[[World/Factions/Blackhand/index|Blackhand]] presence**: the island is under Blackhand protection; they treat it as a **safe haven** and (when present) help the island’s people and spend money locally.
+- **[[World/Factions/Blackhand Pirates/index|Blackhand]] presence**: the island is under Blackhand protection; they treat it as a **safe haven** and (when present) help the island’s people and spend money locally.
 - **Local authority**: **no Marine presence** (Blackhand protection effectively replaces state authority).
 - **Other interest groups**: TODO: Any guilds (dockworkers, fishers, salvage), cults, or noble holdings?
 
@@ -76,5 +76,5 @@ East Blue island west of [[World/World Map/East Blue/Ambercrest/index|Ambercrest
 
 - [[World/World Map/East Blue/Ambercrest/index|Ambercrest]]
 - [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
-- [[World/Factions/Blackhand/index|Blackhand]]
+- [[World/Factions/Blackhand Pirates/index|Blackhand]]
 - [[Session 002 — Stormwings of Ambercrest]]

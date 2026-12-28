@@ -10,7 +10,7 @@ foundry_live_slug: "vodka"
 
 ## Visuals
 
-*Portrait pending re-download —  (`vodka_Guiseppi.jpg`)*
+![[Attachments/vodka_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

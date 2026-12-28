@@ -18,7 +18,7 @@ A very large man in a black coat. At night he wears a white mask and fights with
 
 ## Role
 
-One of [[Andrew Crowe]]'s guards on [[Meridian Island]]. By night he is the masked vigilante **the Gallow**.
+One of [[Andrew Crowe]]'s guards on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. By night he is the masked vigilante **the Gallow**.
 
 ## Personal Quests
 

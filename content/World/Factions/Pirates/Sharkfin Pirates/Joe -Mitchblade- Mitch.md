@@ -9,6 +9,10 @@ foundry_live_slug: "joe-mitchblade-mitch"
 
 # Joe "Mitchblade" Mitch
 
+## Visuals
+
+![[Attachments/joe_mitchblade_mitch-portrait.png|Portrait]]
+
 ## Description
 
 Captain of the [[World/Factions/Pirates/Sharkfin Pirates/index|Sharkfin Pirates]], killed on [[World/World Map/Grand Line/Freefield/index|Freefield]].

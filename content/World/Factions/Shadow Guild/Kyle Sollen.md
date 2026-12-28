@@ -8,6 +8,10 @@ status: draft
 
 # Kyle Sollen
 
+## Visuals
+
+![[Attachments/kyle_sollen-portrait.jpg|Portrait]]
+
 ## Description
 
 Nothing established in play.
@@ -26,7 +30,7 @@ Nothing established in play.
 
 ## Episode 45
 
-- Journalist on [[Meridian Island]] and [[Zim]]'s contact there. Meets the crew at the Seaking Tooth, sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and tells them that [[Roma]]'s fight with [[Tyrell]] is to the death ([[Session 044 — Odds on Roma|Episode 45]]).
+- Journalist on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]] and [[Zim]]'s contact there. Meets the crew at the Seaking Tooth, sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and tells them that [[Roma]]'s fight with [[Tyrell]] is to the death ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Episode 46
 
@@ -48,7 +52,7 @@ Nothing established in play.
 
 ## Session 48 (not recorded)
 
-- Asks the crew to hijack a Navy ship, together with the merchants of [[Meridian Island]]. The money is to rebuild the island. He and the merchants cannot be involved themselves ([[Session 048 — Not Recorded|Session 48]]).
+- Asks the crew to hijack a Navy ship, together with the merchants of [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. The money is to rebuild the island. He and the merchants cannot be involved themselves ([[Session 048 — Not Recorded|Session 48]]).
 
 ## Episode 49
 

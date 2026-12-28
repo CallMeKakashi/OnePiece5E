@@ -12,7 +12,7 @@ sources:
 related_world:
   - "[[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]"
   - "[[World/Factions/Sixfold/index|Sixfold]]"
-  - "[[World/Factions/Blackhand/index|Blackhand]]"
+  - "[[World/Factions/Blackhand Pirates/index|Blackhand]]"
   - "[[The Black Ledger of Director Delroth Halward]]"
 related_events:
   - "[[1478-02moon [Newspaper] Plasmoid Turns Frostwind to Ashes]]"

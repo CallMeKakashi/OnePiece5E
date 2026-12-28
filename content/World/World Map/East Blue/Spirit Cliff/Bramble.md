@@ -10,7 +10,7 @@ sources:
 
 # Bramble
 
-Shipwright at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[World/Factions/Bramble & Brothers/index|Bramble & Brothers]] shipyard). [[Mira the Unbreakable|Mira]] tells [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] he may grant a Grand Line–capable vessel after errands — not easily.
+Shipwright at [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] ([[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]] shipyard). [[Mira the Unbreakable|Mira]] tells [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] he may grant a Grand Line–capable vessel after errands — not easily.
 
 ## Episode 3
 

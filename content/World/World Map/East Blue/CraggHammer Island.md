@@ -11,4 +11,4 @@ East Blue island known for crustacean fishmen communities and an underground fig
 
 - [[Shako]]
 - [[Midori]]
-- [[World/Factions/Underground Fighting Champions/index|Underground Fighting Champions]]
+- [[World/Factions/Underworld/Underground Fighting Champions/index|Underground Fighting Champions]]

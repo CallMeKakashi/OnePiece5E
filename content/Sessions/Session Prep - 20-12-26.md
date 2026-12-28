@@ -53,7 +53,7 @@ Previous: [[Session Prep - 6-12-26]] (recap of the last session, DM's account). 
 > [!info] 👁 Players know (Kyle says this)
 > - Kyle and the island's merchants will hijack a Navy ship and split the money to rebuild the island as it was before the dome fell.
 > - They cannot take part, because the money is divided among them. The party takes the job with **one more person** besides Baptiste, Roma, Bob and Jack.
-> - [[Bramble]] ([[World/Factions/Bramble & Brothers/index|Bramble & Brothers]], who are building the party's ship) lends an **unmarked ship**.
+> - [[Bramble]] ([[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]], who are building the party's ship) lends an **unmarked ship**.
 > - An inside man says a lieutenant alone leads the ship and no higher officer is free to escort the money.
 > - The **party's share is 100 million Berries**. The whole haul is 500 million.
 

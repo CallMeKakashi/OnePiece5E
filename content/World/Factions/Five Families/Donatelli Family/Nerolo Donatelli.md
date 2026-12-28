@@ -16,7 +16,7 @@ Current boss of the Donatelli Family.
 
 ## Role
 
-Current boss of the [[World/Factions/Five Families/Donatelli Family/index|Donatelli Family]]; part of the West Blue assault party. Attended the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting at the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]). Successor: [[Ribes Donatelli]].
+Current boss of the [[World/Factions/Five Families/Donatelli Family/index|Donatelli Family]]; part of the West Blue assault party. Attended the [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting at the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]). Successor: [[Ribes Donatelli]].
 
 Workshop stat spec (build template, not the live sheet): Savant (Cold Indifference) 13, CR 10; Noble background, Captain role — `op5e/dev/generate-foundry-actor/specs/nerolo-spec.json`.
 
@@ -34,7 +34,7 @@ Nothing established in play.
 
 ## Episode 42
 
-- Fights suits of armour at a farm and carries [[Tequila Guiseppi|Tequila]] to safety. Wants [[Ju Lee Caneheart|Julie]] knocked out. Gives [[Matthew -The Jack- Burgess|Jack]] [[Limonte Russo|Limonte]]'s gun, because Limonte has seemed off ([[Session 041 — Impossible Odds|Episode 42]]).
+- Fights suits of armour at a farm and carries [[Tequila Guiseppi|Tequila]] to safety. Wants [[Ju Lee Canehart|Julie]] knocked out. Gives [[Matthew -The Jack- Burgess|Jack]] [[Limonte Russo|Limonte]]'s gun, because Limonte has seemed off ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Episode 44
 

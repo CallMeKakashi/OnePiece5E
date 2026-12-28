@@ -65,7 +65,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 ## Episode 4
 
 - Examines the [[Rings of Aegir|black ring]] from [[Kirro King]]'s hideout; shares partial lore (scriptures, a Blackhand contact) and raises questions about Kirro's missing ship and crew ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
-- Warns that hybrids at worst "die at birth"; the armour belonged to his friend, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s father. Sent [[World/Factions/Blackhand/index|Blackhand]] a copy of the ring scriptures [[Vireth]] and [[Liz]] found, asks Saplea to hold the ring, and is at odds with [[Veyl Corven|Veyl]] over trusting the crew with it ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
+- Warns that hybrids at worst "die at birth"; the armour belonged to his friend, [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]]'s father. Sent [[World/Factions/Blackhand Pirates/index|Blackhand]] a copy of the ring scriptures [[Vireth]] and [[Liz]] found, asks Saplea to hold the ring, and is at odds with [[Veyl Corven|Veyl]] over trusting the crew with it ([[Session 004 — Masquerade of the Stolen Keys|Episode 4]]).
 
 ## Episode 5
 
@@ -129,7 +129,7 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episode 43
 
-- Operates for hours. Stops [[Matthew -The Jack- Burgess|Jack]]'s bleeding and gives him an arm from a flying suit, keeps [[Mira the Unbreakable|Mira]] alive and sedates [[Goro]] and [[Ju Lee Caneheart|Julie]] ([[Session 042 — A Somber Retreat|Episode 43]]).
+- Operates for hours. Stops [[Matthew -The Jack- Burgess|Jack]]'s bleeding and gives him an arm from a flying suit, keeps [[Mira the Unbreakable|Mira]] alive and sedates [[Goro]] and [[Ju Lee Canehart|Julie]] ([[Session 042 — A Somber Retreat|Episode 43]]).
 - Has hidden [[Cline The Plague|Cline]], whom he once asked Blackhand to find, and a child in his room on the ship. Cannot seal Cline's radiation without [[Liz]]'s paper, and has no trace of the others. Asks [[Baptiste]] to let Cline stay ([[Session 042 — A Somber Retreat|Episode 43]]).
 
 ## Episode 44
@@ -138,12 +138,12 @@ After the ravine collapse, the rescued crew recover for nearly three weeks at hi
 
 ## Episode 45
 
-- Stays with the ship off [[Meridian Island]] and asks for medical supplies, which [[Baptiste]] promises him ([[Session 044 — Odds on Roma|Episode 45]]).
+- Stays with the ship off [[World/World Map/South Blue/Meridian Island/index|Meridian Island]] and asks for medical supplies, which [[Baptiste]] promises him ([[Session 044 — Odds on Roma|Episode 45]]).
 
 ## Episode 46
 
 - Puts cuffs of [[Seastone and Seastone Items|seaprism stone]] on [[Cline The Plague|Cline]]. Hears from [[Baptiste]] that Cline is the vessel, and tells him about [[Cecil Cindross]] and the one ring on [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]]. Will look into [[Kaen Solaris]] ([[Session 045 — Shatter the Dome|Episode 46]]).
-- Finds Sea King venom in the fluid from [[Ju Lee Caneheart|Julie]]'s wound. Is to protect the ship with [[Cade Tigor Cooper|Cade]] and watch for a flame in the sky ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Finds Sea King venom in the fluid from [[Ju Lee Canehart|Julie]]'s wound. Is to protect the ship with [[Cade Tigor Cooper|Cade]] and watch for a flame in the sky ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Episode 49
 

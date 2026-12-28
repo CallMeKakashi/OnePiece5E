@@ -17,11 +17,11 @@ related_world:
   - "[[Andrew Crowe]]"
   - "[[Judith]]"
   - "[[Kanto]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Tray]]"
   - "[[Delroth Halward]]"
   - "[[Crowe's Manor]]"
-  - "[[Meridian Island]]"
+  - "[[World/World Map/South Blue/Meridian Island/index|Meridian Island]]"
 related_events:
   - "[[Timeline/Undated/[Event] Into the Lion's Den]]"
   - "[[Timeline/Undated/[Event] Beware the Cross]]"
@@ -29,7 +29,7 @@ related_events:
 
 # Unleash the Beast
 
-[[Andrew Crowe]] lets a dragon loose in his own arena on [[Meridian Island]], and it costs him his life (Episode 48).
+[[Andrew Crowe]] lets a dragon loose in his own arena on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]], and it costs him his life (Episode 48).
 
 ## Beats
 

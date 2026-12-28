@@ -30,6 +30,10 @@ Mercenary organization (reformed after the Motley Crew prologue). Headquarters a
 
 ## Related
 
-- [[World/Factions/Blackhand/index|Blackhand]] — collusion at Spirit Cliff treasury raid
+- [[World/Factions/Blackhand Pirates/index|Blackhand]] — collusion at Spirit Cliff treasury raid
 - [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]]
 - Prologue Draft 1 (superseded): cited in `sources` on [[1476-01moon [Backstory] The Birth of the Motley Crew]]; not kept as a separate note
+
+## Members
+
+- [[Elise]]

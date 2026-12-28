@@ -9,13 +9,17 @@ sources:
 
 # Shin
 
+## Visuals
+
+![[Attachments/shin-portrait.jpg|Portrait]]
+
 ## Description
 
-A pirate captain, much older than his children. Father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]], and uncle of [[Thompson Caneheart|Thompson]]. **Dead.**
+A pirate captain, much older than his children. Father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]], and uncle of [[Thompson Canehart|Thompson]]. **Dead.**
 
 ## Role
 
-Led the pirates whom [[Andrew Crowe]] had hired as his Elite Guard on [[Meridian Island]].
+Led the pirates whom [[Andrew Crowe]] had hired as his Elite Guard on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]].
 
 ## Personal Quests
 

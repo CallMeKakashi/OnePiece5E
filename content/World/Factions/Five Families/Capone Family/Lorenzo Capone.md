@@ -24,7 +24,7 @@ Nothing established in play.
 
 ## Backstory
 
-- **Casino meeting** — One of the West Blue family heads at the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting in the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
+- **Casino meeting** — One of the West Blue family heads at the [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]'s poker-table meeting in the Royal Flush Casino ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 - **The hit** — Shot in an assassination attempt blamed on the [[World/Factions/Guiseppi Family/index|Guiseppi Family]]; survived, at least initially ("alive, for the time being" — [[The Ace]], [[Sessions/2026/2026-03-22/Session 024.5 — Interstitial RP|Session 24.5]]). The Ace and [[The Joker]] both doubted the Guiseppis were responsible. The attack gave the Capones their justification for war ([[Timeline/Undated/[Event] Capone Invasion — Time Skip]]).
 
 ## Episode 26
@@ -42,4 +42,4 @@ Nothing established in play.
 ## Related
 
 - [[World/Factions/Five Families/Capone Family/index|Capone Family]] · [[Arno Capone]] · [[Amareno Capone]]
-- [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]
+- [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]

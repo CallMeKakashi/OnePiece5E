@@ -28,7 +28,7 @@ Play events from **Episode 3**. Follows arrival at [[World/World Map/East Blue/S
 
 ## Beats
 
-1. **Arrival** — Spirit Cliff harbor; Marine base visible; party meets [[Bramble]] at [[World/Factions/Bramble & Brothers/index|Bramble & Brothers]].
+1. **Arrival** — Spirit Cliff harbor; Marine base visible; party meets [[Bramble]] at [[World/Shops and Merchants/Bramble & Brothers/index|Bramble & Brothers]].
 2. **The deal** — Retrieve chest from [[World Government Bank]] director's cabin for a Grand Line ship; [[Linus Marrow]] studies Kirro [[Rings of Aegir|black ring]]; [[Armada]] invite.
 3. **Prep** — Disguises; casino/poker plan to lift director's keys; marine armor as infiltration cover.
 4. **Market fight** — Marine scuffle; party loots gear and Den Den Mushi; bodies stashed.

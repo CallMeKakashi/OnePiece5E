@@ -1,4 +1,5 @@
 ---
+faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
 type: faction
 status: draft
 publish: true

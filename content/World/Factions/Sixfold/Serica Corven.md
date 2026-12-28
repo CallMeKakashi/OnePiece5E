@@ -7,7 +7,7 @@ sources:
   - "Episode 03 - Cliffside Gambit"
   - "Episode 08 - The Lunarfold Tournament Part 1"
   - "Episode 09 - The Lunarfold Tournament Part 2"
-foundry_actor_id: "nrgtJbS0nCY64V8v"
+foundry_actor_id: "T4e0YjsP2DAoJ7Ff"
 foundry_live_slug: "serica-corven"
 ---
 ## Visuals
@@ -72,7 +72,7 @@ Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]],
 
 ## Episode 11
 
-- Joins the crew in the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] nightmare, a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
+- Joins the crew in the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare, a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square, and wakes with everyone else. Travels on to [[W.G.A.R.]] with the party ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 - Blows off the nightmare lion-mink's arm as it rushes [[Roma]] ([[Session 011 — Welcome to the Jungle|Episode 11]]).
 
 ## Episode 13

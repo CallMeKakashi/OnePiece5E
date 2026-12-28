@@ -17,7 +17,7 @@ A well-spoken man with glasses. He usually wears a white and black coat, and a b
 
 ## Role
 
-Head of the Crowes, who own [[Meridian Island]]. Lives in [[Crowe's Manor]], with coast guards and hired pirates, his Elite Guard, around him.
+Head of the Crowes, who own [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. Lives in [[Crowe's Manor]], with coast guards and hired pirates, his Elite Guard, around him.
 
 ## Personal Quests
 
@@ -29,7 +29,7 @@ Nothing established in play.
 
 ## Episode 47
 
-- Tells the island on a broadcast that he has failed everyone, and that he will make [[Meridian Island]] prosperous again. His family came here 80 years ago, he says ([[Session 046 — Into the Lion's Den|Episode 47]]).
+- Tells the island on a broadcast that he has failed everyone, and that he will make [[World/World Map/South Blue/Meridian Island/index|Meridian Island]] prosperous again. His family came here 80 years ago, he says ([[Session 046 — Into the Lion's Den|Episode 47]]).
 - Has strangers from outside fight monsters for his entertainment, as one of his guards admits. They usually die, and the guards cover it up ([[Session 046 — Into the Lion's Den|Episode 47]]).
 - At a private meeting he planned to get a Sea King, because there had not been an incident for a while, says [[Hawthorne]] ([[Session 046 — Into the Lion's Den|Episode 47]]).
 - Watches [[Roma]] fight the lions from his box. [[Kyle Sollen|Kyle]] and [[Tyrell]] shut him in behind blue bars when the crew attacks ([[Session 046 — Into the Lion's Den|Episode 47]]).

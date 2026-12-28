@@ -20,7 +20,7 @@ Geography index for Blood & Brine. Interactive map: [[World/World Map/index|Worl
 
 ## East Blue
 
-1. [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — [[World/Factions/Velencruz/index|Velencruz]] family
+1. [[World/World Map/East Blue/Driftroot Isle/index|Driftroot Isle]] — [[World/Factions/World Noble Families/Velencruz/index|Velencruz]] family
 2. [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] — World Government bank and [[G-45]]
 3. [[World/World Map/East Blue/Ambercrest/index|Ambercrest]] — lumber workers' island
 

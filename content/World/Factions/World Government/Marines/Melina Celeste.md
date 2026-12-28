@@ -27,7 +27,7 @@ Nothing established in play.
 
 ## Backstory
 
-- **Royal Flush Casino** — As a Seaman Recruit newly taken on by [[Graff Bolt]], trained for two weeks with the [[World/Factions/Royal Flush Gang/index|Royal Flush Gang]]: withstood King and Graff's haki clash on wobbly knees, fainted on her first attempt to unsheathe Graff's blade inside [[King]]'s house of cards, sparred [[Matthew -The Jack- Burgess|Jack]], and ended able to hold the blade drawn for a few minutes and re-seal it herself ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
+- **Royal Flush Casino** — As a Seaman Recruit newly taken on by [[Graff Bolt]], trained for two weeks with the [[World/Factions/Five Families/Royal Flush Gang/index|Royal Flush Gang]]: withstood King and Graff's haki clash on wobbly knees, fainted on her first attempt to unsheathe Graff's blade inside [[King]]'s house of cards, sparred [[Matthew -The Jack- Burgess|Jack]], and ended able to hold the blade drawn for a few minutes and re-seal it herself ([[Timeline/Undated/[Event] The Royal Flush Casino Meeting]]).
 
 ## Episode 13
 

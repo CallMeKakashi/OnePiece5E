@@ -24,7 +24,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- Allies: [[Mira the Unbreakable|Mira]], [[The Ace]], [[Vodka Guiseppi|Vodka]], [[Tray]], [[Ju Lee Caneheart|Julie]], [[Thompson Caneheart|Thompson]], [[Crunch]], [[Daniel]]; the Giuseppes [[Rum Guiseppi|Rum]], [[Gin Guiseppi|Gin]], [[Tequila Guiseppi|Tequila]], [[Brandy Guiseppi|Brandy]] and [[Whisky Guiseppi|Whisky]]
+- Allies: [[Mira the Unbreakable|Mira]], [[The Ace]], [[Vodka Guiseppi|Vodka]], [[Tray]], [[Ju Lee Canehart|Julie]], [[Thompson Canehart|Thompson]], [[Crunch]], [[Daniel]]; the Giuseppes [[Rum Guiseppi|Rum]], [[Gin Guiseppi|Gin]], [[Tequila Guiseppi|Tequila]], [[Brandy Guiseppi|Brandy]] and [[Whisky Guiseppi|Whisky]]
 - Under truce: [[Salvatore]], [[Bosco]]
 - Opponents: the Capone guards and gunmen, and the men holding the factory
 - Others: [[The Joker]] (disguised as a writer), [[Limonte Russo]], the rescued hostages; [[Cade Tigor Cooper|Cade]], [[Zim]], [[Zenzara]], [[King]], [[Queen]], [[Simon The One Armed Tyrant|Simon]], [[Lorenzo Capone|Lorenzo]] (mentioned)
@@ -51,7 +51,7 @@ The same night as [[Session 035 — Heist for Hostages|Session 35]]: the [[World
 14. **The red light.** B.O.B and Jack see a red light blink in the sky and fade, the same as on the small flying robot that was there when Malphas was taken. The mist and the drone are [[Dr Nikolai Tesla|Nikolai]]'s.
 15. **A grudge.** Baptiste swings at Roma for the pan, and Roma blocks it. He knocks over Roma's cooking and stalks off the wrong way. Roma catches Mira's scent in the other direction. Baptiste follows overhead and sees ships leaving the shore for the island.
 16. **The forest exit.** Two Capone men guard the way out. Baptiste drops on them. One reports the attack by den den mushi, and Baptiste knocks him out with it. The other runs; Jack shoots his ankle, B.O.B tackles him and he is knocked out. Baptiste reports "threat neutralized" into the den den mushi. Roma finds a second one on the other guard.
-17. **[[Mira the Unbreakable|Mira]]'s tornado.** At sunrise Mira, floating high above, raises a tornado around the whole of West Town. She lands and meets the crew, with [[Tray]], [[Ju Lee Caneheart|Julie]] and the rest arriving from the other side. [[Zim]] had gathered most of the remaining hostages in one house, and Mira has thrown it into the sky, where it hangs.
+17. **[[Mira the Unbreakable|Mira]]'s tornado.** At sunrise Mira, floating high above, raises a tornado around the whole of West Town. She lands and meets the crew, with [[Tray]], [[Ju Lee Canehart|Julie]] and the rest arriving from the other side. [[Zim]] had gathered most of the remaining hostages in one house, and Mira has thrown it into the sky, where it hangs.
 18. **Orders.** The crew may wreck things, "but no deaths": knock them out and tie them up. If [[King]] tries to stop her, she will pummel him. Baptiste tells her about Simon and the Ace's request. Mira shifts the tornado clear of the factory, gives the crew an hour and leads everyone else inside. The Giuseppes arrive in caravans and follow her; [[Whisky Guiseppi|Whisky]] stays in hers.
 19. **"He's here."** The Ace, above a building, signals Jack not to come in and mouths "he's here". She means [[The Joker]]. Roma asks about Cade; Baptiste is worried too, but trusts that Cade is with the hostages.
 20. **Through the farmland.** The crew runs from cover to cover under Capone gunfire that grows heavier at every property. All four are hit.

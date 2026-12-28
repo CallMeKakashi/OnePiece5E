@@ -19,7 +19,7 @@ aliases:
 ## TL;DR
 
 - The crew throws [[Cade Tigor Cooper|Cade]] a surprise birthday party on [[The First Ship|Haruki's Moon]]. [[Baptiste]] and [[B.O.B]] give him a whole deck of animals.
-- [[Thompson Caneheart|Thompson]] joins the four for the heist: the vault of a Marine warship. [[Kyle Sollen|Kyle]] provides the plans and an informant, and the crew is to get half.
+- [[Thompson Canehart|Thompson]] joins the four for the heist: the vault of a Marine warship. [[Kyle Sollen|Kyle]] provides the plans and an informant, and the crew is to get half.
 - Baptiste asks the world who the biggest threat is: **"Beware the man who wears a cross on his chest."**
 - They get aboard in the mist and down to the vault. The Marine lieutenant in command puts Baptiste under her song, and he turns on his own crew. Later B.O.B falls under it too. Thompson knocks her out.
 - In the vault are 50 chests, one of them with an **unidentified devil fruit**. They are on the crane when a ship with painted teeth comes out of the mist. The informant, [[Corwin Tally]], confesses that he owed its captain money.
@@ -28,8 +28,8 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- On the heist with them: [[Thompson Caneheart|Thompson]]. [[Bessy Jr|Bessie]] follows under water
-- At the party: [[Cade Tigor Cooper|Cade]], [[Zim]], [[Linus Marrow|Linus]], [[Tray]], [[Ju Lee Caneheart|Julie]]; a [[World/Factions/Bramble & Brothers/index|Bramble]], his men and his assistant
+- On the heist with them: [[Thompson Canehart|Thompson]]. [[Bessy Jr|Bessie]] follows under water
+- At the party: [[Cade Tigor Cooper|Cade]], [[Zim]], [[Linus Marrow|Linus]], [[Tray]], [[Ju Lee Canehart|Julie]]; a [[World/Shops and Merchants/Bramble & Brothers/index|Bramble]], his men and his assistant
 - [[Kyle Sollen|Kyle]] and [[Tyrell]]; [[The Ace|Ace]], for a moment, on the den den mushi
 - On the warship: a Marine lieutenant, whose name the crew does not learn; [[Corwin Tally]], Kyle's informant; the Marines
 - [[Captain Grinjaw|Jagged Grinjaw]] and his pirates
@@ -37,14 +37,14 @@ aliases:
 
 ## Where/When
 
-[[Meridian Island]]: Bramble's yard and [[The First Ship|Haruki's Moon]], from the evening until about three in the morning. Then the reef channel off the island and a Marine warship, at dawn, in the mist. Played 2026-12-20.
+[[World/World Map/South Blue/Meridian Island/index|Meridian Island]]: Bramble's yard and [[The First Ship|Haruki's Moon]], from the evening until about three in the morning. Then the reef channel off the island and a Marine warship, at dawn, in the mist. Played 2026-12-20.
 
 ## Actual play outcomes
 
 ### The party
 
 1. **The surprise.** Bramble's men have sent [[Cade Tigor Cooper|Cade]] to the other end of the island for a special plank. Masts and rigging of the ship are done, and by the next morning she may be ready to sail. The crew hides on board. Cade comes in with the plank on his shoulder, a cork hits the rigging, and he does not know what to say. He turned 17 a few days ago. [[Roma]] has baked a cake with three layers.
-2. **The gifts.** [[Matthew -The Jack- Burgess|Jack]] gives him gloves made from real animal paws; Cade winces and puts them back in the box. [[B.O.B]] pulls a rope, a curtain falls, and there is a whole floor of animals from him and [[Baptiste]]. Cade thought that there were none left to be found. [[Ju Lee Caneheart|Julie]] has made a necklace of shells, [[Zim]] has tools for fishing and the outdoors, [[Linus Marrow|Linus]] herbs, [[Thompson Caneheart|Thompson]] a pocket knife and Bramble a set of shipwright's tools. Roma's gift is a cup, from the man who sold him the death chalice. This one is only decorative. He fills it with ale from his dragon horn, and Cade drinks it.
+2. **The gifts.** [[Matthew -The Jack- Burgess|Jack]] gives him gloves made from real animal paws; Cade winces and puts them back in the box. [[B.O.B]] pulls a rope, a curtain falls, and there is a whole floor of animals from him and [[Baptiste]]. Cade thought that there were none left to be found. [[Ju Lee Canehart|Julie]] has made a necklace of shells, [[Zim]] has tools for fishing and the outdoors, [[Linus Marrow|Linus]] herbs, [[Thompson Canehart|Thompson]] a pocket knife and Bramble a set of shipwright's tools. Roma's gift is a cup, from the man who sold him the death chalice. This one is only decorative. He fills it with ale from his dragon horn, and Cade drinks it.
 3. **Bramble's assistant.** Baptiste asks him to come along. Bramble would break every bone in his body, he says. The crew leaves in the morning, Baptiste tells him.
 4. **The fifth man.** Baptiste asks Thompson to come on the heist, in case it comes to a fight. Thompson agrees, but wonders whether they should not simply leave. The sword that he usually carries on his back is missing.
 5. **Not Tray.** B.O.B wants to let [[Tray]] down gently and ends up inviting him. Tray has been training and will not cower this time. Baptiste saves the situation: whoever comes along must have brought a present, and Tray has forgotten his. He gets a mission of his own, to find Cade a gift by tomorrow.

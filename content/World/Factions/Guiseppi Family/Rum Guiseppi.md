@@ -8,6 +8,10 @@ foundry_actor_id: "vFPhYmc2H63FgLE5"
 foundry_live_slug: "rum"
 ---
 
+## Visuals
+
+![[Attachments/rum_guiseppi-portrait.jpg|Portrait]]
+
 ## Description
 
 Head of the Guiseppi Family, who wears a fur coat and purple jacket.

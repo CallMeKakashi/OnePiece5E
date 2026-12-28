@@ -26,7 +26,7 @@ publish: true
 		 - Death Knight B.O.B with a bounty of 101 Million Bellies considered to a be undead creature who feasts on human flesh. 
 		 - Iron Beast R.O.M.A with a bounty of 100 Million Bellies a terrifying beast void of any thought other than blood.
 		 - Diamond Jack with a bounty of 94 Million Bellies a gangster skilled with firearms.
-		 - Tray the Viper another crew member of the The braveheart pirates witha  bounty of 74 Million Bellies a short tempered maniac capable of immense destruction.
+		 - Tray the Viper another crew member of the The bravehart pirates witha  bounty of 74 Million Bellies a short tempered maniac capable of immense destruction.
 		"This is all we have as of now. We will keep you all updated. We have also requested for Marine backup from G-8. The nearest Marine base in the south blue. Unfortunately due to an incident that occurred there about a month and half ago. The most recent they can get here is 3 days. To assure you everything is under control we have our best people working day and night on keeping the citizens of this island safe at all times Here are a few words from our very Own Andrew Crowe."
 	- Andrew Crowe
 		- "In this moment of turmoil, utter pandemonium. I have but one thing to say. I have failed each and every one of you. My family ... my ancestors would be ashamed of the carelessness i showed in securing our home. 80 years ago my family came to this island to establish themselves and the kindness that people showed us helped us become who we are. We owe everything to the people of this place we now call home. Take this with you if anything with you today. I will fix this and Meridian Island will once again be the most prosperous island in all the blues."

@@ -11,7 +11,7 @@ Industrial/corporate faction behind the [[World/World Map/Grand Line/Callisto/in
 - [[Hallow]]: Callisto station master (deceased, killed by [[RyeNera]])
 - [[Dr Nikolai Tesla]]: "the Doctor", lead scientist (patronage of [[Commodore Briggs]] and the Marine G-45 unit; Germa exile)
 - [[RyeNera]] — two-human amalgam prototype (deceased)
-- Linked, not members: the [[World/Factions/Soundless 5/index|Soundless 5]] of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]] (6/6 serum, [[Session 016 — Broken Promises|Episode 16]])
+- Linked, not members: the [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]] of [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella Kingdom]] (6/6 serum, [[Session 016 — Broken Promises|Episode 16]])
 
 ## Overview
 
@@ -23,7 +23,7 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 ## Episode 16
 
-- The [[World/Factions/Soundless 5/index|Soundless 5]] were involved with Mugen Industries, which owned Callisto. Their 6/6 serum vials match the green fluid from Hallow's lab ([[Session 016 — Broken Promises|Episode 16]]).
+- The [[World/Factions/Decibella/Decibella Houses/Soundless 5/index|Soundless 5]] were involved with Mugen Industries, which owned Callisto. Their 6/6 serum vials match the green fluid from Hallow's lab ([[Session 016 — Broken Promises|Episode 16]]).
 
 ## Episode 22
 
@@ -44,8 +44,10 @@ Owned and run in the background by **[[Commodore Briggs]]** (G-45; the Tribune a
 
 ## Episode 41
 
-- Suits of armour drop on [[West Town]] in pods like [[Obsidian]]'s. The people inside are missing [[World/Factions/Blackhand/index|Blackhand]] crew. [[Ribes Donatelli|Ribes]] and [[Zenzara]] are under the black serum ([[Session 040 — My Foe|Episode 41]]).
+- Suits of armour drop on [[West Town]] in pods like [[Obsidian]]'s. The people inside are missing [[World/Factions/Blackhand Pirates/index|Blackhand]] crew. [[Ribes Donatelli|Ribes]] and [[Zenzara]] are under the black serum ([[Session 040 — My Foe|Episode 41]]).
 
 ## Episode 42
 
 - [[Dr Nikolai Tesla|Nikolai]] speaks from [[Io]] and claims [[Obsidian]] as his creation. When [[Heathcliff|Cole Heathcliff]] turns up he has the armour suits blown up, to destroy all evidence of Mugen ([[Session 041 — Impossible Odds|Episode 42]]).
+
+[REDACTED]

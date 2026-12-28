@@ -25,7 +25,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Malphas]]
-- [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
+- [[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]]: [[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]], [[Shako]], [[Malak Samum]] (called Malik), [[Facade]], [[Dravos]]
 - [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]]: [[Riff Sin]]
 - Voices: [[Mira the Unbreakable|Mira]] (den den mushi)
 

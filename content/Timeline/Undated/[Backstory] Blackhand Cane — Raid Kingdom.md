@@ -5,7 +5,7 @@ status: draft
 sources:
   - "Old Notes/One Piece DND - Blood and Brine/Campaign 2/Baptiste.md"
 related_world:
-  - "[[World/Factions/Blackhand/index|Blackhand]]"
+  - "[[World/Factions/Blackhand Pirates/index|Blackhand]]"
   - "[[Mira the Unbreakable]]"
 related_events:
   - "[[[Backstory] Elizabeth Marrow — mortuary escape]]"
@@ -53,5 +53,5 @@ He spat into the ocean, the salt and the promise mixing. "If they think ta take 
 
 ## See also
 
-- [[World/Factions/Blackhand/Lunarfolds/Baptiste|Baptiste]] — Germa rescue / recruitment (following arc)
+- [[World/Factions/Blackhand Pirates/Lunarfolds/Baptiste|Baptiste]] — Germa rescue / recruitment (following arc)
 - [[[Backstory] Elizabeth Marrow — mortuary escape]]

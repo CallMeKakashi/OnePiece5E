@@ -1,14 +1,18 @@
 ---
 type: actor
-faction: "[[World/Factions/Unaffiliated/index|Unaffiliated]]"
+faction: "[[World/Factions/Sand Rats/index|Sand Rats]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/Cecilia Moore.json"
-foundry_actor_id: "hfcHFK4qfzc2NwxB"
+foundry_actor_id: "NlcznOC3aFmErAuq"
 foundry_live_slug: "cecilia-moore"
 ---
 
 # Cecilia Moore
+
+## Visuals
+
+![[Attachments/cecilia_moore-portrait.jpg|Portrait]]
 
 ## Description
 

@@ -15,6 +15,7 @@ A small crew that raided [[World/World Map/Grand Line/Freefield/index|Freefield]
 ## Members
 
 - [[Eric]]
+- [[Sharkfin Pirate]]
 
 - [[Joe -Mitchblade- Mitch]] — captain
 - [[Irik -Two-Tide- Fen]]

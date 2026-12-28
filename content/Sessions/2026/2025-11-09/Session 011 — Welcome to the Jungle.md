@@ -18,7 +18,7 @@ aliases:
 
 ## TL;DR
 
-- The crew enters the [[World/Factions/Pirates/Spider Nest Pirates/index|Spider's Nest]] nightmare (a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square), beats a nightmare-only **[[Pasha]]**, and wakes. [[Roma]] unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs [[Baptiste]].
+- The crew enters the [[World/Factions/Spider Nest Pirates/index|Spider's Nest]] nightmare (a burning [[World/World Map/Grand Line/New World/Virellis Kingdom/index|Virellis]] town square), beats a nightmare-only **[[Pasha]]**, and wakes. [[Roma]] unlocks his **Sulong form**; the patron ([[Rings of Aegir|Aegir]]) bluffs [[Baptiste]].
 - [[Veyl Corven|Veyl]] tells [[Daniel]] that [[Liz]] and Sister [[Elise]] were **fused with [[Vireth]]'s power**. Daniel's crew leaves to report to [[Simon The One Armed Tyrant|Simon]].
 - [[B.O.B|Bob]]'s fuel core crashes and Roma revives him. The party reaches **[[W.G.A.R.]]** and meets the **[[World/Factions/Circle of Clowns/index|Circle of Clowns]]**, a traveling-circus front revealed as slave traders. A fight starts; the captain is captured, another clown escapes by speedboat ([[Malphas]] chases and Veyl rams it before it reaches the [[Calm Belt]]), and the crew is left adrift at sea.
 

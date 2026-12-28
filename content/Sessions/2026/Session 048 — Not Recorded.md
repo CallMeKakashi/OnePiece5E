@@ -29,11 +29,11 @@ aliases:
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
 - [[Jin Arashida|Jin]]; [[Kyle Sollen|Kyle]]; a stranded Marine
-- Only named or mentioned: [[Cade Tigor Cooper|Cade]], [[World/Factions/Bramble & Brothers/index|Bramble]], Kyle's man on the inside, the merchants of the island
+- Only named or mentioned: [[Cade Tigor Cooper|Cade]], [[World/Shops and Merchants/Bramble & Brothers/index|Bramble]], Kyle's man on the inside, the merchants of the island
 
 ## Where/When
 
-On [[Meridian Island]], straight after [[Session 047 — Unleash the Beast|Session 47]]: the rest of the night and the next day, until the crew leaves Kyle. Date played unknown.
+On [[World/World Map/South Blue/Meridian Island/index|Meridian Island]], straight after [[Session 047 — Unleash the Beast|Session 47]]: the rest of the night and the next day, until the crew leaves Kyle. Date played unknown.
 
 ## Actual play outcomes
 
@@ -42,7 +42,7 @@ On [[Meridian Island]], straight after [[Session 047 — Unleash the Beast|Sessi
 3. **Shopping.** The next morning everybody goes off to find a present for [[Cade Tigor Cooper|Cade]]. The party is to be a surprise.
 4. **The stranded Marine.** While he is looking, [[Matthew -The Jack- Burgess|Jack]] hears about a strange man, a Marine who has been stranded here for a while. He follows him and finds out that the man has a picture of the crew.
 5. **[[Kyle Sollen|Kyle]] calls.** He and the merchants of the island want to **hijack a Navy ship** and rebuild the island with the money, the way that it was before the dome fell. They cannot be involved themselves, so they ask the crew for help.
-6. **The terms.** The four are to pick one more person. [[World/Factions/Bramble & Brothers/index|Bramble]] lends them a ship without markings. Kyle has a man on the inside. He says that only a lieutenant commands the ship: the Marines have no higher officer free to escort the money back to its owner.
+6. **The terms.** The four are to pick one more person. [[World/Shops and Merchants/Bramble & Brothers/index|Bramble]] lends them a ship without markings. Kyle has a man on the inside. He says that only a lieutenant commands the ship: the Marines have no higher officer free to escort the money back to its owner.
 
 The story goes on in [[Session 049 — Beware the Cross|Session 49]], with the party.
 

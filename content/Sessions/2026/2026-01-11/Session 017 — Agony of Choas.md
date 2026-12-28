@@ -20,7 +20,7 @@ aliases:
 ## TL;DR
 
 - [[Baptiste]]'s burst of power in the [[World/World Map/Grand Line/Decibella Kingdom/index|Decibella]] tower let [[World/Factions/Aegir/index|Aegir]] take his body while he fought the entity in an inner dominion. [[Roma]] goes down to a void blast, [[Dravos]] walls the possessed body in with PVC pipes, and [[Malphas]], [[Cade Tigor Cooper|Tigor]] and [[Riff Sin]] fight it until Malphas's electric punches end it. Aegir is contained "for now".
-- The tower collapses, and Tigor carries the unconscious crew to the shore, where the [[World/Factions/Blackhand/Gentle Giant Pirates/index|Gentle Giant Pirates]] ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s unit) patch everyone up.
+- The tower collapses, and Tigor carries the unconscious crew to the shore, where the [[World/Factions/Blackhand Pirates/Gentle Giant Pirates/index|Gentle Giant Pirates]] ([[⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”|Fenris]]'s unit) patch everyone up.
 - Over the next days: [[B.O.B|Bob]] is rebuilt, Baptiste is bedridden and cannot walk, Riff and [[Cadence]] visit with gifts, and the crew learns of [[Zim]]'s capture at [[G-45]]. [[Mira the Unbreakable|Mira]] speaks to Baptiste only by den den mushi. The crew heads for the North Blue while Fenris keeps hunting [[Cline The Plague|Cline]] D. Davis.
 
 ## Cast
@@ -64,7 +64,7 @@ Cross-session ledger: [[Open Threads]].
 - **Aegir contained**: he took Baptiste's body after a burst of power, was beaten in the inner dominion, and vowed to return; he is only pushed back into the three rings. Baptiste cannot walk and has no wings. See [[World/Factions/Aegir/index|Aegir]]. Update ([[Session 025 — Fire Storm|S25]]): Aegir speaks again and is trying to take control. Update ([[Session 038 — Ganymede Trials|S38]]): the three rings come off Baptiste, with Aegir still in them.
 - **Zim at G-45**: Zim split from the party to find the device that disables all devil fruit nearby, infiltrated G-45 at Spirit Cliff and was caught; [[Calder Voss]] says a North Blue hearing then execution, and wants Baptiste to watch. In [[Session 021 — House of Justice|S21]] her hearing is tomorrow on [[World/World Map/Grand Line/Lex Imperia/index|Lex Imperia]] before [[Judge Valehart]]. **Resolved** ([[Session 022 — The Missing Piece|S22]]): Roma and Linus free her.
 - **Droven**: captured by the Marines while rescuing [[Alice]]; Fenris wants him back (Mira told him). See [[Droven Calligos]]. **Resolved** ([[Session 025 — Fire Storm|S25]]): Linus and Dravos free him.
-- **North Blue convergence**: Zim, Droven and an Alice sighting all point north; the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] go there. **Resolved** ([[Session 025 — Fire Storm|S25]]): Zim and Droven are freed and Alice is found.
+- **North Blue convergence**: Zim, Droven and an Alice sighting all point north; the [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]] go there. **Resolved** ([[Session 025 — Fire Storm|S25]]): Zim and Droven are freed and Alice is found.
 - **Cline D. Davis**: Fenris's Gentle Giants keep hunting him; this is where the two units split. Mira has only ever been a den den mushi voice. Update ([[Session 042 — A Somber Retreat|S42]]): he is hiding on the crew's ship.
 - **Bob's memory fragments**: a mechanical spider at his core, an ash cloud, a huge hand removing his arm and leg. Unexplained.
 - **Puzzle box**: with [[Malphas]] now; the Int check raised the chance of solving it; it is not solved.

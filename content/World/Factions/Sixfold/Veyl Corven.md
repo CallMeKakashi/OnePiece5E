@@ -7,7 +7,7 @@ sources:
   - "Episode 03 - Cliffside Gambit"
   - "Episode 08 - The Lunarfold Tournament Part 1"
   - "Episode 09 - The Lunarfold Tournament Part 2"
-foundry_actor_id: "HBJfkvORL4zL93zR"
+foundry_actor_id: "3oHYIHYbf0uirw41"
 foundry_live_slug: "veyl-corven"
 ---
 ## Visuals
@@ -56,7 +56,7 @@ Founding member of the [[World/Factions/Pirates/Motley Crew/index|Motley Crew]],
 
 ## Episode 6
 
-- Carries [[Roma]] / [[B.O.B]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[World/Factions/Blackhand/Lunarfolds/index|Lunarfolds]] "for the time being".
+- Carries [[Roma]] / [[B.O.B]] via [[Soku Soku no Mi]]. His ring box flares in the Core, but nobody is teleported. Presses [[Daniel]] about Silas, evacuates Callisto's workers, and joins the [[World/Factions/Blackhand Pirates/Lunarfolds/index|Lunarfolds]] "for the time being".
 
 ## Episode 8
 

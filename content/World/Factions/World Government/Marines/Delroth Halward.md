@@ -49,7 +49,7 @@ Nothing established in play.
 
 ## Episode 46
 
-- Runs from [[Baptiste]] on [[Meridian Island]]. Lost his post after [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] and is now Andrew Crowe's accountant. Has heard that the Sea King attacks are staged, and doubts that the dome is [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Runs from [[Baptiste]] on [[World/World Map/South Blue/Meridian Island/index|Meridian Island]]. Lost his post after [[World/World Map/East Blue/Spirit Cliff/index|Spirit Cliff]] and is now Andrew Crowe's accountant. Has heard that the Sea King attacks are staged, and doubts that the dome is [[Seastone and Seastone Items|seaprism stone]] ([[Session 045 — Shatter the Dome|Episode 46]]).
 - Is let go with the advice to take what he can from Crowe's accounts ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Episode 48
