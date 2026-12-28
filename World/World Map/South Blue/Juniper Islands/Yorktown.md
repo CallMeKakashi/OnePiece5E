@@ -30,3 +30,29 @@ Island in the [[Juniper Islands]] and the crew's base. The [[Risky Choice]] tave
 ## Episode 43
 
 - A Marine ship docks nearby to capture the mafia families, fires on [[Vodka Guiseppi|Vodka]] and takes [[Cade Tigor Cooper|Cade]] aboard. [[Bessy Jr|Bessie]] breaks him out, and the ship is destroyed (Cade's account) ([[Session 042 — A Somber Retreat|Episode 43]]).
+
+## Battlemaps
+
+### Waterfall
+
+![[map-forest-waterfall.jpg]]
+
+### Alley Ambush
+
+![[map-york-town-alley-ambush.jpg]]
+
+### Clinic
+
+![[map-york-town-clinic.jpg]]
+
+### Small Island
+
+![[map-york-town-small-island.jpg]]
+
+### Training Grounds
+
+![[map-york-town-training-grounds.jpg]]
+
+### York Town Dock
+
+![[map-york-town-york-town-dock.jpg]]

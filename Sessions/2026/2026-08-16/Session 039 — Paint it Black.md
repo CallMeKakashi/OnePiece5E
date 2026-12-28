@@ -29,7 +29,7 @@ aliases:
 - [[Capone Family]]: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Zenzara]]
 - The other West Blue families: [[Limonte Russo|Limonte]], [[Nerolo Donatelli|Nerolo]], [[Ribes Donatelli|Ribes]], [[Cedro Moulan|Cedro]], [[Arancia Marlon|Arancia]]
 - [[Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
-- Prisoners: [[Zim]], [[Rhum Guiseppi|Rhum]] and the other [[Guiseppi Family|Giuseppes]], [[Tray]], [[Thompson Caneheart|Thompson]], [[Crunch]], [[Ju Lee Caneheart|Julie]]; [[Daniel]], sealed in a black cocoon
+- Prisoners: [[Zim]], [[Rhum Guiseppi|Rhum]] and the other [[Guiseppi Family|Giuseppes]], [[Tray]], [[Thompson Canehart|Thompson]], [[Crunch]], [[Ju Lee Canehart|Julie]]; [[Daniel]], sealed in a black cocoon
 - Finale: [[Mira the Unbreakable|Mira]], [[Obsidian]], [[Chained Wolf-Beast|Greyhound]], an unknown voice from [[Io]]
 
 ## Where/When
@@ -59,7 +59,7 @@ aliases:
 19. **The bar.** A voice keeps repeating their names; it is [[Zim]]. Baptiste and Roma are in sea prism cuffs, and Baptiste's gear is on the shelves behind the bar. B.O.B is not seen awake here. The Capones and members of the four other families fill the place.
     - [[The Ace|Ace]], white-haired and in a red coat, writes in a notebook on top of a locked metal box. [[Tray]] is in it.
     - The left wall is torn open. [[Crunch]] is tied down with cables, curled up around something.
-    - [[Thompson Caneheart|Thompson]] lies bleeding and unconscious beside a big black cylinder.
+    - [[Thompson Canehart|Thompson]] lies bleeding and unconscious beside a big black cylinder.
     - Zim and all the [[Guiseppi Family|Giuseppes]] are tied up.
     - Jack wakes up with his gear still on him, next to the Joker, who asks "bossman" for more ramen. The cook is [[Amareno Capone|Amareno]], the new head of the Capones.
 20. **The evidence.** Amareno means to execute the Giuseppes after their meal. Jack blames Simon and shows the recording. The Capones draw their guns: the man on it is a Giuseppe. Amareno's answer is that Rhum pulled the trigger, controlled or not, and has to die, and that Simon will pay as well. His side has had injuries and deaths too. Baptiste and Roma tell him that the Giuseppes were pushed into this war just as his own people were. Amareno slams his hand on the bar, asks if he is supposed to watch his father die, and then wants to hear more about Simon.
@@ -83,10 +83,10 @@ aliases:
 - **[[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]**: shut in the storm with [[Mira the Unbreakable|Mira]]. Who or what they are is unknown. *[[Session 040 — My Foe|S40]]: Baptiste realises that Mira is trapped with Obsidian; the [[Royal Flush Gang]] offers to help free her.* *[[Session 041 — Impossible Odds|S41]]: settled: Obsidian is [[Blackhand Cane]], and Greyhound is [[Goro]].*
 - **The voice from [[Io]]**: not identified. What the "Red Circle" and the "perfect being" are is unknown. *[[Session 041 — Impossible Odds|S41]]: it is [[Dr Nikolai Tesla|Nikolai]]'s.*
 - **What Mira told King**: the crew could not hear it.
-- **Everybody is scattered**: the storm flung the crew's friends and enemies all over the area. *[[Session 040 — My Foe|S40]]: the crew starts to gather them at the bar; [[Arancia Marlon|Arancia]], [[Ribes Donatelli|Ribes]], [[Brandy Guiseppi|Brandy]], [[Queen]] and [[Thompson Caneheart|Thompson]] are found.* *[[Session 041 — Impossible Odds|S41]]: all are found except [[Daniel]].*
-- **[[Daniel]]**: sealed in the black cocoon in the bar. [[Thompson Caneheart|Thompson]] is back on his feet. *[[Session 040 — My Foe|S40]]: the cocoon is gone from the bar, and Thompson is found unconscious.* *[[Session 041 — Impossible Odds|S41]]: still missing.* *[[Session 043 — Dinner with the Families|S43]]: still missing.*
+- **Everybody is scattered**: the storm flung the crew's friends and enemies all over the area. *[[Session 040 — My Foe|S40]]: the crew starts to gather them at the bar; [[Arancia Marlon|Arancia]], [[Ribes Donatelli|Ribes]], [[Brandy Guiseppi|Brandy]], [[Queen]] and [[Thompson Canehart|Thompson]] are found.* *[[Session 041 — Impossible Odds|S41]]: all are found except [[Daniel]].*
+- **[[Daniel]]**: sealed in the black cocoon in the bar. [[Thompson Canehart|Thompson]] is back on his feet. *[[Session 040 — My Foe|S40]]: the cocoon is gone from the bar, and Thompson is found unconscious.* *[[Session 041 — Impossible Odds|S41]]: still missing.* *[[Session 043 — Dinner with the Families|S43]]: still missing.*
 - **[[Rhum Guiseppi|Rhum]]**: the shooter, while under the serum. [[Amareno Capone|Amareno]] let the [[Guiseppi Family|Giuseppes]] go, but wants someone's head. *[[Session 041 — Impossible Odds|S41]]: beaten under the serum once more. Salvatore says that Amareno has forgiven the Giuseppes.*
-- **[[Crunch]] and [[Ju Lee Caneheart|Julie]]**: gone underground. *[[Session 041 — Impossible Odds|S41]]: both are found, and leave underground with [[Goro]].*
+- **[[Crunch]] and [[Ju Lee Canehart|Julie]]**: gone underground. *[[Session 041 — Impossible Odds|S41]]: both are found, and leave underground with [[Goro]].*
 - **[[Zara Tideborn|Zara]]**: taken away alive by the blue arms. [[Simon The One Armed Tyrant|Simon]] is still at large. *[[Session 042 — A Somber Retreat|S42]]: Simon appears on the deck of the crew's ship.* *[[Session 043 — Dinner with the Families|S43]]: both leave on a ship that disappears.*
 - **The papers**: the Aegir text, the Lunafang page and the vials are meant for Linus. *[[Session 040 — My Foe|S40]]: the papers are taken and the vials broken.*
 - **[[Rings of Aegir]]**: Baptiste still has all three. *[[Session 040 — My Foe|S40]]: he still has them.*

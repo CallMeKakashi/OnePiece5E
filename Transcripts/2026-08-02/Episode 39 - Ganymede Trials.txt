@@ -1198,7 +1198,7 @@
 [6677.2-6687.4] T4 Jack: alright Jack I heard
 [6681.9-6683.7] T2 Jack: I know as late as I was
 [6687.4-6688.9] T4 Kakashi: about your situation from Joker
-[6688.9-6710.1] T4 Kakashi: Joker, uh, who of these buffoons are you fighting? I see. Uh, in the background of this call, you hear, hey, you talking to someone? Damn it, take me seriously, I'm part of the Braveheart Pirates, you know? I'm third in command, in fact!
+[6688.9-6710.1] T4 Kakashi: Joker, uh, who of these buffoons are you fighting? I see. Uh, in the background of this call, you hear, hey, you talking to someone? Damn it, take me seriously, I'm part of the Bravehart Pirates, you know? I'm third in command, in fact!
 [6693.7-6694.6] T2 UNKNOWN: a curveball
 [6710.1-6733.5] T4 UNKNOWN: And, um, Ace re- Ace rebuttals back and she goes, you want me to pull you up or something? Just stay quiet. And she continues talking to you. Um, uh, she says, okay, um, so listen to me and just try not to die.
 [6713.0-6714.8] T2 Kakashi: and knock him out so he may be useful

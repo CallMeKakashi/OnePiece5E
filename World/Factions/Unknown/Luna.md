@@ -36,7 +36,7 @@ Nothing established in play.
 ## Episode 46
 
 - Draws in a corner while [[Baptiste]] talks to [[Cline The Plague|Cline]], who took her away from [[Commodore Briggs]] ([[Session 045 — Shatter the Dome|Episode 46]]).
-- Knows that [[Ju Lee Caneheart|Julie]] is not well before anybody has told her. Takes her hand, both of them glow, and the Sea King venom runs out of the wound. The two of them go off to play ([[Session 045 — Shatter the Dome|Episode 46]]).
+- Knows that [[Ju Lee Canehart|Julie]] is not well before anybody has told her. Takes her hand, both of them glow, and the Sea King venom runs out of the wound. The two of them go off to play ([[Session 045 — Shatter the Dome|Episode 46]]).
 
 ## Related
 

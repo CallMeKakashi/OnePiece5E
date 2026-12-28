@@ -19,7 +19,7 @@ aliases:
 ## TL;DR
 
 - [[Midori]], a wounded fishman traveller, turns up with an injured sea beast that the crew does not yet recognise as [[Bessy Jr|Bessie]]; [[Linus Marrow|Linus]], working as a town doctor, treats Midori and later examines the beast.
-- [[Thompson Caneheart]] admits he set the [[Brooktown]] cave-in to test [[Matthew -The Jack- Burgess|Jack]], then trains him in Observation Haki; [[Mira the Unbreakable|Mira]] knocks out [[Roma]] and [[B.O.B]] in training.
+- [[Thompson Canehart]] admits he set the [[Brooktown]] cave-in to test [[Matthew -The Jack- Burgess|Jack]], then trains him in Observation Haki; [[Mira the Unbreakable|Mira]] knocks out [[Roma]] and [[B.O.B]] in training.
 - [[Gin Guiseppi]] calls off his own men after they ambush [[Baptiste]], and apologises.
 - [[The Ace|Ace]] tells Jack the [[Royal Flush Gang]] may bring in [[The Joker|Joker]], and to kill [[Crunch]].
 
@@ -27,7 +27,7 @@ aliases:
 
 - PCs: [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]]
 - Temporary ally: [[Midori]] (not crew)
-- [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Thompson Caneheart]], [[Tray]]
+- [[Bravehart Pirates]]: [[Mira the Unbreakable|Mira]], [[Thompson Canehart]], [[Tray]]
 - Crew and allies: [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Zim]] (as "Sato")
 - [[Guiseppi Family|Giuseppe family]]: [[Tequila Guiseppi]], [[Gin Guiseppi]]
 - Royal Flush Gang: [[The Ace|Ace]] (by den den mushi)
@@ -39,7 +39,7 @@ aliases:
 ## Actual play outcomes
 
 1. **Reports at the bar.** Tray heals Jack's claw wounds and goes back to admiring his face in a hand mirror. Cade says the ship is stable but a single hit would leave it hard to steer. Tequila has a lead on people dodging collection fees, likely [[Bramble]], on an island two or three weeks away; he offers to arrange something in the meantime and take the cost up with the boss. Roma, working the bar, rolls a natural 20 with cook's utensils.
-2. **The [[Gambino Family|Gambinos]].** Tequila says Baptiste is the reason the old man washed his hands of them. They are dead: their dealings behind the old man's back angered him, and once [[Blackhand]] made clear they could not go on, he acted. "They never owned anything." They had small children, and Tequila warns Baptiste to leave them alone.
+2. **The [[Gambino Family|Gambinos]].** Tequila says Baptiste is the reason the old man washed his hands of them. They are dead: their dealings behind the old man's back angered him, and once [[Blackhand Pirates|Blackhand]] made clear they could not go on, he acted. "They never owned anything." They had small children, and Tequila warns Baptiste to leave them alone.
 3. **The egg.** Baptiste asks Mira for the egg of the sea king turtle he killed. Mira first says it is somewhere in the pantry. When Baptiste says it is for Cade, she pulls him down by the neck and objects that Cade is just a human with no fruit; Baptiste says "watch and you'll see". Mira has Cade fetch the egg from [[Whisky Guiseppi|Whisky]] and take it to the ship.
 4. **Zim.** Jack, having overheard Bob, finds Zim upstairs, disguised with braids and glasses as [[Rum Guiseppi|Rum]]'s new secretary. Zim asks for a couple of days, and says Jack is from the other side and gets nothing. Jack threatens to tell Mira or the old man upstairs; Zim warns that would be unwise, mentions Linus has a job at a clinic, and offers to get Jack what he needs if Bob stays quiet. Zim also asks about the cave cannibals.
 5. **A monster at the docks.** A panicked man bursts into the bar. Mira leaves Baptiste to deal with it, with "Sato" to show the way, and takes Roma, Bob, Jack, Thompson and Tray off to train. On the way "Sato" takes off the glasses and braids and says she is Zim; Baptiste fakes shock.
@@ -57,7 +57,7 @@ aliases:
 ## Open threads
 
 - **The Gambino children**: still alive, per Tequila.
-- **The egg**: meant for Cade, now headed to the ship. *Settled: [[Ju Lee Caneheart|Julie]] gets it ([[Session 031 — A walk through the town|Episode 31]]).*
+- **The egg**: meant for Cade, now headed to the ship. *Settled: [[Ju Lee Canehart|Julie]] gets it ([[Session 031 — A walk through the town|Episode 31]]).*
 - **Royal Flush war plans**: Joker may be called in; Ace wants Jack's answer within a few days and will call back tomorrow. *[[Session 036 — Lost in the Mist|S36]]: Joker is in West Town.*
 - **Crunch**: Jack is told to kill it. *[[Session 039 — Paint it Black|S39]]: still alive; digs away underground with Julie.* *[[Session 041 — Impossible Odds|S41]]: still alive; carries Julie and [[Goro]] away underground.* *[[Session 042 — A Somber Retreat|S42]]: still alive; swims under the crew's ship.*
 - **Linus's notes and hands**: coded notes (Jack has a copy), burned palms and unexplained money.

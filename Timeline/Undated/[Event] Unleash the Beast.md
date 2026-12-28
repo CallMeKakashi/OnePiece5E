@@ -17,7 +17,7 @@ related_world:
   - "[[Andrew Crowe]]"
   - "[[Judith]]"
   - "[[Kanto]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Tray]]"
   - "[[Delroth Halward]]"
   - "[[Crowe's Manor]]"

@@ -43,3 +43,33 @@ Lifts link its floors, and [[Simon The One Armed Tyrant|Simon]] speaks to visito
 
 - The crew beats [[Zara Tideborn|Zara]], and [[The Joker]] cuts down the creatures behind the shutters. In the last room they save papers and a recording of the attack on [[Lorenzo Capone]] ([[Session 039 — Paint it Black|Episode 40]]).
 - [[Simon The One Armed Tyrant|Simon]] blows the facility up. The crew escapes through the collapsing floors ([[Session 039 — Paint it Black|Episode 40]]).
+
+## Battlemaps
+
+### Basement 1
+
+![[map-ganymede-basement-1.jpg]]
+
+### Basement 2
+
+![[map-ganymede-basement-2.jpg]]
+
+### Control Room
+
+![[map-ganymede-control-room.jpg]]
+
+### Corridor
+
+![[map-ganymede-corridor.jpg]]
+
+### Final Stretch
+
+![[map-ganymede-final-stretch.jpg]]
+
+### Main Hallway
+
+![[map-ganymede-main-hallway.jpg]]
+
+### Processing Line
+
+![[map-ganymede-processing-line.jpg]]

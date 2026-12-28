@@ -24,7 +24,7 @@ One Piece D&D campaign encyclopedia: factions, world, timeline, sessions, rules,
 
 ```dataview
 LIST
-FROM "World/Factions/Blackhand/Lunarfolds"
+FROM "World/Factions/Blackhand Pirates/Lunarfolds"
 ```
 
 ### Blackhand
@@ -33,15 +33,22 @@ FROM "World/Factions/Blackhand/Lunarfolds"
 
 ```dataview
 LIST
-FROM "World/Factions/Blackhand"
-WHERE file.folder = "World/Factions/Blackhand"
+FROM "World/Factions/Blackhand Pirates"
+WHERE file.folder = "World/Factions/Blackhand Pirates"
+```
+
+#### Red Maw Pirates
+
+```dataview
+LIST
+FROM "World/Factions/Blackhand Pirates/Red Maw Pirates"
 ```
 
 #### Gentle Giant Pirates
 
 ```dataview
 LIST
-FROM "World/Factions/Blackhand/Gentle Giant Pirates"
+FROM "World/Factions/Blackhand Pirates/Gentle Giant Pirates"
 ```
 
 ### Sixfold
@@ -73,14 +80,14 @@ FROM "World/Factions/Pirates/Motley Crew"
 
 ```dataview
 LIST
-FROM "World/Factions/Decibella Revolutionary"
+FROM "World/Factions/Decibella/Decibella Revolutionary"
 ```
 
 ### Spider Nest Pirates
 
 ```dataview
 LIST
-FROM "World/Factions/Pirates/Spider Nest Pirates"
+FROM "World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates"
 ```
 
 ### Soundless 5
@@ -89,14 +96,21 @@ FROM "World/Factions/Pirates/Spider Nest Pirates"
 
 ```dataview
 LIST
-FROM "World/Factions/Soundless 5"
+FROM "World/Factions/Decibella/Decibella Houses/Soundless 5"
 ```
 
 ### Mugen Industries
 
 ```dataview
 LIST
-FROM "World/Factions/Mugen Industries"
+FROM "World/Factions/Hook-Line-Sinker Group/Mugen Industries"
+```
+
+### Lunarians
+
+```dataview
+LIST
+FROM "World/Factions/Lunarians"
 ```
 
 ### High Roost Pirates
@@ -106,11 +120,11 @@ LIST
 FROM "World/Factions/Pirates/High Roost Pirates"
 ```
 
-### Braveheart Pirates
+### Bravehart Pirates
 
 ```dataview
 LIST
-FROM "World/Factions/Blackhand/Braveheart Pirates"
+FROM "World/Factions/Blackhand Pirates/Bravehart Pirates"
 ```
 
 ### Guiseppi Family
@@ -131,7 +145,7 @@ FROM "World/Factions/Aegir"
 
 ```dataview
 LIST
-FROM "World/Factions/Bramble & Brothers"
+FROM "World/Shops and Merchants/Bramble & Brothers"
 ```
 
 ### Capone Family
@@ -152,7 +166,7 @@ FROM "World/Factions/Hook-Line-Sinker Group/Circle of Clowns"
 
 ```dataview
 LIST
-FROM "World/Factions/Decibella Houses"
+FROM "World/Factions/Decibella/Decibella Houses"
 ```
 
 ### Donatelli Family
@@ -194,7 +208,7 @@ FROM "World/Factions/Five Families/Moulan Family"
 
 ```dataview
 LIST
-FROM "World/Factions/Royal Flush Gang"
+FROM "World/Factions/Five Families/Royal Flush Gang"
 ```
 
 ### Russo Family
@@ -229,14 +243,14 @@ FROM "World/Factions/Pirates/Sharkfin Pirates"
 
 ```dataview
 LIST
-FROM "World/Factions/Tremor"
+FROM "World/Factions/Decibella/Decibella Houses/Tremor"
 ```
 
 ### Underground Fighting Champions
 
 ```dataview
 LIST
-FROM "World/Factions/Underground Fighting Champions"
+FROM "World/Factions/Underworld/Underground Fighting Champions"
 ```
 
 ### Unknown
@@ -250,14 +264,14 @@ FROM "World/Factions/Unknown"
 
 ```dataview
 LIST
-FROM "World/Factions/Velencruz"
+FROM "World/Factions/World Noble Families/Velencruz"
 ```
 
 ### Wind-Takers
 
 ```dataview
 LIST
-FROM "World/Factions/Wind-Takers"
+FROM "World/Sidequests/Wind-Takers"
 ```
 
 ### W.G. Animal Reserve
@@ -293,6 +307,27 @@ FROM "World/Factions/Hook-Line-Sinker Group/Tusk Pirates"
 ```dataview
 LIST
 FROM "World/Factions/Hook-Line-Sinker Group/Grinjaw Pirates"
+```
+
+### Decibella
+
+```dataview
+LIST
+FROM "World/Factions/Decibella"
+```
+
+### Valehart Family
+
+```dataview
+LIST
+FROM "World/Factions/World Noble Families/Valehart Family"
+```
+
+### Underworld
+
+```dataview
+LIST
+FROM "World/Factions/Underworld"
 ```
 
 ### Unaffiliated

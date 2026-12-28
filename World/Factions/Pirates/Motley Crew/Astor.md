@@ -11,7 +11,7 @@ Swordsman of exceptional speed and aerial capability.
 
 ## Role
 
-Founding member of the [[Motley Crew]]. Mentored by [[Blackhand|Blackhand Cane]].
+Founding member of the [[Motley Crew]]. Mentored by [[Blackhand Cane]].
 
 ## Personal Quests
 

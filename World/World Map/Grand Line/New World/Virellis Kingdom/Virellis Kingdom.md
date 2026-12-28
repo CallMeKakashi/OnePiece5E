@@ -27,7 +27,9 @@ related_world:
 
 ## Government
 
-- Known: Aralia Cindross is/was a princess; the kingdom was usurped by her younger brother (1476 era).
+- **Matriarchy**: Virellis is a matriarchal island; women lead the kingdom.
+- **Succession**: the queen, mother of Cecil and his elder brother, died. The throne stood empty while [[Aralia]], adopted into the family, was trained to be queen.
+- **Coup** (1476 era): [[Cecil Cindross]], under [[Aegir]]'s influence, tried to take power%%secret%% in an alliance with [[Commodore Briggs]]%%/secret%%. Queen Aralia was killed. Earlier accounts call her princess, her title before she was queen.
 - **Current ruler**: **Micheal Cindross**.
 - **Usurping younger brother**: **Cecil Cindross**. Possessed through a single [[Rings of Aegir|Ring of Aegir]] by the rings' patron (Aegir). The [[Sixfold]] believe they killed him; Serica: "the king just had that ring and then he started acting differently… it wasn't the king, it was the king's youngest son that took over." His throne room replayed as [[Veyl Corven|Veyl]] and [[Serica Corven|Serica]]'s nightmare in [[Session 010 — Sea of Nightmares|Episode 10]].
 - **Resistance leader (elder brother)**: **Micheal Cindross**.

@@ -12,7 +12,7 @@ foundry_live_slug: "gin"
 
 ## Visuals
 
-*Portrait pending re-download — [[Discord/exports/character-art]] (`Gin_Guiseppi.jpg`)*
+![[Attachments/gin_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

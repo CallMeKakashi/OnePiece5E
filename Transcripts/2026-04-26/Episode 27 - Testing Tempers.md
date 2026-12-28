@@ -30,6 +30,6 @@ aliases:
 | Role | Note |
 |------|------|
 | PCs | [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |
-| Braveheart Pirates | [[Thompson Caneheart]], [[Tray]] |
+| Bravehart Pirates | [[Thompson Canehart]], [[Tray]] |
 | Giuseppe family | [[Whisky Guiseppi]], [[Rum Guiseppi]] |
 | Elsewhere | [[Zim]] |

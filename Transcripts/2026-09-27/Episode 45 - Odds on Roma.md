@@ -19,7 +19,7 @@ aliases:
 
 ### Summary
 
-- The crew reaches [[Meridian Island]] and gets past the guards as the escort of a noble lady, played by [[Ju Lee Caneheart|Julie]]. The entry and the docking cost a lot of money.
+- The crew reaches [[Meridian Island]] and gets past the guards as the escort of a noble lady, played by [[Ju Lee Canehart|Julie]]. The entry and the docking cost a lot of money.
 - At the Seaking Tooth, [[Roma]] insults [[Tyrell]], a moose mink, and accepts a fight against him.
 - [[Kyle Sollen|Kyle]] sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and there they learn that the fight is **to the death**. Baptiste puts **1,000,000 bellies on Roma**, at 10 to 1.
 - One of the crew's six morph balls turns Roma into a bloodhound for a while. Five are left.

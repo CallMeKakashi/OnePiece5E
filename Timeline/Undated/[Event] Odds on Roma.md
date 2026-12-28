@@ -10,7 +10,7 @@ related_world:
   - "[[Matthew -The Jack- Burgess]]"
   - "[[Roma]]"
   - "[[Zim]]"
-  - "[[Ju Lee Caneheart]]"
+  - "[[Ju Lee Canehart]]"
   - "[[Cade Tigor Cooper]]"
   - "[[Linus Marrow]]"
   - "[[Kyle Sollen]]"
@@ -30,7 +30,7 @@ The crew reaches [[Meridian Island]] for repairs, and [[Roma]] talks himself int
 
 ## Beats
 
-1. **The noble lady** — The crew gets onto the island as the escort of [[Ju Lee Caneheart|Julie]]. [[B.O.B]] recognises Kanto of the [[Shadow Guild]] at the docks.
+1. **The noble lady** — The crew gets onto the island as the escort of [[Ju Lee Canehart|Julie]]. [[B.O.B]] recognises Kanto of the [[Shadow Guild]] at the docks.
 2. **Mr. Moose** — [[Roma]] insults [[Tyrell]] at the Seaking Tooth and accepts a fight against him.
 3. **The bet** — [[Kyle Sollen|Kyle]] sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and they learn that the fight is to the death. Baptiste puts 1,000,000 bellies on Roma.
 4. **The morph ball** — It turns Roma into a bloodhound for a while.

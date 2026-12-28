@@ -1,4 +1,5 @@
 ---
+faction: "[[Shadow Guild]]"
 type: faction
 status: draft
 publish: true

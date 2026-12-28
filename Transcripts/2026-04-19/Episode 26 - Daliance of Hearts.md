@@ -28,7 +28,7 @@ aliases:
 | Role | Note |
 |------|------|
 | PCs | [[Baptiste]], [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]], [[Cade Tigor Cooper\|Cade]] |
-| Braveheart Pirates | [[Mira the Unbreakable\|Mira]], [[Tray]], [[Thompson Caneheart]], [[Julie]] |
+| Bravehart Pirates | [[Mira the Unbreakable\|Mira]], [[Tray]], [[Thompson Canehart]], [[Julie]] |
 | Giuseppe family | [[Rum Guiseppi]], [[Rhum Guiseppi]], [[Gin Guiseppi]], [[Tequila Guiseppi]], [[Vodka Guiseppi]], [[Whisky Guiseppi]], [[Brandy Guiseppi]] |
 | Royal Flush Gang | [[King]], [[Queen]], [[Arno Capone]] |
 

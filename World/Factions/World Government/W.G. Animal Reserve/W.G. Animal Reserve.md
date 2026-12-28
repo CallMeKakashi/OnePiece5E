@@ -10,6 +10,7 @@ Staff of the [[W.G.A.R.|World Government Animal Reserve]].
 
 ## Members
 
+- [[Bugor]]
 ```dataview
 LIST
 FROM "World/Factions/World Government/W.G. Animal Reserve"

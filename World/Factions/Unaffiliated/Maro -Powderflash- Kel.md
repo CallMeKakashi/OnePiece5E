@@ -9,6 +9,10 @@ foundry_live_slug: "maro-powderflash-kel"
 
 # Maro "Powderflash" Kel
 
+## Visuals
+
+![[Attachments/maro_powderflash_kel-portrait.png|Portrait]]
+
 ## Description
 
 Nothing established in play.

@@ -2,7 +2,7 @@
 type: actor
 status: draft
 publish: true
-faction: "[[W.G.A.R.]]"
+faction: "[[W.G. Animal Reserve]]"
 aliases:
   - Bore
 ---

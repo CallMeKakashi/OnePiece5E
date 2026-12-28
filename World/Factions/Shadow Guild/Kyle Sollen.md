@@ -8,6 +8,10 @@ status: draft
 
 # Kyle Sollen
 
+## Visuals
+
+![[Attachments/kyle_sollen-portrait.jpg|Portrait]]
+
 ## Description
 
 Nothing established in play.

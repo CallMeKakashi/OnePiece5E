@@ -49,7 +49,7 @@ In case of Jack if jack loses he will wake up just as hes being devoured by roma
 
 > Jack hears in the backgorund 
 > 
-> "Hey are you talking to someone.. Dammit take me seriously you know I am a part of the Braveheart Pirates you know 3rd in command in fact"
+> "Hey are you talking to someone.. Dammit take me seriously you know I am a part of the Bravehart Pirates you know 3rd in command in fact"
 > 
 > "Jack I heard abt the situation from Joker describe whoever is infront of you."
 > 

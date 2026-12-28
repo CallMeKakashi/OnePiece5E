@@ -31,8 +31,8 @@ Notes
 
 | Character                       | Art       | Token | Backstory         | Faction                          | Powers/Role                          |
 | ------------------------------- | --------- | ----- | ----------------- | -------------------------------- | ------------------------------------ |
-| [[Mira the Unbreakable\|Mira]] (28)                        | Done      | -     | I have it         | [[Blackhand]]                        | air+captain                          |
-| [[Ju Lee Caneheart\|JuLee]] (10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
+| [[Mira the Unbreakable\|Mira]] (28)                        | Done      | -     | I have it         | [[Blackhand Pirates\|Blackhand]]                        | air+captain                          |
+| [[Ju Lee Canehart\|JuLee]] (10)                       | Done      | -     | I have it         | Blackhand                        | pet                                  |
 | Tray (18)                       | Done      | -     | I have it         | Blackhand                        | eyes+navigator                       |
 | Tom (20)                        | Done      | -     | I have it         | Blackhand                        | swordsman+assistant+medic            |
 | [[King]] (37)                        | done      | -     | I have it         | [[Royal Flush Gang]] / [[Capone Family]] | Leader of RFG+ mythical zoan         |

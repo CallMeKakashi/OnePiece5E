@@ -923,7 +923,7 @@ Man:
 
 His face becomes clearer.
 
-“Where are my manners… My name is Thompson Caneheart. I know the captain was accompanied by another man in previous meetings… but he is… out of commission for now.”
+“Where are my manners… My name is Thompson Canehart. I know the captain was accompanied by another man in previous meetings… but he is… out of commission for now.”
 
 He straightens slightly.
 
@@ -1044,7 +1044,7 @@ She composes herself.
 ### 2026-04-12 05:40 UTC — Not Kakashi
 
 Thompson:
-“Well… truth be told, even when we’re at sea, I’m usually the one taking care of her. And even though we fly the Braveheart flag… when people see Ju Lee and Tray on deck, most marines think it’s just kids cosplaying as pirates.”
+“Well… truth be told, even when we’re at sea, I’m usually the one taking care of her. And even though we fly the Bravehart flag… when people see Ju Lee and Tray on deck, most marines think it’s just kids cosplaying as pirates.”
 
 He shrugs.
 

@@ -8,6 +8,10 @@ publish: true
 
 # Ligeia Marsh
 
+## Visuals
+
+![[Attachments/ligeia_marsh-portrait.jpg|Portrait]]
+
 > **DM only.** The players do not know her name or her fruit. The session note, the timeline and all other pages call her "the lieutenant" and do not link here.
 
 ## Description
@@ -60,6 +64,6 @@ Human Bard 11 (College of Swords), Marine/Soldier, Role: Master at Arms, Siren-S
 
 - Puts [[Baptiste]] under her song%%secret%% with the lullaby that the mermaid once sang to him,%%/secret%% and has him hunt his own crew ([[Session 049 — Beware the Cross|Episode 49]]).
 - Hits [[B.O.B]] with a scream, and later makes him believe that his mother wants wood chopped ([[Session 049 — Beware the Cross|Episode 49]]).
-- Shouts at her Marines for shooting at the "puppeteered ones". [[Thompson Caneheart|Thompson]] knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
+- Shouts at her Marines for shooting at the "puppeteered ones". [[Thompson Canehart|Thompson]] knocks her out ([[Session 049 — Beware the Cross|Episode 49]]).
 - Loses her badge, medkit, papers and two keys to Baptiste, and her rapier and dagger to Thompson ([[Session 049 — Beware the Cross|Episode 49]]).
 - Says that she only wanted this shipment to get her a promotion. Baptiste flies her to the ship of [[Captain Grinjaw|Jagged Grinjaw]] and unties her. She tries to make him fly her back, fails, and turns the pirates against their captain. Baptiste leaves her there, alive ([[Session 049 — Beware the Cross|Episode 49]]).

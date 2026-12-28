@@ -9,7 +9,7 @@ sources:
 related_world:
   - "[[Spirit Cliff]]"
   - "[[Sixfold]]"
-  - "[[Blackhand]]"
+  - "[[Blackhand Pirates|Blackhand]]"
   - "[[Cline The Plague]]"
   - "[[Driftroot Isle]]"
 related_events:
@@ -32,7 +32,7 @@ Lost: it was aboard the crew's first ship when that ship sailed off from [[Calli
 - [[1478-03moon [Newspaper] Blackhand and Sixfold — Spirit Cliff]]
 - [[Cline The Plague]]
 - [[Sixfold]]
-- [[Blackhand]]
+- [[Blackhand Pirates|Blackhand]]
 - [[Driftroot Isle]]
 - House Veriellies (TBD) · Germa Kingdom (TBD)
 

@@ -87,7 +87,7 @@ Dreadnaught | Scholar from Blackhand's 1st Fleet | 🦁  (Status - On Zou under 
 Droven "||Remnant||" Calligos | Right hand man from Blackhand's 2nd Fleet | 🔒 (Status - Captured)
 Goro "||Maneater||" Kurogane | Blackhand's 2nd Fleet Commander | Captain of The Red Maw Pirates | ❔ (Status - Unknown)
 Kirro "||Red Carapace||" King | Blackhand's 5th Fleet Commander | Captain of the Iron Reef Pirates | 💀 (Status - Dead)
-"||The Unbreakable||" Mira | Blackhand's 4th Fleet Commander | Captain of the Braveheart Pirates | ⛵ (Status - Alive)
+"||The Unbreakable||" Mira | Blackhand's 4th Fleet Commander | Captain of the Bravehart Pirates | ⛵ (Status - Alive)
 ||Quill|| "Red" ||Clawson|| | Musician from Blackhand's 1st Fleet | ❔ (Status - Unknown)
 
 **Attachments:**
@@ -169,8 +169,8 @@ Shako Flickerfinn | Mantis Shrimp Fishman | Helmsman and Shipwright and First Ma
 ---
 ### 2025-12-24 18:47 UTC — Not Kakashi *(edited)*
 
-Facade | Unknown | Recent recruit of the Braveheart Pirates | ❔ (Status - Headed to South Blue)
-Malak Samum | Doctor of the Braveheart Pirates | ❔ (Status - Headed to South Blue)
+Facade | Unknown | Recent recruit of the Bravehart Pirates | ❔ (Status - Headed to South Blue)
+Malak Samum | Doctor of the Bravehart Pirates | ❔ (Status - Headed to South Blue)
 
 **Attachments:**
 - [Facade.png](https://cdn.discordapp.com/attachments/1453435491117432916/1453459044886118511/Facade.png?ex=6b2eba38&is=6b2d68b8&hm=26ed80620cd8cac4c22b7c09a0b9afd2f4e7fa93b5dfdfb89217d9c148929706&)
@@ -292,19 +292,19 @@ BEAST |❔❔❔| ❔ (Status - Unknown)
 ---
 ### 2026-04-12 05:43 UTC — Not Kakashi
 
-"The Unbreakable" Mira | Blackhand's 4th Fleet Commander | Captain of the Braveheart Pirates | ⛵ (Status - Alive)
+"The Unbreakable" Mira | Blackhand's 4th Fleet Commander | Captain of the Bravehart Pirates | ⛵ (Status - Alive)
 
 ---
 ### 2026-04-12 06:16 UTC — Not Kakashi
 
-"Tempest" Thompson Caneheart | Vice Captain of the Braveheart Pirates | ⛵ (Status - Alive)
-Tray Caneheart | Deckhand of the Braveheart Pirates | ⛵ (Status - 🤕 )
-Ju Lee Caneheart | Mascot of the Braveheart Pirates | ⛵ (Status - 🐉 )
+"Tempest" Thompson Canehart | Vice Captain of the Bravehart Pirates | ⛵ (Status - Alive)
+Tray Canehart | Deckhand of the Bravehart Pirates | ⛵ (Status - 🤕 )
+Ju Lee Canehart | Mascot of the Bravehart Pirates | ⛵ (Status - 🐉 )
 
 **Attachments:**
-- [Thompson_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770438533873836/Thompson_Caneheart.png?ex=6b2eb30e&is=6b2d618e&hm=d79771bd538d8b3d6c930364969713b158c06b7943ac059b7f61e13d5163da41&)
-- [Tray_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439062224916/Tray_Caneheart.png?ex=6b2eb30f&is=6b2d618f&hm=665fce8bdc6641549aa880e2b667553ef4e130cfca11fc0a00a2c2b35473dc6f&)
-- [Ju_Lee_Caneheart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439821525002/Ju_Lee_Caneheart.png?ex=6b2eb30f&is=6b2d618f&hm=e793dc77549dd92a622a39af12f3b1f3c806f96c0f201eed4c9e8cc634e0a13d&)
+- [Thompson_Canehart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770438533873836/Thompson_Canehart.png?ex=6b2eb30e&is=6b2d618e&hm=d79771bd538d8b3d6c930364969713b158c06b7943ac059b7f61e13d5163da41&)
+- [Tray_Canehart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439062224916/Tray_Canehart.png?ex=6b2eb30f&is=6b2d618f&hm=665fce8bdc6641549aa880e2b667553ef4e130cfca11fc0a00a2c2b35473dc6f&)
+- [Ju_Lee_Canehart.png](https://cdn.discordapp.com/attachments/1453435491117432916/1492770439821525002/Ju_Lee_Canehart.png?ex=6b2eb30f&is=6b2d618f&hm=e793dc77549dd92a622a39af12f3b1f3c806f96c0f201eed4c9e8cc634e0a13d&)
 
 ---
 ### 2026-05-14 16:55 UTC — Not Kakashi

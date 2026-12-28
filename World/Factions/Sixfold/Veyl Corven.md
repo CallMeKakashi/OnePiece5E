@@ -11,7 +11,7 @@ sources:
   - "Discord/exports/character-art"
   - "Discord/exports/bounty-posters"
   - "Discord/exports/devil-fruit-dex"
-foundry_actor_id: "HBJfkvORL4zL93zR"
+foundry_actor_id: "3oHYIHYbf0uirw41"
 foundry_live_slug: "veyl-corven"
 ---
 ## Visuals

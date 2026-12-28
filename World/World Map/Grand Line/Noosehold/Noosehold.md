@@ -18,3 +18,13 @@ Execution island twinned with [[Lex Imperia]], joined by a bridge (Marine warshi
 ## Episode 22
 
 - Roma and Linus free Zim from a seastone cell on Voss's warship at the dock. The crew drives Voss's car back through the Valehart mansion to the cave dock and sails out under fire ([[Session 022 — The Missing Piece|Episode 22]]).
+
+## Battlemaps
+
+### Church of Retibution
+
+![[map-noosehold-church-of-retibution.jpg]]
+
+### Crossroads
+
+![[map-noosehold-crossroads.jpg]]

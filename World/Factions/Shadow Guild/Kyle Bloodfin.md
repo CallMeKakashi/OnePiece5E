@@ -12,7 +12,7 @@ Bull shark fishman. Member of the [[Shadow Guild]], **Scorpion Unit**, rank **9*
 
 ## Role
 
-Bounty hunter. Half of the two-person Scorpion Unit with [[Esper Grimrose]]. The Guild declared open season on all [[Blackhand]] crew after [[Blackhand Cane]]'s disappearance, and Kyle was sent after the whole Lunarfold crew.
+Bounty hunter. Half of the two-person Scorpion Unit with [[Esper Grimrose]]. The Guild declared open season on all [[Blackhand Pirates|Blackhand]] crew after [[Blackhand Cane]]'s disappearance, and Kyle was sent after the whole Lunarfold crew.
 
 ## Personal Quests
 

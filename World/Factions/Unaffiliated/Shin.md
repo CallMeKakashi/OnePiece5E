@@ -9,9 +9,13 @@ sources:
 
 # Shin
 
+## Visuals
+
+![[Attachments/shin-portrait.jpg|Portrait]]
+
 ## Description
 
-A pirate captain, much older than his children. Father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]], and uncle of [[Thompson Caneheart|Thompson]]. **Dead.**
+A pirate captain, much older than his children. Father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]], and uncle of [[Thompson Canehart|Thompson]]. **Dead.**
 
 ## Role
 

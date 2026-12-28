@@ -13,7 +13,7 @@ sources:
 related_world:
   - "[[Spirit Cliff]]"
   - "[[Sixfold]]"
-  - "[[Blackhand]]"
+  - "[[Blackhand Pirates|Blackhand]]"
   - "[[The Black Ledger of Director Delroth Halward]]"
 related_events:
   - "[[1478-02moon [Newspaper] Plasmoid Turns Frostwind to Ashes]]"

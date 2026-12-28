@@ -3,11 +3,15 @@ type: actor
 faction: "[[Marines]]"
 status: draft
 publish: true
-foundry_actor_id: "NtUR9omvnJnvCnkO"
+foundry_actor_id: "PAGQoO7VCXPKzHrB"
 foundry_live_slug: "drez-crown-captain-of-g-45"
 ---
 
 # Drez Crown, Captain of G-45
+
+## Visuals
+
+![[Attachments/drez_crown_captain_of_g_45-portrait.jpg|Portrait]]
 
 ## Description
 

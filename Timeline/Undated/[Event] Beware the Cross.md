@@ -9,7 +9,7 @@ related_world:
   - "[[B.O.B]]"
   - "[[Matthew -The Jack- Burgess]]"
   - "[[Roma]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Cade Tigor Cooper]]"
   - "[[Zim]]"
   - "[[Tray]]"
@@ -35,7 +35,7 @@ The crew robs a Marine warship in the mist off [[Meridian Island]], and a pirate
 ## Beats
 
 1. **The birthday** — The crew surprises [[Cade Tigor Cooper|Cade]] with a party on [[The First Ship|Haruki's Moon]]. [[Baptiste]] and [[B.O.B]] give him a floor full of animals.
-2. **The fifth man** — [[Thompson Caneheart|Thompson]] joins the four for the heist.
+2. **The fifth man** — [[Thompson Canehart|Thompson]] joins the four for the heist.
 3. **The warning** — Baptiste asks who the biggest threat is. "Beware the man who wears a cross on his chest."
 4. **On board** — An informant of [[Kyle Sollen|Kyle]]'s lets them onto the warship at dawn.
 5. **The lieutenant** — The Marine officer in command puts Baptiste, and later B.O.B, under her song, and they turn on the crew. Thompson knocks her out.

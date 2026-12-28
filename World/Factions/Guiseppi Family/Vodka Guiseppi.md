@@ -12,7 +12,7 @@ foundry_live_slug: "vodka"
 
 ## Visuals
 
-*Portrait pending re-download — [[Discord/exports/character-art]] (`vodka_Guiseppi.jpg`)*
+![[Attachments/vodka_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

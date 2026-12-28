@@ -13,7 +13,7 @@ foundry_live_slug: "rhum"
 
 ## Visuals
 
-*Portrait pending re-download — [[Discord/exports/character-art]] (`rhum_Guiseppi.jpg`)*
+![[Attachments/rhum_guiseppi-portrait.jpg|Portrait]]
 
 ## Description
 

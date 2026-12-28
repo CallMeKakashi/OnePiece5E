@@ -25,7 +25,7 @@ review each item and update the matched note (or create one) by hand.
 
   **Attachments:**
   - [Roma.png](https://cdn.discordapp.com/attachments/1382564599877861389/1550906364262617300/Roma.png)
-  - **Roma** → [[World/Factions/Blackhand/Lunarfolds/Roma]]
+  - **Roma** → [[World/Factions/Blackhand Pirates/Lunarfolds/Roma]]
 
 - [ ] 2026-09-19 16:29 UTC — Not Kakashi
 
@@ -33,7 +33,7 @@ review each item and update the matched note (or create one) by hand.
 
   **Attachments:**
   - [Jack.png](https://cdn.discordapp.com/attachments/1382564599877861389/1550906786171584674/Jack.png)
-  - **Jack** → [[World/Factions/Pirates/High Roost Pirates/Jack S. Parrow]], [[World/Factions/Royal Flush Gang/Matthew -The Jack- Burgess]]
+  - **Jack** → [[World/Factions/Pirates/High Roost Pirates/Jack S. Parrow]], [[World/Factions/Five Families/Royal Flush Gang/Matthew -The Jack- Burgess]]
 
 - [ ] 2026-09-19 16:31 UTC — Not Kakashi
 
@@ -102,8 +102,8 @@ review each item and update the matched note (or create one) by hand.
   **Attachments:**
   - [Simon.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723133771807/Simon.jpg)
   - [Kara.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1531221723469578260/Kara.jpg)
-  - **Zara** → [[World/Factions/Pirates/Spider Nest Pirates/Zara Tideborn]]
-  - **Simon** → [[World/Factions/Pirates/Spider Nest Pirates/Simon The One Armed Tyrant]], [[Sessions/Simons Story]]
+  - **Zara** → [[World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Zara Tideborn]]
+  - **Simon** → [[World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Simon The One Armed Tyrant]], [[Sessions/Simons Story]]
   - **Kara** → [[World/Factions/Unaffiliated/Kara -Many-Eyes- Kagemi]]
 
 - [ ] 2026-08-02 18:37 UTC — Not Kakashi
@@ -239,7 +239,7 @@ review each item and update the matched note (or create one) by hand.
   - **Zenzara** → _no note found_
   - **Amareno** → _no note found_
   - **Arancio** → _no note found_
-  - **Arno Capone** → [[World/Factions/Royal Flush Gang/Arno Capone]]
+  - **Arno Capone** → [[World/Factions/Five Families/Royal Flush Gang/Arno Capone]]
   - **Bosco** → _no note found_
   - **Cedro** → _no note found_
   - **Limonte** → _no note found_
@@ -266,7 +266,7 @@ review each item and update the matched note (or create one) by hand.
   **Attachments:**
   - [child.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1546207367941718266/child.jpg)
   - **Cline D Davis** → [[World/Factions/Sixfold/Cline The Plague]]
-  - **Luna** → [[World/Factions/Unknown/Luna Bass]], [[World/Factions/Unknown/Luna Coda]], [[World/Factions/Blackhand/Lunarfolds/Lunarfolds]]
+  - **Luna** → [[World/Factions/Unknown/Luna Bass]], [[World/Factions/Unknown/Luna Coda]], [[World/Factions/Blackhand Pirates/Lunarfolds/Lunarfolds]]
   - **child** → _no note found_
 
 - [ ] 2026-09-06 17:22 UTC — Not Kakashi
@@ -293,9 +293,9 @@ review each item and update the matched note (or create one) by hand.
   - [Luka_The_Maniac.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834342973450/Luka_The_Maniac.jpg)
   - [Maria_The_Alluring.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834653343845/Maria_The_Alluring.jpg)
   - [Maya_The_Insidious.jpg](https://cdn.discordapp.com/attachments/1453435491117432916/1550875834972114955/Maya_The_Insidious.jpg)
-  - **Luka The Maniac** → [[World/Factions/Pirates/Spider Nest Pirates/Luka]]
+  - **Luka The Maniac** → [[World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Luka]]
   - **Maria The Alluring** → _no note found_
-  - **Maya The Insidious** → [[World/Factions/Pirates/Spider Nest Pirates/Maya]]
+  - **Maya The Insidious** → [[World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Maya]]
 
 - [ ] 2026-09-19 15:12 UTC — Not Kakashi
 
@@ -1061,7 +1061,7 @@ review each item and update the matched note (or create one) by hand.
 
   **Attachments:**
   - [Roma_and_the_Lion_He_Forgot_take_2.txt](https://cdn.discordapp.com/attachments/1382564722293080124/1552846680234401862/Roma_and_the_Lion_He_Forgot_take_2.txt)
-  - **Roma and the Lion He Forgot take 2** → [[World/Factions/Blackhand/Lunarfolds/Roma]]
+  - **Roma and the Lion He Forgot take 2** → [[World/Factions/Blackhand Pirates/Lunarfolds/Roma]]
 
 - [ ] 2026-09-26 05:49 UTC — Not Kakashi
 

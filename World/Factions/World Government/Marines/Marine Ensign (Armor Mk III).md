@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Marines]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/marine-ensign.json"

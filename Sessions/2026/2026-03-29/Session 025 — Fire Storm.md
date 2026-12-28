@@ -31,7 +31,7 @@ aliases:
 - Hosts: [[Cassian Valehart]], [[Jefferson Talley]]
 - [[Marines]]: [[Commander Leon]] (G-9), his Petty Officer Marines
 - New or returning: [[Alice]], [[Droven Calligos]], [[Dr Nikolai Tesla]] (heard as "Anton"), an unknown [[Chained Wolf-Beast|wolf-beast]]
-- Voices: the Commodore ([[Commodore Briggs]]) on the den den mushi, [[Aegir (Control)|Aegir]] in the rings
+- Voices: the Commodore ([[Commodore Briggs]]) on the den den mushi, [[Aegir]] in the rings
 
 ## Where/When
 

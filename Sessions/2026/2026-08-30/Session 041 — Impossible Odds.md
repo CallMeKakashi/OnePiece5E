@@ -16,8 +16,8 @@ aliases:
 
 ## TL;DR
 
-- The crew goes from house to house in [[West Town]] and brings the lost ones in: it stops [[Zenzara]], calms [[Ju Lee Caneheart|Julie]] down, and beats [[Rhum Guiseppi|Rhum]] and [[Gin Guiseppi|Gin]], who are under the black serum.
-- [[Chained Wolf-Beast|Greyhound]] breaks in. He is [[Goro]], the missing commander of [[Blackhand]]'s Second Fleet. [[Roma]] knocks him out in full Sulong form, and Julie takes him away.
+- The crew goes from house to house in [[West Town]] and brings the lost ones in: it stops [[Zenzara]], calms [[Ju Lee Canehart|Julie]] down, and beats [[Rhum Guiseppi|Rhum]] and [[Gin Guiseppi|Gin]], who are under the black serum.
+- [[Chained Wolf-Beast|Greyhound]] breaks in. He is [[Goro]], the missing commander of [[Blackhand Pirates|Blackhand]]'s Second Fleet. [[Roma]] knocks him out in full Sulong form, and Julie takes him away.
 - In the dance hall [[Limonte Russo|Limonte]] holds [[Amareno Capone|Amareno]] at gunpoint. [[Matthew -The Jack- Burgess|Jack]] kills Limonte, and Amareno gives up his war.
 - The storm falls. [[Obsidian]] has run [[Mira the Unbreakable|Mira]] through, and [[Baptiste]] recognises him by his powers: [[Blackhand Cane|Eulisis "Blackhand" Cane]]. [[Dr Nikolai Tesla|Nikolai]] claims him as his creation.
 - [[Heathcliff|Cole Heathcliff]] arrives to collect bounties. Jack steps in front of a slash meant for others and loses an arm. [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]] and [[Bessy Jr]] get everyone out by ship.
@@ -25,7 +25,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- [[Blackhand]] and friends: [[Thompson Caneheart|Thompson]], [[Tray]], [[Ju Lee Caneheart|Julie]] with [[Crunch]], [[Mira the Unbreakable|Mira]], [[Goro]]; at the end [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Luu|Lou]], [[Bessy Jr]] and [[Vodka Guiseppi|Vodka]]
+- [[Blackhand Pirates|Blackhand]] and friends: [[Thompson Canehart|Thompson]], [[Tray]], [[Ju Lee Canehart|Julie]] with [[Crunch]], [[Mira the Unbreakable|Mira]], [[Goro]]; at the end [[Cade Tigor Cooper|Cade]], [[Linus Marrow|Linus]], [[Luu|Lou]], [[Bessy Jr]] and [[Vodka Guiseppi|Vodka]]
 - [[Royal Flush Gang]]: [[The Ace|Ace]], [[The Joker|Joker]], [[Queen]], [[King]]
 - The West Blue families: [[Amareno Capone|Amareno]], [[Salvatore]], [[Bosco]], [[Cedro Moulan|Cedro]], [[Nerolo Donatelli|Nerolo]], [[Limonte Russo|Limonte]]
 - Under the black serum: [[Zenzara]], [[Rhum Guiseppi|Rhum]], [[Gin Guiseppi|Gin]]
@@ -39,11 +39,11 @@ aliases:
 ## Actual play outcomes
 
 1. **Blind.** The fight with [[Zenzara]] goes on in Baptiste's darkness. B.O.B, Roma and Jack hit her, and sometimes each other: Roma's rolling pin lands on [[Queen]], and one of Jack's shots grazes Roma. She heals herself with red potions. The gaze of her glass eye works even in the dark and turns Baptiste partly to stone.
-2. **Thompson's wounds.** Early in the fight Baptiste shields [[Thompson Caneheart|Thompson]] with his body, pours the vial of red ink down his throat and lays the sword on his chest. The hole in him closes.
+2. **Thompson's wounds.** Early in the fight Baptiste shields [[Thompson Canehart|Thompson]] with his body, pours the vial of red ink down his throat and lays the sword on his chest. The hole in him closes.
 3. **Two Queens.** Zenzara throws down an ooze of acid and takes Queen's shape. Baptiste shakes off the stone, drops the darkness and shoves her into her own ooze, which breaks the disguise. As she bleeds from Jack's shots, the black veins fade. Baptiste knocks her out.
 4. **The snakes.** They curl around her and let nobody near. B.O.B shows them a potion, says that he only wants to heal her, and gives it to her. She wakes: "They poisoned me." There is a puncture mark on her neck. Queen warns that the suits carry something that turns allies, and takes Zenzara to safety. She has felt a tremor and seen a large shadow by the next house.
 5. **Thompson.** [[Daniel]] stabbed him, he says, apologising over and over while he did it. Baptiste tells him that Mira has shut herself in the storm. Thompson stays behind to meditate and close his wounds.
-6. **The farm.** [[Ju Lee Caneheart|Julie]] sits on [[Crunch]]'s head and screams for Mira, [[Tray]] and "Tommy". [[Cedro Moulan|Cedro]] and [[Nerolo Donatelli|Nerolo]] stand among dead suits. Cedro carries [[Zim]], and Nerolo carries [[Tequila Guiseppi|Tequila]].
+6. **The farm.** [[Ju Lee Canehart|Julie]] sits on [[Crunch]]'s head and screams for Mira, [[Tray]] and "Tommy". [[Cedro Moulan|Cedro]] and [[Nerolo Donatelli|Nerolo]] stand among dead suits. Cedro carries [[Zim]], and Nerolo carries [[Tequila Guiseppi|Tequila]].
 7. **Julie's voice.** Her power takes hold of Roma, who attacks Nerolo. A drop of B.O.B's blood on his lips brings him back. Later he charges at Crunch, who slaps him into a wall. Baptiste flies up to her: "It's me, Baptiste."
 8. **The dart.** A suit flies out of the storm and shoots a dart at Julie. Baptiste catches it. Somebody in a top hat, [[The Joker|Joker]] or [[King]], drags the suit back into the sand. Julie sinks to her knees, and Crunch closes around her. The dart holds the black liquid. B.O.B gives it to Jack, to be used for healing in an emergency; Jack nods and has no intention of ever using it.
 9. **A word from Cedro.** He tells Baptiste that he remembers who he is, asks him to come and find him later, and leaves with a wink and with Zim. He and Nerolo take Zim and Tequila to safety.

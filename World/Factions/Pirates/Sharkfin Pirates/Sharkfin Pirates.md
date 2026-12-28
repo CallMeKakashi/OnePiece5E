@@ -15,6 +15,7 @@ A small crew that raided [[Freefield]] and killed Mayor [[Rashid al-Saffar]]. It
 ## Members
 
 - [[Eric]]
+- [[Sharkfin Pirate]]
 
 - [[Joe -Mitchblade- Mitch]] — captain
 - [[Irik -Two-Tide- Fen]]

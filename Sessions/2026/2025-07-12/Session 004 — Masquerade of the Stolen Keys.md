@@ -51,14 +51,14 @@ The crew executes the **casino phase** of the [[World Government Bank]] job at [
 
 - **Cleaned comms / trackers**: the crew removes/defeats marine trackers in captured Den Den Mushi/radios and sets up private comms.
 - **Disguises locked in**: aliases established for the operation (Masquerade / Raven / Oroboros) with masks and token “transforms” for the heist.
-- **Ring thread advanced**: [[Linus Marrow]] examines the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout; shares partial lore (scriptures, [[Blackhand]] contact) and raises questions about Kirro’s missing ship/crew.
+- **Ring thread advanced**: [[Linus Marrow]] examines the [[Rings of Aegir|black ring]] from [[Kirro King]]’s hideout; shares partial lore (scriptures, [[Blackhand Pirates|Blackhand]] contact) and raises questions about Kirro’s missing ship/crew.
 - **Casino run succeeds**: [[Baptiste]] runs the tables and gets invited to a private poker game with director Halward; winnings consolidate to **~9,100,000 berries**.
 - **Keys lifted**: [[🎶 Red — “The Songbird of the Black Comet”|Red]] (in marine boots/guise) hides in the bathroom; Halward drinks the drugged wine (Saplea’s own) and passes out there, and Red drags him into a stall, takes his **keys** and glimpses a small notebook tied to Halward’s corruption.
 - **Also**: [[Linus Marrow]] checks Saplea’s catatonic shocks; Veyl drinks a test sample of the wine and passes out briefly; [[Serica Corven|Serica]] takes Roma and Red to target practice; [[Lucien]] offers Baptiste work for the World Government Bank.
 - **Exit without a fight**: marines get suspicious but don’t fully connect the dots before the crew leaves; the plan pivots to “hit the bank immediately” next session.
 - **Hybrids**: [[Linus Marrow|Linus]] talks about hybrids, the worst case being that "they die at birth"; [[🦾 Saplea D. Isla — “Dreadnaught”|Saplea]] says their body has been trying to kill them for 19 years.
 - **The armour** belonged to Linus's friend, who was Saplea's father.
-- **Ring lore**: a bigger ring "went out with a boom". [[Vireth]] and [[Liz]] found scriptures picturing the rings, and Linus sent [[Blackhand]] a copy.
+- **Ring lore**: a bigger ring "went out with a boom". [[Vireth]] and [[Liz]] found scriptures picturing the rings, and Linus sent [[Blackhand Pirates|Blackhand]] a copy.
 - **Card tricks**: [[Baptiste]] learns card tricks from [[Veyl Corven|Veyl]], a lasting gain.
 - **Black Hand** is reported missing; [[Serica Corven|Serica]] had a run-in with him a couple of years back.
 - A gambler called "Hooks" plays dice with Baptiste.

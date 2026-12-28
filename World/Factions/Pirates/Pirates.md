@@ -6,4 +6,4 @@ status: draft
 
 # Pirates
 
-Independent pirate crews: [[High Roost Pirates]], [[Motley Crew]], [[Sharkfin Pirates]] and [[Spider Nest Pirates]].
+Independent pirate crews: [[High Roost Pirates]], [[Motley Crew]] and [[Sharkfin Pirates]].

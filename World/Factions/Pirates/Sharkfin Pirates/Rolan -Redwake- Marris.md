@@ -9,6 +9,10 @@ foundry_live_slug: "rolan-redwake-marris"
 
 # Rolan "Redwake" Marris
 
+## Visuals
+
+![[Attachments/rolan_redwake_marris-portrait.png|Portrait]]
+
 ## Description
 
 Nothing established in play.

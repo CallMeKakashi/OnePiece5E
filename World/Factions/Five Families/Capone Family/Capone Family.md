@@ -22,6 +22,7 @@ An attempt on boss [[Lorenzo Capone]]'s life — blamed on the [[Guiseppi Family
 - [[Bosco]] — enforcer
 - [[Salvatore]] — enforcer
 - [[Zenzara]] — witch
+- [[Sal]]
 
 ## Related
 

@@ -1,14 +1,18 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Marines]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/petty-marine.json"
-foundry_actor_id: "YGKNs1hybASHJMLX"
+foundry_actor_id: "CVas9AOF6WdNVAR6"
 foundry_live_slug: "petty-officer-marine"
 ---
 
 # Petty Officer Marine
+
+## Visuals
+
+![[Attachments/petty_officer_marine-portrait.jpg|Portrait]]
 
 ## Description
 

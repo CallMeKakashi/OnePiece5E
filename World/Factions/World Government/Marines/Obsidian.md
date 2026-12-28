@@ -11,7 +11,7 @@ sources:
 
 ## Visuals
 
-*Portrait/bounty pending re-download — [[Discord/exports/character-art]] (`SPOILER_Obsidian.png`), [[Discord/exports/bounty-posters]] (`Obsidian.png`)*
+![[Attachments/obsidian-portrait.png|Portrait]]
 
 ## Description
 

@@ -24,7 +24,7 @@ aliases:
 ## Cast
 
 - PC: [[Baptiste]]
-- [[Braveheart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]]
+- [[Bravehart Pirates]]: [[Mira the Unbreakable|Mira]], [[Tray]]
 - [[Guiseppi Family|Giuseppe family]]: [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] (innkeeper)
 
 ## Where/When
@@ -62,5 +62,5 @@ Mira's training ground by the sea, then the [[Risky Choice]] and the streets of 
 | Transcript | [[Episode 28 - A Conqueror's Will]] |
 | Prior | [[Session 027 — Testing Tempers]] |
 | PC | [[Baptiste]] |
-| Braveheart Pirates | [[Mira the Unbreakable\|Mira]], [[Tray]] |
+| Bravehart Pirates | [[Mira the Unbreakable\|Mira]], [[Tray]] |
 | Giuseppe family | [[Gin Guiseppi]], [[Vodka Guiseppi]], [[Rhum Guiseppi]], [[Whisky Guiseppi]] |

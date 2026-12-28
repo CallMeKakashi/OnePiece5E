@@ -55,7 +55,7 @@ aliases:
 ### Tournament, day 2
 
 - **Morning**: Malphas flies up to the crow's nest to apologise to Serica for their bout; she shrugs it off, and [[Veyl Corven|Veyl]] warns him: "I tried to go easy on Bob, but don't think I'll go easy on you. You're almost as fast as me now." Bob hides in a cupboard; Veyl finds him and tells him he can't avoid fighting forever. Veyl has heard that "the old man", **[[Blackhand Cane]]**, is already missing.
-- **Bout 4 — Bob vs Roma (last place) → Roma.** Before the bell Bob offers a deal: if he puts up a fair fight, Roma lets him run tests on his devil fruit. Bob reveals he was an **interrogator in [[Blackhand]]'s crew**: not the good cop or the bad cop, but the one behind the suspect reading their thoughts. Roma ties himself to the mast against levitation; [[Daniel]] shoots the rope apart. Bob's Mirror Image, Portent and two levitation attempts don't stop Roma, who knocks him out with a bent skillet.
+- **Bout 4 — Bob vs Roma (last place) → Roma.** Before the bell Bob offers a deal: if he puts up a fair fight, Roma lets him run tests on his devil fruit. Bob reveals he was an **interrogator in [[Blackhand Pirates|Blackhand]]'s crew**: not the good cop or the bad cop, but the one behind the suspect reading their thoughts. Roma ties himself to the mast against levitation; [[Daniel]] shoots the rope apart. Bob's Mirror Image, Portent and two levitation attempts don't stop Roma, who knocks him out with a bent skillet.
 - **Bout 5 — Malphas vs Veyl (1st/2nd) → Malphas.** Bets: Roma puts 5 berries on Veyl; Daniel puts 5 berries on "the birdman". Veyl uses Quick Blade, Action Surge, thumb darts and a sky-walk to 60 ft, and drops Malphas to 4 HP. Malphas wins by wing-slamming him through the deck. Veyl: "you improved really well, fast."
 - **Puzzle box**: Bob's progress reaches about 9%.
 
@@ -66,7 +66,7 @@ aliases:
 - That night [[Serica Corven|Serica]] bangs on the bars and asks Zim, "did you know what the fruit was when you sent him there?" Zim ignores her. Zim's guilt is unconfirmed.
 - **The trade**: Baptiste gives her [[Hallow]]'s journal, the island blueprints and the shipment ledgers (some leading to the South Blue). In return:
   - Vireth was last seen by a Marine outpost in the North Blue, flying towards the **South Blue**. The Marines wanted to know whether another Sixfold was with him; he was with **[[Liz]]**.
-  - As one of her questions in the trade, Zim gets Baptiste to confirm that he works for [[Blackhand]] himself. She also knows of "the Baptiste who was there about eight years ago" and asks what he really is.
+  - As one of her questions in the trade, Zim gets Baptiste to confirm that he works for [[Blackhand Pirates|Blackhand]] himself. She also knows of "the Baptiste who was there about eight years ago" and asks what he really is.
   - **Lunarian sightings**: two in all. One is the one Baptiste would know of; the other was a Lunarian escaping from a North Blue Marine post a few months ago.
 - Baptiste angrily pulls her into the cell wall with a black hole. Roma smashes down through the floor and knocks Zim out when she tries to sea-prism cuff him, then dangles her over the sea on a rope. Veyl sky-walks down, cuts her free, and tells the crew "we don't torture people". He falls out with Baptiste for not keeping Roma in check: "maybe I was wrong about you."
 - Bob's Detect Magic and Investigation confirm the notebook really is blank. Her bag holds a name and an address in Loguetown and a second set of [[Sea-Prism Cuffs|sea-prism cuffs]].

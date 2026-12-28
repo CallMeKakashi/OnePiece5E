@@ -73,39 +73,41 @@ All named characters live under their faction in `World/Factions/`. Current fact
 
 | Faction | Location | Notes |
 |---------|----------|-------|
-| [[Blackhand]] | `World/Factions/Blackhand/` | Parent pirate organization; contains sub-units |
-| [[Lunarfolds]] | `World/Factions/Blackhand/Lunarfolds/` | Player party crew; Blackhand unit |
-| [[Gentle Giant Pirates]] | `World/Factions/Blackhand/Gentle Giant Pirates/` | Blackhand unit |
+| [[Blackhand Pirates\|Blackhand]] | `World/Factions/Blackhand Pirates/` | Parent pirate organization; contains sub-units |
+| [[Lunarfolds]] | `World/Factions/Blackhand Pirates/Lunarfolds/` | Player party crew; Blackhand unit |
+| [[Gentle Giant Pirates]] | `World/Factions/Blackhand Pirates/Gentle Giant Pirates/` | Blackhand unit |
+| [[Red Maw Pirates]] | `World/Factions/Blackhand Pirates/Red Maw Pirates/` | Blackhand Second Fleet (Goro, Droven) |
 | [[Sixfold]] | `World/Factions/Sixfold/` | Mercenary organization |
 | [[Marines]] | `World/Factions/World Government/Marines/` | Naval military |
 | [[Motley Crew]] | `World/Factions/Pirates/Motley Crew/` | Historical founding crew |
-| [[Decibella Revolutionary]] | `World/Factions/Decibella Revolutionary/` | Rebellion group |
-| [[Spider Nest Pirates]] | `World/Factions/Pirates/Spider Nest Pirates/` | Pirate crew |
-| [[Soundless 5]] | `World/Factions/Soundless 5/` | Decibella Kingdom enforcers |
-| [[Mugen Industries]] | `World/Factions/Mugen Industries/` | Industrial faction |
+| [[Decibella Revolutionary]] | `World/Factions/Decibella/Decibella Revolutionary/` | Rebellion group |
+| [[Spider Nest Pirates]] | `World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/` | Pirate crew |
+| [[Soundless 5]] | `World/Factions/Decibella/Decibella Houses/Soundless 5/` | Decibella Kingdom enforcers |
+| [[Mugen Industries]] | `World/Factions/Hook-Line-Sinker Group/Mugen Industries/` | Industrial faction |
 | [[High Roost Pirates]] | `World/Factions/Pirates/High Roost Pirates/` | Pirate crew (Jack S. Parrow) |
-| [[Braveheart Pirates]] | `World/Factions/Blackhand/Braveheart Pirates/` | Blackhand 4th Fleet sub-crew (Mira) |
+| [[Lunarians]] | `World/Factions/Lunarians/` | Lunarians (Alice, Malphas, Baptiste) |
+| [[Bravehart Pirates]] | `World/Factions/Blackhand Pirates/Bravehart Pirates/` | Blackhand 4th Fleet sub-crew (Mira) |
 | [[Guiseppi Family]] | `World/Factions/Guiseppi Family/` | Crime family / syndicate |
 | [[Aegir]] | `World/Factions/Aegir/` | |
-| [[Bramble & Brothers]] | `World/Factions/Bramble & Brothers/` | |
+| [[Bramble & Brothers]] | `World/Shops and Merchants/Bramble & Brothers/` | |
 | [[Capone Family]] | `World/Factions/Five Families/Capone Family/` | |
 | [[Circle of Clowns]] | `World/Factions/Hook-Line-Sinker Group/Circle of Clowns/` | |
-| [[Decibella Houses]] | `World/Factions/Decibella Houses/` | |
+| [[Decibella Houses]] | `World/Factions/Decibella/Decibella Houses/` | |
 | [[Donatelli Family]] | `World/Factions/Five Families/Donatelli Family/` | |
 | [[Gambino Family]] | `World/Factions/Gambino Family/` | |
 | [[Guardians of Sol]] | `World/Factions/Guardians of Sol/` | |
 | [[Marlon Family]] | `World/Factions/Five Families/Marlon Family/` | |
 | [[Moulan Family]] | `World/Factions/Five Families/Moulan Family/` | |
-| [[Royal Flush Gang]] | `World/Factions/Royal Flush Gang/` | |
+| [[Royal Flush Gang]] | `World/Factions/Five Families/Royal Flush Gang/` | |
 | [[Russo Family]] | `World/Factions/Five Families/Russo Family/` | |
 | [[Sand Rats]] | `World/Factions/Sand Rats/` | |
 | [[Shadow Guild]] | `World/Factions/Shadow Guild/` | |
 | [[Sharkfin Pirates]] | `World/Factions/Pirates/Sharkfin Pirates/` | |
-| [[Tremor]] | `World/Factions/Tremor/` | |
-| [[Underground Fighting Champions]] | `World/Factions/Underground Fighting Champions/` | |
+| [[Tremor]] | `World/Factions/Decibella/Decibella Houses/Tremor/` | |
+| [[Underground Fighting Champions]] | `World/Factions/Underworld/Underground Fighting Champions/` | |
 | [[Unknown]] | `World/Factions/Unknown/` | |
-| [[Velencruz]] | `World/Factions/Velencruz/` | |
-| [[Wind-Takers]] | `World/Factions/Wind-Takers/` | |
+| [[Velencruz]] | `World/Factions/World Noble Families/Velencruz/` | |
+| [[Wind-Takers]] | `World/Sidequests/Wind-Takers/` | |
 | [[World Government]] | `World/Factions/World Government/` | |
 | [[Five Families]] | `World/Factions/Five Families/` | |
 | [[Pirates]] | `World/Factions/Pirates/` | |
@@ -115,6 +117,10 @@ All named characters live under their faction in `World/Factions/`. Current fact
 | [[Crowe Industries]] | `World/Factions/Hook-Line-Sinker Group/Crowe Industries/` | |
 | [[Tusk Pirates]] | `World/Factions/Hook-Line-Sinker Group/Tusk Pirates/` | |
 | [[Grinjaw Pirates]] | `World/Factions/Hook-Line-Sinker Group/Grinjaw Pirates/` | |
+| [[Decibella]] | `World/Factions/Decibella/` | |
+| [[Valehart Family]] | `World/Factions/World Noble Families/Valehart Family/` | |
+| [[Underworld]] | `World/Factions/Underworld/` | |
+| [[World Noble Families]] | `World/Factions/World Noble Families/` | |
 | Unaffiliated | `World/Factions/Unaffiliated/` | Former PCs and unknown-affiliation actors |
 
 **Folder policy (2026-05-31):** Actors live under `World/Factions/` only — do not populate legacy `Characters/`, `Party NPC's/`, or `Crew/` folders.
@@ -141,7 +147,7 @@ All named characters live under their faction in `World/Factions/`. Current fact
 
 **DM**: Where is Riff Sin's page?
 
-**Assistant**: Under `World/Factions/Decibella Revolutionary/Riff Sin.md`. I'd search `World/` first, because actors sometimes sit in a different faction folder than expected.
+**Assistant**: Under `World/Factions/Decibella/Decibella Revolutionary/Riff Sin.md`. I'd search `World/` first, because actors sometimes sit in a different faction folder than expected.
 
 **DM**: What did the Tribune say about G-55?
 

@@ -1,4 +1,5 @@
 ---
+faction: "[[Unaffiliated]]"
 type: faction
 status: draft
 publish: true

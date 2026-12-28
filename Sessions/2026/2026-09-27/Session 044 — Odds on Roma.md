@@ -16,7 +16,7 @@ aliases:
 
 ## TL;DR
 
-- The crew reaches [[Meridian Island]] and gets past the guards as the escort of a noble lady, played by [[Ju Lee Caneheart|Julie]]. The entry and the docking cost a lot of money.
+- The crew reaches [[Meridian Island]] and gets past the guards as the escort of a noble lady, played by [[Ju Lee Canehart|Julie]]. The entry and the docking cost a lot of money.
 - At the Seaking Tooth, [[Roma]] insults [[Tyrell]], a moose mink, and accepts a fight against him.
 - [[Kyle Sollen|Kyle]] sends [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] to a casino, and there they learn that the fight is **to the death**. Baptiste puts **1,000,000 bellies on Roma**, at 10 to 1.
 - One of the crew's six morph balls turns Roma into a bloodhound for a while. Five are left.
@@ -27,8 +27,8 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- With them on the island: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Ju Lee Caneheart|Julie]]
-- Staying with the ship: [[Linus Marrow|Linus]]. [[Tray]] and [[Thompson Caneheart|Thompson]] are too well known for the cover story
+- With them on the island: [[Zim]], [[Cade Tigor Cooper|Cade]], [[Ju Lee Canehart|Julie]]
+- Staying with the ship: [[Linus Marrow|Linus]]. [[Tray]] and [[Thompson Canehart|Thompson]] are too well known for the cover story
 - Asleep: [[Mira the Unbreakable|Mira]] and [[Goro]]
 - [[Meridian Island]]: [[Kyle Sollen|Kyle]], a journalist; [[Tyrell]]; a [[Bramble & Brothers|Bramble]], brother of the shipwrights the crew knows; Tony, a tiger who sells odd wares; a masked figure; the guards at the docks
 - Seen: Kanto of the [[Shadow Guild]], with his dragon
@@ -44,7 +44,7 @@ At sea after the [[Calm Belt]], then on [[Meridian Island]]: the docks, the open
 2. **A look from above.** [[Baptiste]] flies up and circles over the walls to see how they are guarded. The ship is beyond repair without a shipwright, but [[Zim]] knows that there is a [[Bramble & Brothers|Bramble]] on the island.
 3. **Zim's plan.** The island is strict about who gets in. Zim has a contact there, and for enough money the crew will be escorted in as nobles. Everybody has to pay in, and Roma alone gives 600,000 bellies: he has heard the word "escorts" and is looking forward to them.
 4. **Medical supplies.** [[Linus Marrow|Linus]] stays with the ship and asks for supplies. B.O.B wants him to have more of them, because he does not trust this crew to stay alive. Baptiste promises to bring them.
-5. **The noble lady.** [[Ju Lee Caneheart|Julie]] is woken up and dressed as a young lady from the area of the [[Juniper Islands]]. The others are her guards, and "Thomas" is her advisor. Their ship was attacked, which anyone can see, and they have to meet a journalist in the Dome City. [[Tray]] and [[Thompson Caneheart|Thompson]] are too well known to be part of it.
+5. **The noble lady.** [[Ju Lee Canehart|Julie]] is woken up and dressed as a young lady from the area of the [[Juniper Islands]]. The others are her guards, and "Thomas" is her advisor. Their ship was attacked, which anyone can see, and they have to meet a journalist in the Dome City. [[Tray]] and [[Thompson Canehart|Thompson]] are too well known to be part of it.
 6. **The inspection.** The guards want to search the ship and suspect pirates. If they were pirates, why would they wait in line for this? The story holds, and they are let in. Docking costs 100,000 bellies a day.
 7. **Kanto.** B.O.B recognises a man who turns up at the docks: Kanto of the [[Shadow Guild]], whom he and [[Malphas]] have met before. His dragon can sniff out things like the [[Rings of Aegir|rings]], even when they are hidden. B.O.B warns Baptiste to keep well away from him.
 8. **Into the city.** They ride through the open city by carriage. The lights go out there and people run away. Nobody tells them why.

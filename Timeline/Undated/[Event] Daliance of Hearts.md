@@ -6,7 +6,7 @@ sources:
   - "[[Episode 26 - Daliance of Hearts]]"
 related_world:
   - "[[Mira the Unbreakable]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Tray]]"
   - "[[Baptiste]]"
   - "[[Linus Marrow]]"
@@ -25,8 +25,8 @@ Arrival on the [[Juniper Islands]]: the reunion with [[Mira the Unbreakable|Mira
 ## Beats
 
 1. **Split** — [[Linus Marrow]] and [[Zim]] take the spare boat to gather information out of Mira's sight.
-2. **Reunion** — [[Crunch]], [[Tray]] and [[Ju Lee Caneheart|Julie]] meet the crew in a waterfall cave; [[Mira the Unbreakable|Mira]] lands and hugs [[Baptiste]].
-3. **Briefing** — [[Thompson Caneheart]] explains that the Giuseppes accused the [[Capone Family|Capones]] of peddling drugs, and that someone then tried to kill [[Lorenzo Capone]], who is in a coma.
+2. **Reunion** — [[Crunch]], [[Tray]] and [[Ju Lee Canehart|Julie]] meet the crew in a waterfall cave; [[Mira the Unbreakable|Mira]] lands and hugs [[Baptiste]].
+3. **Briefing** — [[Thompson Canehart]] explains that the Giuseppes accused the [[Capone Family|Capones]] of peddling drugs, and that someone then tried to kill [[Lorenzo Capone]], who is in a coma.
 4. **Yorktown** — [[Baptiste]] and [[Matthew -The Jack- Burgess|Jack]] meet the [[Guiseppi Family|Giuseppe family]] at the [[Risky Choice]].
 5. **Training** — Mira beats the party; her Haki test leaves only Baptiste standing.
 

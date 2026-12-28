@@ -6,7 +6,7 @@ sources:
   - "Discord/exports/downtime-actions"
 related_world:
   - "[[Tray]]"
-  - "[[Blackhand]]"
+  - "[[Blackhand Pirates|Blackhand]]"
 related_events: []
 ---
 

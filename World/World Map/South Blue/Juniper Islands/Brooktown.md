@@ -8,7 +8,7 @@ sources:
 
 # Brooktown
 
-Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, with torches and mining tools but no one inside, sent [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]] there; see [[Brooktown Cave]].
+Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, with torches and mining tools but no one inside, sent [[Thompson Canehart]] and [[Matthew -The Jack- Burgess|Jack]] there; see [[Brooktown Cave]].
 
 ## Episode 27
 
@@ -33,3 +33,33 @@ Island in the [[Juniper Islands]] to the north. A newly found cave at its edge, 
 ## Episode 34
 
 - Taken by a Capone unit; Thompson's team sets out to free its hostages. ([[Session 034 — Linus' Hunch|Episode 34]]).
+
+## Battlemaps
+
+### Titan chamber
+
+![[map-ravine-titan-chamber.jpg]]
+
+### Beached Seabeast
+
+![[map-brooke-town-beached-seabeast.jpg]]
+
+### Ravine Section 1
+
+![[map-brooke-town-ravine-section-1.jpg]]
+
+### Ravine Section 2
+
+![[map-brooke-town-ravine-section-2.jpg]]
+
+### Small Settlement
+
+![[map-brooke-town-small-settlement.jpg]]
+
+### Small Settlement - Meteor
+
+![[map-brooke-town-small-settlement-meteor.jpg]]
+
+### Warehouse
+
+![[map-brooke-town-warehouse.jpg]]

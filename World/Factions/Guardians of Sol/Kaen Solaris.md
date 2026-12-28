@@ -1,14 +1,18 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Guardians of Sol]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/kaen-solaris.json"
-foundry_actor_id: "mPTSplmNs0NZwFbr"
+foundry_actor_id: "R2uGYhsD2VG55JEz"
 foundry_live_slug: "kaen-solaris"
 ---
 
 # Kaen Solaris
+
+## Visuals
+
+![[Attachments/kaen_solaris-portrait.jpg|Portrait]]
 
 ## Description
 

@@ -29,3 +29,9 @@ Naval military of the World Government. The campaign's main Marine presence is t
 
 - [[Marine Ensign (Armor Mk III)]]
 - [[Petty Officer Marine]]
+
+## Members
+
+- [[Corwin Tally]]
+- [[Ligeia Marsh]]
+- [[Stella Celeste]]

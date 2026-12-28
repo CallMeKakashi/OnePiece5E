@@ -3,11 +3,15 @@ type: actor
 faction: "[[Sand Rats]]"
 status: draft
 publish: true
-foundry_actor_id: "Ngqk76KZRUQzmX3p"
+foundry_actor_id: "ctmUw2D62iRLLFDD"
 foundry_live_slug: "tariq-solen"
 ---
 
 # Tariq Solen
+
+## Visuals
+
+![[Attachments/tariq_solen-portrait.jpg|Portrait]]
 
 ## Description
 

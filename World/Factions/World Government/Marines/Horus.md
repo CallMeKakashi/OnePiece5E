@@ -21,7 +21,7 @@ Vice Admiral **Horus "The Maw"** of the [[Marines]] — described as massive and
 
 ## Role
 
-Vice Admiral; campaigned against the [[Blackhand]] Pirates ("try to set foot in the Grand Line and I'll devour their ships whole"). Withdrew from that campaign after the death of his mentor, former Admiral [[Graff Bolt]]. With [[Commander Leon]] (whom he trained) he raised the objections that led Marine HQ to order [[Mugen Industries]] to cease operations (Tribune, 22nd Moon 1478, Evening).
+Vice Admiral; campaigned against the [[Blackhand Pirates|Blackhand]] Pirates ("try to set foot in the Grand Line and I'll devour their ships whole"). Withdrew from that campaign after the death of his mentor, former Admiral [[Graff Bolt]]. With [[Commander Leon]] (whom he trained) he raised the objections that led Marine HQ to order [[Mugen Industries]] to cease operations (Tribune, 22nd Moon 1478, Evening).
 
 ## Personal Quests
 

@@ -21,17 +21,17 @@ foundry_live_slug: "smiling-watcher"
 
 Part of the **York Town abandoned mine** distraction (Juniper Islands) alongside feral **Cave Renders** — keep investigators busy while covert **island** work continues (same playbook as the **airship crash** line).
 
-**Table play:** Only **two** **Smiling Watchers** in the counter — **slain** by the **same pair** who cleared the **Cave Renders**: [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]]. Session note and transcript **not yet filed**.
+**Table play:** Only **two** **Smiling Watchers** in the counter — **slain** by the **same pair** who cleared the **Cave Renders**: [[Thompson Canehart]] and [[Matthew -The Jack- Burgess|Jack]]. Session note and transcript **not yet filed**.
 
 ## Appearances
 
-- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Two encountered and killed by [[Thompson Caneheart]] and [[Matthew -The Jack- Burgess|Jack]].
+- [[Session 027 — Testing Tempers|Session 27]] (DM, 2026-12-25). Two encountered and killed by [[Thompson Canehart]] and [[Matthew -The Jack- Burgess|Jack]].
 
 ## Related
 
 - [[Cave Render]] — feral predecessor (pack rush, eyeless maw, CR ½)
 - [[Dr Nikolai Tesla]] — breeder; York Town mine + airship distraction ops
-- [[Thompson Caneheart]] · [[Matthew -The Jack- Burgess]] — slayers (both tiers)
+- [[Thompson Canehart]] · [[Matthew -The Jack- Burgess]] — slayers (both tiers)
 - [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] · [[Carrion Stalker]] — parallel Nikolai distractions
 - [[Session 025 — Juniper Islands|Session 25 - Juniper Islands]] · [[Session 028 — A Conqueror's Will|Session 28]]
 - [[Monster Manual|Monster Manual]]

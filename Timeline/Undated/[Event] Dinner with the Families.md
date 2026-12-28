@@ -17,7 +17,7 @@ related_world:
   - "[[Goro]]"
   - "[[Cline The Plague]]"
   - "[[Tray]]"
-  - "[[Ju Lee Caneheart]]"
+  - "[[Ju Lee Canehart]]"
   - "[[Linus Marrow]]"
   - "[[Vodka Guiseppi]]"
   - "[[Luu]]"

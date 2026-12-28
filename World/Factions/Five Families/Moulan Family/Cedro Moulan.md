@@ -37,7 +37,7 @@ Nothing established in play.
 
 ## Episode 42
 
-- Tries to calm [[Ju Lee Caneheart|Julie]] at a farm in [[West Town]] and carries [[Zim]] to safety. Tells [[Baptiste]] that he remembers him, and asks him to come and find him later ([[Session 041 — Impossible Odds|Episode 42]]).
+- Tries to calm [[Ju Lee Canehart|Julie]] at a farm in [[West Town]] and carries [[Zim]] to safety. Tells [[Baptiste]] that he remembers him, and asks him to come and find him later ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Episode 44
 

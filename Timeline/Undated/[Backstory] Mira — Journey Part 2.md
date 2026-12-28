@@ -9,8 +9,8 @@ sources:
 related_world:
   - "[[Mira the Unbreakable]]"
   - "[[Tray]]"
-  - "[[Ju Lee Caneheart]]"
-  - "[[Braveheart Pirates]]"
+  - "[[Ju Lee Canehart]]"
+  - "[[Bravehart Pirates]]"
   - "[[Blackwater Isle]]"
 related_events:
   - "[[[Backstory] Mira — Journey Part 1]]"
@@ -18,7 +18,7 @@ related_events:
 
 # Mira — Journey Part 2
 
-Told by Shu, a child raised by a drunken raider uncle who uses him (and his cursed family blade, Yin Qi) as a weapon. Shu saves a baby from a raid and plans to flee with her and his cousin [[Tray]]; when the uncle discovers the plan, a young wind-wielding woman — the "girl" of this story, i.e. Mira per the story title — frees them, takes them as her first crew, and flies them to Blackwater ("Home"). The baby is named Ju Lee after Shu's mother (cf. [[Ju Lee Caneheart]]).
+Told by Shu, a child raised by a drunken raider uncle who uses him (and his cursed family blade, Yin Qi) as a weapon. Shu saves a baby from a raid and plans to flee with her and his cousin [[Tray]]; when the uncle discovers the plan, a young wind-wielding woman — the "girl" of this story, i.e. Mira per the story title — frees them, takes them as her first crew, and flies them to Blackwater ("Home"). The baby is named Ju Lee after Shu's mother (cf. [[Ju Lee Canehart]]).
 
 ---
 
@@ -397,7 +397,7 @@ As we all flew, piercing through the air.
 ## See also
 
 - Previous: [[[Backstory] Mira — Journey Part 1]]
-- [[Mira the Unbreakable]] · [[Tray]] · [[Ju Lee Caneheart]] · [[Braveheart Pirates]] · [[Blackwater Isle]]
+- [[Mira the Unbreakable]] · [[Tray]] · [[Ju Lee Canehart]] · [[Bravehart Pirates]] · [[Blackwater Isle]]
 
 > [!note] Draft history
 > This is the second draft (Discord attachment). The earlier draft (`Sessions/Mira's Story Part 2.md`, removed) told the same story in rougher prose; the final adds, among other things, Shu glimpsing a memory through the blade ("A large figure holding the hand of a small and fragile girl basking in the desert sun"). No scene from the earlier draft is missing here.

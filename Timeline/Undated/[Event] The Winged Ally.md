@@ -14,7 +14,7 @@ related_world:
   - "[[Linus Marrow]]"
   - "[[Mira the Unbreakable]]"
   - "[[Sixfold]]"
-  - "[[Blackhand]]"
+  - "[[Blackhand Pirates|Blackhand]]"
   - "[[Kirro King]]"
 related_events:
   - "[[1476-01moon [Backstory] The Birth of the Motley Crew]]"

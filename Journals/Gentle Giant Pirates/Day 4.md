@@ -24,7 +24,7 @@ related_sessions:
 
 The crew gathered at the bandit outpost, tense but restless, waiting for Nyx to wake. Fenris called us together—said we'd had an urgent call while we stood watch over our prisoner.
 
-A Den Den Mushi rang. **[[Mira the Unbreakable|Mira]]**—Fourth Fleet Commander, [[Blackhand]]—voice tight with urgency. The old man had gone missing; they'd lost contact. She needed **Akira** immediately. No debate in her tone.
+A Den Den Mushi rang. **[[Mira the Unbreakable|Mira]]**—Fourth Fleet Commander, [[Blackhand Pirates|Blackhand]]—voice tight with urgency. The old man had gone missing; they'd lost contact. She needed **Akira** immediately. No debate in her tone.
 
 Akira took the shell, listened, and nodded once. "I'm on it. I'll leave now to investigate. The crew continues without me for now." He thanked us, shouldered his pack, and was gone before the dust settled.
 

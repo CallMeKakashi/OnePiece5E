@@ -72,7 +72,7 @@ For **in-world chronology** (dates, headlines, between-session world reactions),
 
 ## Actors and factions
 
-All named characters (PCs, crew, NPCs, antagonists) live under their faction in `World/Factions/`. The faction list and paths are in [CONTEXT.md](./CONTEXT.md#factions) (single source; do not duplicate it here). Actors sometimes sit in a different faction folder than expected (e.g. Fenris under `Blackhand/`, Facade and Malak Samum under `Braveheart Pirates/`), so search `World/` for an existing page before creating one.
+All named characters (PCs, crew, NPCs, antagonists) live under their faction in `World/Factions/`. The faction list and paths are in [CONTEXT.md](./CONTEXT.md#factions) (single source; do not duplicate it here). Actors sometimes sit in a different faction folder than expected (e.g. Fenris under `Blackhand/`, Facade and Malak Samum under `Bravehart Pirates/`), so search `World/` for an existing page before creating one.
 
 Actor pages use the template: Description → Role → Personal Quests → Backstory.
 

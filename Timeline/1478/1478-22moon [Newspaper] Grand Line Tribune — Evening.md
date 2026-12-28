@@ -119,7 +119,7 @@ However, considerable uncertainty remains surrounding the destruction of **West 
 
 Sources familiar with the incident remain unable to establish exactly what occurred in the city before its destruction.
 
-The **Braveheart Pirates** and **Lunarfold Pirates** have both been identified as the primary suspected culprits behind the incident.
+The **Bravehart Pirates** and **Lunarfold Pirates** have both been identified as the primary suspected culprits behind the incident.
 
 The Tribune will continue to investigate the events surrounding Juniper Islands as more information becomes available.
 

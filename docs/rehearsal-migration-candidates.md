@@ -75,7 +75,7 @@ Read-only survey of the `bb-rehearsal` copy world on 2026-10-10 (186 actors). Ti
 - Guisseppi Family: Gin, Rhum, plus stub family members and two generic NPCs
 - Commodore: Greyhound, Obsidian (and Overheated), Simon and Zara Tideborn
 - Horus: Heathcliff
-- Braveheart Pirates: Ju Lee, Mira, Thompson, Tray, Crunch (CR 16 mount)
+- Bravehart Pirates: Ju Lee, Mira, Thompson, Tray, Crunch (CR 16 mount)
 - Current Session and Juniper Islands: monster stubs (basilisk, scorpion, titan ape and so on)
 - Ships: Rustwing, SSR; unfiled: Daniel, Gray Ooze, Kara "Many-Eyes" Kagemi (CR 10), undead stubs
 

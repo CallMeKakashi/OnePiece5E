@@ -2,6 +2,7 @@
 publish: true
 ---
 
+%%secret%%
 An unnamed island south of Drum Island
 
 "Stop! Leave them. Take me instead," as the man vomits blood with every breath.
@@ -45,3 +46,4 @@ A Marine recruit runs through the bloodied snow as he salutes the two high-ranki
 Leon knocks out the monkey as he puts him on his shoulder, following Horus.
 
 Revealing a large gash in the mountain range behind them, almost as if something had bitten off a piece of the mountain.
+%%/secret%%

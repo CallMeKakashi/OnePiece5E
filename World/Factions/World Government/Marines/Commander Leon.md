@@ -7,7 +7,7 @@ sources:
   - "[[Episode 25 - Fire Storm]]"
   - "[[Episode 23 - Choice for life]]"
 foundry_template_json: "Foundry/actors-json/leon.json"
-foundry_actor_id: "CRzQHL4mLXxZFybo"
+foundry_actor_id: "GAz5sFRwVXZdgFro"
 foundry_live_slug: "commander-leon"
 ---
 

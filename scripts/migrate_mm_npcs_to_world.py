@@ -32,7 +32,6 @@ KEEP = {
     "Giant Crab.md",
     "Giant Crocodile.md",
     "Guard.md",
-    "Homunculus Servant.md",
     "Lamprey Horror.md",
     "Mafia Grunt.md",
     "Panther.md",
@@ -52,91 +51,87 @@ KEEP = {
 
 # mm filename -> destination relative path
 MOVE: dict[str, str] = {
-    "Aegir (Control).md": "World/Factions/Aegir/Aegir (Control).md",
-    "Aegir (Dominian).md": "World/Factions/Aegir/Aegir (Dominian).md",
-    "Arno Capone.md": "World/Factions/Royal Flush Gang/Arno Capone.md",
-    "Bass Tremor.md": "World/Factions/Tremor/Bass Tremor.md",
-    "Chuckles.md": "World/Factions/Soundless 5/Chuckles.md",
+    "Arno Capone.md": "World/Factions/Five Families/Royal Flush Gang/Arno Capone.md",
+    "Bass Tremor.md": "World/Factions/Decibella/Decibella Houses/Tremor/Bass Tremor.md",
+    "Chuckles.md": "World/Factions/Decibella/Decibella Houses/Soundless 5/Chuckles.md",
     "Drez Crown, Captain of G-45.md": "World/Factions/World Government/Marines/Drez Crown, Captain of G-45.md",
-    "Giggles.md": "World/Factions/Soundless 5/Giggles.md",
+    "Giggles.md": "World/Factions/Decibella/Decibella Houses/Soundless 5/Giggles.md",
     "Irik -Two-Tide- Fen.md": "World/Factions/Pirates/Sharkfin Pirates/Irik -Two-Tide- Fen.md",
-    "Jazmine.md": "World/Factions/Blackhand/Lunarfolds/Jazmine.md",
+    "Jazmine.md": "World/Factions/Blackhand Pirates/Lunarfolds/Jazmine.md",
     "Joe -Mitchblade- Mitch.md": "World/Factions/Pirates/Sharkfin Pirates/Joe -Mitchblade- Mitch.md",
     "Kara -Many-Eyes- Kagemi.md": "World/Factions/Unaffiliated/Kara -Many-Eyes- Kagemi.md",
-    "King.md": "World/Factions/Royal Flush Gang/King.md",
+    "King.md": "World/Factions/Five Families/Royal Flush Gang/King.md",
     "Luna Bass.md": "World/Factions/Unknown/Luna Bass.md",
-    "Luu.md": "World/Factions/Blackhand/Lunarfolds/Luu.md",
+    "Luu.md": "World/Factions/Blackhand Pirates/Lunarfolds/Luu.md",
     "Maro -Powderflash- Kel.md": "World/Factions/Unaffiliated/Maro -Powderflash- Kel.md",
-    "Merlin.md": "World/Factions/Blackhand/Lunarfolds/Merlin.md",
-    "Pegasus.md": "World/Factions/Blackhand/Lunarfolds/Pegasus.md",
-    "Queen.md": "World/Factions/Royal Flush Gang/Queen.md",
+    "Merlin.md": "World/Factions/Blackhand Pirates/Lunarfolds/Merlin.md",
+    "Pegasus.md": "World/Factions/Blackhand Pirates/Lunarfolds/Pegasus.md",
+    "Queen.md": "World/Factions/Five Families/Royal Flush Gang/Queen.md",
     "Rolan -Redwake- Marris.md": "World/Factions/Pirates/Sharkfin Pirates/Rolan -Redwake- Marris.md",
     "Saeva -Longcast- Virell.md": "World/Factions/Pirates/Sharkfin Pirates/Saeva -Longcast- Virell.md",
-    "Simon Tideborn.md": "World/Factions/Pirates/Spider Nest Pirates/Simon The One Armed Tyrant.md",
-    "Sloan.md": "World/Factions/Decibella Revolutionary/Sloan.md",
-    "Snickers.md": "World/Factions/Soundless 5/Snickers.md",
+    "Simon Tideborn.md": "World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Simon The One Armed Tyrant.md",
+    "Sloan.md": "World/Factions/Decibella/Decibella Revolutionary/Sloan.md",
+    "Snickers.md": "World/Factions/Decibella/Decibella Houses/Soundless 5/Snickers.md",
     "Tariq Solen.md": "World/Factions/Sand Rats/Tariq Solen.md",
     "Vesper.md": "World/Factions/Shadow Guild/Vesper.md",
-    "Wheeze.md": "World/Factions/Soundless 5/Wheeze.md",
-    "Zara Tideborn.md": "World/Factions/Pirates/Spider Nest Pirates/Zara Tideborn.md",
+    "Wheeze.md": "World/Factions/Decibella/Decibella Houses/Soundless 5/Wheeze.md",
+    "Zara Tideborn.md": "World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Zara Tideborn.md",
 }
 
 # mm filename -> (target, optional subsection title for live block)
 MERGE: dict[str, tuple[str, str | None]] = {
     "Cade -Tigor- Hunt.md": (
-        "World/Factions/Blackhand/Lunarfolds/Cade Tigor Cooper.md",
+        "World/Factions/Blackhand Pirates/Lunarfolds/Cade Tigor Cooper.md",
         '### Cade "Tigor" Hunt (alternate Foundry sheet)',
     ),
     "Chime.md": (
-        "World/Factions/Blackhand/Lunarfolds/Cade Tigor Cooper.md",
+        "World/Factions/Blackhand Pirates/Lunarfolds/Cade Tigor Cooper.md",
         "### Chime (deer companion)",
     ),
     "Jingle.md": (
-        "World/Factions/Blackhand/Lunarfolds/Cade Tigor Cooper.md",
+        "World/Factions/Blackhand Pirates/Lunarfolds/Cade Tigor Cooper.md",
         "### Jingle (deer companion)",
     ),
     "Crunch.md": (
-        "World/Factions/Blackhand/Braveheart Pirates/Ju Lee Caneheart.md",
+        "World/Factions/Blackhand Pirates/Bravehart Pirates/Ju Lee Canehart.md",
         "### Crunch (sea beast pet)",
     ),
     "Vex.md": (
-        "World/Factions/Blackhand/⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”.md",
+        "World/Factions/Blackhand Pirates/Gentle Giant Pirates/⚔️ Fenris Wolfblood — “The Blood of Sun and Shadow”.md",
         "### Vex (companion monkey)",
     ),
     "Mikey.md": (
-        "World/Factions/Velencruz/Morrow.md",
+        "World/Factions/World Noble Families/Velencruz/Morrow.md",
         "### Mikey (untransformed)",
     ),
 }
 
 FACTION_META: dict[str, tuple[str, str]] = {
-    "World/Factions/Aegir/Aegir (Control).md": ("actor", "[[Aegir]]"),
-    "World/Factions/Aegir/Aegir (Dominian).md": ("actor", "[[Aegir]]"),
-    "World/Factions/Tremor/Bass Tremor.md": ("actor", "[[Tremor]]"),
-    "World/Factions/Soundless 5/Chuckles.md": ("actor", "[[Soundless 5]]"),
-    "World/Factions/Soundless 5/Giggles.md": ("actor", "[[Soundless 5]]"),
-    "World/Factions/Soundless 5/Snickers.md": ("actor", "[[Soundless 5]]"),
-    "World/Factions/Soundless 5/Wheeze.md": ("actor", "[[Soundless 5]]"),
+    "World/Factions/Decibella/Decibella Houses/Tremor/Bass Tremor.md": ("actor", "[[Tremor]]"),
+    "World/Factions/Decibella/Decibella Houses/Soundless 5/Chuckles.md": ("actor", "[[Soundless 5]]"),
+    "World/Factions/Decibella/Decibella Houses/Soundless 5/Giggles.md": ("actor", "[[Soundless 5]]"),
+    "World/Factions/Decibella/Decibella Houses/Soundless 5/Snickers.md": ("actor", "[[Soundless 5]]"),
+    "World/Factions/Decibella/Decibella Houses/Soundless 5/Wheeze.md": ("actor", "[[Soundless 5]]"),
     "World/Factions/World Government/Marines/Drez Crown, Captain of G-45.md": ("actor", "[[Marines]]"),
     "World/Factions/Pirates/Sharkfin Pirates/Irik -Two-Tide- Fen.md": ("actor", "[[Sharkfin Pirates]]"),
     "World/Factions/Pirates/Sharkfin Pirates/Joe -Mitchblade- Mitch.md": ("actor", "[[Sharkfin Pirates]]"),
     "World/Factions/Pirates/Sharkfin Pirates/Rolan -Redwake- Marris.md": ("actor", "[[Sharkfin Pirates]]"),
     "World/Factions/Pirates/Sharkfin Pirates/Saeva -Longcast- Virell.md": ("actor", "[[Sharkfin Pirates]]"),
-    "World/Factions/Blackhand/Lunarfolds/Jazmine.md": ("actor", "[[Lunarfolds]]"),
-    "World/Factions/Blackhand/Lunarfolds/Luu.md": ("actor", "[[Lunarfolds]]"),
-    "World/Factions/Blackhand/Lunarfolds/Merlin.md": ("actor", "[[Lunarfolds]]"),
-    "World/Factions/Blackhand/Lunarfolds/Pegasus.md": ("actor", "[[Lunarfolds]]"),
+    "World/Factions/Blackhand Pirates/Lunarfolds/Jazmine.md": ("actor", "[[Lunarfolds]]"),
+    "World/Factions/Blackhand Pirates/Lunarfolds/Luu.md": ("actor", "[[Lunarfolds]]"),
+    "World/Factions/Blackhand Pirates/Lunarfolds/Merlin.md": ("actor", "[[Lunarfolds]]"),
+    "World/Factions/Blackhand Pirates/Lunarfolds/Pegasus.md": ("actor", "[[Lunarfolds]]"),
     "World/Factions/Unaffiliated/Kara -Many-Eyes- Kagemi.md": ("actor", "Unaffiliated"),
     "World/Factions/Unaffiliated/Maro -Powderflash- Kel.md": ("actor", "Unaffiliated"),
-    "World/Factions/Royal Flush Gang/Arno Capone.md": ("actor", "[[Royal Flush Gang]]"),
-    "World/Factions/Royal Flush Gang/King.md": ("actor", "[[Royal Flush Gang]]"),
-    "World/Factions/Royal Flush Gang/Queen.md": ("actor", "[[Royal Flush Gang]]"),
+    "World/Factions/Five Families/Royal Flush Gang/Arno Capone.md": ("actor", "[[Royal Flush Gang]]"),
+    "World/Factions/Five Families/Royal Flush Gang/King.md": ("actor", "[[Royal Flush Gang]]"),
+    "World/Factions/Five Families/Royal Flush Gang/Queen.md": ("actor", "[[Royal Flush Gang]]"),
     "World/Factions/Unknown/Luna Bass.md": ("actor", "[[Unknown]]"),
-    "World/Factions/Decibella Revolutionary/Sloan.md": ("actor", "[[Decibella Revolutionary]]"),
+    "World/Factions/Decibella/Decibella Revolutionary/Sloan.md": ("actor", "[[Decibella Revolutionary]]"),
     "World/Factions/Sand Rats/Tariq Solen.md": ("actor", "[[Sand Rats]]"),
     "World/Factions/Shadow Guild/Vesper.md": ("actor", "[[Shadow Guild]]"),
-    "World/Factions/Pirates/Spider Nest Pirates/Zara Tideborn.md": ("actor", "[[Spider Nest Pirates]]"),
-    "World/Factions/Velencruz/Morrow.md": ("actor", "[[Velencruz]]"),
+    "World/Factions/Hook-Line-Sinker Group/Spider Nest Pirates/Zara Tideborn.md": ("actor", "[[Spider Nest Pirates]]"),
+    "World/Factions/World Noble Families/Velencruz/Morrow.md": ("actor", "[[Velencruz]]"),
 }
 
 
@@ -280,7 +275,7 @@ def create_velencruz_morrow() -> None:
     mm_morrow = MM / "Morrow.md"
     if not mm_morrow.is_file():
         return
-    dest_rel = "World/Factions/Velencruz/Morrow.md"
+    dest_rel = "World/Factions/World Noble Families/Velencruz/Morrow.md"
     dest = VAULT / dest_rel
     dest.parent.mkdir(parents=True, exist_ok=True)
     text = mm_morrow.read_text(encoding="utf-8")
@@ -359,7 +354,7 @@ def create_faction_overviews() -> None:
     overviews = {
         "World/Factions/Aegir/Aegir.md": (
             "faction",
-            "# Aegir\n\nAntagonist force — **Control** and **Dominian** forms.\n\n## Members\n\n- [[Aegir (Control)]]\n- [[Aegir (Dominian)]]\n",
+            "# Aegir\n\nThe antagonist in the [[Rings of Aegir]].\n",
         ),
         "World/Factions/Pirates/Sharkfin Pirates/Sharkfin Pirates.md": (
             "faction",
@@ -369,7 +364,7 @@ def create_faction_overviews() -> None:
             "faction",
             "# Sand Rats\n\nLiberation army.\n\n## Members\n\n- [[Tariq Solen]]\n",
         ),
-        "World/Factions/Tremor/Tremor.md": (
+        "World/Factions/Decibella/Decibella Houses/Tremor/Tremor.md": (
             "faction",
             "# Tremor\n\nFaction tied to [[Soundless 5]] leadership.\n\n## Members\n\n- [[Bass Tremor]]\n",
         ),
@@ -377,7 +372,7 @@ def create_faction_overviews() -> None:
             "faction",
             "# Shadow Guild\n\n## Members\n\n- [[Vesper]]\n",
         ),
-        "World/Factions/Velencruz/Velencruz.md": (
+        "World/Factions/World Noble Families/Velencruz/Velencruz.md": (
             "faction",
             "# Velencruz\n\nNoble house — see also [[🗡️ Goru Yamashita (formerly Goru Valencruz)]].\n\n## Members\n\n- [[Morrow]]\n",
         ),
@@ -413,7 +408,7 @@ def handle_devilmask() -> None:
 
 
 def update_royal_flush_gang_index() -> None:
-    path = VAULT / "World/Factions/Royal Flush Gang/Royal Flush Gang.md"
+    path = VAULT / "World/Factions/Five Families/Royal Flush Gang/Royal Flush Gang.md"
     if not path.is_file():
         return
     text = path.read_text(encoding="utf-8")
@@ -425,7 +420,7 @@ def update_royal_flush_gang_index() -> None:
 
 def merge_sulong_roma() -> None:
     """Add Sulong alt id to Roma from registry actor uQ0rUZwECpjnDh77."""
-    roma = VAULT / "World/Factions/Blackhand/Lunarfolds/Roma.md"
+    roma = VAULT / "World/Factions/Blackhand Pirates/Lunarfolds/Roma.md"
     if not roma.is_file():
         return
     text = roma.read_text(encoding="utf-8")

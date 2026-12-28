@@ -18,7 +18,7 @@ sys.path.insert(0, str(VAULT / "scripts"))
 from discord_vault_sync_full import ALL_FRUITS, PHEZU_POWER, SOKU_POWER  # noqa: E402
 
 FRUIT_TYPE: dict[str, str] = {
-    "Yuki Yuki no Mi — Model Yeti.md": "Logia",
+    "Hito Hito no Mi — Model Yeti.md": "Zoan",
     "Mera Mera no Mi.md": "Logia",
     "Suraimu Suraimu no Mi.md": "Logia",
     "Tori Tori no Mi — Model Raicho.md": "Zoan (Mythical)",

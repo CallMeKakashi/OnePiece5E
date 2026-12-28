@@ -131,7 +131,7 @@ hey hey 20005
 ---
 ### 2026-04-12 06:35 UTC — Not Kakashi
 
-Bounties for Braveheart Pirates
+Bounties for Bravehart Pirates
 
 **Attachments:**
 - [SPOILER_Mira_The_Unbreakable.png](https://cdn.discordapp.com/attachments/1382564599877861389/1492775109650546769/SPOILER_Mira_The_Unbreakable.png?ex=6b2eb768&is=6b2d65e8&hm=c6ef70c59c8534ec5b25048d44324d19324464ee93fc1ed4223338ae2918269e&)

@@ -12,6 +12,7 @@ Traders of [[Freefield]].
 
 ## Members
 
+- [[Rashid al-Saffar]]
 ```dataview
 LIST
 FROM "World/Factions/Hook-Line-Sinker Group/Freefield Merchants"

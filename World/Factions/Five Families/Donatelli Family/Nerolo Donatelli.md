@@ -37,7 +37,7 @@ Nothing established in play.
 
 ## Episode 42
 
-- Fights suits of armour at a farm and carries [[Tequila Guiseppi|Tequila]] to safety. Wants [[Ju Lee Caneheart|Julie]] knocked out. Gives [[Matthew -The Jack- Burgess|Jack]] [[Limonte Russo|Limonte]]'s gun, because Limonte has seemed off ([[Session 041 — Impossible Odds|Episode 42]]).
+- Fights suits of armour at a farm and carries [[Tequila Guiseppi|Tequila]] to safety. Wants [[Ju Lee Canehart|Julie]] knocked out. Gives [[Matthew -The Jack- Burgess|Jack]] [[Limonte Russo|Limonte]]'s gun, because Limonte has seemed off ([[Session 041 — Impossible Odds|Episode 42]]).
 
 ## Episode 44
 

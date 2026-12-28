@@ -11,7 +11,7 @@ Campaign devil fruit registry — image, power, and current owner. Template: [[D
 
 - [[Phezu Phezu no Mi]] — Linus Marrow
 - [[Soku Soku no Mi]] — Veyl Corven
-- [[Yuki Yuki no Mi — Model Yeti]] — Roma
+- [[Hito Hito no Mi — Model Yeti]] — Roma
 - [[Uchu Uchu no Mi]] — Baptiste
 - [[Ame Ame no Mi]] — Sora
 - [[Voice Voice Fruit]] — Emperor of Decibella
@@ -31,7 +31,7 @@ Campaign devil fruit registry — image, power, and current owner. Template: [[D
 - [[Foji Foji no Mi]] — Tray
 - [[Kobu Kobu no Mi]] — Gin Guiseppi
 - [[Kamo Kamo no Mi]] — Vodka Guiseppi
-- [[Peto Peto no Mi]] — Ju Lee Caneheart
+- [[Peto Peto no Mi]] — Ju Lee Canehart
 - [[Shire Shire no Mi]] — Cadence
 - [[Dabu Dabu no Mi]] — Irik Fen
 - [[Fura Fura no Mi]] — Rhythm Echo

@@ -27,7 +27,7 @@ aliases:
 - Antagonists: [[Simon The One Armed Tyrant|Simon]] (voice only), [[Zara Tideborn|Zara]], [[Aegir]] (in Baptiste's mind)
 - Opponents: [[Mechanical Copy|mechanical copies]] of [[Alice]] and [[Malphas]]; [[Byakkōmaru]], the smoke tiger
 - Others: [[The Ace]] (by earpiece), [[The Joker]] (unseen)
-- On the projections: [[Tray]], [[Thompson Caneheart|Thompson]], [[Daniel]], [[Queen]], [[Mira the Unbreakable|Mira]], [[King]], [[Gin Guiseppi|Gin]], [[Tequila Guiseppi|Tequila]], [[Brandy Guiseppi|Brandy]], [[Rum Guiseppi|Rum]], [[Rhum Guiseppi|Rhum]], [[Salvatore]], [[Bosco]], [[Ju Lee Caneheart|Julie]], [[Crunch]] and several people the crew does not know
+- On the projections: [[Tray]], [[Thompson Canehart|Thompson]], [[Daniel]], [[Queen]], [[Mira the Unbreakable|Mira]], [[King]], [[Gin Guiseppi|Gin]], [[Tequila Guiseppi|Tequila]], [[Brandy Guiseppi|Brandy]], [[Rum Guiseppi|Rum]], [[Rhum Guiseppi|Rhum]], [[Salvatore]], [[Bosco]], [[Ju Lee Canehart|Julie]], [[Crunch]] and several people the crew does not know
 
 ## Where/When
 
@@ -39,11 +39,11 @@ aliases:
 2. **The machine room.** The lift opens to the side, onto machinery, a glass tube with encrypted script running through it, two large boxes, two circles on the floor and an exit with two red lights above it.
 3. **The battle above.** Den den mushi strapped to the boxes project the fighting in [[West Town]]:
    - [[Tray]] stands before a relaxed [[The Ace|Ace]].
-   - [[Thompson Caneheart|Thompson]] and [[Daniel]] struggle against [[Queen]], while [[Mira the Unbreakable|Mira]] and [[King]] crash into a building behind them.
+   - [[Thompson Canehart|Thompson]] and [[Daniel]] struggle against [[Queen]], while [[Mira the Unbreakable|Mira]] and [[King]] crash into a building behind them.
    - [[Gin Guiseppi|Gin]] fights a blue-haired swordsman.
    - [[Tequila Guiseppi|Tequila]] and [[Brandy Guiseppi|Brandy]] fight a green-haired boy wearing a cross and an older, white-haired man in a blue overcoat (likely [[Nerolo Donatelli|Nerolo]]).
    - [[Rum Guiseppi|Rum]] and [[Rhum Guiseppi|Rhum]] struggle in a fight that involves a woman wrapped in three snakes ([[Zenzara]]), [[Salvatore]] and [[Bosco]]. A man in a chef's uniform ([[Amareno Capone|Amareno]]) waits behind them with a ladle.
-   - [[Ju Lee Caneheart|Julie]] and [[Crunch]] push through an army of mafia men towards a house. Two men stand on its roof, one in a purple coat and one in a black coat with a cane ([[Limonte Russo|Limonte]]).
+   - [[Ju Lee Canehart|Julie]] and [[Crunch]] push through an army of mafia men towards a house. Two men stand on its roof, one in a purple coat and one in a black coat with a cane ([[Limonte Russo|Limonte]]).
    - Then every projection turns to the ground, where the blood is soaking in.
 4. **Simon explains.** "Massacring your fifth fleet wasn't really enough." Kirro was useful, but the blood of common pirates was not enough "to recreate the process". People with stronger wills "work splendidly": "The old admiral was a fine specimen. Unfortunate the girl escaped." Once [[Io]] is in position they will deploy "Obsidian and Greyhound", and even Mira could not stop it.
 5. **Two names.** The floor marks light up. Baptiste studies the tube and can read only two words, written in Lunarian: Malphas and Alice. The tube does not break.
@@ -54,7 +54,7 @@ aliases:
 10. **The Alice copy.** Her fireballs burn Roma twice, and the second drops him. Jack finds her core with Observation Haki, shoots it, walks up and shoots her in the head. He stabilises Roma.
 11. **"Our gifts".** Simon hopes they liked the gifts: "We have worked very hard to perfect the serum." The projection shows Thompson bleeding from the gut and vomiting blood. He falls, and black veins run through Daniel's face.
 12. **Kill.** The same veins spread over Baptiste, Roma and B.O.B. All three are fully healed, and one word repeats in their heads: kill. It comes from the black injections. Roma wakes and goes for Jack; Baptiste and B.O.B go for each other.
-13. **A voice in the ear.** A chained blade smashes through the roof of Jack's room and leaves a snail with an earpiece. It is [[The Ace|Ace]], who has heard about Jack's situation from [[The Joker]]. Behind her Tray shouts that he is "third in command" of the [[Braveheart Pirates]] and wants to be taken seriously. Ace calls out Roma's every move before he makes it.
+13. **A voice in the ear.** A chained blade smashes through the roof of Jack's room and leaves a snail with an earpiece. It is [[The Ace|Ace]], who has heard about Jack's situation from [[The Joker]]. Behind her Tray shouts that he is "third in command" of the [[Bravehart Pirates]] and wants to be taken seriously. Ace calls out Roma's every move before he makes it.
 14. **B.O.B shakes it off.** The veins sink into B.O.B's newly formed body and are gone. He stops fighting, dodges, and tells Baptiste that he trusts him.
 15. **Jack drops Roma.** With Ace's calls Jack shoots Roma until he falls unconscious. The veins recede; the serum is spent. The way out opens.
 16. **"See you on the other side".** The door has been slashed apart. In front of it lie neatly placed supplies and a note: "see you on the other side", with a winking face. The blade and the supplies are the Joker's. Jack knows from Ace that the Joker is about; the others can only guess. Jack pours a superior potion into Roma, who wakes and asks what happened. Roma takes the copy's swords. One of the two lights turns green.
@@ -72,7 +72,7 @@ aliases:
 ## Open threads
 
 - **The fight with [[Zara Tideborn|Zara]]**: unfinished; she has just merged with the smoke tiger. *[[Session 039 — Paint it Black|S39]]: Settled: the crew beats her, and small blue arms take her away alive.*
-- **[[Thompson Caneheart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.* *[[Session 040 — My Foe|S40]]: Thompson is found unconscious, and Daniel's cocoon is gone.* *[[Session 041 — Impossible Odds|S41]]: Thompson recovers; Daniel is still missing.*
+- **[[Thompson Canehart|Thompson]] and [[Daniel]]**: Thompson is down with a gut wound and Daniel has black veins. What becomes of them is unknown. *[[Session 039 — Paint it Black|S39]]: Daniel stabbed Thompson and sealed himself in a black cocoon; Tray heals Thompson.* *[[Session 040 — My Foe|S40]]: Thompson is found unconscious, and Daniel's cocoon is gone.* *[[Session 041 — Impossible Odds|S41]]: Thompson recovers; Daniel is still missing.*
 - **[[Simon The One Armed Tyrant|Simon]]'s process**: he needs the blood of the strong-willed. What it is for, and what Io, "Obsidian" and "Greyhound" will do, is unknown. *[[Session 039 — Paint it Black|S39]]: Io arrives and drops [[Obsidian]] and [[Chained Wolf-Beast|Greyhound]]; an unknown voice speaks of a "perfect being".* *[[Session 041 — Impossible Odds|S41]]: Obsidian is [[Blackhand Cane]], and Greyhound is [[Goro]].*
 - **The old admiral and the girl who escaped**: not identified.
 - **[[Rings of Aegir]]**: off Baptiste for the first time since he put them on, and hidden on him; Roma knows where. [[Aegir]] is still in them, and still wants his vessel. *[[Session 039 — Paint it Black|S39]]: Baptiste still has them, and learns what the three stand for.* *[[Session 045 — Shatter the Dome|S45]]: the vessel is [[Cline The Plague|Cline]].*

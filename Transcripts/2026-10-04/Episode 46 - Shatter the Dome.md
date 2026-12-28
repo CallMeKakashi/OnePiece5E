@@ -24,5 +24,5 @@ aliases:
 - The [[Rings of Aegir|rings]] react to [[Cline The Plague|Cline]]: **he is the vessel**. He gives Baptiste a [[Vivre Card|vivre card]] that leads to [[Vireth]].
 - Coast guards and Crowe's Elite Guards have tied up [[Bessy Jr|Bessie]] and are shelling her. Jack shoots two of the Elite Guards dead. Baptiste flies Bessie out and **breaks the dome with her**. It comes down on the city, and many people are hurt.
 - [[Kyle Sollen|Kyle]] wants the crew out of sight. Roma still has to turn up for his fight, now in Crowe's mansion.
-- [[Jay and May]], [[Tray]]'s brother and sister, have beaten up [[Thompson Caneheart|Thompson]] and Tray and poisoned [[Ju Lee Caneheart|Julie]]. Roma breaks both of Jay's legs, and Baptiste gets everybody out. [[Luna]] heals Julie.
+- [[Jay and May]], [[Tray]]'s brother and sister, have beaten up [[Thompson Canehart|Thompson]] and Tray and poisoned [[Ju Lee Canehart|Julie]]. Roma breaks both of Jay's legs, and Baptiste gets everybody out. [[Luna]] heals Julie.
 - At night Baptiste meets a masked vigilante, who wants to talk at midnight.

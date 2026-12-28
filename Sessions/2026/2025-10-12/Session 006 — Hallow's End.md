@@ -72,7 +72,7 @@ aliases:
   - The Lunarfolds' ship has left by itself: the anchor rose and nobody was aboard (02:29). It has a **Klabautermann** that went looking for its old crew.
   - They search Hallow's body and his office. Daniel and Ben burn the bodies.
   - The other buildings are sealed and need ID cards, and breaking the doors fails.
-- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
+- **Passage (02:52–03:02)**: at the other dock, Roma persuades Daniel to take them north to the next island. The crew is named the **Lunarfolds** (part of [[Blackhand Pirates|Blackhand]]), and Veyl says that "for the time being" Sixfold are part of the crew.
 - **Level 4 (03:02–03:35)**: Roma takes Berserker. Malphas takes the Mobile feat. B.O.B. takes Fey Touched (Misty Step, Silvery Barbs).
 - **Island destroyed (03:36)**: once they're safely at sea, Roma presses the red button. The core collapses inward and Callisto sinks completely.
 - **Sixfold and the Spiders**: [[Vireth]] had sent the [[Sixfold]] after the eight original Spiders.

@@ -12,6 +12,8 @@ The company of the Crowes, who own [[Meridian Island]].
 
 ## Members
 
+- [[Andrew Crowe]]
+- [[Hawthorne]]
 ```dataview
 LIST
 FROM "World/Factions/Hook-Line-Sinker Group/Crowe Industries"

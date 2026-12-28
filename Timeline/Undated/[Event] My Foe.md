@@ -18,7 +18,7 @@ related_world:
   - "[[Ribes Donatelli]]"
   - "[[Brandy Guiseppi]]"
   - "[[Zenzara]]"
-  - "[[Thompson Caneheart]]"
+  - "[[Thompson Canehart]]"
   - "[[Heinz]]"
   - "[[Vinegar]]"
   - "[[John (Blackhand)]]"
@@ -33,7 +33,7 @@ related_events:
 
 # My Foe
 
-Suits of armour with missing [[Blackhand]] crew inside attack [[West Town]], and the black serum turns allies on each other (Episode 41).
+Suits of armour with missing [[Blackhand Pirates|Blackhand]] crew inside attack [[West Town]], and the black serum turns allies on each other (Episode 41).
 
 ## Beats
 
@@ -41,7 +41,7 @@ Suits of armour with missing [[Blackhand]] crew inside attack [[West Town]], and
 2. **The suits** — [[White G-45 Armor|Armour suits]] step out of pods and attack. The crew, [[Tray]] and [[The Ace|Ace]] beat them; several blow themselves up.
 3. **The deal** — If the crew brings everyone back to the bar, the [[Royal Flush Gang]] will help get [[Mira the Unbreakable|Mira]] out of the storm.
 4. **Husks** — The people in the suits are Blackhand crew, among them [[Heinz]], [[Vinegar]] and [[John (Blackhand)|John]]. [[Baptiste]] realises what Mira is trapped with: [[Obsidian]].
-5. **Arancia and Ribes** — [[The Joker|Joker]] hands over [[Thompson Caneheart|Thompson]]'s sword. The crew helps [[Arancia Marlon|Arancia]] stop [[Ribes Donatelli|Ribes]], who is under the black serum.
+5. **Arancia and Ribes** — [[The Joker|Joker]] hands over [[Thompson Canehart|Thompson]]'s sword. The crew helps [[Arancia Marlon|Arancia]] stop [[Ribes Donatelli|Ribes]], who is under the black serum.
 6. **Zenzara** — [[Queen]] is dodging a controlled [[Zenzara]] beside the unconscious Thompson. Baptiste covers Zenzara in darkness and charges.
 
 ## Evidence

@@ -24,7 +24,6 @@ Marine **Commodore** in command of the **G-45** unit, the Marine base at [[Spiri
 - **[[Mugen Industries]]**: owner and major shareholder. Patron of [[Dr Nikolai Tesla]]'s experiments (the [[Callisto]] facility, [[RyeNera]], the [[Monster Manual/Aberrant Abomination|Aberrant Abomination]] line). After the Callisto collapse he claimed the Enforcer-Armour malfunctions were pirate sabotage ([[1478-12moon [Newspaper] Grand Line Tribune — Morning]]).
 - **Arms Initiative**: approved it with Mugen in response to the [[Lunarfolds]] ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
 - **[[Decibella Kingdom]]**: took personal command of the investigation into the coup ([[1478-09sun [Newspaper] Grand Line Tribune — Morning]]). He later arranged the peace conference where [[Riff Sin]] was killed; Marine reports call it self-defence ([[1478-16sun [Newspaper] Grand Line Tribune — Evening]]).
-- [[Blackhand (Cyber)]] serves as an enforcer of Lord Halric and Commodore Briggs.
 
 ## Personal Quests
 

@@ -27,7 +27,7 @@ aliases:
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- With them: [[Zim]], [[Hawthorne]]; later [[Thompson Caneheart|Thompson]] and [[Tray]]
+- With them: [[Zim]], [[Hawthorne]]; later [[Thompson Canehart|Thompson]] and [[Tray]]
 - Against them at first: [[Kyle Sollen|Kyle]], [[Tyrell]] and [[Jin Arashida|Jin]]
 - At [[Crowe's Manor]]: [[Andrew Crowe]]; [[Judith]]; [[Kutcher]], Crowe's butler; [[Kanto]] and his dragon; [[Delroth Halward]]
 - Only named or mentioned: [[Shin]], [[Jay and May|Jay]], [[Jay and May|May]], [[Cade Tigor Cooper|Cade]], [[Bramble & Brothers|Bramble]]
@@ -90,7 +90,7 @@ On [[Meridian Island]]: the arena of [[Crowe's Manor]], the box above it and the
 - **Crowe's ship**: brings his money back the next day, with a battalion of Marines, says [[Delroth Halward]].
 - **The proof**: Halward's papers about the dome are in his office. The islanders still think that the crew destroyed it.
 - **[[Roma]] against [[Tyrell]]**: never decided. Roma wants him or the bar as collateral.
-- **The heads**: [[Thompson Caneheart|Thompson]] has to take them, and the blade, to a very specific place. Where is not said.
+- **The heads**: [[Thompson Canehart|Thompson]] has to take them, and the blade, to a very specific place. Where is not said.
 - **[[Jin Arashida|Jin]]**: is to come along to the Grand Line. Update ([[Session 048 — Not Recorded|S48]]): settled: he does not join the crew.
 - **[[Judith]]**: knocked out. She may know something about Crowe.
 - **The cages under the arena**: empty. Where the monsters are is not said.

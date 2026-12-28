@@ -11,7 +11,7 @@ sources:
   - "Discord/exports/character-art"
   - "Discord/exports/bounty-posters"
   - "Discord/exports/devil-fruit-dex"
-foundry_actor_id: "nrgtJbS0nCY64V8v"
+foundry_actor_id: "T4e0YjsP2DAoJ7Ff"
 foundry_live_slug: "serica-corven"
 ---
 ## Visuals

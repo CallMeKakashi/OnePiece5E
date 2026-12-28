@@ -18,14 +18,14 @@ aliases:
 
 ## TL;DR
 
-- The party splits on [[Mira the Unbreakable|Mira]]'s orders: [[Matthew -The Jack- Burgess|Jack]] goes with [[Thompson Caneheart]] to a cave off [[Brooktown]] and shoots his way through blind crawlers; [[Roma]], [[B.O.B]] and [[Tray]] go to a crash site in [[West Town|Westtown]].
+- The party splits on [[Mira the Unbreakable|Mira]]'s orders: [[Matthew -The Jack- Burgess|Jack]] goes with [[Thompson Canehart]] to a cave off [[Brooktown]] and shoots his way through blind crawlers; [[Roma]], [[B.O.B]] and [[Tray]] go to a crash site in [[West Town|Westtown]].
 - At Westtown a crashed airship has released regenerating, stitched-together creatures. Nothing kills them until Bob remembers Mira's lesson and imbues his halberd with Armament Haki; Roma copies him.
 - Back at the [[Risky Choice]], [[Zim]] turns up in disguise as "Sato", secretary to [[Rum Guiseppi]]. [[Baptiste]] is absent: Mira took him away.
 
 ## Cast
 
 - PCs: [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]]. [[Baptiste]] was dragged away by Mira before the session opens and does not appear.
-- [[Braveheart Pirates]]: [[Thompson Caneheart]], [[Tray]], [[Mira the Unbreakable|Mira]] (offscreen)
+- [[Bravehart Pirates]]: [[Thompson Canehart]], [[Tray]], [[Mira the Unbreakable|Mira]] (offscreen)
 - [[Guiseppi Family|Giuseppe family]]: [[Whisky Guiseppi]] (innkeeper), [[Rum Guiseppi]] (named only)
 - Elsewhere: [[Zim]] (disguised as "Sato")
 
@@ -73,7 +73,7 @@ The [[Juniper Islands]] (Brooktown, [[Yorktown]] and Westtown), straight after [
 | Prior | [[Session 026 — Daliance of Hearts]] |
 | Raw | `Transcripts/2026-04-26/Episode 27 - Testing Tempers.txt` |
 | PCs | [[Roma]], [[B.O.B]], [[Matthew -The Jack- Burgess\|Jack]] |
-| Braveheart Pirates | [[Thompson Caneheart]], [[Tray]] |
+| Bravehart Pirates | [[Thompson Canehart]], [[Tray]] |
 | Giuseppe family | [[Whisky Guiseppi]], [[Rum Guiseppi]] |
 | Elsewhere | [[Zim]], [[Blackhand Cane]], [[Goro]] |
 

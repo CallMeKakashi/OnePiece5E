@@ -19,17 +19,17 @@ aliases:
 - The masked vigilante is [[Hawthorne]], one of [[Andrew Crowe]]'s own guards. By night he is **the Gallow**. He wants Crowe and his whole company to fall.
 - [[Kyle Sollen|Kyle]] blames the crew for the dome on a broadcast and reads out their bounties. Marines from G-8 are three days away.
 - Hawthorne takes the others to [[Crowe's Manor]] as his prisoners. [[Roma]] walks in by himself, with all the weapons on his back. There is no fight against [[Tyrell]]: he is to be thrown to monsters.
-- The prisoners are brought to [[Shin]], the father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]]. [[Baptiste]]'s Conqueror's Haki drops the whole room. [[Thompson Caneheart|Thompson]] and Tray stay behind and **behead all three**.
+- The prisoners are brought to [[Shin]], the father of [[Jay and May|Jay]], [[Jay and May|May]] and [[Tray]]. [[Baptiste]]'s Conqueror's Haki drops the whole room. [[Thompson Canehart|Thompson]] and Tray stay behind and **behead all three**.
 - Roma beats five lions. The others fight their way to Crowe's box.
 - Kyle steps in on Crowe's side, holds Baptiste in mid-air and turns into a **sphinx**. The session ends in the middle of the fight, on his first riddle.
 
 ## Cast
 
 - PCs: [[Baptiste]], [[B.O.B]], [[Matthew -The Jack- Burgess|Jack]], [[Roma]]
-- With them: [[Zim]], [[Thompson Caneheart|Thompson]], [[Tray]], [[Hawthorne]]
+- With them: [[Zim]], [[Thompson Canehart|Thompson]], [[Tray]], [[Hawthorne]]
 - At [[Crowe's Manor]]: [[Andrew Crowe]]; [[Kyle Sollen|Kyle]]; [[Tyrell]]; [[Shin]], [[Jay and May|Jay]] and [[Jay and May|May]]; [[Judith]]; coast guards, and pirates of the Elite Guard in floral clothes; five lions
 - In the market: [[Matty and Chile|Matty]], who runs a stall, and his boy [[Matty and Chile|Chile]]
-- Only named or mentioned: [[Mira the Unbreakable|Mira]], [[Goro]], [[Akira]], [[Ju Lee Caneheart|Julie]], [[Bessy Jr|Bessie]], [[Luu|Lou]]
+- Only named or mentioned: [[Mira the Unbreakable|Mira]], [[Goro]], [[Akira]], [[Ju Lee Canehart|Julie]], [[Bessy Jr|Bessie]], [[Luu|Lou]]
 
 ## Where/When
 
@@ -40,7 +40,7 @@ On [[Meridian Island]]: the shack in the slums, a burnt-out house in the south-w
 ### The cellar
 
 1. **A message for Akira.** While they wait for midnight, [[Baptiste]] asks [[Tray]], who looks after [[Mira the Unbreakable|Mira]]'s communications, to get word out. [[Akira]] and others are still searching for [[Goro]], although the crew has him. Tray will try to reach Akira.
-2. **The burnt house.** [[Thompson Caneheart|Thompson]] and Tray come along. The alleys are empty and the houses boarded up; further out they are burnt and have fallen in. Somebody on the roofs tells them to walk in. He leads them through a burnt-out house to a trapdoor in the kitchen and down a long stairway. Below is a large cave with weapons and cargo, and a channel that leads out to the sea.
+2. **The burnt house.** [[Thompson Canehart|Thompson]] and Tray come along. The alleys are empty and the houses boarded up; further out they are burnt and have fallen in. Somebody on the roofs tells them to walk in. He leads them through a burnt-out house to a trapdoor in the kitchen and down a long stairway. Below is a large cave with weapons and cargo, and a channel that leads out to the sea.
 3. **[[Hawthorne]].** The vigilante takes off his white mask. He is [[Hawthorne]], one of [[Andrew Crowe]]'s guards. On a board he has put together newspaper cuttings about Crowe and a timeline of the Sea King attacks on the shores of the open city. All he wants is that Crowe gets what is coming to him.
 4. **Entertainment.** Crowe has asked him to come to the manor in the morning, because there will be entertainment. [[Roma]] says that it is his fight with [[Tyrell]]. He is not going to fight Tyrell, says Hawthorne. They will throw him into a pit of monsters and laugh while he is killed.
 5. **The horn.** Crowe does not defeat Sea Kings, Hawthorne says. He only brings in small, hurt or damaged ones. As far as Hawthorne knows, there is a horn that calls them, and then they are hauled in with hooks. Baptiste thinks of the Sea Kings in the [[Calm Belt]] as a distraction. Hawthorne is here to save the people, not to have the island destroyed.
@@ -95,7 +95,7 @@ On [[Meridian Island]]: the shack in the slums, a burnt-out house in the south-w
 - **The bounties**: the whole island knows the crew's faces and thinks that they destroyed the dome. [[Zim]] is not on a poster.
 - **The Marines from G-8**: three days away. Update ([[Session 047 — Unleash the Beast|S47]]): [[Delroth Halward]] speaks of a battalion that comes the next day, on the ship with Crowe's money.
 - **The staged attacks**: a horn calls the Sea Kings, says Hawthorne. The crew has not seen it.
-- **[[Thompson Caneheart|Thompson]] and [[Tray]]**: will find the crew later. The souls of [[Shin]], [[Jay and May|Jay]] and [[Jay and May|May]] are trapped with the people whom they made Thompson kill. Update ([[Session 047 — Unleash the Beast|S47]]): they are back, with the three heads in a bag. Thompson has to take them to a very specific place.
+- **[[Thompson Canehart|Thompson]] and [[Tray]]**: will find the crew later. The souls of [[Shin]], [[Jay and May|Jay]] and [[Jay and May|May]] are trapped with the people whom they made Thompson kill. Update ([[Session 047 — Unleash the Beast|S47]]): they are back, with the three heads in a bag. Thompson has to take them to a very specific place.
 - **[[Akira]]**: is to hear from Tray that the crew has [[Goro]].
 - **[[Matty and Chile|Matty]] and [[Matty and Chile|Chile]]**: have been offered a passage. Matty has bet on Roma.
 - **The bet**: 1,000,000 bellies on Roma. The announced fight has not taken place. Update ([[Session 047 — Unleash the Beast|S47]]): Kyle owes the crew 100 million bellies and cannot pay.

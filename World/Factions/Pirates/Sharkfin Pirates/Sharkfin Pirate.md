@@ -1,6 +1,6 @@
 ---
 type: actor
-faction: "[[Unaffiliated]]"
+faction: "[[Sharkfin Pirates]]"
 status: draft
 publish: true
 foundry_template_json: "Foundry/actors-json/sharkfin-pirate.json"
@@ -9,6 +9,10 @@ foundry_live_slug: "sharkfin-pirate"
 ---
 
 # Sharkfin Pirate
+
+## Visuals
+
+![[Attachments/sharkfin_pirate-portrait.png|Portrait]]
 
 ## Description
 
